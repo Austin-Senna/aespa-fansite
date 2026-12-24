@@ -1,5 +1,6 @@
 ---
 // Four portraits from one shoot, shown as a single framed set. Each opens that member's photo tab.
+import Mark from './Mark.astro';
 import { pinVariant, isPin } from '@/lib/pin';
 const MEMBERS = [['karina','Karina'],['giselle','Giselle'],['winter','Winter'],['ningning','Ningning']] as const;
 const { featured } = Astro.props as { featured: Record<string, any> };
@@ -8,19 +9,19 @@ const thumb = (img: any) => img.kind === 'local' ? base + (img.variants?.w960 ??
 ---
 <section class="sec members" aria-label="Members in this era">
   <div class="frame set">
-    {MEMBERS.map(([m, label]) => <button type="button" data-select-tab={m} aria-label={`${label}, open photos`}><img src={thumb(featured[m])} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.members').remove()" /></button>)}
+    {MEMBERS.map(([m, label]) => <button type="button" data-select-tab={m} data-member={m} aria-label={`${label}, open photos`}><img src={thumb(featured[m])} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.members').remove()" /></button>)}
   </div>
   <ul>
-    {MEMBERS.map(([m, label]) => <li><span class="label">{label}</span><span class="credit">{featured[m].pageUrl ? <a href={featured[m].pageUrl} target="_blank" rel="noopener">{featured[m].credit ?? 'source'}</a> : featured[m].credit}</span></li>)}
+    {MEMBERS.map(([m, label]) => <li><span class="label"><Mark member={m} />{label}</span><span class="credit">{featured[m].pageUrl ? <a href={featured[m].pageUrl} target="_blank" rel="noopener">{featured[m].credit ?? 'source'}</a> : featured[m].credit}</span></li>)}
   </ul>
 </section>
 <style>
   .members{--cols:4}
   .set{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px}
-  button{appearance:none;border:0;padding:0;background:transparent;cursor:pointer;overflow:hidden;aspect-ratio:2/3;min-width:0}
+  button{position:relative;appearance:none;border:0;padding:0;background:transparent;cursor:pointer;overflow:hidden;aspect-ratio:2/3;min-width:0}
   button:focus-visible{outline-offset:-4px}
-  .set img{border-radius:0;object-position:center 20%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-  button:hover img{transform:scale(1.03)}
+  .set img{border-radius:0;object-position:center 20%}
+  .label{display:flex;align-items:center;gap:8px}
   ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px}
   li{display:grid;min-width:0;padding-right:8px}
   @media (max-width:560px){li .credit{font-size:10px}.label{font-size:12px;letter-spacing:.06em}}

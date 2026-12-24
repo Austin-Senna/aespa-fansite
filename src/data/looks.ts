@@ -1,5 +1,5 @@
 // The visual vocabulary an era picks from. An era's `look` names one entry of each kind; nothing here is specific to a single page.
-import type { EraLook } from './types';
+import type { EraLook, EraTheme } from './types';
 
 // `family` is the Google Fonts request; it is omitted when the base stylesheet already loads the face.
 // `adv` is the measured average advance per character, in em, of the titles set in it. Titles are sized from it, so they fit without script.
@@ -10,7 +10,7 @@ export const FACES = {
   michroma: { css: '"Michroma"', adv: 1.02, family: 'Michroma', caps: true },
   faster: { css: '"Faster One"', adv: .7, family: 'Faster+One', caps: true },
   mania: { css: '"Metal Mania"', adv: .49, family: 'Metal+Mania', caps: true },
-  limelight: { css: '"Limelight"', adv: .65, family: 'Limelight' },
+  eagle: { css: '"Eagle Lake"', adv: .66, family: 'Eagle+Lake' },
   glitch: { css: '"Rubik Glitch"', adv: .65, family: 'Rubik+Glitch', caps: true },
   bagel: { css: '"Bagel Fat One"', adv: .71, family: 'Bagel+Fat+One', caps: true },
   pacifico: { css: '"Pacifico"', adv: .48, family: 'Pacifico' },
@@ -27,7 +27,7 @@ export const FACES = {
 export type FaceName = keyof typeof FACES;
 
 // Background fields. The index is the uniform the shader branches on, so order must match `field()` in src/scripts/shader.ts.
-export const PATTERNS = ['liquid', 'scales', 'pixels', 'dunes', 'folds', 'orbits', 'runway', 'tread', 'check', 'bubbles', 'hearts', 'ice'] as const;
+export const PATTERNS = ['liquid', 'stars', 'pixels', 'dunes', 'beams', 'orbits', 'cyc', 'tread', 'stripes', 'bubbles', 'hearts', 'ice', 'haze', 'panes', 'fade', 'sky'] as const;
 export type Pattern = typeof PATTERNS[number];
 
 // Each has one rule in src/styles/looks.css.
@@ -43,4 +43,22 @@ export type HeroLayout = typeof HEROES[number];
 export const DEFAULT_LOOK: EraLook = { face: 'saira', fill: 'chrome', pattern: 'liquid', frame: 'plain', hero: 'split' };
 
 export const face = (name: FaceName): Face => FACES[name];
+const isDark = (hex: string) => parseInt(hex.slice(1, 3), 16) < 128;
+// The custom properties an era sets, for the whole page or for one element that previews it.
+export function skin(t: EraTheme, look: EraLook): string {
+  const f = face(look.face);
+  return Object.entries({
+    '--era-a': t.a, '--era-b': t.b, '--era-glow': t.glow, '--ink': t.ink, '--paper': isDark(t.ink) ? `color-mix(in oklab,${t.a} 20%,#fff)` : `color-mix(in oklab,${t.a} 26%,#0B0B10)`,
+    '--face': f.css, '--face-weight': f.weight ?? 400, '--face-style': f.italic ? 'italic' : 'normal', '--face-case': f.caps ? 'uppercase' : 'none', '--adv': f.adv,
+  }).map(([k, v]) => `${k}:${v}`).join(';');
+}
+// Without a look of its own a page keeps the house face; chrome lettering needs a dark ground, so pale palettes get ink.
+export const houseLook = (t: EraTheme, extra: Partial<EraLook> = {}): EraLook => ({ ...DEFAULT_LOOK, fill: isDark(t.ink) ? 'ink' : DEFAULT_LOOK.fill, ...extra });
+// A few kilobytes of a typeface: only the letters of one title.
+export function titleFont(look: EraLook, title: string): string | null {
+  const f = face(look.face); if (!f.family) return null;
+  return `https://fonts.googleapis.com/css2?family=${f.family}&text=${encodeURIComponent([...new Set(f.caps ? title.toUpperCase() : title)].join(''))}&display=swap`;
+}
+// Attributes src/scripts/peek.ts reads to show an era in the page background.
+export const peek = (t: EraTheme, look: EraLook) => ({ 'data-a': t.a, 'data-b': t.b, 'data-glow': t.glow, 'data-mode': t.mode, 'data-pattern': patternIndex(look.pattern) });
 export const patternIndex = (p: Pattern): number => PATTERNS.indexOf(p);

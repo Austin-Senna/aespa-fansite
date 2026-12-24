@@ -1,5 +1,6 @@
 // Liquid chrome background: one WebGL2 quad rendered to a texture, then a glitch/scanline post pass.
 // The pattern picks the field that is drawn (order in src/data/looks.ts), the mode picks how it is lit. No dependencies.
+declare global { interface Window { __shader?: ReturnType<typeof mountShader> } }
 export interface Palette { a: string; b: string; glow: string; mode: 0 | 1 | 2 | 3; pattern: number }
 
 const VS = `#version 300 es
@@ -23,11 +24,11 @@ vec2 heart(vec2 p){ p.y-=.2; p.x=abs(p.x); float a=atan(p.x,p.y)/3.1416; return 
 // Every pattern returns x: tone (palette a at .28, b at .72), y: height (lit by its slope), z: brightness.
 vec3 field(float pat,vec2 uv,float t){
   if(pat<.5){ float h=liquid(uv,t); return vec3(h,h,1.); }
-  if(pat<1.5){ // scales: a keeled diamond lattice on a slowly winding body
-    vec2 p=uv*7.; p.x+=sin(p.y*.55+t*.25)*.9; vec2 q=vec2(p.x+p.y*.62,p.x-p.y*.62);
-    vec2 c=floor(q),f=fract(q)-.5; float d=max(abs(f.x),abs(f.y));
-    float band=fbm(c*.16+vec2(0.,t*.05)); float body=smoothstep(.5,.36,d);
-    return vec3(band*1.25-.05,(body*.5+(f.x+f.y)*.5-abs(f.x-f.y)*.35)*.055,mix(.12,.55+.75*band,body)); }
+  if(pat<1.5){ // stars: night sky with a band of coloured haze
+    float h=fbm(uv*1.4+vec2(t*.015,0.)); float band=smoothstep(.75,.0,abs(uv.y+.12+(h-.5)*.9)); vec3 o=vec3(.18+band*.5*h,0.,.35+band*1.1*h);
+    for(int i=0;i<2;i++){ vec2 p=uv*(14.+float(i)*16.); vec2 c=floor(p); float k=hash(c+float(i)*9.); vec2 f=fract(p)-.5-(vec2(hash(c+1.3),hash(c+7.7))-.5)*.7;
+      if(k>.72){ float s=smoothstep(.09*k,.0,length(f))*(.55+.45*sin(t*1.3+k*60.)); o.x=mix(o.x,.95,s); o.z+=s*2.4; } }
+    return o; }
   if(pat<2.5){ // pixels: mosaic with rows that slip sideways
     float row=floor(uv.y*26.); float slip=step(.86,hash(vec2(row,floor(t*1.5))));
     vec2 c=floor(vec2(uv.x+slip*.12,uv.y)*vec2(13.,26.)); float n=fbm(c*vec2(.16,.1)+t*.07);
@@ -38,27 +39,27 @@ vec3 field(float pat,vec2 uv,float t){
     for(int i=0;i<6;i++){ float k=float(i); float y=.3-k*.15+(noise(vec2(uv.x*(1.1+k*.12)+k*7.3+t*.02*(k+1.),k))-.5)*.34;
       float d=y-uv.y; if(d>0.){ float rip=sin(d*(170.-k*16.)+noise(uv*vec2(5.,2.)+k)*7.); o=vec3(.5-k*.09,0.,(1.35-k*.12)*mix(1.,.45,smoothstep(0.,.2,d))+rip*.05); } }
     return o; }
-  if(pat<4.5){ // folds: heavy stage cloth
-    float x=uv.x+(noise(vec2(uv.x*1.6,uv.y*.5+t*.06))-.5)*.3; float s=.5+.5*sin(x*20.+sin(x*7.)*1.8);
-    return vec3(.42-.4*s,s*.02,.14+1.2*pow(s,1.7)*mix(.55,1.1,smoothstep(-.6,.6,uv.y))); }
+  if(pat<4.5){ // beams: searchlights over a low red glow
+    vec3 o=vec3(smoothstep(.1,-.6,uv.y)*.62,0.,.5+smoothstep(.2,-.6,uv.y)*.5);
+    for(int i=0;i<4;i++){ float k=float(i); vec2 p=uv-vec2(-.9+k*.6,-.65); float a=(k-1.5)*-.18+sin(t*.22+k*2.1)*.38; vec2 q=mat2(cos(a),sin(a),-sin(a),cos(a))*p;
+      float w=.012+q.y*.075; o.z+=step(0.,q.y)*smoothstep(w,w*.55,abs(q.x))*exp(-q.y*.9)*1.5; }
+    return o; }
   if(pat<5.5){ // orbits: turning ellipses around one centre, over a dark field
     vec2 p=uv-vec2(0.,.06); float r=length(p); float l=0.;
     for(int i=0;i<7;i++){ float a=float(i)*.449+t*.025; vec2 q=mat2(cos(a),-sin(a),sin(a),cos(a))*p; l+=smoothstep(.007,.001,abs(length(q*vec2(1.,2.5))-.66)*.55); }
     for(int i=1;i<4;i++) l+=smoothstep(.006,.001,abs(r-.28*float(i)-.02));
-    float core=smoothstep(.13,.125,r); float glow=exp(-r*3.2);
-    return vec3(clamp(l,0.,1.)*.9+glow*.55,0.,(.3+glow*1.1+min(l,1.)*1.1)*(1.-core*.95)); }
-  if(pat<6.5){ // runway: light strips running to a vanishing point
-    float y=uv.y-.04; float d=abs(y)+.012; float k=uv.x/d; float z=.32/d; float fade=smoothstep(0.,.22,d);
-    float bar=smoothstep(.1,.06,abs(abs(k)-.95))+smoothstep(.12,.08,abs(abs(k)-2.7));
-    float tile=smoothstep(.42,.4,abs(fract(z*1.4+t*.12)-.5))*step(1.05,abs(k))*step(abs(k),2.5);
-    return vec3(max(bar,tile*.5),0.,(.06+bar*.95+tile*.4)*fade); }
+    float glow=exp(-r*3.2);
+    return vec3(clamp(l,0.,1.)*.45+glow*.3,0.,.35+glow*.7+min(l,1.)*.35); }
+  if(pat<6.5){ // cyc: white studio sweep, one soft wall of light passing
+    float floorY=smoothstep(-.16,-.34,uv.y); float key=exp(-pow(uv.x-sin(t*.18)*.7,2.)*2.2);
+    return vec3(.28+floorY*.05,0.,.84+.2*key-floorY*.12*(1.-key)); }
   if(pat<7.5){ // tread: raised lozenges on worn plate
     vec2 p=uv*9.; vec2 c=floor(p),f=fract(p)-.5; float s=mod(c.x+c.y,2.)*2.-1.; vec2 q=vec2(f.x+f.y*s,f.y-f.x*s)*.7071;
     float d=length(q*vec2(1.,3.6)); float l=smoothstep(.5,.34,d); float rust=fbm(uv*2.2+vec2(3.,t*.02)); float grit=noise(uv*vec2(160.,40.));
     return vec3(1.05-rust*1.25,l*.028,.45+.55*l+grit*.16-rust*.15); }
-  if(pat<8.5){ // check: a board that waves
-    vec2 p=uv*5.+vec2(sin(uv.y*4.+t*.3),sin(uv.x*4.-t*.25))*.35; vec2 s=sin(p*3.1416); float c=smoothstep(-.03,.03,s.x*s.y);
-    return vec3(c,0.,1.); }
+  if(pat<8.5){ // stripes: paired jacket stripes sweeping round a bend
+    vec2 p=uv-vec2(-1.3,-1.5); float r=length(p)*3.1-t*.03; float f=fract(r); float s=smoothstep(.02,.03,f)*smoothstep(.19,.18,f)+smoothstep(.25,.26,f)*smoothstep(.33,.32,f);
+    return vec3(s,0.,1.02); }
   if(pat<9.5){ // bubbles: three sizes, rising
     vec3 o=vec3(.12+.35*fbm(uv*1.2+t*.04),0.,1.);
     for(int i=0;i<3;i++){ float k=float(i); vec2 p=uv*(2.1+k*1.9)+vec2(k*3.1,-t*(.05+.03*k)); vec2 c=floor(p),f=fract(p)-.5; float h=hash(c+k*17.);
@@ -69,11 +70,21 @@ vec3 field(float pat,vec2 uv,float t){
     vec2 p=uv*4.6+vec2(t*.03,t*.02); float r=floor(p.y); p.x+=mod(r,2.)*.5; vec2 f=fract(p)-.5; vec2 hr=heart(f*1.3);
     float in_=smoothstep(0.,.3,hr.y-hr.x); float seam=smoothstep(0.,.03,abs(hr.y-hr.x));
     return vec3(.2-.2*in_,in_*.04,(.94+.2*in_)*mix(.82,1.,seam)); }
+  if(pat<11.5){
   // ice: cracked facets
   vec2 p=uv*3.4+vec2(t*.015,0.); vec2 c=floor(p); float a=9.,b=9.; vec2 id=c;
   for(int y=-1;y<2;y++) for(int x=-1;x<2;x++){ vec2 g=c+vec2(x,y); vec2 q=g+.15+.7*vec2(hash(g),hash(g+31.7))-p; float d=dot(q,q); if(d<a){ b=a; a=d; id=g; } else if(d<b) b=d; }
   float e=sqrt(b)-sqrt(a); float k=hash(id+5.); vec2 dir=vec2(hash(id+2.)-.5,hash(id+8.)-.5);
   return vec3(.16+.26*k*step(.7,k),0.,.74+.3*k+dot(p-id,dir)*.3+smoothstep(.05,.01,e)*.35); }
+  if(pat<12.5){ // haze: soft light through a glass roof
+    float h=fbm(uv*1.3+t*.03); float ray=noise(vec2(uv.x*3.+uv.y*1.4,t*.08))*smoothstep(-.6,.6,uv.y);
+    return vec3(.3+h*.45,0.,.94+ray*.18); }
+  if(pat<13.5){ // panes: flat colour, hard edges
+    float x=uv.x+uv.y*.16; float k=floor((x+1.)*2.); return vec3(step(.5,fract(k*.5)),0.,1.02); }
+  if(pat<14.5) return vec3(.5-uv.y*.62+(fbm(uv*1.1+t*.05)-.5)*.3,0.,1.03); // fade: one colour into the other
+  // sky: flat blue with drifting cloud
+  float c=fbm(uv*vec2(1.5,2.6)+vec2(t*.03,0.)); float m=smoothstep(.5,.66,c);
+  return vec3(0.,0.,1.05+m*4.); }
 vec3 shade(float h,vec3 n,vec3 A,vec3 B,vec3 G,float mode){
   vec3 L=normalize(vec3(.45,.6,.65)); vec3 V=vec3(0.,0.,1.);
   float diff=clamp(dot(n,L),0.,1.);
@@ -136,7 +147,7 @@ const inOut = (x: number) => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3
 export function mountShader(canvas: HTMLCanvasElement, initial: Palette, opts: { reduced: boolean; coarse: boolean }) {
   const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'high-performance' });
   if (!gl) return null;
-  const dpr = Math.min(window.devicePixelRatio || 1, opts.coarse ? 1 : 1.5);
+  let dpr = Math.min(window.devicePixelRatio || 1, opts.coarse ? 1 : 1.5);
   const OCT = opts.coarse ? 2 : 4;
   const compile = (type: number, s: string) => { const sh = gl.createShader(type)!; gl.shaderSource(sh, s); gl.compileShader(sh); if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh) || 'shader'); return sh; };
   const program = (fs: string) => { const p = gl.createProgram()!; gl.attachShader(p, compile(gl.VERTEX_SHADER, VS)); gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p) || 'link'); return p; };
@@ -175,7 +186,9 @@ export function mountShader(canvas: HTMLCanvasElement, initial: Palette, opts: {
     g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, tex); g.uniform1i(locP.uTex, 0);
     g.uniform2f(locP.uRes, W, H); g.uniform1f(locP.uGlitch, u.glitch); g.uniform1f(locP.uTime, t); g.drawArrays(g.TRIANGLES, 0, 3);
   }
-  function loop() { if (!running) return; frame(); raf = requestAnimationFrame(loop); }
+  let before = 0, slow = 0, count = 0; // drop resolution while frames run late; the patterns are soft enough to take it
+  function pace(now: number) { slow = slow * .97 + (now - before > 21 ? .03 : 0); before = now; if (++count > 90 && slow > .4 && dpr > .5) { dpr *= .75; slow = 0; count = 0; resize(); } }
+  function loop(now: number) { if (!running) return; pace(now); frame(); raf = requestAnimationFrame(loop); }
   function start() { if (running || opts.reduced) return; running = true; raf = requestAnimationFrame(loop); }
   function stop() { running = false; cancelAnimationFrame(raf); }
   const onMove = (ev: PointerEvent) => { const dx = ev.clientX - mouse.tx, dy = ev.clientY - mouse.ty; mouse.tx = ev.clientX; mouse.ty = ev.clientY; u.mouseV = Math.min(1, u.mouseV + Math.hypot(dx, dy) / 60); };

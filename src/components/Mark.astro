@@ -1,0 +1,26 @@
+---
+// Each member's mark. Karina a struck heart, Giselle a turning crescent, Winter a blade star, Ningning a butterfly.
+import type { Member } from '@/data/types';
+const { member } = Astro.props as { member: Member['slug'] };
+const wing = 'M12 12C13 6 19 1 22 4C24 7 20 12 14 12.4C20 13 20 20 17 20.6C14 21 12.4 16 12 12Z';
+---
+<svg class={`mark-${member}`} viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+  {member === 'karina' && <><circle class="ring" cx="12" cy="12" r="10" fill="none" stroke="currentColor" /><path class="core" d="M12 19C6 14.5 4 12 4 9.2C4 6.8 5.8 5.4 7.8 5.4C9.6 5.4 11.2 6.4 12 8.2C12.8 6.4 14.4 5.4 16.2 5.4C18.2 5.4 20 6.8 20 9.2C20 12 18 14.5 12 19Z" /></>}
+  {member === 'giselle' && <path class="core" d="M13 2.2A9.8 9.8 0 1 0 21.8 14A8 8 0 0 1 13 2.2Z" />}
+  {member === 'winter' && <g class="core">{[0, 45, 90, 135, 180, 225, 270, 315].map((a, i) => <path transform={`rotate(${a} 12 12)`} d={i % 2 ? 'M12 10.6L11.1 8.4L12 4.8L12.9 8.4Z' : 'M12 10.6L10.6 7.4L12 .6L13.4 7.4Z'} />)}</g>}
+  {member === 'ningning' && <><path class="wing" d={wing} /><g transform="matrix(-1 0 0 1 24 0)"><path class="wing" d={wing} /></g></>}
+</svg>
+<style>
+  svg{width:1em;height:1em;overflow:visible;flex:none}
+  .core,.wing,.ring{transform-origin:12px 12px;transform-box:view-box}
+  .mark-karina .core{animation:beat 1.25s infinite} .mark-karina .ring{animation:shock 1.25s infinite ease-out}
+  .mark-giselle .core{animation:cross 7s infinite alternate ease-in-out}
+  .mark-winter .core{animation:lock 4.8s infinite steps(6)}
+  .mark-ningning .wing{animation:flap .9s infinite alternate ease-in-out}
+  @keyframes beat{0%,60%,100%{transform:none}8%{transform:scale(1.22)}20%{transform:scale(.96)}28%{transform:scale(1.1)}}
+  @keyframes shock{0%{transform:scale(.5);opacity:.9}70%,100%{transform:scale(1.35);opacity:0}}
+  @keyframes cross{from{transform:rotate(-50deg)}to{transform:rotate(60deg)}}
+  @keyframes lock{to{transform:rotate(270deg)}}
+  @keyframes flap{to{transform:scaleX(.35)}}
+  @media (prefers-reduced-motion:reduce){.core,.wing,.ring{animation:none!important}}
+</style>

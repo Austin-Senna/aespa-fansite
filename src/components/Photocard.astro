@@ -1,4 +1,5 @@
 ---
+import { memberBySlug } from '@/data/members';
 import { pinVariant, pinSrcset, isPin } from '@/lib/pin';
 interface Img { member: string; kind: 'local' | 'remote'; src?: string; remote?: string; variants?: { w480: string; w960: string }; pageUrl: string | null; credit: string | null; width: number | null; height: number | null; tags: string[]; license?: string }
 // `ratio` is the card's width/height and `share` the part of the row it fills.
@@ -13,7 +14,7 @@ const grid = isPin(img.remote) ? pinVariant(img.remote!, 736) : img.remote;
 const gridSet = isPin(img.remote) ? pinSrcset(img.remote!, [474, 736]) : undefined;
 const localSet = img.variants ? `${base}${img.variants.w480} 480w, ${base}${img.variants.w960} 960w, ${base}${img.src} 1600w` : undefined;
 ---
-<figure class:list={['card', { wide: ratio > 1.1 }]} style={`--ar:${ratio.toFixed(3)}`} data-full={full}>
+<figure class:list={['card', { wide: ratio > 1.1 }]} style={`--ar:${ratio.toFixed(3)}`} data-full={full} data-member={img.member} data-name={memberBySlug(img.member)?.name ?? 'aespa'}>
   <button type="button" class="view frame" aria-label={`View full size: ${alt}`}>
   {img.kind === 'local'
     ? <img src={base + img.src} srcset={localSet} sizes={localSet ? sizes : undefined} alt={alt} width={w} height={h} loading={eager ? 'eager' : 'lazy'} decoding="async" />

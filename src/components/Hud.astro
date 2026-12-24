@@ -1,4 +1,5 @@
 ---
+import Mark from './Mark.astro';
 import { MAIN_ERAS } from '@/data/eras';
 interface Props { current?: string }
 const { current } = Astro.props;
@@ -6,10 +7,10 @@ const base = import.meta.env.BASE_URL;
 ---
 <header class="hud">
   <a class="mark" href={base} aria-label="aespa, home"><span class="ae">æ</span><span class="who">aespa</span></a>
-  <nav class="members" aria-label="Members">{['karina','giselle','winter','ningning'].map(m => <a href={`${base}member/${m}/`}>{m}</a>)}</nav>
+  <nav class="members" aria-label="Members">{(['karina','giselle','winter','ningning'] as const).map(m => <a href={`${base}member/${m}/`}><Mark member={m} />{m}</a>)}</nav>
   <nav class="eras" aria-label="Eras">
     {MAIN_ERAS().map(e => (
-      <a href={`${base}era/${e.slug}/`} aria-current={e.slug === current ? 'page' : undefined} aria-label={`${e.title}, ${e.year}`} title={`${e.title}, ${e.year}`} style={`--a:${e.theme.a};--b:${e.theme.b}`}><span class="sw"></span></a>
+      <a href={`${base}era/${e.slug}/`} aria-current={e.slug === current ? 'page' : undefined} aria-label={`${e.title}, ${e.year}`} style={`--a:${e.theme.a};--b:${e.theme.b}`}><span class="sw"></span><span class="tip" aria-hidden="true">{e.title}</span></a>
     ))}
   </nav>
   <span class="pct" id="synkpct" aria-hidden="true">synk 000</span>
@@ -25,15 +26,22 @@ const base = import.meta.env.BASE_URL;
   .who{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.16em;text-transform:uppercase}
   nav{height:100%;display:flex}
   .members{gap:clamp(10px,1.2vw,18px);text-transform:uppercase;letter-spacing:.06em}
+  .members a{gap:5px} .members a :global(svg){font-size:15px}
   .members a:hover{color:var(--ink)}
+  .members a:not(:hover,:focus-visible) :global(*){animation-play-state:paused}
   .eras{margin-left:auto}
   .eras a{padding:0 4px}
   .sw{width:22px;height:10px;background:linear-gradient(90deg,var(--a) 50%,var(--b) 50%);box-shadow:0 0 0 1px var(--ink-dim);transition:height .2s}
-  .eras a:hover .sw{height:18px}
+  .hud .eras a{position:relative}
+  /* Swatches swell under the pointer, neighbours follow. */
+  .eras a:hover .sw,.eras a:focus-visible .sw{height:38px}
+  .eras a:hover + a .sw,.eras a:has(+ a:hover) .sw{height:24px}
+  .tip{position:absolute;top:calc(100% + 1px);left:50%;translate:-50% 0;padding:6px 10px;background:var(--paper);color:var(--ink);white-space:nowrap;opacity:0;pointer-events:none}
+  .eras a:hover .tip,.eras a:focus-visible .tip{opacity:1}
   .eras a[aria-current] .sw{height:22px;box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--ink)}
   .pct{white-space:nowrap}
   .bar{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ink);transform-origin:left;transform:scaleX(var(--p,0))}
   @media (max-width:1000px){.pct{display:none}}
   @media (max-width:860px){.eras{display:none}.members{margin-left:auto}}
-  @media (max-width:400px){.who{display:none}}
+  @media (max-width:480px){.who{display:none}.members a :global(svg){display:none}}
 </style>

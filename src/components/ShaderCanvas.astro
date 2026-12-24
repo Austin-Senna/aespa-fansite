@@ -1,4 +1,4 @@
-<canvas id="gl" aria-hidden="true" transition:persist transition:name="gl"></canvas>
+<canvas id="gl" aria-hidden="true" transition:persist></canvas>
 <div id="gl-fallback" aria-hidden="true"></div>
 <style is:global>
   #gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
@@ -7,7 +7,6 @@
 </style>
 <script>
   import { mountShader, type Palette } from '@/scripts/shader';
-  declare global { interface Window { __shader?: ReturnType<typeof mountShader> } }
   function paletteFromHtml(): Palette {
     const cs = getComputedStyle(document.documentElement);
     return { a: cs.getPropertyValue('--era-a').trim(), b: cs.getPropertyValue('--era-b').trim(), glow: cs.getPropertyValue('--era-glow').trim(), mode: Number(document.documentElement.dataset.mode || 0) as Palette['mode'], pattern: Number(document.documentElement.dataset.pattern || 0) };

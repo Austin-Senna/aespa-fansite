@@ -1,5 +1,7 @@
 ---
 import Photocard from './Photocard.astro';
+import Mark from './Mark.astro';
+import { eraBySlug } from '@/data/eras';
 import { rowLengths } from '@/lib/rows';
 const MEMBERS = [['karina','Karina'],['giselle','Giselle'],['winter','Winter'],['ningning','Ningning'],['group','Group']] as const;
 const LIMIT = { member: 8, group: 6 }; // most photos a tab shows, whatever the data holds
@@ -18,7 +20,7 @@ const tabs = panels.length > 1;
 <section class="sec" aria-labelledby="gal-h" data-tabs={tabs ? 'photocards' : undefined}>
   <h2 id="gal-h">Photocards</h2>
   {tabs ? <div class="tabs" role="tablist" aria-label="Member">
-    {panels.map(({ m, label }, i) => <button role="tab" class="label" id={`tab-${m}`} aria-controls={`panel-${m}`} data-tab={m} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{label}</button>)}
+    {panels.map(({ m, label }, i) => <button role="tab" class="label" id={`tab-${m}`} aria-controls={`panel-${m}`} data-tab={m} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{m !== 'group' && <Mark member={m} />}{label}</button>)}
   </div> : <div class="rule"></div>}
   {panels.map(({ m, rows }, i) => (
     <div role={tabs ? 'tabpanel' : undefined} id={tabs ? `panel-${m}` : undefined} aria-labelledby={tabs ? `tab-${m}` : undefined} data-panel={m} hidden={i !== 0} class="gallery">
@@ -26,33 +28,46 @@ const tabs = panels.length > 1;
     </div>
   ))}
 </section>
-<dialog id="lightbox" aria-label="Full size photo"><img alt="" referrerpolicy="no-referrer" /><form method="dialog"><button aria-label="Close">×</button></form></dialog>
+<dialog id="lightbox" aria-label="Photo">
+  <div class="scene"><div class="big">
+    <div class="front"><img alt="" referrerpolicy="no-referrer" /><span class="sheen"></span></div>
+    <div class="rear"><div class="marks" aria-hidden="true">{(['karina', 'giselle', 'winter', 'ningning'] as const).map(m => <Mark member={m} />)}</div><b class="who"></b><span>{eraBySlug(eraSlug)!.title}, {eraBySlug(eraSlug)!.releaseDate.replaceAll('-', '.')}</span><span>Photo: <span class="from"></span></span></div>
+  </div></div>
+  <div class="controls"><span class="from"></span><span class="count" aria-live="polite"></span><button type="button" class="label prev">Previous</button><button type="button" class="label turn" aria-pressed="false">Turn over</button><button type="button" class="label next-photo">Next</button><form method="dialog"><button class="label">Close</button></form></div>
+</dialog>
 </>}
 <style>
   .tabs{display:flex;gap:4px;margin:0 0 clamp(18px,2.4vw,30px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
-  .tabs button{appearance:none;border:0;background:transparent;padding:12px 16px;cursor:pointer;color:var(--ink-dim);white-space:nowrap}
+  .tabs button{appearance:none;display:flex;align-items:center;gap:8px;border:0;background:transparent;padding:12px 16px;cursor:pointer;color:var(--ink-dim);white-space:nowrap}
   .tabs button:hover{color:var(--ink)}
   .tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
   .tabs button:focus-visible{outline-offset:-4px}
   .gallery{display:grid;gap:clamp(14px,1.6vw,22px)}
   .gallery[hidden]{display:none}
   .row{display:flex;gap:clamp(10px,1.2vw,18px);max-width:calc(var(--sum)*500px)} /* a short row keeps photo height, it does not stretch */
-  @media (max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.row{display:contents}.tabs button{padding:12px 10px;letter-spacing:.06em}}
-  dialog{background:transparent;border:0;padding:0;max-width:96vw;max-height:94vh}
-  dialog::backdrop{background:rgba(0,0,0,.92)}
-  dialog img{max-width:96vw;max-height:92vh;object-fit:contain;display:block}
-  dialog button{position:fixed;top:16px;right:16px;font-size:28px;background:transparent;border:0;color:#fff;cursor:pointer}
+  @media (max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.row{display:contents}.tabs button{padding:12px 9px;letter-spacing:.04em}.tabs button :global(svg){display:none}}
+  dialog{background:transparent;border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;overflow:hidden;color:var(--ink)}
+  dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+  dialog::backdrop{background:color-mix(in oklab,var(--paper) 94%,transparent)}
+  .scene{display:grid;place-items:center;perspective:1400px;pointer-events:none;min-height:0}
+  .big{pointer-events:auto;position:relative;--h:min(82dvh,88vw/var(--ar,1));height:var(--h);width:calc(var(--h)*var(--ar,1));transform-style:preserve-3d;cursor:pointer;transform:rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .big.back{transform:rotateX(var(--tx,0deg)) rotateY(calc(180deg + var(--ty,0deg)))}
+  .front,.rear{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;border-radius:min(var(--fr-r),18px);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+  .front img{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+  .sheen{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;background:linear-gradient(105deg,transparent 30%,#fff 48%,var(--era-b) 54%,transparent 70%);background-size:260% 100%;background-position:var(--mx,50%) 0;opacity:.45}
+  .rear{transform:rotateY(180deg);background:var(--paper);border:10px solid var(--era-b);display:grid;align-content:end;gap:6px;padding:clamp(16px,3vw,32px);font-family:var(--mono);font-size:13px;overflow-wrap:anywhere}
+  .who{font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(9vw,calc(var(--h)*var(--ar,1)*.86/(8*var(--adv))));line-height:1.1}
+  .marks{position:absolute;inset:0 0 34%;display:grid;place-items:center;font-size:min(30vh,38vw)}
+  .marks :global(svg){display:none;color:var(--era-b)}
+  dialog[data-member=karina] :global(.mark-karina),dialog[data-member=giselle] :global(.mark-giselle),dialog[data-member=winter] :global(.mark-winter),dialog[data-member=ningning] :global(.mark-ningning){display:block}
+  .controls{display:flex;justify-content:center;align-items:center;gap:4px;padding:10px 12px 18px}
+  .controls button{appearance:none;border:0;background:transparent;color:inherit;padding:12px 14px;cursor:pointer}
+  .controls button:hover{background:var(--ink);color:var(--paper)}
+  .controls{flex-wrap:wrap} .from,.count{font-family:var(--mono);font-size:12px;min-width:5ch}
+  @media (max-width:560px){.controls button{padding:12px 8px;letter-spacing:.04em}}
+  @media (prefers-reduced-motion:reduce){.big{transition:none}}
 </style>
 <script>
-  function bind() {
-    const dlg = document.getElementById('lightbox') as HTMLDialogElement | null; if (!dlg) return;
-    const img = dlg.querySelector('img')!;
-    document.querySelectorAll<HTMLElement>('.card .view').forEach(btn => {
-      const c = btn.closest<HTMLElement>('.card')!;
-      btn.addEventListener('click', () => { img.src = c.dataset.full || ''; img.alt = c.querySelector('img')?.alt || ''; dlg.showModal(); });
-    });
-    img.addEventListener('error', () => { if (dlg.open) dlg.close(); });
-    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
-  }
-  document.addEventListener('astro:page-load', bind);
+  import { bindLightbox } from '@/scripts/lightbox';
+  document.addEventListener('astro:page-load', bindLightbox);
 </script>

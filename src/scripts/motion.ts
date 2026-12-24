@@ -1,9 +1,12 @@
-// Page motion: Lenis smooth scroll, GSAP reveals, pinned rails, holo tilt, tabs. Idempotent per page load.
+// Page motion: Lenis smooth scroll, the title decode, holo tilt, tabs, and the set piece. Idempotent per page load.
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 import { ScrambleTextPlugin } from 'gsap/ScrambleTextPlugin';
 import Lenis from 'lenis';
+import { bindMembers, characterOf, enter } from './members';
+import { bindPeek } from './peek';
+import { mountStage, unmountStage } from '@/stage';
 
 gsap.registerPlugin(ScrollTrigger, SplitText, ScrambleTextPlugin);
 const CHARS = '01æÆ∆SYNK<>/|';
@@ -19,8 +22,9 @@ export function initMotion() {
     gsap.ticker.add(t => lenis!.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
   }
   if (!(history.state && 'scrollY' in history.state)) lenis?.scrollTo(0, { immediate: true }); // let the router restore scroll on back/forward
-  progress(); hero(reduced); rail(reduced); tilt(reduced || coarse); tabs(); tabJumps(); disclosures();
+  progress(); hero(reduced); tilt(reduced || coarse); tabs(); tabJumps(); disclosures(); bindMembers(); bindPeek();
   ScrollTrigger.refresh();
+  void mountStage(); document.addEventListener('astro:before-swap', unmountStage, { once: true });
 }
 
 function progress() {
@@ -42,25 +46,19 @@ function hero(reduced: boolean) {
     .add(() => { splits.forEach(s => s.revert()); title.style.minHeight = ''; });
 }
 
-function rail(reduced: boolean) {
-  const rail = document.querySelector<HTMLElement>('.rail'), track = document.querySelector<HTMLElement>('.rail .track');
-  if (!rail || !track) return;
-  if (reduced) { rail.style.overflowX = 'auto'; rail.style.height = 'auto'; rail.style.padding = '24px 0'; return; } // native horizontal scroll, no pin, no tween
-  gsap.to(track, { x: () => -(track.scrollWidth - innerWidth), ease: 'none', scrollTrigger: { trigger: rail, pin: true, scrub: .8, end: () => '+=' + (track.scrollWidth - innerWidth), invalidateOnRefresh: true } });
-}
-
 function tilt(off: boolean) {
   if (off) return;
   const rects = new WeakMap<HTMLElement, DOMRect>();
   const clear = () => { document.querySelectorAll<HTMLElement>('.card.active').forEach(c => rects.set(c, c.getBoundingClientRect())); };
   addEventListener('scroll', clear, { passive: true }); addEventListener('resize', clear);
   document.querySelectorAll<HTMLElement>('.card').forEach(card => {
+    const lean = characterOf(card)?.tilt ?? (v => v); // each member answers the pointer in her own way
     card.addEventListener('pointerenter', () => { card.classList.add('active'); rects.set(card, card.getBoundingClientRect()); }); // one layout read per hover, none per move
     card.addEventListener('pointermove', ev => {
       const r = rects.get(card); if (!r) return;
       const px = (ev.clientX - r.left) / r.width, py = (ev.clientY - r.top) / r.height;
       card.style.setProperty('--mx', (px * 100).toFixed(1) + '%'); card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
-      card.style.setProperty('--ry', ((px - .5) * 22).toFixed(2) + 'deg'); card.style.setProperty('--rx', ((.5 - py) * 22).toFixed(2) + 'deg');
+      card.style.setProperty('--ry', lean((px - .5) * 22).toFixed(2) + 'deg'); card.style.setProperty('--rx', lean((.5 - py) * 22).toFixed(2) + 'deg');
     }, { passive: true });
     card.addEventListener('pointerleave', () => { card.classList.remove('active'); for (const v of ['--rx', '--ry']) card.style.setProperty(v, '0deg'); for (const v of ['--mx', '--my']) card.style.setProperty(v, '50%'); });
   });
@@ -78,12 +76,13 @@ function tabs() {
       try { sessionStorage.setItem('tab:' + key, id); } catch {}
       ScrollTrigger.refresh();
     };
+    const deal = (id: string) => enter([...panels.find(p => p.dataset.panel === id)?.querySelectorAll<HTMLElement>('.card') ?? []]);
     buttons.forEach((b, i) => {
-      b.addEventListener('click', () => select(b.dataset.tab!));
+      b.addEventListener('click', () => { select(b.dataset.tab!); deal(b.dataset.tab!); });
       b.addEventListener('keydown', e => { // ARIA tabs pattern: arrows move, Home/End jump
         const n = buttons.length; let j = i;
         if (e.key === 'ArrowRight') j = (i + 1) % n; else if (e.key === 'ArrowLeft') j = (i - 1 + n) % n; else if (e.key === 'Home') j = 0; else if (e.key === 'End') j = n - 1; else return;
-        e.preventDefault(); select(buttons[j].dataset.tab!, true);
+        e.preventDefault(); select(buttons[j].dataset.tab!, true); deal(buttons[j].dataset.tab!);
       });
     });
     // Default to the server-chosen tab (the first with photos); restore a remembered tab only when it has photos here.

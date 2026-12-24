@@ -2,7 +2,7 @@
 // A single featured photo: the hero image of an era or a member. Remote images hotlink the original with a credit link.
 import { pinVariant, pinSrcset, isPin } from '@/lib/pin';
 interface Img { member: string; kind: 'local' | 'remote'; src?: string; remote?: string; variants?: { w480: string; w960: string }; pageUrl: string | null; credit: string | null; width: number | null; height: number | null; license?: string }
-const { img, alt, eager = false } = Astro.props as { img: Img; alt: string; eager?: boolean };
+const { img, alt, eager = false, member } = Astro.props as { img: Img; alt: string; eager?: boolean; member?: string };
 const base = import.meta.env.BASE_URL;
 const w = img.width ?? 3, h = img.height ?? 4;
 // Cover cards are 3:4. Remote pins load Pinterest's 1200px JPEG variant (the original can be 10 MB+) with the original as fallback.
@@ -10,7 +10,7 @@ const src = img.kind === 'local' ? base + img.src : (isPin(img.remote) ? pinVari
 const srcset = img.kind === 'local' ? (img.variants ? `${base}${img.variants.w480} 480w, ${base}${img.variants.w960} 960w, ${base}${img.src} 1600w` : undefined) : (isPin(img.remote) ? pinSrcset(img.remote!, [736, 1200]) : undefined);
 const sizes = '(max-width: 900px) 70vw, 34vw';
 ---
-<figure class="feature">
+<figure class="feature" data-member={member}>
   <div class="frame"><img src={src} srcset={srcset} sizes={srcset ? sizes : undefined} alt={alt} width={w} height={h} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" referrerpolicy="no-referrer" data-orig={img.kind === 'remote' ? img.remote : undefined} onerror="if(this.dataset.orig&&this.src!==this.dataset.orig){this.removeAttribute('srcset');this.src=this.dataset.orig}" /></div>
   <figcaption class="credit">{img.pageUrl ? <a href={img.pageUrl} target="_blank" rel="noopener">{img.credit ?? 'source'}</a> : <span>{img.credit ?? ''}{img.license ? `, ${img.license}` : ''}</span>}</figcaption>
 </figure>
@@ -18,5 +18,5 @@ const sizes = '(max-width: 900px) 70vw, 34vw';
   .feature{margin:0;position:relative;height:100%;width:100%}
   .frame{height:100%;aspect-ratio:3/4;max-width:100%}
   .feature img{object-position:center 22%}
-  figcaption{position:absolute;left:0;bottom:0;max-width:100%;padding:4px 10px;background:var(--paper)}
+  figcaption{position:absolute;z-index:2;left:0;bottom:0;max-width:100%;padding:4px 10px;background:var(--paper)}
 </style>

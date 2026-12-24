@@ -14,21 +14,21 @@ const base = import.meta.env.BASE_URL;
     <p class="kicker" data-synk>{COPY.home.kicker}</p>
   </section>
   <Timeline items={items} />
-  <section class="sec" aria-labelledby="other-h">
+  <div class="sheet"><section class="sec" aria-labelledby="other-h">
     <h2 id="other-h">Other releases</h2>
     <ul class="other">{OTHER_RELEASES().map(e => <li><a href={`${base}era/${e.slug}/`}><b>{e.title}</b><small>{e.releaseDate.replaceAll('-', '.')} · {e.type}</small></a></li>)}</ul>
   </section>
-  <section class="sec"><p class="lede">Fan-made. Not affiliated with SM Entertainment. <a href={`${base}about/`}>Credits and sources</a>.</p></section>
+  <section class="sec"><p class="lede">Fan-made. Not affiliated with SM Entertainment. <a href={`${base}about/`}>Credits and sources</a>.</p></section></div>
 </Base>
 <style>
-  .hero{min-height:70svh;display:grid;align-content:end;padding:0 var(--gutter) clamp(24px,5vh,56px)}
-  h1{margin:0;font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(96px,24vw,360px);line-height:.86}
+  .hero{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 40px;padding:calc(var(--hud) + 3svh) var(--gutter) 0}
+  h1{margin:0;font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(64px,min(11vw,17svh),160px);line-height:.86}
   .other{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 24px}
   .other a{text-decoration:none;color:inherit;display:grid;gap:2px;border-top:1px solid var(--line);padding-top:10px}
   .other b{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:18px}
   .other small{font-family:var(--mono);font-size:11px;color:var(--ink-dim)}
   .other a:hover b{color:var(--era-b)}
-  .kicker{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,36px);margin:.3em 0 0;color:var(--ink-dim)}
+  .kicker{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,36px);margin:0;background:var(--paper);padding:10px 16px}
 </style>
 <script>
   import { initMotion } from '@/scripts/motion';

@@ -1,16 +1,19 @@
 ---
 import type { Era } from '@/data/types';
+import { peek, skin, titleFont } from '@/data/looks';
 const { era } = Astro.props as { era: Era };
 const base = import.meta.env.BASE_URL;
+const font = titleFont(era.look, era.title);
 ---
-<section class="next">
+{font && <link rel="stylesheet" href={font} />}
+<section class="next" {...peek(era.theme, era.look)} data-fill={era.look.fill} data-frame={era.look.frame} style={skin(era.theme, era.look)}>
   <a href={`${base}era/${era.slug}/`} style={`--chars:${era.title.length}`}><span class="label">Next era</span><span class="title">{era.title}</span></a>
 </section>
 <style>
-  .next{min-height:62svh;display:grid;align-content:center;padding:clamp(48px,10vh,120px) var(--gutter);container-type:inline-size}
-  a{display:grid;justify-items:start;gap:14px;text-decoration:none;width:max-content;max-width:100%}
+  .next{min-height:78svh;display:grid;align-content:center;padding:clamp(48px,10vh,120px) var(--gutter);container-type:inline-size;color:var(--ink)}
+  a{display:grid;justify-items:start;gap:14px;text-decoration:none}
   .label{background:var(--paper);color:var(--ink);padding:6px 12px}
-  .title{font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(74cqw/(var(--chars)*var(--adv)),30svh);line-height:1;white-space:nowrap;filter:var(--title-shadow,none);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-  a:hover .title{transform:translateX(.12em)}
-  @media (prefers-reduced-motion:reduce){.title{transition:none}}
+  .title{display:block;font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(94cqw/(var(--chars)*var(--adv)),46svh);line-height:1.05;white-space:nowrap;filter:var(--title-shadow,none);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  a:hover .title{transform:perspective(900px) rotateY(-9deg) translateX(.1em)}
+  @media (prefers-reduced-motion:reduce){.title{transition:none}a:hover .title{transform:none}}
 </style>

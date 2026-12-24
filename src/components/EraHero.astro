@@ -7,23 +7,24 @@ const words = era.title.split(' ');
 const stacked = era.look.hero === 'split' || era.look.hero === 'flip';
 const chars = stacked ? Math.max(...words.map(w => w.length)) : era.title.length;
 ---
-<section class="hero" data-hero={era.look.hero} aria-labelledby="title" style={`--chars:${chars};--lines:${stacked ? words.length : 1}`}>
+<section class="hero" data-hero={era.look.hero} data-shelf={era.look.shelf ? "" : undefined} aria-labelledby="title" style={`--chars:${chars};--lines:${stacked ? words.length : 1};--top:${era.look.headroom ?? 0}svh`}>
   {feature && <div class="photo"><Feature img={feature} alt={`aespa, ${era.title}`} eager /></div>}
-  <div class="name"><h1 id="title" class="title" data-decode>{era.title}</h1></div>
-  <div class="facts">
-    <p>{era.kicker}</p>
+  <canvas class="stage" data-piece={era.slug} aria-hidden="true"></canvas>
+  <div class="name" data-keep><h1 id="title" class="title" data-decode>{era.title}</h1></div>
+  <div class="facts" data-keep>
+    <p data-synk>{era.kicker}</p>
     <dl>
       <div><dt>released</dt><dd>{era.releaseDate.replaceAll('-', '.')}</dd></div>
       <div><dt>format</dt><dd>{era.type}</dd></div>
-      <div><dt>concept</dt><dd>{era.concept}</dd></div>
+      <div><dt>concept</dt><dd data-synk>{era.concept}</dd></div>
     </dl>
   </div>
 </section>
 <style>
-  .hero{--pad:clamp(20px,4vh,44px);--ph:calc(100svh - var(--hud) - 2*var(--pad));min-height:100svh;display:grid;gap:clamp(18px,3vh,32px) clamp(24px,4vw,64px);padding:calc(var(--hud) + var(--pad)) var(--gutter) var(--pad)}
-  .name{position:relative;z-index:1;container-type:inline-size;min-width:0;filter:var(--title-shadow,none)}
+  .hero{position:relative;--pad:clamp(20px,4vh,44px);--ph:calc(100svh - var(--hud) - 2*var(--pad));min-height:100svh;display:grid;gap:clamp(18px,3vh,32px) clamp(24px,4vw,64px);padding:calc(var(--hud) + var(--pad)) var(--gutter) var(--pad)}
+  .name{position:relative;z-index:2;container-type:inline-size;min-width:0;filter:var(--title-shadow,none)}
   h1{--cap:calc(54svh/var(--lines));margin:0;font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(100cqw/(var(--chars)*var(--adv)),var(--cap));line-height:.98}
-  .facts{background:var(--paper);padding:18px 22px 20px;border-top:3px solid var(--era-b);max-width:680px;justify-self:start}
+  .facts{position:relative;z-index:2;background:var(--paper);padding:18px 22px 20px;border-top:3px solid var(--era-b);max-width:680px;justify-self:start}
   .facts p{margin:0 0 14px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,1.7vw,26px);line-height:1.2}
   dl{margin:0;display:flex;flex-wrap:wrap;gap:10px clamp(20px,2.6vw,40px);font-family:var(--mono);font-size:12px}
   dt{color:var(--ink-dim)} dd{margin:0}
@@ -33,13 +34,13 @@ const chars = stacked ? Math.max(...words.map(w => w.length)) : era.title.length
   [data-hero=center] dl{justify-content:center}
   [data-hero=center] .photo :global(figcaption){inset:0 0 auto auto} /* the title crosses the lower edge */
   @media (min-width:901px){
-    .photo{height:min(var(--ph),780px);aspect-ratio:3/4}
+    .photo{height:calc(min(var(--ph),780px) - var(--top));aspect-ratio:3/4}
     [data-hero=split]{grid-template:"photo name" 1fr "photo facts" auto/auto minmax(0,1fr)}
     [data-hero=flip]{grid-template:"name photo" 1fr "facts photo" auto/minmax(0,1fr) auto}
     [data-hero=banner]{--ph:56svh;grid-template:"name name" auto "facts photo" 1fr/minmax(0,1fr) auto}
     [data-hero=center]{--ph:64svh;grid-template:"photo" auto "name" auto "facts" 1fr/minmax(0,1fr)}
     .photo{grid-area:photo} .name{grid-area:name} .facts{grid-area:facts;align-self:end}
-    [data-hero=split] .photo,[data-hero=flip] .photo{align-self:center}
+    [data-hero=split] .photo,[data-hero=flip] .photo{align-self:end}
     [data-hero=split] .name{align-self:end}
     [data-hero=flip] .name{align-self:start}
     [data-hero=banner] h1{--cap:33svh}
@@ -50,7 +51,9 @@ const chars = stacked ? Math.max(...words.map(w => w.length)) : era.title.length
   }
   @media (max-width:900px){
     .hero{align-content:end;gap:16px}
-    .photo{width:min(100%,35svh);aspect-ratio:3/4}
+    .photo{width:min(100%,35svh);aspect-ratio:3/4;margin-top:calc(var(--top)*.45)}
+    .hero[data-shelf]{padding-top:calc(var(--hud) + 23svh)}
+    .hero[data-shelf] .photo{width:min(100%,29svh)}
     h1{--cap:calc(24svh/var(--lines))}
     [data-hero=banner] .name{order:-1}
     [data-hero=center] .name{width:100%;margin-top:-8svh}
