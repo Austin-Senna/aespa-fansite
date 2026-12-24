@@ -19,27 +19,27 @@ export function initMotion() {
     gsap.ticker.add(t => lenis!.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
   }
   if (!(history.state && 'scrollY' in history.state)) lenis?.scrollTo(0, { immediate: true }); // let the router restore scroll on back/forward
-  progress(); hero(reduced); rail(reduced); tilt(reduced || coarse); tabs(); tabJumps();
+  progress(); hero(reduced); rail(reduced); tilt(reduced || coarse); tabs(); tabJumps(); disclosures();
   ScrollTrigger.refresh();
 }
 
 function progress() {
   const bar = document.getElementById('synkbar'), pct = document.getElementById('synkpct');
   if (!bar || !pct) return;
-  ScrollTrigger.create({ trigger: 'main', start: 'top top', end: 'bottom bottom', onUpdate: s => { bar.style.setProperty('--p', s.progress.toFixed(3)); pct.textContent = 'synk ' + String(Math.round(s.progress * 100)).padStart(3, '0'); } });
+  ScrollTrigger.create({ start: 0, end: 'max', onUpdate: s => { bar.style.setProperty('--p', s.progress.toFixed(3)); pct.textContent = 'synk ' + String(Math.round(s.progress * 100)).padStart(3, '0'); } });
 }
 
 function hero(reduced: boolean) {
   const title = document.querySelector<HTMLElement>('[data-decode]');
   const lines = Array.from(document.querySelectorAll<HTMLElement>('[data-synk]'));
   if (reduced || !title) return;
-  const text = title.textContent || ''; title.textContent = '';
+  const text = title.textContent || ''; title.style.minHeight = title.offsetHeight + 'px'; title.textContent = ''; // hold the box while the letters decode
   const splits = lines.map(el => SplitText.create(el, { type: 'lines', mask: 'lines' }));
   gsap.set(splits.flatMap(s => s.lines), { yPercent: 110 });
   gsap.timeline({ delay: .15 })
     .to(title, { duration: 1.0, scrambleText: { text, chars: CHARS, speed: .4, revealDelay: .25 } })
     .to(splits.flatMap(s => s.lines), { yPercent: 0, duration: .8, ease: 'power3.out', stagger: .05 }, '-=.6')
-    .add(() => splits.forEach(s => s.revert()));
+    .add(() => { splits.forEach(s => s.revert()); title.style.minHeight = ''; });
 }
 
 function rail(reduced: boolean) {
@@ -99,7 +99,11 @@ function tabJumps() {
     if (!tab) return;
     tab.click();
     const target = document.getElementById('gal-h') ?? tab;
-    const y = target.getBoundingClientRect().top + scrollY - 24;
+    const y = target.getBoundingClientRect().top + scrollY - (document.querySelector<HTMLElement>('.hud')?.offsetHeight ?? 0) - 24;
     lenis ? lenis.scrollTo(y) : scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }));
+}
+
+function disclosures() {
+  document.querySelectorAll('main details').forEach(d => d.addEventListener('toggle', () => ScrollTrigger.refresh())); // page length changed
 }

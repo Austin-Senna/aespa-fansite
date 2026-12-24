@@ -2,28 +2,61 @@
 import type { Era } from '@/data/types';
 import Feature from './Feature.astro';
 const { era, feature } = Astro.props as { era: Era; feature?: any };
+// split and flip set the title one word per line in a column; banner and center run it on one line across the page.
+const words = era.title.split(' ');
+const stacked = era.look.hero === 'split' || era.look.hero === 'flip';
+const chars = stacked ? Math.max(...words.map(w => w.length)) : era.title.length;
 ---
-<section class={`hero${feature ? ' with-feature' : ''}`} aria-labelledby="title">
+<section class="hero" data-hero={era.look.hero} aria-labelledby="title" style={`--chars:${chars};--lines:${stacked ? words.length : 1}`}>
   {feature && <div class="photo"><Feature img={feature} alt={`aespa, ${era.title}`} eager /></div>}
-  <div class="text">
-  <p class="kicker" data-synk>{era.kicker}</p>
-  <h1 id="title" class="chrome" data-decode>{era.title}</h1>
-  <div class="strip">
-    <div data-synk>released<b>{era.releaseDate.replaceAll('-', '.')}</b></div>
-    <div data-synk>format<b>{era.type}</b></div>
-    <div data-synk>concept<b>{era.concept}</b></div>
-  </div>
+  <div class="name"><h1 id="title" class="title" data-decode>{era.title}</h1></div>
+  <div class="facts">
+    <p>{era.kicker}</p>
+    <dl>
+      <div><dt>released</dt><dd>{era.releaseDate.replaceAll('-', '.')}</dd></div>
+      <div><dt>format</dt><dd>{era.type}</dd></div>
+      <div><dt>concept</dt><dd>{era.concept}</dd></div>
+    </dl>
   </div>
 </section>
 <style>
-  .hero{min-height:100svh;display:grid;align-content:end;padding:0 var(--gutter) clamp(24px,5vh,56px)}
-  .hero.with-feature{grid-template-columns:min(34vw,54svh) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:end;padding-top:96px}
-  .photo{display:block}
-  .text{min-width:0}
-  @media (max-width:900px){.hero.with-feature{grid-template-columns:1fr;align-content:end}.photo{order:-1;margin-top:72px;width:min(60vw,36svh)}}
-  .kicker{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,36px);line-height:1.1;margin:0 0 .4em;max-width:28ch;text-shadow:0 1px 18px color-mix(in oklab,var(--era-a) 70%,transparent)}
-  h1{margin:0;font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(56px,11vw,200px);line-height:.86;overflow-wrap:anywhere;filter:drop-shadow(0 2px 0 rgba(0,0,0,.25))}
-  .strip{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:clamp(16px,4vw,64px);margin-top:clamp(20px,3vh,36px);padding-top:14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--ink-dim)}
-  .strip b{display:block;font-weight:400;color:var(--ink);margin-top:2px}
-  @media (max-width:720px){.strip{grid-template-columns:1fr 1fr}}
+  .hero{--pad:clamp(20px,4vh,44px);--ph:calc(100svh - var(--hud) - 2*var(--pad));min-height:100svh;display:grid;gap:clamp(18px,3vh,32px) clamp(24px,4vw,64px);padding:calc(var(--hud) + var(--pad)) var(--gutter) var(--pad)}
+  .name{position:relative;z-index:1;container-type:inline-size;min-width:0;filter:var(--title-shadow,none)}
+  h1{--cap:calc(54svh/var(--lines));margin:0;font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(100cqw/(var(--chars)*var(--adv)),var(--cap));line-height:.98}
+  .facts{background:var(--paper);padding:18px 22px 20px;border-top:3px solid var(--era-b);max-width:680px;justify-self:start}
+  .facts p{margin:0 0 14px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,1.7vw,26px);line-height:1.2}
+  dl{margin:0;display:flex;flex-wrap:wrap;gap:10px clamp(20px,2.6vw,40px);font-family:var(--mono);font-size:12px}
+  dt{color:var(--ink-dim)} dd{margin:0}
+
+  [data-hero=center]{justify-items:center;text-align:center}
+  [data-hero=center] .facts{justify-self:center}
+  [data-hero=center] dl{justify-content:center}
+  [data-hero=center] .photo :global(figcaption){inset:0 0 auto auto} /* the title crosses the lower edge */
+  @media (min-width:901px){
+    .photo{height:min(var(--ph),780px);aspect-ratio:3/4}
+    [data-hero=split]{grid-template:"photo name" 1fr "photo facts" auto/auto minmax(0,1fr)}
+    [data-hero=flip]{grid-template:"name photo" 1fr "facts photo" auto/minmax(0,1fr) auto}
+    [data-hero=banner]{--ph:56svh;grid-template:"name name" auto "facts photo" 1fr/minmax(0,1fr) auto}
+    [data-hero=center]{--ph:64svh;grid-template:"photo" auto "name" auto "facts" 1fr/minmax(0,1fr)}
+    .photo{grid-area:photo} .name{grid-area:name} .facts{grid-area:facts;align-self:end}
+    [data-hero=split] .photo,[data-hero=flip] .photo{align-self:center}
+    [data-hero=split] .name{align-self:end}
+    [data-hero=flip] .name{align-self:start}
+    [data-hero=banner] h1{--cap:33svh}
+    [data-hero=banner] .name{margin-bottom:-9svh}
+    [data-hero=banner] .photo{align-self:end}
+    [data-hero=center] .name{width:100%;margin-top:-16svh}
+    [data-hero=center] h1{--cap:17svh;white-space:nowrap}
+  }
+  @media (max-width:900px){
+    .hero{align-content:end;gap:16px}
+    .photo{width:min(100%,35svh);aspect-ratio:3/4}
+    h1{--cap:calc(24svh/var(--lines))}
+    [data-hero=banner] .name{order:-1}
+    [data-hero=center] .name{width:100%;margin-top:-8svh}
+    [data-hero=flip] .photo{justify-self:end}
+    [data-hero=flip] .photo :global(figcaption){inset:0 0 auto auto}
+    [data-hero=flip] .name{margin-top:-7svh}
+    .facts{padding:14px 16px 16px;width:100%}
+  }
 </style>

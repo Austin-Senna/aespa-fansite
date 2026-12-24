@@ -1,37 +1,43 @@
 ---
 import Photocard from './Photocard.astro';
+import { rowLengths } from '@/lib/rows';
 const MEMBERS = [['karina','Karina'],['giselle','Giselle'],['winter','Winter'],['ningning','Ningning'],['group','Group']] as const;
-const { images, eraSlug, tabs = true, heading = 'Photocards' } = Astro.props as { images: Record<string, any[]>; eraSlug: string; tabs?: boolean; heading?: string };
-const first = MEMBERS.find(([m]) => images[m]?.length)?.[0] ?? 'winter';
-const shown = tabs ? MEMBERS : MEMBERS.filter(([m]) => m === first);
+const LIMIT = { member: 8, group: 6 }; // most photos a tab shows, whatever the data holds
+const ROW = 3.1; // summed width/height ratio that fills one desktop row
+const { images, eraSlug } = Astro.props as { images: Record<string, any[]>; eraSlug: string };
+const ratio = (img: any) => Math.min(1.9, Math.max(.6, (img.width ?? 3) / (img.height ?? 4)));
+const panels = MEMBERS.filter(([m]) => images[m]?.length).map(([m, label]) => {
+  const photos = images[m].slice(0, m === 'group' ? LIMIT.group : LIMIT.member).map(img => ({ img, ratio: ratio(img) }));
+  let at = 0;
+  const rows = rowLengths(photos.map(p => p.ratio), ROW).map(n => { const items = photos.slice(at, at += n); return { items, sum: items.reduce((s, p) => s + p.ratio, 0) }; });
+  return { m, label, rows };
+});
+const tabs = panels.length > 1;
 ---
-<section class="sec" aria-labelledby="gal-h">
-  <h2 id="gal-h">{heading}</h2>
-</section>
-<div class="wrap" data-tabs={tabs ? 'photocards' : undefined}>
-  {tabs && <div class="tabs" role="tablist" aria-label="Member">
-    {MEMBERS.map(([m, label]) => <button role="tab" id={`tab-${m}`} aria-controls={`panel-${m}`} data-tab={m} aria-selected={m === first ? 'true' : 'false'} tabindex={m === first ? 0 : -1}>{label}<small>{images[m]?.length ?? 0}</small></button>)}
-  </div>}
-  {shown.map(([m, label]) => (
-    <div role={tabs ? 'tabpanel' : undefined} id={tabs ? `panel-${m}` : undefined} aria-labelledby={tabs ? `tab-${m}` : undefined} data-panel={m} hidden={m !== first}>
-      {images[m]?.length
-        ? <div class="gallery">{images[m].map((img, i) => <Photocard img={img} index={i} era={eraSlug} eager={m === first && i < 2} />)}</div>
-        : <p class="empty">No {label === 'Group' ? 'group' : label} photos yet for this era.</p>}
+{panels.length > 0 && <>
+<section class="sec" aria-labelledby="gal-h" data-tabs={tabs ? 'photocards' : undefined}>
+  <h2 id="gal-h">Photocards</h2>
+  {tabs ? <div class="tabs" role="tablist" aria-label="Member">
+    {panels.map(({ m, label }, i) => <button role="tab" class="label" id={`tab-${m}`} aria-controls={`panel-${m}`} data-tab={m} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{label}</button>)}
+  </div> : <div class="rule"></div>}
+  {panels.map(({ m, rows }, i) => (
+    <div role={tabs ? 'tabpanel' : undefined} id={tabs ? `panel-${m}` : undefined} aria-labelledby={tabs ? `tab-${m}` : undefined} data-panel={m} hidden={i !== 0} class="gallery">
+      {rows.map(({ items, sum }, r) => <div class="row" style={`--sum:${sum.toFixed(3)}`}>{items.map(p => <Photocard img={p.img} era={eraSlug} ratio={p.ratio} share={p.ratio / sum} eager={i === 0 && r === 0} />)}</div>)}
     </div>
   ))}
-</div>
+</section>
 <dialog id="lightbox" aria-label="Full size photo"><img alt="" referrerpolicy="no-referrer" /><form method="dialog"><button aria-label="Close">×</button></form></dialog>
+</>}
 <style>
-  .wrap{padding:0 var(--gutter)}
-  .tabs{display:flex;gap:clamp(14px,2vw,28px);margin:0 0 18px;border-bottom:1px solid var(--line);overflow-x:auto}
-  .tabs button{appearance:none;border:0;background:transparent;padding:10px 0 12px;cursor:pointer;font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-dim);position:relative;transition:color .2s;display:flex;gap:6px;align-items:baseline;white-space:nowrap}
-  .tabs button small{font-family:var(--mono);font-size:10px;letter-spacing:0}
-  .tabs button:hover,.tabs button[aria-selected="true"]{color:var(--ink)}
-  .tabs button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--era-b);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-  .tabs button[aria-selected="true"]::after{transform:scaleX(1)}
-  .gallery{columns:3;column-gap:clamp(12px,1.6vw,24px)}
-  @media (max-width:900px){.gallery{columns:2}} @media (max-width:560px){.gallery{columns:1}}
-  .empty{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,28px);color:var(--ink-dim);margin:24px 0 0}
+  .tabs{display:flex;gap:4px;margin:0 0 clamp(18px,2.4vw,30px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+  .tabs button{appearance:none;border:0;background:transparent;padding:12px 16px;cursor:pointer;color:var(--ink-dim);white-space:nowrap}
+  .tabs button:hover{color:var(--ink)}
+  .tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+  .tabs button:focus-visible{outline-offset:-4px}
+  .gallery{display:grid;gap:clamp(14px,1.6vw,22px)}
+  .gallery[hidden]{display:none}
+  .row{display:flex;gap:clamp(10px,1.2vw,18px);max-width:calc(var(--sum)*500px)} /* a short row keeps photo height, it does not stretch */
+  @media (max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.row{display:contents}.tabs button{padding:12px 10px;letter-spacing:.06em}}
   dialog{background:transparent;border:0;padding:0;max-width:96vw;max-height:94vh}
   dialog::backdrop{background:rgba(0,0,0,.92)}
   dialog img{max-width:96vw;max-height:92vh;object-fit:contain;display:block}

@@ -11,12 +11,12 @@ const srcset = img.kind === 'local' ? (img.variants ? `${base}${img.variants.w48
 const sizes = '(max-width: 900px) 70vw, 34vw';
 ---
 <figure class="feature">
-  <img src={src} srcset={srcset} sizes={srcset ? sizes : undefined} alt={alt} width={w} height={h} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" referrerpolicy="no-referrer" data-orig={img.kind === 'remote' ? img.remote : undefined} onerror="if(this.dataset.orig&&this.src!==this.dataset.orig){this.removeAttribute('srcset');this.src=this.dataset.orig}" />
-  <figcaption>{img.pageUrl ? <a href={img.pageUrl} target="_blank" rel="noopener">{img.credit ?? 'source'}</a> : <span>{img.credit ?? ''}{img.license ? `, ${img.license}` : ''}</span>}</figcaption>
+  <div class="frame"><img src={src} srcset={srcset} sizes={srcset ? sizes : undefined} alt={alt} width={w} height={h} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" referrerpolicy="no-referrer" data-orig={img.kind === 'remote' ? img.remote : undefined} onerror="if(this.dataset.orig&&this.src!==this.dataset.orig){this.removeAttribute('srcset');this.src=this.dataset.orig}" /></div>
+  <figcaption class="credit">{img.pageUrl ? <a href={img.pageUrl} target="_blank" rel="noopener">{img.credit ?? 'source'}</a> : <span>{img.credit ?? ''}{img.license ? `, ${img.license}` : ''}</span>}</figcaption>
 </figure>
 <style>
-  .feature{margin:0;position:relative;width:100%;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--surface);box-shadow:0 40px 90px -40px rgba(0,0,0,.8),inset 0 0 0 1px var(--line)}
-  .feature img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%}
-  figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.75);background:linear-gradient(transparent,rgba(0,0,0,.55))}
-  figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+  .feature{margin:0;position:relative;height:100%;width:100%}
+  .frame{height:100%;aspect-ratio:3/4;max-width:100%}
+  .feature img{object-position:center 22%}
+  figcaption{position:absolute;left:0;bottom:0;max-width:100%;padding:4px 10px;background:var(--paper)}
 </style>

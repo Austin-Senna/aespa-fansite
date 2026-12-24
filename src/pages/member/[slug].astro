@@ -27,7 +27,7 @@ const emptyImages = { karina: [], giselle: [], winter: [], ningning: [], group: 
     {portrait && <div class="photo"><Feature img={portrait} alt={member.name} eager /></div>}
     <div class="text">
     <p class="kicker" data-synk>{member.intro ?? `${member.hangul}. ${member.position}.`}</p>
-    <h1 class="chrome" data-decode>{member.name}</h1>
+    <h1 class="title" data-decode>{member.name}</h1>
     <div class="strip">
       <div data-synk>born<b>{member.born.replaceAll('-', '.')}, {member.birthplace}</b></div>
       <div data-synk>lore role<b>{member.loreRole}</b></div>
@@ -50,7 +50,7 @@ const emptyImages = { karina: [], giselle: [], winter: [], ningning: [], group: 
   </div></section>
   <Listen era={trackEra} />
   {soloEra && <section class="sec"><p class="lede"><a href={`${base}era/${soloEra.slug}/`}>Solo releases, OSTs and collaborations</a>.</p></section>}
-  {latest && <><section class="sec"><p class="lede">Latest photos: <a href={`${base}era/${latest.data.slug}/`}>{eraBySlug(latest.data.slug)?.title ?? latest.data.title}</a>.</p></section><Photocards images={{ ...emptyImages, [member.slug]: latest.data.images[member.slug].slice(0, 9) }} eraSlug={latest.data.slug} tabs={false} /></>}
+  {latest && <><section class="sec"><p class="lede">Latest photos: <a href={`${base}era/${latest.data.slug}/`}>{eraBySlug(latest.data.slug)?.title ?? latest.data.title}</a>.</p></section><Photocards images={{ ...emptyImages, [member.slug]: latest.data.images[member.slug] }} eraSlug={latest.data.slug} /></>}
 </Base>
 <style>
   .hero{min-height:80svh;display:grid;align-content:end;padding:0 var(--gutter) clamp(24px,5vh,56px)}

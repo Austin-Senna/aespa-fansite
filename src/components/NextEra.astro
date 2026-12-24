@@ -4,12 +4,13 @@ const { era } = Astro.props as { era: Era };
 const base = import.meta.env.BASE_URL;
 ---
 <section class="next">
-  <span class="lbl">Next era</span>
-  <a class="chrome" href={`${base}era/${era.slug}/`}>{era.title}</a>
+  <a href={`${base}era/${era.slug}/`} style={`--chars:${era.title.length}`}><span class="label">Next era</span><span class="title">{era.title}</span></a>
 </section>
 <style>
-  .next{padding:clamp(80px,16vh,200px) var(--gutter) clamp(40px,8vh,96px);display:grid;gap:8px}
-  .lbl{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,28px);color:var(--ink-dim)}
-  a{font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(56px,12vw,200px);line-height:.9;text-decoration:none;display:inline-block;transition:letter-spacing .4s}
-  a:hover{letter-spacing:.01em}
+  .next{min-height:62svh;display:grid;align-content:center;padding:clamp(48px,10vh,120px) var(--gutter);container-type:inline-size}
+  a{display:grid;justify-items:start;gap:14px;text-decoration:none;width:max-content;max-width:100%}
+  .label{background:var(--paper);color:var(--ink);padding:6px 12px}
+  .title{font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(74cqw/(var(--chars)*var(--adv)),30svh);line-height:1;white-space:nowrap;filter:var(--title-shadow,none);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  a:hover .title{transform:translateX(.12em)}
+  @media (prefers-reduced-motion:reduce){.title{transition:none}}
 </style>

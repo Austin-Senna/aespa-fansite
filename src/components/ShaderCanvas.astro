@@ -10,7 +10,7 @@
   declare global { interface Window { __shader?: ReturnType<typeof mountShader> } }
   function paletteFromHtml(): Palette {
     const cs = getComputedStyle(document.documentElement);
-    return { a: cs.getPropertyValue('--era-a').trim(), b: cs.getPropertyValue('--era-b').trim(), glow: cs.getPropertyValue('--era-glow').trim(), mode: Number(document.documentElement.dataset.mode || 0) as Palette['mode'] };
+    return { a: cs.getPropertyValue('--era-a').trim(), b: cs.getPropertyValue('--era-b').trim(), glow: cs.getPropertyValue('--era-glow').trim(), mode: Number(document.documentElement.dataset.mode || 0) as Palette['mode'], pattern: Number(document.documentElement.dataset.pattern || 0) };
   }
   function boot() {
     const canvas = document.getElementById('gl') as HTMLCanvasElement | null;

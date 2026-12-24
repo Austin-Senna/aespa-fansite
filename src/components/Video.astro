@@ -1,0 +1,17 @@
+---
+interface Props { video: { ytId: string; title: string; channel: string | null; views: number }; lead?: boolean }
+const { video: v, lead = false } = Astro.props;
+const fmt = (n: number) => n >= 1e6 ? (n / 1e6).toFixed(1) + 'M views' : n >= 1e3 ? Math.round(n / 1e3) + 'K views' : n + ' views';
+---
+<figure class:list={['vid', { lead }]}>
+  <div class="frame"><lite-youtube videoid={v.ytId} playlabel={`Play ${v.title}`} style={`background-image:url(https://i.ytimg.com/vi/${v.ytId}/hqdefault.jpg)`}></lite-youtube></div>
+  <figcaption><span class="t">{v.title}</span><span class="credit">{[v.channel, fmt(v.views)].filter(Boolean).join(' · ')}</span></figcaption>
+</figure>
+<style>
+  .vid{margin:0;min-width:0}
+  .frame{--fr-clip:none;--fr-pad:0;border-radius:min(var(--fr-r),14px);background:#000}
+  lite-youtube{max-width:none;aspect-ratio:16/9}
+  figcaption{display:grid;gap:2px;margin-top:8px}
+  .t{font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .lead .t{font-size:17px}
+</style>
