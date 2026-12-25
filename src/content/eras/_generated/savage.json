@@ -223,16 +223,6 @@
       {
         "member": "giselle",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/30/19/71/3019717133fec317e2fef7aab6d004b8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/362328732530209296/",
-        "credit": "pinterest:chicapalosanto18",
-        "width": 736,
-        "height": 1104,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
         "remote": "https://i.pinimg.com/originals/c7/85/54/c78554d1d5d7b49971cdb0b52e352b86.jpg",
         "pageUrl": "https://www.pinterest.com/pin/563018694565295/",
         "credit": "pinterest:linarinaa",
@@ -533,5 +523,5 @@
   },
   "title": "Savage",
   "releaseDate": "2021-10-05",
-  "generatedAt": "2026-12-24T23:31:37.625Z"
+  "generatedAt": "2026-12-25T02:41:09.816Z"
 }

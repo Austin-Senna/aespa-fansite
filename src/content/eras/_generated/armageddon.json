@@ -218,13 +218,17 @@
       },
       {
         "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/62/93/66/629366bc2352004c5087ae4857cfa7f6.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/580542208257567608/",
-        "credit": "pinterest:kr1ssx",
-        "width": 1214,
-        "height": 1708,
-        "tags": []
+        "kind": "local",
+        "src": "media/armageddon/giselle/giselle-199c9db4c8.jpg",
+        "pageUrl": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Giselle_1.jpg",
+        "credit": "SM Entertainment, via aespa.fandom.com",
+        "width": 3000,
+        "height": 2000,
+        "tags": [],
+        "variants": {
+          "w480": "media/armageddon/giselle/giselle-199c9db4c8-480.webp",
+          "w960": "media/armageddon/giselle/giselle-199c9db4c8-960.webp"
+        }
       },
       {
         "member": "giselle",
@@ -280,13 +284,17 @@
       },
       {
         "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/59/ca/ef/59caef8674c242c0ebb04d206da05d0c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/730709108324680544/",
-        "credit": "pinterest:aurora_nj",
-        "width": 1168,
-        "height": 1752,
-        "tags": []
+        "kind": "local",
+        "src": "media/armageddon/winter/winter-11178e9458.jpg",
+        "pageUrl": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Winter_3.jpg",
+        "credit": "SM Entertainment, via aespa.fandom.com",
+        "width": 2000,
+        "height": 3000,
+        "tags": [],
+        "variants": {
+          "w480": "media/armageddon/winter/winter-11178e9458-480.webp",
+          "w960": "media/armageddon/winter/winter-11178e9458-960.webp"
+        }
       },
       {
         "member": "winter",
@@ -382,13 +390,17 @@
       },
       {
         "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/55/24/28/552428bbcee9da43f9c3951e142a1ba4.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/62768988551209940/",
-        "credit": "pinterest:po78797515",
-        "width": 1168,
-        "height": 1752,
-        "tags": []
+        "kind": "local",
+        "src": "media/armageddon/ningning/ningning-a46831f954.jpg",
+        "pageUrl": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Ningning_5.jpg",
+        "credit": "SM Entertainment, via aespa.fandom.com",
+        "width": 2000,
+        "height": 3000,
+        "tags": [],
+        "variants": {
+          "w480": "media/armageddon/ningning/ningning-a46831f954-480.webp",
+          "w960": "media/armageddon/ningning/ningning-a46831f954-960.webp"
+        }
       }
     ],
     "group": [
@@ -536,5 +548,5 @@
   },
   "title": "Armageddon",
   "releaseDate": "2024-05-27",
-  "generatedAt": "2026-12-24T23:34:03.356Z"
+  "generatedAt": "2026-12-25T02:41:11.547Z"
 }

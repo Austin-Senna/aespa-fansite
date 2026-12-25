@@ -2,17 +2,17 @@
  "slug": "next-level",
  "signatures": "Two official teaser batches. Batch 1 (May 7-10, 2021) puts each member in a painted CG world: Karina in an iridescent molten-metal top on a chrome motorcycle against purple nebula, Giselle in a black cut-out top and red/black puffer with fire and blue ice, Winter in a white off-shoulder top with a gold spiral ear cuff in an orange garden, Ningning red-haired in black with one armoured sleeve in a red hall. Batch 2 (May 12, 2021) is studio portraits on one magenta-to-lilac backdrop in denim and leather: Karina in high braided twin-tails, Giselle in a laced denim jacket, Winter with a high ponytail and blonde lengths, Ningning in a studded one-sleeve top. The jacket has the four in green, brown and lime before a glowing gold ring; the MV and stages add the blue pod set, white iridescent outfits and black/gold sequin looks.",
  "featured": {
-  "karina": "next-level/karina/press/aespa_next_level_teaser_2_karina.jpg",
-  "giselle": "next-level/giselle/pinterest/192036371606676057.jpg",
-  "winter": "next-level/group/pinterest/866450415827750745.jpg",
-  "ningning": "black-mamba/ningning/pinterest/589408669991814837.jpg",
+  "karina": "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
+  "giselle": "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
+  "winter": "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
+  "ningning": "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg",
   "group": "next-level/group/pinterest/1097893215408901918.jpg"
  },
  "featuredMatched": true,
  "featuredNote": "The four portraits are the official second member teaser batch (May 12, 2021): one magenta-to-lilac studio backdrop, denim and leather styling, the same low magenta light, no watermarks. Winter's teaser was shot from further back, so her face is a little smaller than the others, and Giselle is in profile. The group hero is the official single cover, which carries the title lettering; the group photo in the same denim outfits stays in the gallery because the 3:4 hero crop would cut out Ningning and half of Giselle.",
  "keep": {
   "karina": [
-   "next-level/karina/press/aespa_next_level_teaser_2_karina.jpg",
+   "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
    "black-mamba/group/pinterest/511862313920280083.jpg",
    "next-level/karina/pinterest/711076228679182694.jpg",
    "next-level/group/pinterest/339177415709520220.jpg",
@@ -20,7 +20,7 @@
    "next-level/karina/pinterest/517984394663675920.jpg"
   ],
   "giselle": [
-   "next-level/giselle/pinterest/192036371606676057.jpg",
+   "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
    "black-mamba/giselle/pinterest/409475791128817295.jpg",
    "next-level/giselle/pinterest/644225921701332055.jpg",
    "next-level/giselle/pinterest/41376890330265280.jpg",
@@ -28,7 +28,7 @@
    "next-level/giselle/pinterest/254734922663703220.jpg"
   ],
   "winter": [
-   "next-level/group/pinterest/866450415827750745.jpg",
+   "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
    "next-level/group/pinterest/409475791128817110.jpg",
    "next-level/winter/pinterest/540361655315656396.jpg",
    "next-level/winter/pinterest/373517362867422542.jpg",
@@ -36,12 +36,11 @@
    "next-level/winter/pinterest/219972763041280668.jpg"
   ],
   "ningning": [
-   "black-mamba/ningning/pinterest/589408669991814837.jpg",
+   "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg",
    "black-mamba/ningning/pinterest/409475791128817478.jpg",
    "next-level/ningning/pinterest/862298659925095288.jpg",
    "next-level/ningning/pinterest/817192294900201404.jpg",
-   "next-level/ningning/pinterest/676877019003914841.jpg",
-   "next-level/ningning/pinterest/106538347427868378.jpg"
+   "next-level/ningning/pinterest/676877019003914841.jpg"
   ],
   "group": [
    "next-level/group/pinterest/1097893215408901918.jpg",
@@ -1172,7 +1171,6 @@
   "black-mamba/group/pinterest/511862313920280083.jpg",
   "black-mamba/ningning/pinterest/373517362867422308.jpg",
   "black-mamba/ningning/pinterest/409475791128817478.jpg",
-  "black-mamba/ningning/pinterest/589408669991814837.jpg",
   "forever/karina/pinterest/473863192062868630.jpg"
  ],
  "similarityChecked": true,

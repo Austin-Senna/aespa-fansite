@@ -137,15 +137,15 @@
       {
         "member": "karina",
         "kind": "local",
-        "src": "media/black-mamba/karina/karina-55881d9e9e.jpg",
-        "pageUrl": "https://aespa.fandom.com/wiki/File:Karina_Reveal_Photo_(2).jpg",
-        "credit": "SM Entertainment, via aespa.fandom.com",
-        "width": 1367,
-        "height": 2048,
+        "src": "media/black-mamba/karina/karina-71feb87189.jpg",
+        "pageUrl": "https://www.soompi.com/article/1433733wpp/watch-sm",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 2000,
+        "height": 2997,
         "tags": [],
         "variants": {
-          "w480": "media/black-mamba/karina/karina-55881d9e9e-480.webp",
-          "w960": "media/black-mamba/karina/karina-55881d9e9e-960.webp"
+          "w480": "media/black-mamba/karina/karina-71feb87189-480.webp",
+          "w960": "media/black-mamba/karina/karina-71feb87189-960.webp"
         }
       },
       {
@@ -396,13 +396,17 @@
       },
       {
         "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/45/91/e6/4591e602c90bafeee8dc8017aab225af.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/33214115990418691/",
-        "credit": "pinterest:vickiriize",
+        "kind": "local",
+        "src": "media/black-mamba/ningning/ningning-3c874f79ea.jpg",
+        "pageUrl": "https://aespa.fandom.com/wiki/File:Ningning_Reveal_Photo_(1).jpg",
+        "credit": "SM Entertainment, via aespa.fandom.com",
         "width": 2997,
-        "height": 3996,
-        "tags": []
+        "height": 2000,
+        "tags": [],
+        "variants": {
+          "w480": "media/black-mamba/ningning/ningning-3c874f79ea-480.webp",
+          "w960": "media/black-mamba/ningning/ningning-3c874f79ea-960.webp"
+        }
       },
       {
         "member": "ningning",
@@ -568,5 +572,5 @@
   },
   "title": "Black Mamba",
   "releaseDate": "2020-11-17",
-  "generatedAt": "2026-12-24T23:31:14.146Z"
+  "generatedAt": "2026-12-25T02:41:07.647Z"
 }

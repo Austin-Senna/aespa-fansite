@@ -132,13 +132,17 @@
       },
       {
         "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/b5/50/48/b55048db54159b2f5432da9ab940f5bd.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/621778292357479401/",
-        "credit": "pinterest:duluvr",
+        "kind": "local",
+        "src": "media/kiss-n-tell/karina/karina-55b7e38d10.jpg",
+        "pageUrl": "https://www.aespaclub.com/41358/",
+        "credit": "SM Entertainment, via aespaclub.com",
         "width": 2736,
         "height": 3648,
-        "tags": []
+        "tags": [],
+        "variants": {
+          "w480": "media/kiss-n-tell/karina/karina-55b7e38d10-480.webp",
+          "w960": "media/kiss-n-tell/karina/karina-55b7e38d10-960.webp"
+        }
       },
       {
         "member": "karina",
@@ -230,13 +234,17 @@
       },
       {
         "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/42/75/ec/4275ec085942a775d5706ae8f251f855.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/51439620740689360/",
-        "credit": "pinterest:tiyoni213",
-        "width": 1187,
-        "height": 1747,
-        "tags": []
+        "kind": "local",
+        "src": "media/kiss-n-tell/winter/winter-00f5958fd9.jpg",
+        "pageUrl": "https://www.aespaclub.com/41356/",
+        "credit": "SM Entertainment, via aespaclub.com",
+        "width": 2736,
+        "height": 3648,
+        "tags": [],
+        "variants": {
+          "w480": "media/kiss-n-tell/winter/winter-00f5958fd9-480.webp",
+          "w960": "media/kiss-n-tell/winter/winter-00f5958fd9-960.webp"
+        }
       },
       {
         "member": "winter",
@@ -286,13 +294,17 @@
       },
       {
         "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/f8/cd/a6/f8cda690c279a4fc69152001e29be319.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/532480355969176488/",
-        "credit": "pinterest:jsuubi",
-        "width": 1536,
-        "height": 2048,
-        "tags": []
+        "kind": "local",
+        "src": "media/kiss-n-tell/ningning/ningning-313559e4e4.jpg",
+        "pageUrl": "https://www.aespaclub.com/41362/",
+        "credit": "SM Entertainment, via aespaclub.com",
+        "width": 2736,
+        "height": 3648,
+        "tags": [],
+        "variants": {
+          "w480": "media/kiss-n-tell/ningning/ningning-313559e4e4-480.webp",
+          "w960": "media/kiss-n-tell/ningning/ningning-313559e4e4-960.webp"
+        }
       },
       {
         "member": "ningning",
@@ -501,5 +513,5 @@
   },
   "title": "Kiss n Tell (JP mini)",
   "releaseDate": "2026-07-24",
-  "generatedAt": "2026-12-25T00:33:58.934Z"
+  "generatedAt": "2026-12-25T02:41:12.763Z"
 }

@@ -65,7 +65,7 @@
  ],
  "images": [
   {
-   "file": "next-level/karina/press/aespa_next_level_teaser_2_karina.jpg",
+   "file": "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
    "state": "keep",
    "order": 0,
    "member": "karina"
@@ -113,7 +113,7 @@
    "member": "karina"
   },
   {
-   "file": "next-level/giselle/pinterest/192036371606676057.jpg",
+   "file": "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
    "state": "keep",
    "order": 0,
    "member": "giselle"
@@ -155,7 +155,7 @@
    "member": "giselle"
   },
   {
-   "file": "next-level/group/pinterest/866450415827750745.jpg",
+   "file": "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
    "state": "keep",
    "order": 0,
    "member": "winter"
@@ -191,16 +191,10 @@
    "member": "winter"
   },
   {
-   "file": "black-mamba/ningning/pinterest/589408669991814837.jpg",
+   "file": "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg",
    "state": "keep",
    "order": 0,
-   "member": "ningning",
-   "source": "pinterest",
-   "sourceUrl": "https://i.pinimg.com/originals/6d/7a/c5/6d7ac55a0766c6a156673c60b7b0a8d8.jpg",
-   "pageUrl": "https://www.pinterest.com/pin/589408669991814837/",
-   "credit": "pinterest:emmessong",
-   "width": 2000,
-   "height": 2999
+   "member": "ningning"
   },
   {
    "file": "black-mamba/ningning/pinterest/409475791128817478.jpg",
@@ -230,12 +224,6 @@
    "file": "next-level/ningning/pinterest/676877019003914841.jpg",
    "state": "keep",
    "order": 4,
-   "member": "ningning"
-  },
-  {
-   "file": "next-level/ningning/pinterest/106538347427868378.jpg",
-   "state": "keep",
-   "order": 5,
    "member": "ningning"
   },
   {

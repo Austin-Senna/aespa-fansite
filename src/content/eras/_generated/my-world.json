@@ -304,13 +304,17 @@
       },
       {
         "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/70/7c/88/707c88c623f7d3dc80ec53f78381d616.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/768989705145205583/",
-        "credit": "pinterest:moonie_kg",
+        "kind": "local",
+        "src": "media/my-world/winter/winter-f709bd20e5.jpg",
+        "pageUrl": "https://www.soompi.com/article/1580477wpp/watch-aespa-drops-exciting-1st-comeback-teasers-for-my-world",
+        "credit": "SM Entertainment, via soompi.com",
         "width": 2000,
         "height": 3000,
-        "tags": []
+        "tags": [],
+        "variants": {
+          "w480": "media/my-world/winter/winter-f709bd20e5-480.webp",
+          "w960": "media/my-world/winter/winter-f709bd20e5-960.webp"
+        }
       },
       {
         "member": "winter",
@@ -578,5 +582,5 @@
   },
   "title": "My World",
   "releaseDate": "2023-05-08",
-  "generatedAt": "2026-12-24T23:32:43.986Z"
+  "generatedAt": "2026-12-25T02:41:10.237Z"
 }

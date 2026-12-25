@@ -75,7 +75,7 @@
      "side": 0.3436
     },
     "from": "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
-    "credit": "SM Entertainment",
+    "credit": "SM Entertainment, via aespa.fandom.com",
     "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery"
    },
    "giselle": {
@@ -90,7 +90,7 @@
      "side": 0.3261
     },
     "from": "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
-    "credit": "SM Entertainment",
+    "credit": "SM Entertainment, via aespa.fandom.com",
     "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery"
    },
    "winter": {
@@ -105,7 +105,7 @@
      "side": 0.316
     },
     "from": "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
-    "credit": "SM Entertainment",
+    "credit": "SM Entertainment, via aespa.fandom.com",
     "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery"
    },
    "ningning": {
@@ -120,7 +120,7 @@
      "side": 0.2902
     },
     "from": "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg",
-    "credit": "SM Entertainment",
+    "credit": "SM Entertainment, via aespa.fandom.com",
     "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery"
    }
   },
@@ -804,7 +804,7 @@
      "side": 0.2541
     },
     "from": "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
-    "credit": "SM Entertainment",
+    "credit": "SM Entertainment, via aespaclub.com",
     "pageUrl": "https://www.aespaclub.com/41358/"
    },
    "giselle": {
@@ -834,7 +834,7 @@
      "side": 0.1793
     },
     "from": "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
-    "credit": "SM Entertainment",
+    "credit": "SM Entertainment, via aespaclub.com",
     "pageUrl": "https://www.aespaclub.com/41356/"
    },
    "ningning": {
@@ -849,7 +849,7 @@
      "side": 0.3011
     },
     "from": "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg",
-    "credit": "SM Entertainment",
+    "credit": "SM Entertainment, via aespaclub.com",
     "pageUrl": "https://www.aespaclub.com/41362/"
    }
   }
@@ -1075,26 +1075,6 @@
    "y": 0.1453,
    "side": 0.5613
   },
-  "media/next-level/karina/karina-3b1c359ca5.jpg": {
-   "x": 0.1223,
-   "y": 0.2819,
-   "side": 0.6718
-  },
-  "https://i.pinimg.com/originals/d1/67/10/d16710af714e36acb169e99e3bceacaf.jpg": {
-   "x": 0.1138,
-   "y": 0.2073,
-   "side": 0.5374
-  },
-  "https://i.pinimg.com/originals/e4/86/35/e4863588e94f4de0424fb5bf21aee008.jpg": {
-   "x": 0.2443,
-   "y": 0.1153,
-   "side": 0.454
-  },
-  "https://i.pinimg.com/originals/6d/7a/c5/6d7ac55a0766c6a156673c60b7b0a8d8.jpg": {
-   "x": 0.1939,
-   "y": 0.186,
-   "side": 0.5303
-  },
   "media/rich-man/karina/karina-63a4e372f0.jpg": {
    "x": 0.278,
    "y": 0,
@@ -1159,6 +1139,26 @@
    "x": 0.2062,
    "y": 0.1745,
    "side": 0.5551
+  },
+  "media/next-level/karina/karina-b379659b07.jpg": {
+   "x": 0.1156,
+   "y": 0.272,
+   "side": 0.6868
+  },
+  "media/next-level/giselle/giselle-e4b6e0b821.jpg": {
+   "x": 0.1125,
+   "y": 0.2094,
+   "side": 0.5336
+  },
+  "media/next-level/winter/winter-3de98f0f12.jpg": {
+   "x": 0.2536,
+   "y": 0.1238,
+   "side": 0.4366
+  },
+  "media/next-level/ningning/ningning-5abe88e897.jpg": {
+   "x": 0.203,
+   "y": 0.1888,
+   "side": 0.5171
   }
  }
 }

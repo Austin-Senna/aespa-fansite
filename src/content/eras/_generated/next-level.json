@@ -95,15 +95,15 @@
       {
         "member": "karina",
         "kind": "local",
-        "src": "media/next-level/karina/karina-3b1c359ca5.jpg",
-        "pageUrl": "https://dbkpop.com/2021/05/12/aespa-next-level-member-teaser-photos-2-hd-hq/",
-        "credit": "SM Entertainment, via dbkpop.com",
+        "src": "media/next-level/karina/karina-b379659b07.jpg",
+        "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+        "credit": "SM Entertainment, via aespa.fandom.com",
         "width": 2000,
         "height": 2999,
         "tags": [],
         "variants": {
-          "w480": "media/next-level/karina/karina-3b1c359ca5-480.webp",
-          "w960": "media/next-level/karina/karina-3b1c359ca5-960.webp"
+          "w480": "media/next-level/karina/karina-b379659b07-480.webp",
+          "w960": "media/next-level/karina/karina-b379659b07-960.webp"
         }
       },
       {
@@ -160,13 +160,17 @@
     "giselle": [
       {
         "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/d1/67/10/d16710af714e36acb169e99e3bceacaf.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/192036371606676057/",
-        "credit": "pinterest:aubrival",
-        "width": 1200,
-        "height": 1799,
-        "tags": []
+        "kind": "local",
+        "src": "media/next-level/giselle/giselle-e4b6e0b821.jpg",
+        "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+        "credit": "SM Entertainment, via aespa.fandom.com",
+        "width": 2000,
+        "height": 2999,
+        "tags": [],
+        "variants": {
+          "w480": "media/next-level/giselle/giselle-e4b6e0b821-480.webp",
+          "w960": "media/next-level/giselle/giselle-e4b6e0b821-960.webp"
+        }
       },
       {
         "member": "giselle",
@@ -222,13 +226,17 @@
     "winter": [
       {
         "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/e4/86/35/e4863588e94f4de0424fb5bf21aee008.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/866450415827750745/",
-        "credit": "pinterest:hzaeyn",
+        "kind": "local",
+        "src": "media/next-level/winter/winter-3de98f0f12.jpg",
+        "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+        "credit": "SM Entertainment, via aespa.fandom.com",
         "width": 2000,
         "height": 2999,
-        "tags": []
+        "tags": [],
+        "variants": {
+          "w480": "media/next-level/winter/winter-3de98f0f12-480.webp",
+          "w960": "media/next-level/winter/winter-3de98f0f12-960.webp"
+        }
       },
       {
         "member": "winter",
@@ -284,13 +292,17 @@
     "ningning": [
       {
         "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/6d/7a/c5/6d7ac55a0766c6a156673c60b7b0a8d8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/589408669991814837/",
-        "credit": "pinterest:emmessong",
+        "kind": "local",
+        "src": "media/next-level/ningning/ningning-5abe88e897.jpg",
+        "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+        "credit": "SM Entertainment, via aespa.fandom.com",
         "width": 2000,
         "height": 2999,
-        "tags": []
+        "tags": [],
+        "variants": {
+          "w480": "media/next-level/ningning/ningning-5abe88e897-480.webp",
+          "w960": "media/next-level/ningning/ningning-5abe88e897-960.webp"
+        }
       },
       {
         "member": "ningning",
@@ -330,16 +342,6 @@
         "credit": "pinterest:iamnnjjun",
         "width": 1080,
         "height": 1440,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/bd/6e/25/bd6e2533d5ee60cd71f94067607f9f4f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/106538347427868378/",
-        "credit": "pinterest:SayLalalalala",
-        "width": 656,
-        "height": 1024,
         "tags": []
       }
     ],
@@ -400,48 +402,60 @@
     "karina": {
       "member": "karina",
       "kind": "local",
-      "pageUrl": "https://dbkpop.com/2021/05/12/aespa-next-level-member-teaser-photos-2-hd-hq/",
-      "credit": "SM Entertainment, via dbkpop.com",
+      "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+      "credit": "SM Entertainment, via aespa.fandom.com",
       "width": 2000,
       "height": 2999,
       "tags": [],
-      "src": "media/next-level/karina/karina-3b1c359ca5.jpg",
+      "src": "media/next-level/karina/karina-b379659b07.jpg",
       "variants": {
-        "w480": "media/next-level/karina/karina-3b1c359ca5-480.webp",
-        "w960": "media/next-level/karina/karina-3b1c359ca5-960.webp"
+        "w480": "media/next-level/karina/karina-b379659b07-480.webp",
+        "w960": "media/next-level/karina/karina-b379659b07-960.webp"
       },
       "focus": "50% 55%"
     },
     "giselle": {
       "member": "giselle",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/d1/67/10/d16710af714e36acb169e99e3bceacaf.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/192036371606676057/",
-      "credit": "pinterest:aubrival",
-      "width": 1200,
-      "height": 1799,
-      "tags": []
-    },
-    "winter": {
-      "member": "winter",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/e4/86/35/e4863588e94f4de0424fb5bf21aee008.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/866450415827750745/",
-      "credit": "pinterest:hzaeyn",
+      "kind": "local",
+      "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+      "credit": "SM Entertainment, via aespa.fandom.com",
       "width": 2000,
       "height": 2999,
       "tags": [],
+      "src": "media/next-level/giselle/giselle-e4b6e0b821.jpg",
+      "variants": {
+        "w480": "media/next-level/giselle/giselle-e4b6e0b821-480.webp",
+        "w960": "media/next-level/giselle/giselle-e4b6e0b821-960.webp"
+      }
+    },
+    "winter": {
+      "member": "winter",
+      "kind": "local",
+      "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+      "credit": "SM Entertainment, via aespa.fandom.com",
+      "width": 2000,
+      "height": 2999,
+      "tags": [],
+      "src": "media/next-level/winter/winter-3de98f0f12.jpg",
+      "variants": {
+        "w480": "media/next-level/winter/winter-3de98f0f12-480.webp",
+        "w960": "media/next-level/winter/winter-3de98f0f12-960.webp"
+      },
       "focus": "50% 0%"
     },
     "ningning": {
       "member": "ningning",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/6d/7a/c5/6d7ac55a0766c6a156673c60b7b0a8d8.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/589408669991814837/",
-      "credit": "pinterest:emmessong",
+      "kind": "local",
+      "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+      "credit": "SM Entertainment, via aespa.fandom.com",
       "width": 2000,
       "height": 2999,
-      "tags": []
+      "tags": [],
+      "src": "media/next-level/ningning/ningning-5abe88e897.jpg",
+      "variants": {
+        "w480": "media/next-level/ningning/ningning-5abe88e897-480.webp",
+        "w960": "media/next-level/ningning/ningning-5abe88e897-960.webp"
+      }
     },
     "group": {
       "member": "group",
@@ -467,5 +481,5 @@
   },
   "title": "Next Level",
   "releaseDate": "2021-05-17",
-  "generatedAt": "2026-12-25T00:33:58.616Z"
+  "generatedAt": "2026-12-25T02:41:09.814Z"
 }

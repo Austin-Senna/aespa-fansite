@@ -101,7 +101,7 @@
    "height": 2730
   },
   {
-   "file": "kiss-n-tell/karina/pinterest/621778292357479401.jpg",
+   "file": "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
    "state": "keep",
    "order": 5,
    "member": "karina"
@@ -161,7 +161,7 @@
    "member": "winter"
   },
   {
-   "file": "kiss-n-tell/winter/pinterest/51439620740689360.jpg",
+   "file": "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
    "state": "keep",
    "order": 1,
    "member": "winter"
@@ -191,16 +191,10 @@
    "member": "ningning"
   },
   {
-   "file": "forever/ningning/pinterest/532480355969176488.jpg",
+   "file": "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg",
    "state": "keep",
    "order": 1,
-   "member": "ningning",
-   "source": "pinterest",
-   "sourceUrl": "https://i.pinimg.com/originals/f8/cd/a6/f8cda690c279a4fc69152001e29be319.jpg",
-   "pageUrl": "https://www.pinterest.com/pin/532480355969176488/",
-   "credit": "pinterest:jsuubi",
-   "width": 1536,
-   "height": 2048
+   "member": "ningning"
   },
   {
    "file": "kiss-n-tell/ningning/pinterest/476889048068448882.jpg",

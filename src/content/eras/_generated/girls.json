@@ -259,16 +259,6 @@
       {
         "member": "giselle",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/5b/e0/42/5be042150e52411f342f0b41d3446856.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/728949889709565591/",
-        "credit": "pinterest:dzanola_",
-        "width": 720,
-        "height": 1600,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
         "remote": "https://i.pinimg.com/originals/2f/92/c6/2f92c6ef73d6c3198261481ac3f94973.jpg",
         "pageUrl": "https://www.pinterest.com/pin/280278776800883403/",
         "credit": "pinterest:starlighbright",
@@ -577,5 +567,5 @@
   },
   "title": "Girls",
   "releaseDate": "2022-07-08",
-  "generatedAt": "2026-12-24T23:32:09.350Z"
+  "generatedAt": "2026-12-25T02:41:09.820Z"
 }
