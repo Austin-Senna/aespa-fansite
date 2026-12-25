@@ -1,30 +1,32 @@
-// A giant guitar pick in the four teaser colours, one per member. Click to flick it, drag to spin it.
+// Six strings across four flat colours and one giant pick. Crossing a string with the pointer plucks it.
 import * as THREE from 'three';
 import type { Piece } from '../index';
-import { TAU, V, chrome, group, mesh } from '../kit';
-import { instanced, lit, onPage, place, rnd, wet } from '../page';
+import { chrome, fit, glow, gloss, group, lerp, mesh, paint, shape, sun, tube, smoothstep } from '../kit';
 
-const FLAT = ['#1e6bff', '#e3262f', '#19a75a', '#ffc61a']; // Karina, Giselle, Winter, Ningning
-
-export const behind = true;
-const piece: Piece = stage => {
-  const { slot, open, column, aim } = onPage(stage), to = V(), s = new THREE.Shape();
-  s.moveTo(0, -1); s.bezierCurveTo(-.3, -.72, -.95, .02, -.9, .5); s.bezierCurveTo(-.84, .98, -.4, 1, 0, 1); s.bezierCurveTo(.4, 1, .84, .98, .9, .5); s.bezierCurveTo(.95, .02, .3, -.72, 0, -1);
-  const geo = new THREE.ExtrudeGeometry(s, { depth: .08, bevelSize: .05, bevelThickness: .05, bevelSegments: 4, curveSegments: 40 }); geo.translate(0, 0, -.04);
-  const face = wet(FLAT[0], { roughness: .18 }), edge = chrome('#f4f1ea', .15), pick = group(slot, [0, -.02, 0], column ? 1.05 : .8); pick.add(new THREE.Mesh(geo, [face, edge]));
-  for (const z of [-.11, .11]) { mesh(pick, new THREE.TorusGeometry(.3, .022, 10, 60), edge, [0, .3, z]); for (const a of [0, 1, 2]) mesh(pick, new THREE.BoxGeometry(.04, .56, .02), edge, [0, .3, z], [0, 0, a * Math.PI / 3]); }
-  const flat = lit('#fff'); flat.side = THREE.DoubleSide;
-  const C = stage.lite ? 24 : 56, chips = instanced(slot, new THREE.ShapeGeometry(s, 12), flat, C); for (let i = 0; i < C; i++) chips.setColorAt(i, new THREE.Color(FLAT[i % 4]));
-  const wide = Math.min(1.5, Math.max(1, open.w / open.h)); // the ring of small picks widens with the open area and stays between the title and the text
-  let angle = 0, vel = 1.1, index = 0;
-  return f => {
-    const { t, dt, scroll, pressed, drag } = f; aim(f, slot, to);
-    if (pressed) vel = 16; vel += (1.1 - vel) * dt * 1.6 + drag * .06; angle += vel * dt;
-    // The colour changes while the pick is edge on, so it is never seen to switch.
-    const next = ((Math.floor((angle + Math.PI / 2) / Math.PI) % 4) + 4) % 4; if (next !== index) { index = next; face.color.set(FLAT[index]); }
-    pick.rotation.set(-to.y * .3, angle + to.x * .2, Math.sin(t * .7) * .12 + scroll * 1.6);
-    for (let i = 0; i < C; i++) { const a = i / C * TAU + t * .12 + angle * .08, r = 1.22 + rnd(i) * .55 + Math.min(1, vel / 16) * .5; place(chips, i, Math.cos(a) * r * wide, Math.sin(a) * r * .56, rnd(i, 1) - .9, .04 + rnd(i, 2) * .08, undefined, 1, t * rnd(i, 3), t + i, a); }
-    chips.instanceMatrix.needsUpdate = true;
+const COLORS = ['#1d4fc4', '#d6261f', '#1f9a4d', '#f0be1b']; // the four teaser backdrops: Karina, Giselle, Winter, Ningning
+const piece: Piece = ({ scene, view, room, lite }) => {
+  sun(scene, 3, 7, 9, 3);
+  const w = view.w * 1.32 / 4, panels = COLORS.map((c, i) => { const m = mesh(scene, new THREE.PlaneGeometry(w * 1.002, 17), new THREE.MeshBasicMaterial({ color: c, toneMapped: false }), [(i - 1.5) * w, 0, -5]); return m; });
+  const steel = chrome('#e6e2d8', .22), n = 6, segs = lite ? 60 : 120, X = view.w * .56;
+  const strings = Array.from({ length: n }, (_, i) => { const s = tube(segs, 6), y = (i - 2.5) * 1.12 * Math.min(1, room.h / 5) + room.y; const m = mesh(scene, s.geo, steel, [0, 0, -.7]); m.frustumCulled = false; return { s, y, r: .022 + (5 - i) * .009, amp: 0, at: 0, since: 0, below: false }; });
+  const S = Math.min(1.5, fit(room, 3, 3.4)), pick = group(scene, [room.x, room.y, .6], S), tip = (k: number) => shape(s => { s.moveTo(0, -1.35 * k); s.bezierCurveTo(.4 * k, -1.2 * k, 1.35 * k, .35 * k, 1.15 * k, .85 * k); s.bezierCurveTo(1 * k, 1.2 * k, -1 * k, 1.2 * k, -1.15 * k, .85 * k); s.bezierCurveTo(-1.35 * k, .35 * k, -.4 * k, -1.2 * k, 0, -1.35 * k); }, .06, .06, 5);
+  const shell = paint(256, 256, c => { c.fillStyle = '#c46a17'; c.fillRect(0, 0, 256, 256); for (let i = 0; i < 90; i++) { c.fillStyle = i % 3 ? 'rgba(40,12,2,.42)' : 'rgba(255,190,80,.4)'; c.beginPath(); c.ellipse((i * 71) % 256, (i * 113) % 256, 12 + i % 23, 8 + i % 15, i, 0, 7); c.fill(); } }, [.42, .42]); shell.offset.set(.5, .5);
+  mesh(pick, tip(1), gloss('#fff', { map: shell, roughness: .16 }));
+  const face = mesh(pick, new THREE.PlaneGeometry(1.5, 1.5), new THREE.MeshBasicMaterial({ transparent: true, map: paint(256, 256, c => { c.fillStyle = '#fff3d8'; c.font = 'italic 190px Georgia'; c.textAlign = 'center'; c.fillText('æ', 128, 180); }) }), [0, .22, .1]); const rear = face.clone(); rear.rotation.y = Math.PI; rear.position.z = -.1; pick.add(rear);
+  mesh(scene, new THREE.CircleGeometry(.01, 3), glow('#fff'));
+  const pos = { x: room.x, y: room.y, spin: 0 }; let strum = 1.2;
+  const pluck = (s: typeof strings[number], power: number, at: number) => { s.amp = Math.min(.34, s.amp * .4 + power); s.since = 0; s.at = at; };
+  return ({ t, dt, scroll, x, y, speed }) => {
+    const idle = speed < .02 && x === 0 && y === 0, lo = room.y - room.h / 2, hi = room.y + room.h / 2; if (t > strum) strum = t + 3.4;
+    const sweep = (3.4 - (strum - t)) / 3.4, gy = idle ? lerp(hi, lo, smoothstep(sweep, 0, .22)) + smoothstep(sweep, .4, .9) * (hi - lo) : Math.max(lo - 1, Math.min(hi + 1, y)), gx = idle ? room.x : Math.max(room.x - room.w * .42, Math.min(room.x + room.w * .42, x));
+    const old = pos.y; pos.x = lerp(pos.x, gx, .1); pos.y = lerp(pos.y, gy, .16); const v = pos.y - old; pos.spin = lerp(pos.spin, v * -4, .1);
+    pick.position.set(pos.x, pos.y, .6 + scroll * 4); pick.rotation.set(pos.spin, Math.sin(t * .7) * .5 + scroll * 6.5, Math.sin(t * .9) * .08);
+    for (const s of strings) {
+      const below = pos.y - .9 * S < s.y; if (below !== s.below && dt) pluck(s, .07 + Math.min(.25, Math.abs(v) * 1.2), pos.x); s.below = below; if (scroll > .02) s.amp = Math.max(s.amp, scroll * .12);
+      s.since += dt; s.amp *= Math.exp(-dt * 1.5); const peak = (s.at / X + 1) / 2, a = s.amp * Math.sin(s.since * 58 + s.y * 3);
+      s.s.write((u, o) => { const env = u < peak ? u / Math.max(.05, peak) : (1 - u) / Math.max(.05, 1 - peak), soft = lerp(env, Math.sin(u * Math.PI), Math.min(1, s.since * 2.5)); o.set((u * 2 - 1) * X * 1.1, s.y + a * soft + Math.sin(u * 40 - s.since * 50) * s.amp * .12, 0); }, () => s.r);
+    }
+    panels.forEach((m, i) => { m.position.y = (1 - smoothstep(t * 1.7 - i * .16, 0, 1)) * (i % 2 ? 18 : -18) + (i % 2 ? 1 : -1) * scroll * 9; });
   };
 };
 export default piece;

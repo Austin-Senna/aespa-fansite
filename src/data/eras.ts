@@ -130,8 +130,8 @@ const BASE_ERAS: Era[] = [
     membersEra: true },
   { slug: 'rich-man', tier: 'era', title: 'Rich Man', shortTitle: 'Rich Man', releaseDate: '2025-09-05', year: '2025', type: '6th mini album',
     kicker: 'Sixth mini album. A rock band in a cold-storage warehouse.', concept: 'rock band on four flat colours',
-    theme: { a: '#1D46C0', b: '#C0232B', glow: '#F2C230', ink: '#F3EFE6', mode: 1 },
-    look: { face: 'fraktur', fill: 'silver', pattern: 'blocks', frame: 'bare', hero: 'flip' },
+    theme: { a: '#1D4FC4', b: '#F0BE1B', glow: '#D6261F', ink: '#14120F', mode: 3 },
+    look: { face: 'fraktur', fill: 'pop', pattern: 'panes', frame: 'plate', hero: 'flip' },
     spotify: { album: '3rUhGAdzBVzicwTPAVQjXu', tracks: [{ id: '2lzb0dgTFAfrHfzlZA9Hxw', title: 'Rich Man' }] },
     story: { loreStatus: 'none', text: [
       'Karina described Rich Man as a dance song with a rough guitar sound about self-confidence and self-love. "Rich" is framed as inner strength, not money.',

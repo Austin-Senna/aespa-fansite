@@ -19,7 +19,7 @@ export const FACES = {
   wallpoet: { css: '"Wallpoet"', adv: .86, family: 'Wallpoet', caps: true },
   sixcaps: { css: '"Six Caps"', adv: .24, family: 'Six+Caps', caps: true },
   dirt: { css: '"Rubik Dirt"', adv: .68, family: 'Rubik+Dirt', caps: true, cap: .72 },
-  fraktur: { css: '"UnifrakturCook"', adv: .5, family: 'UnifrakturCook:wght@700', weight: 700, cap: .56 },
+  fraktur: { css: '"UnifrakturCook"', adv: .5, family: 'UnifrakturCook:wght@700', weight: 700 },
   dela: { css: '"Dela Gothic One"', adv: .9, family: 'Dela+Gothic+One', caps: true },
   shrikhand: { css: '"Shrikhand"', adv: .75, family: 'Shrikhand' },
   oleo: { css: '"Oleo Script"', adv: .55, family: 'Oleo+Script:wght@700', weight: 700 },
@@ -34,7 +34,7 @@ export const FACES = {
 export type FaceName = keyof typeof FACES;
 
 // Background fields. The index is the uniform the shader branches on, so order must match `field()` in src/scripts/shader.ts.
-export const PATTERNS = ['liquid', 'stars', 'pixels', 'dunes', 'beams', 'orbits', 'cyc', 'tread', 'stripes', 'bubbles', 'hearts', 'ice', 'haze', 'panes', 'fade', 'sky', 'arena', 'steel', 'blocks', 'syrup', 'waves'] as const;
+export const PATTERNS = ['liquid', 'stars', 'pixels', 'dunes', 'beams', 'orbits', 'cyc', 'tread', 'stripes', 'bubbles', 'hearts', 'ice', 'haze', 'panes', 'fade', 'sky', 'arena', 'steel', 'syrup', 'waves'] as const;
 export type Pattern = typeof PATTERNS[number];
 
 // Each has one rule in src/styles/looks.css.

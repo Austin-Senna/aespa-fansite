@@ -93,10 +93,7 @@ vec3 field(float pat,vec2 uv,float t){
     float brush=noise(vec2(uv.x*2.,uv.y*190.))*.45+noise(vec2(uv.x*7.,uv.y*46.))*.3; vec2 cell=fract(uv*vec2(1.7,2.3))-.5;
     float seam=smoothstep(.488,.5,max(abs(cell.x),abs(cell.y))); float spark=step(.996,hash(floor(vec2(uv.x*120.+uv.y*60.,uv.y*30.+t*9.))))*step(uv.y,-.1);
     h=clamp(brush*.6+fbm(uv*3.5)*.45-seam*.5,0.,1.)*(1.-spark); return vec3(h,h,1.+spark*2.); }
-  else if(pat<18.5){ // blocks: two flat colours in a shifting mosaic
-    vec2 p=uv; p.x+=(hash(vec2(floor(p.y*14.),floor(t*1.5)))-.5)*.14; vec2 c=floor(p*14.);
-    h=clamp(floor(noise(c*.23+t*.12)*5.)/4.+step(.965,hash(c+floor(t*2.)))*.6,0.,1.); }
-  else if(pat<19.5) h=liquid(uv*vec2(1.,.62),t); // syrup: the liquid field, stretched as if it were being poured
+  else if(pat<18.5) h=liquid(uv*vec2(1.,.62),t); // syrup: the liquid field, stretched as if it were being poured
   else { // waves: wide wavy stripes round a far corner
     vec2 d=uv-vec2(.62,.55); float r=length(d)+.045*sin(atan(d.y,d.x)*14.+t*.4); h=smoothstep(-.18,.18,sin(r*30.-t*.6))*.85+.08; }
   return vec3(h,h,1.); }
@@ -116,7 +113,7 @@ vec3 scene(float pat,vec2 p,float t,vec3 A,vec3 B,vec3 G,float mode){
   vec3 f=field(pat,p,t);
   vec2 g=vec2(dFdx(f.y),dFdy(f.y))*uRes.y*.55; if(pat>15.5) g=clamp(g,-2.,2.); // so a hard edge reads as a bevel, not a blowout
   vec3 c=shade(f.x,normalize(vec3(-g,1.)),A,B,G,mode)*f.z;
-  if(pat>18.5) c=mix(c,vec3(1.),.42); else if(pat>15.5) c*=.62; // the busiest patterns are held back so the set piece and lettering stand off them
+  if(pat>17.5) c=mix(c,vec3(1.),.42); else if(pat>15.5) c*=.62; // the busiest patterns are held back so the set piece and lettering stand off them
   return c; }
 void main(){
   vec2 uv=(gl_FragCoord.xy-.5*uRes)/uRes.y;

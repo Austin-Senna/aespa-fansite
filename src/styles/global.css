@@ -24,7 +24,7 @@ main > .sec:last-of-type{padding-bottom:var(--gap)}
 /* 3D layer of a hero: over the photo, under the lettering. */
 .stage{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:0;transition:opacity .5s}
 .stage.on{opacity:1}
-.stage.behind{z-index:0} /* under the photo too: `behind` in a piece's file */
+.stage.behind{z-index:-1} /* under the photo too: `behind` in a piece's file */
 /* Member motion: photo pieces and the marks they throw off (src/scripts/members.ts). */
 .piece{position:absolute;object-fit:cover;object-position:center 20%;pointer-events:none}
 img.wait{opacity:0}
