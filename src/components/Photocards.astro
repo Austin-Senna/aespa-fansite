@@ -32,7 +32,7 @@ const tabs = panels.length > 1;
 </section>
 <dialog id="lightbox" aria-label="Photo">
   <div class="scene"><div class="big">
-    <div class="front"><img alt="" referrerpolicy="no-referrer" /><span class="sheen"></span></div>
+    <div class="front"><img alt="" referrerpolicy="no-referrer" /></div>
     <div class="rear"><div class="marks" aria-hidden="true">{(['karina', 'giselle', 'winter', 'ningning'] as const).map(m => <Mark member={m} />)}</div><b class="who"></b><span>{era.title}, {writtenDate(era.releaseDate)}</span><span>Photo: <span class="from"></span></span></div>
   </div></div>
   <div class="controls"><span class="from"></span><span class="count" aria-live="polite"></span><button type="button" class="label prev">Previous</button><button type="button" class="label turn" aria-pressed="false">Turn over</button><button type="button" class="label next-photo">Next</button><form method="dialog"><button class="label">Close</button></form></div>
@@ -52,11 +52,10 @@ const tabs = panels.length > 1;
   dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
   dialog::backdrop{background:color-mix(in oklab,var(--paper) 94%,transparent)}
   .scene{display:grid;place-items:center;perspective:1400px;pointer-events:none;min-height:0}
-  .big{pointer-events:auto;position:relative;--h:min(82dvh,88vw/var(--ar,1));height:var(--h);width:calc(var(--h)*var(--ar,1));transform-style:preserve-3d;cursor:pointer;transform:rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-  .big.back{transform:rotateX(var(--tx,0deg)) rotateY(calc(180deg + var(--ty,0deg)))}
+  .big{pointer-events:auto;position:relative;--h:min(82dvh,88vw/var(--ar,1));height:var(--h);width:calc(var(--h)*var(--ar,1));transform-style:preserve-3d;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .big.back{transform:rotateY(180deg)}
   .front,.rear{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;border-radius:min(var(--fr-r),18px);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
   .front img{width:100%;height:100%;object-fit:contain;display:block;background:#000}
-  .sheen{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;background:linear-gradient(105deg,transparent 30%,#fff 48%,var(--era-b) 54%,transparent 70%);background-size:260% 100%;background-position:var(--mx,50%) 0;opacity:.45}
   .rear{transform:rotateY(180deg);background:var(--paper);border:10px solid var(--era-b);display:grid;align-content:end;gap:6px;padding:clamp(16px,3vw,32px);font-size:15px;overflow-wrap:anywhere}
   .who{font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(9vw,calc(var(--h)*var(--ar,1)*.86/(8*var(--adv))));line-height:1.1}
   .marks{position:absolute;inset:0 0 34%;display:grid;place-items:center;font-size:min(30vh,38vw)}

@@ -19,16 +19,17 @@ const chars = stacked ? Math.max(...words.map(w => w.length)) : era.title.length
   </div>
 </section>
 <style>
-  .hero{position:relative;--pad:clamp(20px,4vh,44px);--ph:calc(100svh - var(--hud) - 2*var(--pad));min-height:100svh;display:grid;gap:clamp(18px,3vh,32px) clamp(24px,4vw,64px);padding:calc(var(--hud) + var(--pad)) var(--gutter) var(--pad)}
+  .hero{position:relative;isolation:isolate;user-select:none;-webkit-user-select:none;--pad:clamp(20px,4vh,44px);--ph:calc(100svh - var(--hud) - 2*var(--pad));min-height:100svh;display:grid;gap:clamp(18px,3vh,32px) clamp(24px,4vw,64px);padding:calc(var(--hud) + var(--pad)) var(--gutter) var(--pad)}
   .name{position:relative;z-index:2;container-type:inline-size;min-width:0;filter:var(--title-shadow,none)}
-  h1{--cap:calc(54svh/var(--lines));margin:0;font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(100cqw/(var(--chars)*var(--adv)),var(--cap));line-height:.98}
-  .facts{position:relative;z-index:2;background:var(--paper);padding:18px 22px 20px;border-top:3px solid var(--era-b);max-width:680px;justify-self:start}
+  h1{--cap:calc(54svh/var(--lines));margin:0;letter-spacing:var(--face-track);font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(100cqw/(var(--chars)*var(--adv)),var(--cap)*var(--fit,1));line-height:var(--face-leading)}
+  .facts{user-select:text;-webkit-user-select:text;position:relative;z-index:2;background:var(--paper);padding:18px 22px 20px;border-top:3px solid var(--era-b);max-width:680px;justify-self:start}
   .facts p{margin:0 0 8px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,1.7vw,26px);line-height:1.2}
   .facts time{font-size:16px}
 
   [data-hero=center]{justify-items:center;text-align:center}
   [data-hero=center] .facts{justify-self:center}
   @media (min-width:901px){
+    h1{--fit:var(--face-cap)}
     .photo{height:calc(min(var(--ph),780px) - var(--top));aspect-ratio:3/4}
     [data-hero=split]{grid-template:"photo name" 1fr "photo facts" auto/auto minmax(0,1fr)}
     [data-hero=flip]{grid-template:"name photo" 1fr "facts photo" auto/minmax(0,1fr) auto}

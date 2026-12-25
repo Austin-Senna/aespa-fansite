@@ -1,10 +1,10 @@
-// Page motion: Lenis smooth scroll, the title decode, holo tilt, tabs, and the set piece. Idempotent per page load.
+// Page motion: Lenis smooth scroll, the title decode, tabs, and the set piece. Idempotent per page load.
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 import { ScrambleTextPlugin } from 'gsap/ScrambleTextPlugin';
 import Lenis from 'lenis';
-import { bindMembers, characterOf, enter } from './members';
+import { bindMembers, enter } from './members';
 import { bindPeek } from './peek';
 import { mountStage, unmountStage } from '@/stage';
 
@@ -22,7 +22,7 @@ export function initMotion() {
     gsap.ticker.add(t => lenis!.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
   }
   if (!(history.state && 'scrollY' in history.state)) lenis?.scrollTo(0, { immediate: true }); // let the router restore scroll on back/forward
-  progress(); hero(reduced); tilt(reduced || coarse); tabs(); tabJumps(); disclosures(); bindMembers(); bindPeek();
+  progress(); hero(reduced); tabs(); tabJumps(); disclosures(); bindMembers(); bindPeek();
   ScrollTrigger.refresh();
   void mountStage(); document.addEventListener('astro:before-swap', unmountStage, { once: true });
 }
@@ -43,24 +43,6 @@ function hero(reduced: boolean) {
     .to(title, { duration: 1.0, scrambleText: { text, chars: CHARS, speed: .4, revealDelay: .25 } })
     .to(splits.flatMap(s => s.lines), { yPercent: 0, duration: .8, ease: 'power3.out', stagger: .05 }, '-=.6')
     .add(() => { splits.forEach(s => s.revert()); title.style.minHeight = ''; });
-}
-
-function tilt(off: boolean) {
-  if (off) return;
-  const rects = new WeakMap<HTMLElement, DOMRect>();
-  const clear = () => { document.querySelectorAll<HTMLElement>('.card.active').forEach(c => rects.set(c, c.getBoundingClientRect())); };
-  addEventListener('scroll', clear, { passive: true }); addEventListener('resize', clear);
-  document.querySelectorAll<HTMLElement>('.card').forEach(card => {
-    const lean = characterOf(card)?.tilt ?? (v => v); // each member answers the pointer in her own way
-    card.addEventListener('pointerenter', () => { card.classList.add('active'); rects.set(card, card.getBoundingClientRect()); }); // one layout read per hover, none per move
-    card.addEventListener('pointermove', ev => {
-      const r = rects.get(card); if (!r) return;
-      const px = (ev.clientX - r.left) / r.width, py = (ev.clientY - r.top) / r.height;
-      card.style.setProperty('--mx', (px * 100).toFixed(1) + '%'); card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
-      card.style.setProperty('--ry', lean((px - .5) * 22).toFixed(2) + 'deg'); card.style.setProperty('--rx', lean((.5 - py) * 22).toFixed(2) + 'deg');
-    }, { passive: true });
-    card.addEventListener('pointerleave', () => { card.classList.remove('active'); for (const v of ['--rx', '--ry']) card.style.setProperty(v, '0deg'); for (const v of ['--mx', '--my']) card.style.setProperty(v, '50%'); });
-  });
 }
 
 function tabs() {

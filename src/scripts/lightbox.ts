@@ -1,4 +1,4 @@
-// The lightbox: a photo flies out of its card, tilts with the pointer, and turns over to show its credit. It always shows the credit, which is how touch screens reach it.
+// The lightbox: a photo flies out of its card and turns over to show its credit. It always shows the credit, which is how touch screens reach it.
 // A gallery tab is one set to step through; the photos outside the gallery (hero, member row) are another.
 export function bindLightbox() {
   const dlg = document.querySelector<HTMLDialogElement>('#lightbox'); if (!dlg) return;
@@ -26,5 +26,4 @@ export function bindLightbox() {
   $('.turn').addEventListener('click', flip); $('.prev').addEventListener('click', () => show(at - 1, -1)); $('.next-photo').addEventListener('click', () => show(at + 1, 1));
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(at - 1, -1); else if (e.key === 'ArrowRight') show(at + 1, 1); else if (e.key.toLowerCase() === 'f') flip(); });
-  if (!still) dlg.addEventListener('pointermove', e => { card.style.setProperty('--ty', ((e.clientX / innerWidth - .5) * 26).toFixed(1) + 'deg'); card.style.setProperty('--tx', ((.5 - e.clientY / innerHeight) * 20).toFixed(1) + 'deg'); card.style.setProperty('--mx', (e.clientX / innerWidth * 100).toFixed(0) + '%'); });
 }

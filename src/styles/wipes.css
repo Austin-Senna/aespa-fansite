@@ -1,6 +1,6 @@
 /* Page changes: the arriving page opens with a wipe that belongs to its frame. */
 :root{--wipe:wipe-iris}
-[data-frame=film]{--wipe:wipe-shutter} [data-frame=cut],[data-frame=bracket]{--wipe:wipe-slash} [data-frame=plate],[data-frame=chrome]{--wipe:wipe-doors} [data-frame=pixel]{--wipe:wipe-pixel} [data-frame=bare]{--wipe:wipe-crack}
+[data-frame=film]{--wipe:wipe-shutter} [data-frame=cut],[data-frame=bracket]{--wipe:wipe-slash} [data-frame=plate],[data-frame=chrome],[data-frame=metal]{--wipe:wipe-doors} [data-frame=pixel]{--wipe:wipe-pixel} [data-frame=bare]{--wipe:wipe-crack}
 ::view-transition-old(root){animation:none;mix-blend-mode:normal}
 ::view-transition-new(root){animation:var(--wipe) .75s cubic-bezier(.7,0,.2,1) both;mix-blend-mode:normal}
 @keyframes wipe-iris{from{clip-path:circle(0 at var(--from-x,50%) var(--from-y,50%))}to{clip-path:circle(150vmax at var(--from-x,50%) var(--from-y,50%))}}

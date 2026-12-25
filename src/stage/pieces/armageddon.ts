@@ -1,4 +1,4 @@
-// Seven chrome ellipses turning loose around the photo on a lit white platform. Scrolling locks them into the album emblem.
+// Seven chrome ellipses turning loose behind the photo on a lit white platform. Scrolling locks them into the album emblem.
 import * as THREE from 'three';
 import type { Piece } from '../index';
 import { chrome, glow, group, halo, lerp, mesh, smoothstep, sun, tube, TAU } from '../kit';
@@ -14,7 +14,8 @@ const piece: Piece = ({ scene, photo: p, colors, view, lite }) => {
   return ({ t, scroll, x, y }) => {
     const lock = smoothstep(scroll, .02, .55), loose = 1 - lock;
     rings.forEach(({ g, a, k }, i) => { g.rotation.set((Math.sin(t * .31 + k) * .5) * loose, (Math.cos(t * .27 + k * 1.3) * .6) * loose, a + t * .06); const u = t * (.5 + i * .06) + k; runners[i].position.set(Math.cos(u) * A, Math.sin(u) * A * .42, 0); });
-    emblem.rotation.set(-y * .03, x * .04, 0); emblem.scale.setScalar(lerp(1, 1.3, lock) * (1 - Math.exp(-t * 2))); emblem.position.z = -.7 * loose; haze.material.opacity = .36 + Math.sin(t * 1.4) * .06;
+    emblem.rotation.set(-y * .015, x * .012, 0); emblem.scale.setScalar(lerp(1.15, 1.3, lock) * (1 - Math.exp(-t * 2))); emblem.position.z = -.4 - 2.6 * loose; // far enough back that no ring swings in front of the photo
+    haze.material.opacity = .36 + Math.sin(t * 1.4) * .06;
   };
 };
 export default piece;
