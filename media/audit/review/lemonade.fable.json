@@ -1,0 +1,89 @@
+{
+  "slug": "lemonade",
+  "reviewer": "fable",
+  "eraLook": "Second full album, released 2026-05-29, with WDA as the pre-release. Judged from the pool's own official-titled pins (web search gave dates but no usable image descriptions): 'Complaexity: LEMONADE Is Ready' is a crashed yellow car dripping yellow slime under a saturated blue sky with NO WAY! tape, Karina hot pink hair and red leather coat, Giselle purple hair with white top and striped tie, Winter platinum bob in black vinyl jacket and lime bandeau, Ningning yellow hair and pink bra top; 'Make It LEMONADE' is black and neon-green outfits in swirling green light with sunglasses; WDA is dark creature styling (claws, winged horse, wolf, red or grey sets). The MV adds a 60s mod diner (Karina yellow suit and headband, Winter black dress and beret, Ningning teal suit, Giselle purple dress), black military uniforms on white, and a pastel street look under 'BRING ME THAT NEW FLAVOR' posters that is also a stage outfit. This matches the auditor's signatures.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four portraits are the 'LEMONADE Is Ready' crashed-car shoot: same slime, blue sky, yellow car or signage, same colour grade, all about 3:4 portrait, real official photos with no watermark or text added. Each member is identified by her hair and outfit in the group line-up from the same shoot. Karina, Giselle and Winter are thigh-up; Ningning kneels so more of her body shows, which the auditor says. A stranger would read them as a set. Karina's file is the smallest (1179x1602) but sharp. featuredMatched=true is honest. The only reservation is the group hero, see issues."
+  },
+  "issues": [
+    {
+      "file": "lemonade/group/pinterest/739786676335519666.jpg",
+      "slot": "featured.group",
+      "problem": "weak-group",
+      "evidence": "Square 1960x1960 'LEMONADE Is Ready' car shot. The tilted yellow car fills about two thirds of the frame; the four members sit small in the upper middle, Karina (pink hair) in black sunglasses and Ningning (yellow hair) behind pink glasses. Era and members are right, but as a page hero the faces are small. The line-up from the same shoot (2048x1155, all four standing in front of the car, faces clear, no eyewear, no text) is the cleaner group image; it is landscape about 16:9, so this only applies if the hero slot can take a landscape.",
+      "replacement": "lemonade/group/pinterest/189362359327544745.jpg"
+    },
+    {
+      "file": "lemonade/winter/pinterest/646618459044157306.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "B&W WDA 'Mutant' concept photo, 1414x2121: long black hair is thrown over the whole head, no face visible at all. The auditor rejected other face-hidden frames as low-quality. The keep list already has the wolf WDA photo; the red-background WDA portrait (black bob, one blue eye, white collar, 2730x3641, clean, no watermark) shows her face and is higher resolution.",
+      "replacement": "lemonade/winter/pinterest/665125438765772839.jpg"
+    },
+    {
+      "file": "lemonade/ningning/pinterest/627196685649997457.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "WDA 'Mutant ver.' concept photo (black wavy hair, black wings, grey set) is correct for the era and member by pin title, but the file is only 800x1037, the smallest in any keep list. No larger copy of this frame is in the pool; keep it last or drop it.",
+      "replacement": null
+    },
+    {
+      "file": "lemonade/group/pinterest/1083186147900804891.jpg",
+      "slot": "keep.group",
+      "problem": "low-quality",
+      "evidence": "Official 'Is Ready' group landscape but only 1200x800, and it is not an even group shot: Winter fills the right foreground, Giselle left, Ningning mid-distance, Karina tiny on the car in the background. The 2048x1155 line-up from the same shoot already in keep covers this set better.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "lemonade/winter/pinterest/665125438765772839.jpg",
+      "slot": "keep.winter",
+      "why": "WDA red-background close portrait, 2730x3641, face visible; clearly better than the kept B&W frame where her face is fully covered by hair."
+    }
+  ],
+  "confirmed": [
+    "lemonade/group/pinterest/581034789471110462.jpg",
+    "lemonade/giselle/pinterest/600878775329868781.jpg",
+    "lemonade/winter/pinterest/561542647313919542.jpg",
+    "lemonade/group/pinterest/405183297749129065.jpg",
+    "lemonade/group/pinterest/152207662402519864.jpg",
+    "lemonade/karina/pinterest/664351382574069276.jpg",
+    "lemonade/karina/pinterest/782007922840799287.jpg",
+    "lemonade/karina/pinterest/905434700102199252.jpg",
+    "lemonade/karina/pinterest/704672672990408321.jpg",
+    "lemonade/karina/pinterest/729653577172613318.jpg",
+    "lemonade/karina/pinterest/548524429637000625.jpg",
+    "lemonade/giselle/pinterest/85357355435431566.jpg",
+    "lemonade/giselle/pinterest/847661961161575493.jpg",
+    "lemonade/giselle/pinterest/588071663892435569.jpg",
+    "lemonade/giselle/pinterest/27162403998269822.jpg",
+    "lemonade/giselle/pinterest/764204630567192543.jpg",
+    "lemonade/giselle/pinterest/602637993939128970.jpg",
+    "lemonade/giselle/pinterest/649785052532820675.jpg",
+    "lemonade/group/pinterest/930767448264270349.webp",
+    "lemonade/group/pinterest/478718635416875758.jpg",
+    "lemonade/winter/pinterest/1087056428838909161.jpg",
+    "lemonade/winter/pinterest/8655424282661524.jpg",
+    "lemonade/winter/pinterest/1095641415625075313.png",
+    "lemonade/winter/pinterest/1019995015646321092.jpg",
+    "lemonade/group/pinterest/272890058673360198.jpg",
+    "lemonade/ningning/pinterest/894316438527017735.png",
+    "lemonade/ningning/pinterest/126874914497954967.jpg",
+    "lemonade/ningning/pinterest/1095641415625072304.png",
+    "lemonade/ningning/pinterest/90635011247413007.jpg",
+    "lemonade/ningning/pinterest/624100460906873743.jpg",
+    "lemonade/group/pinterest/185492078403262177.jpg",
+    "lemonade/group/pinterest/189362359327544745.jpg",
+    "lemonade/group/pinterest/1095641415625075363.png",
+    "lemonade/group/pinterest/301600506318809673.jpg"
+  ],
+  "notes": {
+    "karina_n71": "lemonade/karina/pinterest/593630794680421874.jpg placed: behind-the-scenes on the blue-screen set of the 'Complaexity' trailer. Her cream high-neck sleeveless bodysuit matches the white high-neck sleeveless tops in the trailer frames in the pool (karina/361836151334939623.jpg titled 'LEMONADE TRAILER', group/311733605483540518.png titled 'Complaexity Trailer wallpaper'). Era-correct, but it is a phone BTS shot with tracking markers and a crew member's arm in frame, 1080x1358. Not a keep.",
+    "karina_n41": "lemonade/karina/pinterest/635007616253617435.jpg not placed. Red-panelled airport-security set with a Rapiscan X-ray machine and red trays, red tube top, purple pleated skirt, blue tights, straight black hair with no green streaks. No text on the pin (board 'aespa', saved 2026-07, same pinner as the LEMONADE MV teaser pin). It does not match any LEMONADE or WDA concept, MV or stage look in the pool, and does not match Kiss n Tell (pastel salon and carousel sets). Guess only: Switchblade MV, because that MV's photos use a red backdrop and the same straight black hair; I could not confirm it. Leave it out.",
+    "switchblade": "No Switchblade photo is in the lemonade pool: no pin text mentions it and no image shows Karina's black jumpsuit, white fringed glove and headset mic. Nothing to add to keep. The black military-uniform looks in the pool are the LEMONADE MV teaser and the 260530 Music Core LEMONADE stage by their pin text, not Switchblade. Switchblade MV photos (school-gang styling, red backdrop, pin text 'Switchblade (Feat. Ty Dolla $ign)' and 'MV Photography 260804') do exist in media/raw but are filed under other eras: savage/giselle/385409680649494068.png, savage/giselle/201606520816076326.jpg, savage/giselle/322851867061252946.jpg, savage/ningning/476889048068521438.jpg, girls/giselle/587438345195243306.jpg, girls/giselle/892557219922344801.png, girls/winter/797840890281608238.jpg, drama/karina/60517188738248045.jpg, drama/giselle/296393219260234495.jpg, whiplash/giselle/744993963404996882.jpg, next-level/giselle/614319205483746294.png, attitude/group/76561262411924363.jpg, attitude/group/228205906115273001.jpg, winter-solo/winter/163748136448844406.jpg (all under pinterest/). They are wrong-era where they sit and belong to this album. I viewed eight of them; the rest are listed from pin text only."
+  },
+  "confidence": "high for the featured four and the official concept photos (all opened enlarged, 2 to 8 per montage, not each at native resolution); medium for the hero swap, which depends on whether the layout accepts a landscape; low for the Karina n41 placement. All 26 contact sheets were read."
+}

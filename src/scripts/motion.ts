@@ -28,9 +28,8 @@ export function initMotion() {
 }
 
 function progress() {
-  const bar = document.getElementById('synkbar'), pct = document.getElementById('synkpct');
-  if (!bar || !pct) return;
-  ScrollTrigger.create({ start: 0, end: 'max', onUpdate: s => { bar.style.setProperty('--p', s.progress.toFixed(3)); pct.textContent = 'synk ' + String(Math.round(s.progress * 100)).padStart(3, '0'); } });
+  const bar = document.getElementById('synkbar'); if (!bar) return;
+  ScrollTrigger.create({ start: 0, end: 'max', onUpdate: s => bar.style.setProperty('--p', s.progress.toFixed(3)) });
 }
 
 function hero(reduced: boolean) {

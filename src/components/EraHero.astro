@@ -1,23 +1,21 @@
 ---
 import type { Era } from '@/data/types';
 import Feature from './Feature.astro';
+import { isWide } from '@/lib/gallery';
+import { writtenDate } from '@/lib/date';
 const { era, feature } = Astro.props as { era: Era; feature?: any };
 // split and flip set the title one word per line in a column; banner and center run it on one line across the page.
 const words = era.title.split(' ');
 const stacked = era.look.hero === 'split' || era.look.hero === 'flip';
 const chars = stacked ? Math.max(...words.map(w => w.length)) : era.title.length;
 ---
-<section class="hero" data-hero={era.look.hero} data-shelf={era.look.shelf ? "" : undefined} aria-labelledby="title" style={`--chars:${chars};--lines:${stacked ? words.length : 1};--top:${era.look.headroom ?? 0}svh`}>
+<section class="hero" data-hero={era.look.hero} data-shelf={era.look.shelf ? "" : undefined} data-wide={feature && isWide(feature) ? "" : undefined} aria-labelledby="title" style={`--chars:${chars};--lines:${stacked ? words.length : 1};--top:${era.look.headroom ?? 0}svh`}>
   {feature && <div class="photo"><Feature img={feature} alt={`aespa, ${era.title}`} eager /></div>}
   <canvas class="stage" data-piece={era.slug} aria-hidden="true"></canvas>
   <div class="name" data-keep><h1 id="title" class="title" data-decode>{era.title}</h1></div>
   <div class="facts" data-keep>
     <p data-synk>{era.kicker}</p>
-    <dl>
-      <div><dt>released</dt><dd>{era.releaseDate.replaceAll('-', '.')}</dd></div>
-      <div><dt>format</dt><dd>{era.type}</dd></div>
-      <div><dt>concept</dt><dd data-synk>{era.concept}</dd></div>
-    </dl>
+    <time datetime={era.releaseDate}>{writtenDate(era.releaseDate)}</time>
   </div>
 </section>
 <style>
@@ -25,14 +23,11 @@ const chars = stacked ? Math.max(...words.map(w => w.length)) : era.title.length
   .name{position:relative;z-index:2;container-type:inline-size;min-width:0;filter:var(--title-shadow,none)}
   h1{--cap:calc(54svh/var(--lines));margin:0;font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(100cqw/(var(--chars)*var(--adv)),var(--cap));line-height:.98}
   .facts{position:relative;z-index:2;background:var(--paper);padding:18px 22px 20px;border-top:3px solid var(--era-b);max-width:680px;justify-self:start}
-  .facts p{margin:0 0 14px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,1.7vw,26px);line-height:1.2}
-  dl{margin:0;display:flex;flex-wrap:wrap;gap:10px clamp(20px,2.6vw,40px);font-family:var(--mono);font-size:12px}
-  dt{color:var(--ink-dim)} dd{margin:0}
+  .facts p{margin:0 0 8px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,1.7vw,26px);line-height:1.2}
+  .facts time{font-size:16px}
 
   [data-hero=center]{justify-items:center;text-align:center}
   [data-hero=center] .facts{justify-self:center}
-  [data-hero=center] dl{justify-content:center}
-  [data-hero=center] .photo :global(figcaption){inset:0 0 auto auto} /* the title crosses the lower edge */
   @media (min-width:901px){
     .photo{height:calc(min(var(--ph),780px) - var(--top));aspect-ratio:3/4}
     [data-hero=split]{grid-template:"photo name" 1fr "photo facts" auto/auto minmax(0,1fr)}
@@ -49,16 +44,21 @@ const chars = stacked ? Math.max(...words.map(w => w.length)) : era.title.length
     [data-hero=center] .name{width:100%;margin-top:-16svh}
     [data-hero=center] h1{--cap:17svh;white-space:nowrap}
   }
+  /* A landscape group photo keeps its place in a landscape frame: a 3:4 crop would cut members out of it. */
+  @media (min-width:901px){
+    [data-wide] .photo{height:auto;aspect-ratio:3/2;width:min(46vw,calc((var(--ph) - var(--top))*1.5))}
+    [data-wide][data-hero=center] .photo{width:min(52vw,calc(var(--ph)*1.5))}
+  }
   @media (max-width:900px){
     .hero{align-content:end;gap:16px}
     .photo{width:min(100%,35svh);aspect-ratio:3/4;margin-top:calc(var(--top)*.45)}
     .hero[data-shelf]{padding-top:calc(var(--hud) + 23svh)}
     .hero[data-shelf] .photo{width:min(100%,29svh)}
+    .hero[data-wide] .photo{width:100%;aspect-ratio:3/2}
     h1{--cap:calc(24svh/var(--lines))}
     [data-hero=banner] .name{order:-1}
     [data-hero=center] .name{width:100%;margin-top:-8svh}
     [data-hero=flip] .photo{justify-self:end}
-    [data-hero=flip] .photo :global(figcaption){inset:0 0 auto auto}
     [data-hero=flip] .name{margin-top:-7svh}
     .facts{padding:14px 16px 16px;width:100%}
   }

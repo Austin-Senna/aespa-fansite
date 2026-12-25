@@ -5,7 +5,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { eraContent, MEMBERS } from './lib/select.mjs';
+import { eraContent, LOCAL_SOURCES, MEMBERS } from './lib/select.mjs';
 import { outputName, pruneUnreferenced } from './lib/media-files.mjs';
 import sharp from 'sharp';
 
@@ -58,7 +58,8 @@ async function dirSize(d) {
 
 const manifest = await readJson(path.join(RAW, 'manifest.json'));
 const featuredPicks = existsSync(FEATURED) ? await readJson(FEATURED) : {};
-// Cover cards are 3:4. Prefer the hand pick when its own proportions are close; otherwise the best clean candidate that is.
+const everyImage = new Map(manifest.eras.flatMap(e => e.images.filter(i => i.file).map(i => [i.file, i])));
+// Fallback for an era with no audited pick: the best clean candidate whose proportions are near a 3:4 card.
 const CARD = 3 / 4, TOL = 0.09;
 const nearCard = i => i.width && i.height && Math.abs(i.width / i.height - CARD) <= TOL;
 const QC_BAD = new Set(['small', 'dupe', 'blurry', 'member-mismatch', 'era-mismatch']);
@@ -69,25 +70,22 @@ function rankCandidates(era, member) {
     .filter(i => i.file && (i.member || 'group') === member && (i.width || 0) >= 1000 && !(i.qc?.flags || []).some(f => QC_BAD.has(f)))
     .sort((a, b) => (/(teaser|concept|photoshoot|promo|cover)/.test(meta(a)) ? 0 : 1) - (/(teaser|concept|photoshoot|promo|cover)/.test(meta(b)) ? 0 : 1) || (SRC_RANK[a.source] ?? 3) - (SRC_RANK[b.source] ?? 3) || (b.width * b.height) - (a.width * a.height));
 }
-// The hand pick wins whenever it is a portrait at all (a 3:4 card crops it gently, anchored near the face).
-// Only a landscape or square pick is swapped for the best clean candidate that is already near 3:4.
-const portraitish = i => i.width && i.height && i.width / i.height <= 0.95;
-function pickForCard(era, member, pickFile) {
-  const pick = pickFile ? era.images.find(i => i.file === pickFile) : null;
-  if (pick && portraitish(pick)) return pick.file;
-  const alt = rankCandidates(era, member).find(nearCard);
-  return alt?.file ?? pick?.file ?? null;
+// An era entry in featured.json is the audited set: its picks are used as given, and a member it leaves out stays empty.
+function pickForCard(era, member, picks) {
+  if (picks) return picks[member] ?? null;
+  return rankCandidates(era, member).find(nearCard)?.file ?? null;
 }
-function shapeFeatured(era, file) {
-  const i = era.images.find(x => x.file === file);
-  if (!i) return null;
-  const local = i.source === 'official' || i.source === 'commons';
-  return { member: i.member || 'group', kind: local ? 'local' : 'remote', ...(local ? {} : { remote: i.sourceUrl }), pageUrl: i.pageUrl ?? null, credit: i.credit ?? null, width: i.width ?? null, height: i.height ?? null, tags: [], ...(i.license ? { license: i.license, licenseUrl: i.licenseUrl ?? null } : {}), file };
+// The slot decides whose portrait this is: fetched files are sometimes stored under the wrong member's folder.
+function shapeFeatured(era, file, member) {
+  const i = everyImage.get(file); // a featured pick may be filed under another release's folder
+  if (!i) throw new Error(`featured pick not in the manifest: ${file}`);
+  const local = LOCAL_SOURCES.has(i.source) || i.cropped === true;
+  return { member, kind: local ? 'local' : 'remote', ...(local ? {} : { remote: i.sourceUrl }), pageUrl: i.pageUrl ?? null, credit: i.credit ?? null, width: i.width ?? null, height: i.height ?? null, tags: [], ...(i.license ? { license: i.license, licenseUrl: i.licenseUrl ?? null } : {}), file };
 }
 await fs.mkdir(OUT, { recursive: true });
 let totalImages = 0;
 for (const era of manifest.eras) {
-  const content = eraContent(era, await curationFor(era.slug), { limit: 24 });
+  const content = eraContent(era, await curationFor(era.slug));
   const referenced = new Set();
   for (const m of MEMBERS) {
     for (const img of content.images[m]) {
@@ -98,12 +96,17 @@ for (const era of manifest.eras) {
   }
   content.featured = {};
   for (const m of MEMBERS) {
-    const file = pickForCard(era, m, featuredPicks[era.slug]?.[m]);
-    const f = file ? shapeFeatured(era, file) : null;
+    const file = pickForCard(era, m, featuredPicks[era.slug]);
+    const f = file ? shapeFeatured(era, file, m) : null;
     if (f && f.kind === 'local') { f.src = await localize(era.slug, f); Object.assign(f, await variants(era.slug, f)); referenced.add(f.src); for (const v of Object.values(f.variants ?? {})) referenced.add(v); }
     if (f) delete f.file;
+    // Where the card crop should sit, when the audit found the default cuts the face.
+    const focus = featuredPicks[era.slug]?.focus?.[m];
+    if (f && focus) f.focus = focus;
     content.featured[m] = f;
   }
+  // The four member portraits are a matched set only when the audit confirmed one shoot for all of them.
+  content.featured.matched = featuredPicks[era.slug]?.matched === true;
   // Hero: a group photo near 3:4 if one exists, else the first member slot that is.
   content.featured.hero = content.featured.group ?? content.featured.winter ?? content.featured.karina ?? content.featured.giselle ?? content.featured.ningning ?? null;
   const pruned = pruneUnreferenced(PUBLIC, era.slug, referenced);

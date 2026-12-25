@@ -1,0 +1,59 @@
+{
+  "slug": "better-things",
+  "reviewer": "sonnet",
+  "eraLook": "Released 2023-08-18, with three still-photo looks: a lush tropical set and retro living room (Winter in long copper waves and blue ribbed knit, Karina in floral print, Giselle in lime cardigan and denim, Ningning in red tie-dye); bright knitwear against a pastel gradient; and purple outfits with chrome water bubbles on pale blue, repeated on the 2023-08-24 M Countdown stage. My web search confirmed the teaser rollout and a purple individual set from headlines only; I did not retrieve official SM images, so the look is read from the pool.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are the pale blue bubble set: identical backdrop and chrome droplets, purple styling, portrait about 3:4, framed to the thigh. Winter has copper hair, the other three black. It reads as one set to a stranger. The living-room group hero is a clean shot of all four; it differs in set from the portraits, which is acceptable for a hero."
+  },
+  "issues": [
+    {
+      "file": "better-things/group/pinterest/780319072970822300.jpg",
+      "slot": "keep.group",
+      "problem": "weak-group",
+      "evidence": "MV frame in the blue room: Winter's eyes are closed, the two outer members look off to the side, only Karina engages the camera, and dancers' arms are cut at the edges. Clearly below the other four group keeps; drop it, four is enough.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "better-things/winter/pinterest/581949583141316814.jpg",
+      "slot": "keep.winter",
+      "why": "Overhead frame of Winter on the orange plaid sofa in the blue knit (1080x1080, clean). No member's keep list has a solo from the living-room set, one of the era's main looks. Prefer it to 1130614681437405024.jpg, which is the same moment but looks smoothed by upscaling."
+    }
+  ],
+  "confirmed": [
+    "better-things/group/pinterest/614178467956916664.jpg",
+    "better-things/giselle/pinterest/408279522494622756.jpg",
+    "better-things/winter/pinterest/505880970663831167.jpg",
+    "better-things/ningning/pinterest/707698529006149164.jpg",
+    "better-things/group/pinterest/224124518952756530.jpg",
+    "better-things/karina/pinterest/322711129570834988.jpg",
+    "better-things/karina/pinterest/973340538200892165.jpg",
+    "better-things/karina/pinterest/633107660148827200.jpg",
+    "better-things/karina/pinterest/857795060304173552.jpg",
+    "better-things/karina/pinterest/918030705308617746.jpg",
+    "better-things/giselle/pinterest/602708362671297733.jpg",
+    "better-things/giselle/pinterest/440930619791427913.jpg",
+    "better-things/group/pinterest/595108538286735858.jpg",
+    "better-things/giselle/pinterest/599471400436021813.jpg",
+    "better-things/giselle/pinterest/290834088450771608.jpg",
+    "better-things/karina/pinterest/336995984632917775.jpg",
+    "better-things/winter/pinterest/644085184240669364.jpg",
+    "better-things/winter/pinterest/370632244350192257.jpg",
+    "better-things/winter/pinterest/803400021064233601.jpg",
+    "better-things/winter/pinterest/813884963943780515.jpg",
+    "better-things/karina/pinterest/490751690663824791.jpg",
+    "better-things/group/pinterest/934496991440949825.jpg",
+    "better-things/ningning/pinterest/1149262398645813241.jpg",
+    "better-things/group/pinterest/340162578123460405.jpg",
+    "better-things/ningning/pinterest/440930619791427807.jpg",
+    "better-things/ningning/pinterest/746682813250205153.jpg",
+    "better-things/group/pinterest/106116134968614171.jpg",
+    "better-things/group/pinterest/1013098878692676659.jpg",
+    "better-things/group/pinterest/12736811441209621.png",
+    "better-things/winter/pinterest/581949583141316814.jpg"
+  ],
+  "confidence": "High for the featured set and keeps: every one opened at full size and member styling agrees between studio and stage images. Medium for wrong-era rejects and missed candidates, judged from contact sheets. Three keeps carry a small M Countdown broadcaster logo in a corner, which I did not count as a disqualifying watermark."
+}

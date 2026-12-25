@@ -1,0 +1,2035 @@
+{
+ "slug": "rich-man",
+ "audited": true,
+ "videos": [
+  {
+   "id": "5oQVTnq-UKk",
+   "state": "keep",
+   "order": 0
+  },
+  {
+   "id": "7aQ2uxgJbnY",
+   "state": "keep",
+   "order": 1
+  },
+  {
+   "id": "z5ZnLP07Ex0",
+   "state": "keep",
+   "order": 2
+  },
+  {
+   "id": "TE6aw22GfUo",
+   "state": "keep",
+   "order": 3
+  },
+  {
+   "id": "MvLSfIB8w90",
+   "state": "keep",
+   "order": 4
+  },
+  {
+   "id": "N_KxiooKbQc",
+   "state": "keep",
+   "order": 5
+  },
+  {
+   "id": "0vPlpfxyaXQ",
+   "state": "keep",
+   "order": 6
+  },
+  {
+   "id": "aUo5cjKOE4g",
+   "state": "keep",
+   "order": 7
+  },
+  {
+   "id": "RTKTQFfTwFY",
+   "state": "keep",
+   "order": 8
+  },
+  {
+   "id": "AI-sNPp_-yo",
+   "state": "keep",
+   "order": 9
+  },
+  {
+   "id": "DfPy8twWgXg",
+   "state": "keep",
+   "order": 10
+  },
+  {
+   "id": "rrlJroR3v0k",
+   "state": "reject",
+   "reason": "third-party demo"
+  }
+ ],
+ "images": [
+  {
+   "file": "rich-man/karina/press/karina-13.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "karina"
+  },
+  {
+   "file": "rich-man/karina/pinterest/610378555812977464.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "karina"
+  },
+  {
+   "file": "rich-man/karina/pinterest/414260865746485070.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "karina"
+  },
+  {
+   "file": "rich-man/karina/pinterest/149463281379055997.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "karina"
+  },
+  {
+   "file": "rich-man/karina/pinterest/651614639874493903.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "karina"
+  },
+  {
+   "file": "rich-man/karina/pinterest/584623595418209447.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "karina"
+  },
+  {
+   "file": "rich-man/giselle/press/Giselle-5.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "giselle"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/171629435796769029.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "giselle"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/559431584985002307.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "giselle"
+  },
+  {
+   "file": "rich-man/giselle/press/giselle-9-1.jpeg",
+   "state": "keep",
+   "order": 3,
+   "member": "giselle"
+  },
+  {
+   "file": "rich-man/giselle/press/Giselle-15.jpeg",
+   "state": "keep",
+   "order": 4,
+   "member": "giselle"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/626281891972927447.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "giselle"
+  },
+  {
+   "file": "rich-man/winter/press/Winter-4.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "winter"
+  },
+  {
+   "file": "rich-man/winter/pinterest/961870432941098795.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "winter"
+  },
+  {
+   "file": "rich-man/winter/pinterest/159314905563099366.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "winter"
+  },
+  {
+   "file": "rich-man/winter/pinterest/150307706315877414.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "winter"
+  },
+  {
+   "file": "rich-man/winter/press/Winter-17.jpeg",
+   "state": "keep",
+   "order": 4,
+   "member": "winter"
+  },
+  {
+   "file": "rich-man/winter/pinterest/636837203636855856.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "winter"
+  },
+  {
+   "file": "rich-man/winter/pinterest/776026579583670370.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "winter"
+  },
+  {
+   "file": "rich-man/ningning/press/ningning-15.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "ningning"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/590112357471908811.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "ningning"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/8444318047413914.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "ningning"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/411797959700743512.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "ningning"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/102738435244520125.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "ningning"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/604186106308819487.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "ningning"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/650840583698287578.png",
+   "state": "keep",
+   "order": 6,
+   "member": "ningning"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/626492998205146846.jpg",
+   "state": "keep",
+   "order": 7,
+   "member": "ningning"
+  },
+  {
+   "file": "rich-man/group/press/aespa-4.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "group"
+  },
+  {
+   "file": "rich-man/group/press/aespa-2-1.jpeg",
+   "state": "keep",
+   "order": 1,
+   "member": "group"
+  },
+  {
+   "file": "rich-man/group/press/aespa-3.jpeg",
+   "state": "keep",
+   "order": 2,
+   "member": "group"
+  },
+  {
+   "file": "rich-man/group/press/aespa-7.jpeg",
+   "state": "keep",
+   "order": 3,
+   "member": "group"
+  },
+  {
+   "file": "rich-man/group/press/aespa-2.jpeg",
+   "state": "keep",
+   "order": 4,
+   "member": "group"
+  },
+  {
+   "file": "rich-man/karina/commons/184579087.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/karina/commons/184579091.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/karina/pinterest/772859986098462017.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1070449405220672244.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/karina/pinterest/248894316901365399.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/karina/pinterest/445786063140601495.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/604889793741978057.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/59743132553814257.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/186547609561062065.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/347269821291399061.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/180003317661180405.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/583356958067213420.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/392165080075180433.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/124623114683629930.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/450922981463620953.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/378654281195537284.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/622552348537084391.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/237142736625968661.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/114138171801885579.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/135319163800385792.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/132574782778612751.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/132574782777937087.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/155866837099690902.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/500462577366764785.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/450922981463389991.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1007258272928639138.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/karina/pinterest/916693699171375363.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/karina/pinterest/880242690216022393.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/karina/pinterest/441071357282697727.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "rich-man/karina/pinterest/3096293491255654.jpg",
+   "state": "reject",
+   "reason": "fanart"
+  },
+  {
+   "file": "rich-man/karina/pinterest/531706299780904263.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1134344224952679367.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/38632509301951567.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/607986018487285175.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/970173944746804285.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/372461831704250191.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/6685099442332863.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/292030357111177072.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/580964420729136027.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/580964420729136028.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/321655598413482681.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/54324739251026566.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/karina/pinterest/737816351510585718.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/karina/pinterest/728879520991438187.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/karina/pinterest/301389400085718117.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/karina/pinterest/99853316733173349.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/karina/pinterest/246994360808469379.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/karina/pinterest/603271312643077402.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/karina/pinterest/41376890330284474.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/karina/pinterest/384143043238863769.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/383298618306529143.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/993325261584507868.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1124140757054981154.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1124140757054876593.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1124140757055576646.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1124140757055552152.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1124140757054919831.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/1122874119631673565.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/615867317836845539.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "rich-man/karina/pinterest/218987600627565805.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/3588874698036449.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/360991726401522775.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/626844841928989656.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/991636411717589800.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/600034350397280666.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/336292297200042531.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/48976714692559171.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/830562356323585599.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/karina/pinterest/706431891602345814.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/commons/200022451.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/commons/200022463.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/commons/200022464.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/commons/200022450.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/commons/200025359.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/commons/200022452.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/commons/200022442.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/commons/178759753.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/commons/185883581.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/commons/185883582.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/commons/185883583.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/commons/185883584.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/commons/200740676.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/commons/184579078.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/commons/184579084.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/913456736943181849.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/894527544784338401.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/236087205461523389.jpg",
+   "state": "reject",
+   "reason": "fanart"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/716424253264498151.jpg",
+   "state": "reject",
+   "reason": "fanart"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1070097561497344841.png",
+   "state": "reject",
+   "reason": "fanart"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/369858188167083106.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1037939045383639717.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/292382200832434758.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/198439927327604691.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/167196204913994109.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/648588783883247987.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/22518066882773830.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/171629435797158643.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/312507661668650395.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/420242208998681273.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/840906561692487118.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/605734218671455592.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757055734479.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/935552522607318938.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/665547651224843821.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/813322013997958633.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/310255861852150889.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/868983690616982048.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/791648440790823804.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/893401644886465492.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/373517362866698991.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/294563631903845233.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/476889048068760989.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/61080138757843486.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/601652831509304211.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/579557045845251667.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757054671208.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757054631720.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757054900961.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1044131494879063360.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1044131494879063356.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757055576432.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/288230444925075709.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757054707126.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757055084788.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757055166641.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/591660469841143923.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1107181889674868584.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/8444318047359662.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/159455643066120061.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/1124140757054630140.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/893753488607354996.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/289778557296500385.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/37506609392124323.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/23995810510881283.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/23995810510881287.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/23995810510883371.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/251357222948868227.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/37506609392124317.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/410531322306191937.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/49469295904489030.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/986992074602784046.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/392165080073965761.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/392165080073966393.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/370632244358409263.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/578642252169940010.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/392165080073965918.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/191614159140515099.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/giselle/pinterest/578642252169940011.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/commons/184581568.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/commons/184581569.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/commons/184581563.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/commons/184581562.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/commons/184581564.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/commons/185883135.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/commons/184579104.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/commons/184579102.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/commons/184579111.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/pinterest/61080138757707718.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/winter/pinterest/161848180356571190.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/winter/pinterest/163748136448345715.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/winter/pinterest/102597697757242713.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/winter/pinterest/212584044906152688.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/593208582206984559.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/968273988644988796.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/590112357468475656.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/296393219259924329.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1123577807044942955.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "rich-man/winter/pinterest/237142736625649514.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/611856299420418240.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/372461831705885578.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/142426406961170942.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/885661082986239424.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/717127940717694901.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/winter/pinterest/612841461840147569.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/winter/pinterest/663436588896190809.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1088252697468314022.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/winter/pinterest/699535754666920075.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531380855.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531539301.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/205617539241911926.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531366586.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/580823683235820897.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531526896.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531366527.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531366657.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531366603.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531366566.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/23221754324972752.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/301952350038835873.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/434667801559608695.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531468701.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531366641.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531366633.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/599541769192600247.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/383580093284795468.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531585424.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/476889048065730908.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531585373.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531526780.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/691724824060648429.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/840132505531526745.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/992410467899440618.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/158822324357303932.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/417497827976721258.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/392165080073966057.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/191614159140413349.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/392165080073966511.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/43136108927983815.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/434667801560880790.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/322218548363530121.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1124140757054976816.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1105422671073454380.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1124140757054900016.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1124140757054981133.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1124140757054902907.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1124140757055552134.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1124140757055550228.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1124140757055734429.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/1124140757054919783.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/161707442867428340.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/597430706862831566.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/883831495645895729.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/winter/pinterest/511862313920201153.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/commons/185310884.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/commons/185310886.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/commons/185310901.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/commons/185310885.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/commons/184579099.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/commons/184579093.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/commons/184579094.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1089167491140056489.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/649785052532125285.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/353673377012218744.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1014646991095202291.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1078752917002168440.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/597923288075633346.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/106538347431680692.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/871024384198436497.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1060034831059638824.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/205617539242228602.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/673499319318837293.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/657314508156007209.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/605734218671455689.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/676032594105270950.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/593138213468880619.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/61080138757765558.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/608408230952347506.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/580823683242245922.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/717479784431952360.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/453737731231966486.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/874050240198414786.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/511862313920312297.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/385198574400739569.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/579697783326343769.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757055239561.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054649100.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054671188.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054900948.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054631780.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054718608.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054927004.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054900037.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054905189.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054907476.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054904481.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054902949.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054876601.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054906925.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757055576695.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054906222.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054707568.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/588916088819534941.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/70437491439966.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/70437491628581.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054980473.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054707108.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757055550258.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757055900845.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757054926204.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757055685830.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/1124140757055550478.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/12525705208941829.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/425168021094850721.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/37506609391987869.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/23995810510883382.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/23995810510931898.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/37506609391987876.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/425168021094850869.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/588282770120014799.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/739786676331078702.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/79446380924732275.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/844424998934916079.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/644155552998361998.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/606226799885980687.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/370632244358409298.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/578642252169940001.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/578642252169940004.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/370632244358409300.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/ningning/pinterest/735142339222672385.png",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "rich-man/group/commons/184579057.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/184579058.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/184579059.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/184579063.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/184579067.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/184579076.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/184579079.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/184579066.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/176872263.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "rich-man/group/commons/180506690.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506692.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506659.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506682.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506686.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506722.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506730.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506732.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506735.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506743.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506751.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506680.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506684.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506748.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506665.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506672.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506699.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506705.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506711.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506717.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506725.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506740.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506683.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506738.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506691.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506700.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506667.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506668.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506671.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506676.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506703.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506707.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506721.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506670.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506673.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506675.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506689.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506697.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506710.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506728.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506729.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506733.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506736.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506715.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180430881.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "rich-man/group/commons/180506702.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "rich-man/group/commons/180506708.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  }
+ ]
+}

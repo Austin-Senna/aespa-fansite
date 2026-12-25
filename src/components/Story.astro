@@ -1,7 +1,7 @@
 ---
 import type { Era } from '@/data/types';
 const { era } = Astro.props as { era: Era };
-const status = { 'season-1': 'SM Culture Universe, Season 1.', 'season-2': 'Season 2 label. Explicit lore is sparse from here on.', 'none': 'No SMCU lore in this release.' }[era.story.loreStatus];
+const status = { 'season-1': 'SM Culture Universe, Season 1', 'season-2': 'SM Culture Universe, Season 2', 'chapter-3': 'SM Culture Universe, third chapter', 'none': 'No SM Culture Universe lore' }[era.story.loreStatus];
 ---
 <section class="sec" aria-labelledby="story-h">
   <h2 id="story-h">Story</h2>
@@ -11,7 +11,7 @@ const status = { 'season-1': 'SM Culture Universe, Season 1.', 'season-2': 'Seas
   <p class="src">Sources: {era.story.sources.map((s, i) => <><a href={s.url} target="_blank" rel="noopener">{s.label}</a>{i < era.story.sources.length - 1 ? '; ' : ''}</>)}</p>
 </section>
 <style>
-  .status{font-family:var(--mono);font-size:12px;color:var(--ink-dim);margin:0 0 1.2em}
+  .status{font-size:14px;color:var(--ink-dim);margin:0 0 1.2em}
   p{margin:0 0 1em;font-size:clamp(16px,1.25vw,18px);line-height:1.6;max-width:62ch}
-  .src{font-family:var(--mono);font-size:11px;color:var(--ink-dim);margin:1.6em 0 0}
+  .src{font-size:13px;color:var(--ink-dim);margin:1.6em 0 0}
 </style>

@@ -1,0 +1,135 @@
+{
+  "slug": "next-level",
+  "reviewer": "fable",
+  "eraLook": "Digital single, 2021-05-17; individual teasers ran May 7 to 10 (Karina, Winter, Giselle, Ningning), then studio 'getting ready' images May 11 to 12. Each member is composited into a CG world: Karina in an iridescent molten-chrome bib over black on a chrome motorcycle in purple nebula, Giselle in a black cut-out top with a red/black printed puffer among fire and ice, Winter in a pale off-shoulder top with a gold bead-spiral ear piece in an orange garden, Ningning with bright red rhinestoned hair in black with one armoured sleeve. Hair: Karina long black (high twin-tails in one MV look), Giselle black with fringe and pink underlayer, Winter dark roots with lilac/blonde ends (long, or a bob with the blue MISBHV leather jacket in the pod set), Ningning red. Other era sets in the pool: the single cover (green/brown/lime outfits before a gold ring), the pink-backdrop denim 4x6 photo set, MV garden and pod scenes, Mnet stage (yellow Off-White top, blue leather, red jacket) and the black/gold sequin SBS stage.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "The four are a real set: same teaser outfits, same pale grey-lavender studio backdrop, chest-up, portrait (4:5, 2:3, 4:5, 13:16). Giselle's pin title names 'Next Level Jacket Behind The Scenes'. A stranger would read them as one shoot, and featuredMatched=true is honest. I confirmed the auditor's reason for not using the finished CG teasers: clean single CG teasers exist for Karina, Giselle and Winter, but Ningning's only appear inside collages (ningning n28, group n63) or as a watermarked poster scan (group n29). Two caveats the audit understates: (1) all four are fan-upscaled frames from the behind-the-scenes video, not stills, so skin is smoothed and eyes look recoloured, most visibly on Karina and Winter; (2) Karina's file carries an 'aespa.karinaa' watermark on the left sleeve, readable at full size. The hero is the official single cover, all four members, square, with the 'NEXT LEVEL' and aespa lettering that belongs to the artwork. Agree with it."
+  },
+  "issues": [
+    {
+      "file": "next-level/karina/pinterest/559853797445862102.jpg",
+      "slot": "featured.karina",
+      "problem": "watermark",
+      "evidence": "Text 'aespa.karinaa' on the dark left sleeve at about mid-height, legible at 1080px wide; image is also AI-upscaled (waxy skin, violet irises). Right shoot and right member (chrome bib, spider ear cuffs, crystal hair clip). The clean alternative from the same shoot is tighter and nearly square (1878x2018), so it matches the other three less well on framing; the trade is watermark versus framing. I would keep the current file only if the site crop hides the sleeve.",
+      "replacement": "next-level/karina/pinterest/832743787354392820.jpg"
+    },
+    {
+      "file": "next-level/karina/pinterest/737042295293236259.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "9:16 face close-up from the same behind-the-scenes moment as the featured portrait, heavily AI face-enhanced: plastic skin, the face no longer quite looks like her, hair clip smeared. It is also the fourth image in the keep list of the same chrome-bib look (with 559853797445862102, 769693392606859245, 339177415709520220). Drop it.",
+      "replacement": "next-level/karina/pinterest/773071092292095565.jpg"
+    },
+    {
+      "file": "next-level/karina/pinterest/896075657078160707.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "651x1054, the smallest file kept; a tight face crop of the twin-tail MV look, AI-upscaled with painted skin and recoloured grey-blue eyes. Era is right (twin-tails and hoop earrings match the 2021 SM group postcard, pinned 2021-05). Quality is the problem, not the era.",
+      "replacement": null
+    },
+    {
+      "file": "next-level/giselle/pinterest/644225921700093677.jpg",
+      "slot": "keep.giselle",
+      "problem": "low-quality",
+      "evidence": "Tight face crop from the MV teaser (pin title says so, pinned 2021-05), AI-upscaled to a waxy finish with sharpening halos in the hair; outfit barely visible (orange collar only). Weakest of the eight.",
+      "replacement": "next-level/giselle/pinterest/644225921701332055.jpg"
+    },
+    {
+      "file": "next-level/group/pinterest/1084663891474327005.jpg",
+      "slot": "keep.winter",
+      "problem": "dupe",
+      "evidence": "Second frame of the same MV pod scene as 540361655315656396 (same blue MISBHV jacket, same teal hatch), and the weaker one: 900x1200, soft, heavy vignette. With 219972763041280668 that makes three blue-jacket MV frames in eight. Keep the closer pod frame only.",
+      "replacement": null
+    },
+    {
+      "file": "next-level/winter/pinterest/665125438759708729.jpg",
+      "slot": "keep.winter",
+      "problem": "watermark",
+      "evidence": "SBS 'PD Note' owl logo and www.sbs.co.kr in the top right corner; Winter is looking down with eyes nearly closed. Era-correct (black/gold sequin stage outfit, bob with blonde tips, red-haired Ningning behind). Minor: a broadcaster credit in a corner, not across the subject. Acceptable as the last slot, not higher.",
+      "replacement": null
+    },
+    {
+      "file": "next-level/ningning/pinterest/644225921700135521.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "MV frame (red off-shoulder dress, city backdrop) pushed through an AI upscaler: airbrushed skin, artefacts on the teeth, hair turned to flat strokes. The same look is already covered cleanly by 862298659925095288. Drop or move last.",
+      "replacement": null
+    },
+    {
+      "file": "next-level/ningning/pinterest/676877019003914841.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "Very tight MV face crop (yellow top, silver choker), AI-smoothed; forehead cut by the frame. Era and member are right. Second-weakest of the list.",
+      "replacement": null
+    },
+    {
+      "file": "next-level/ningning/pinterest/106538347427868378.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "656x1024, visibly soft at full size, with the SBS 'PD Note' logo top right. Era-correct black/gold sequin stage dress. Fine as a small card, not as a large one.",
+      "replacement": null
+    },
+    {
+      "file": "next-level/group/pinterest/409475791128817621.jpg",
+      "slot": "keep.group",
+      "problem": "dupe",
+      "evidence": "The wide version of the hero cover artwork: same gold ring set, same four outfits, plus the four CG ae avatars, so eight figures with small faces at 5:4 landscape. Official and clean, but it repeats the hero and half the people in it are not the members.",
+      "replacement": "next-level/group/pinterest/408772103694624811.jpg"
+    },
+    {
+      "file": "next-level/group/pinterest/280278776799619755.jpg",
+      "slot": "keep.group",
+      "problem": "weak-group",
+      "evidence": "1080x822 SBS stage frame with the 'PD Note' logo top right; faces are small and it shows the same black/gold sequin outfits as 182114378680491095, which is the sharper, closer shot of all four. One of the two is enough.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "next-level/giselle/pinterest/644225921701332055.jpg",
+      "slot": "keep.giselle",
+      "why": "Unprocessed frame from the jacket behind-the-scenes video (pin title names it): Giselle in the mint corset and lime satin sleeves she wears on the single cover, same grey-lavender studio as the featured set, no watermark, 1080x1080. It adds the cover outfit, which the Giselle list lacks, and is cleaner than the waxy MV face crop 644225921700093677. In neither keep nor reject."
+    },
+    {
+      "file": "next-level/group/pinterest/408772103694624811.jpg",
+      "slot": "keep.group",
+      "why": "All four members, close and sharp, in the white iridescent-sequin stage outfits against a plain magenta wall, 1080x1080, no watermark. Gives the group list a third look instead of two black/gold frames and two copies of the cover art. Casual rather than posed (Karina's eyes are closed, Ningning is pouting), so it is a gallery card, not a hero. In neither keep nor reject."
+    },
+    {
+      "file": "next-level/karina/pinterest/773071092292095565.jpg",
+      "slot": "keep.karina",
+      "why": "Untouched 1200x1200 frame of the same behind-the-scenes shoot, pinned 2021-06, no watermark and no AI smoothing: natural skin, real eye colour. If a behind-the-scenes close-up stays in the Karina list beside the featured portrait, this is the honest one; it replaces 737042295293236259."
+    }
+  ],
+  "confirmed": [
+    "next-level/giselle/pinterest/171629435796044430.jpg",
+    "next-level/winter/pinterest/373517362867422554.jpg",
+    "next-level/ningning/pinterest/679551031287774762.jpg",
+    "next-level/group/pinterest/1097893215408901918.jpg",
+    "next-level/karina/pinterest/769693392606859245.jpg",
+    "next-level/group/pinterest/339177415709520220.jpg",
+    "next-level/karina/pinterest/711076228679182694.jpg",
+    "next-level/karina/pinterest/517984394663675920.jpg",
+    "next-level/karina/pinterest/754353006338627347.jpg",
+    "next-level/group/pinterest/769411917633065280.jpg",
+    "next-level/giselle/pinterest/41376890330265280.jpg",
+    "next-level/giselle/pinterest/192036371606676057.jpg",
+    "next-level/giselle/pinterest/254734922663703220.jpg",
+    "next-level/giselle/pinterest/28569778877408675.jpg",
+    "next-level/giselle/pinterest/538039486751274113.jpg",
+    "next-level/winter/pinterest/373517362867422542.jpg",
+    "next-level/group/pinterest/409475791128817110.jpg",
+    "next-level/group/pinterest/866450415827750745.jpg",
+    "next-level/winter/pinterest/540361655315656396.jpg",
+    "next-level/winter/pinterest/219972763041280668.jpg",
+    "next-level/ningning/pinterest/817192294900201404.jpg",
+    "next-level/ningning/pinterest/661466264051445090.jpg",
+    "next-level/ningning/pinterest/862298659925095288.jpg",
+    "next-level/group/pinterest/440930619791400610.jpg",
+    "next-level/group/pinterest/577445983511720327.jpg",
+    "next-level/group/pinterest/182114378680491095.jpg"
+  ],
+  "confidence": "medium-high. Every featured and keep file (37 distinct) was opened at full size, plus six alternatives, and all 21 contact sheets were read. No wrong-era, fan-art, edit or wrong-member image was found in featured or keep; every issue is about quality, watermarks or repetition. Era attribution rests on outfits and hair cross-checked inside the pool (the 2021 SM copyright line on the group postcard, pin titles naming the release, 2021-05/06 pin dates) and on the teaser dates from a web search; the search returned no outfit descriptions, so I did not compare against the official teaser pages directly. Two things I could not verify from the pool: that the pink-backdrop denim portraits (Giselle 192036371606676057, Winter 866450415827750745, Ningning 661466264051445090) are the 'Next Level 4x6 photo set' rests on one sibling pin's title plus matching outfits in the group postcard, and Winter 219972763041280668 is titled 'wallpaper' but shows no added text or extension at full size. The reject list was checked only at contact-sheet size."
+}

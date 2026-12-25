@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { SHOWN_ERAS } from '../src/data/eras.ts';
 import { selectImages, selectVideos } from '../scripts/lib/select.mjs';
 
 const img = (o) => ({ file: 'e/winter/pinterest/1.jpg', member: 'winter', source: 'pinterest', sourceUrl: 'https://i.pinimg.com/x.jpg', pageUrl: 'https://pinterest.com/pin/1', credit: 'pinterest:a', width: 1600, height: 2000, qc: { flags: [] }, ...o });
@@ -39,6 +41,11 @@ test('limit applies to auto-selection only', () => {
   const imgs = Array.from({ length: 30 }, (_, i) => img({ file: 'f' + i, width: 1000 + i }));
   assert.equal(selectImages(imgs, null, { member: 'winter', limit: 5 }).length, 5);
 });
+test('an audited era never falls back to the unchecked pool', () => {
+  const imgs = [img({ file: 'a' }), img({ file: 'b' })];
+  assert.deepEqual(selectImages(imgs, { audited: true, images: [] }, { member: 'winter' }), []);
+  assert.deepEqual(selectImages(imgs, { audited: true, images: [{ file: 'b', state: 'keep', order: 0, member: 'winter' }] }, { member: 'winter' }).map(i => i.file), ['b']);
+});
 test('empty when member has nothing', () => {
   assert.deepEqual(selectImages([img({})], null, { member: 'karina' }), []);
 });
@@ -51,4 +58,17 @@ test('videos: mv first then views, fancams need member, curation order wins', ()
   ];
   assert.deepEqual(selectVideos(vids, null, {}).map(v => v.ytId), ['m', 'f', 'p']);
   assert.deepEqual(selectVideos(vids, { videos: [{ id: 'p', state: 'keep', order: 0 }, { id: 'm', state: 'keep', order: 1 }] }, {}).map(v => v.ytId), ['p', 'm']);
+});
+test('an era with a chosen video list shows exactly that list, and every shown video passed the check', () => {
+  const read = p => JSON.parse(fs.readFileSync(new URL(p, import.meta.url), 'utf8'));
+  const checked = read('../media/audit/videos.json').eras, seen = new Map(), chosen = [];
+  for (const { slug } of SHOWN_ERAS) {
+    const ids = read(`../src/content/eras/_generated/${slug}.json`).videos.map(v => v.ytId), list = read(`../src/content/eras/${slug}.json`).videos;
+    if (list) { chosen.push(slug); assert.deepEqual(ids, list.filter(v => v.state === 'keep').map(v => v.id), slug); }
+    for (const id of ids) {
+      assert.equal(checked[slug].find(v => v.id === id)?.status, 'ok', `${slug} ${id}`);
+      assert.ok(!seen.has(id), `${id} is on both ${seen.get(id)} and ${slug}`); seen.set(id, slug);
+    }
+  }
+  assert.deepEqual(chosen, ['next-level', 'my-world', 'drama', 'rich-man', 'kiss-n-tell']);
 });

@@ -1,0 +1,1087 @@
+{
+ "slug": "savage",
+ "audited": true,
+ "images": [
+  {
+   "file": "savage/karina/press/aespa_savage_teaser_synk_dive_karina.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "karina"
+  },
+  {
+   "file": "savage/karina/pinterest/693976623881566915.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "karina"
+  },
+  {
+   "file": "savage/karina/pinterest/199213983510317204.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "karina"
+  },
+  {
+   "file": "savage/group/pinterest/422071796336792698.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "karina"
+  },
+  {
+   "file": "savage/karina/pinterest/693976623881566882.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "karina"
+  },
+  {
+   "file": "savage/karina/pinterest/130885932910904796.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "karina"
+  },
+  {
+   "file": "savage/karina/pinterest/856106210461334207.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "karina"
+  },
+  {
+   "file": "savage/giselle/press/aespa_savage_teaser_synk_dive_giselle.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "giselle"
+  },
+  {
+   "file": "savage/giselle/pinterest/621989398543802966.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "giselle"
+  },
+  {
+   "file": "savage/giselle/pinterest/108579041006796042.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "giselle"
+  },
+  {
+   "file": "savage/giselle/pinterest/954763189746180010.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "giselle"
+  },
+  {
+   "file": "savage/giselle/pinterest/362328732530209296.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "giselle"
+  },
+  {
+   "file": "savage/giselle/pinterest/563018694565295.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "giselle"
+  },
+  {
+   "file": "savage/winter/press/aespa_savage_teaser_synk_dive_winter.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "winter"
+  },
+  {
+   "file": "savage/winter/pinterest/665266176248017676.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "winter"
+  },
+  {
+   "file": "savage/winter/pinterest/589479038742873429.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "winter"
+  },
+  {
+   "file": "savage/group/pinterest/720435271648885188.png",
+   "state": "keep",
+   "order": 3,
+   "member": "winter"
+  },
+  {
+   "file": "savage/group/pinterest/25755029109777886.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "winter"
+  },
+  {
+   "file": "savage/giselle/pinterest/237564949089851606.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "winter"
+  },
+  {
+   "file": "savage/winter/pinterest/440930619791427325.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "winter"
+  },
+  {
+   "file": "savage/ningning/press/aespa_savage_teaser_synk_dive_ningning.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "ningning"
+  },
+  {
+   "file": "savage/ningning/pinterest/489696159507565077.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "ningning"
+  },
+  {
+   "file": "savage/ningning/pinterest/678988081365053307.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "ningning"
+  },
+  {
+   "file": "savage/ningning/pinterest/440930619791426522.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "ningning"
+  },
+  {
+   "file": "savage/ningning/pinterest/20195898322882493.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "ningning"
+  },
+  {
+   "file": "savage/group/press/aespa_savage_teaser_SYNK_DIVE_all_group_1.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "group"
+  },
+  {
+   "file": "savage/group/pinterest/91620173664269808.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "group"
+  },
+  {
+   "file": "savage/group/pinterest/422282902584759279.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "group"
+  },
+  {
+   "file": "savage/group/pinterest/763500943093159589.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "group"
+  },
+  {
+   "file": "savage/group/pinterest/8444318042311351.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "group"
+  },
+  {
+   "file": "savage/group/pinterest/1030972539705885674.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "group"
+  },
+  {
+   "file": "savage/karina/commons/117416837.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/karina/commons/117416844.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/giselle/commons/117416830.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/winter/commons/117416831.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/ningning/commons/117416839.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/ningning/commons/117416838.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/ningning/commons/117416843.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/group/commons/117073180.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/group/commons/117072568.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/group/commons/117072015.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/group/commons/117070056.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/group/commons/111125050.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "savage/group/commons/111125049.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "savage/group/commons/111124679.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "savage/karina/pinterest/868068896906084464.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/919789923953486697.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/15058979994878161.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/10133167905674380.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/822469950755475013.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "savage/giselle/pinterest/822469950755474833.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "savage/karina/pinterest/470344754854979885.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/1083960204087217640.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/20125529579185742.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/156922368261912486.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/54324739250756091.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/1055599908773684.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/23995810509382722.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/248894316898967808.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/1011480397636421922.webp",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/25403185394013213.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/945333778054076824.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/1113796551626241537.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/karina/pinterest/1048423988282855133.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/933863672753578820.webp",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "savage/karina/pinterest/680043612492682872.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/karina/pinterest/60446819996349250.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "savage/karina/pinterest/450360031496317225.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/karina/pinterest/383298618305006183.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/karina/pinterest/1094585884465322562.jpg",
+   "state": "reject",
+   "reason": "fanart"
+  },
+  {
+   "file": "savage/group/pinterest/96194142035710877.jpg",
+   "state": "reject",
+   "reason": "fanart"
+  },
+  {
+   "file": "savage/karina/pinterest/39336196737400750.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/329959110220873668.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/343821752825858043.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/group/pinterest/9148005520385321.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/karina/pinterest/292382200822473889.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/karina/pinterest/617063586486576701.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/karina/pinterest/413205334571157183.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/karina/pinterest/766737905324395932.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/karina/pinterest/440930619791400647.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/karina/pinterest/314759461471930546.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/karina/pinterest/58476495157869207.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/karina/pinterest/143693044353606597.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/karina/pinterest/44754590041317327.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "savage/karina/pinterest/218635756901889910.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/giselle/pinterest/607634174762808244.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/662099582751252040.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/331014641390410945.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/618963542565387719.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/63613413481679209.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/70650287901759987.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/63613413481680805.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/452752568807398421.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/789467009725123896.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/272327108715808565.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/817684876116260796.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/977562662884698783.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/563018700049289.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/308074430785150800.webp",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/1113374339161086997.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/322851867061252946.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/385409680649494068.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/201606520816076326.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/giselle/pinterest/792774340687798550.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/giselle/pinterest/728457308514296508.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/giselle/pinterest/792774340683766326.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/giselle/pinterest/121315783704793259.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/giselle/pinterest/5629568278771524.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/giselle/pinterest/616289530268006782.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/giselle/pinterest/700450548343637989.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/winter/pinterest/440930619791427351.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/ningning/pinterest/310466968072832624.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/giselle/pinterest/711357703650220920.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/giselle/pinterest/364439794900232790.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/giselle/pinterest/720998221632237180.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/giselle/pinterest/804596289684918419.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/592997475944508284.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/giselle/pinterest/25543922880714317.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/giselle/pinterest/696298792426621311.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/giselle/pinterest/114208540547116391.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/giselle/pinterest/4222193391329130.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/giselle/pinterest/396316835970851366.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "savage/winter/pinterest/83387030597780668.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/272045633735245781.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/38913984277246290.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/663436588901206575.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/362328732543929530.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/587086501451042109.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/609182287136245397.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/869898484276630064.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/433401164165916765.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/813673857712682988.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/17029304837736150.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/345862446403387212.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/1090715603500143914.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/452752568809794810.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/31103053671149904.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/340866265571449585.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/578571883427079893.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/winter/pinterest/1082552830399570243.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/winter/pinterest/738379301445783597.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/winter/pinterest/634092822575495212.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/winter/pinterest/617696905150447702.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/winter/pinterest/436004807683439792.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/winter/pinterest/574209021257204291.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/winter/pinterest/413205334571162155.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/winter/pinterest/592575263476871213.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/winter/pinterest/20477373296818508.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/winter/pinterest/8162843068853776.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/winter/pinterest/844495367635913254.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/winter/pinterest/844495367635913554.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/ningning/pinterest/290341507242373249.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/winter/pinterest/688347124303224084.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/winter/pinterest/193021534023061109.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/winter/pinterest/610800768232087135.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/winter/pinterest/1060738518464271332.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/ningning/pinterest/239887117646099726.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/972214638299321087.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/534943262003881268.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/1009087860250180926.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/260645897182074744.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/245798092159669881.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/33214116018746184.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/9922061675202482.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/947163365477378785.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/587790188913538687.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/59743132554673474.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/248894316902094714.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/585749495331921103.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/281404676711896362.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/476889048068521438.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/559853797446738193.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/ningning/pinterest/630292910389459578.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/group/pinterest/579205202128038527.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "savage/ningning/pinterest/236720524156349368.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "savage/ningning/pinterest/175499716727271552.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "savage/ningning/pinterest/1093108140802166405.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "savage/ningning/pinterest/12384967719780456.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/ningning/pinterest/407223991328951952.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/ningning/pinterest/320670435987644740.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "savage/ningning/pinterest/763571311830664559.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "savage/ningning/pinterest/603271312604300421.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/ningning/pinterest/709035535105349840.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/ningning/pinterest/375346950209722177.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/ningning/pinterest/966022188803077290.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/ningning/pinterest/654499758378012452.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/ningning/pinterest/841469511635119766.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/ningning/pinterest/332984966218014361.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/ningning/pinterest/999869554741208837.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/group/pinterest/778278379363169193.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/1900024835330024.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/385620786868854955.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/245235142206076693.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/31314159900458688.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/237564949089851608.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/group/pinterest/37436240649593186.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/609956343328698849.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "savage/group/pinterest/355010383152757117.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "savage/group/pinterest/68750437132.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "savage/group/pinterest/118008452733041262.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "savage/group/pinterest/77053843616533565.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "savage/group/pinterest/104779128829818004.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "savage/group/pinterest/669769775879973326.jpg",
+   "state": "reject",
+   "reason": "fanart"
+  },
+  {
+   "file": "savage/group/pinterest/83105555618410809.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "savage/group/pinterest/4222193391331019.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/karina/pinterest/658088564309267782.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "savage/winter/pinterest/345299496445707459.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/ningning/pinterest/746682813228766138.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/karina/pinterest/632826185180586655.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "savage/group/pinterest/13792342600274924.jpg",
+   "state": "reject",
+   "reason": "edit"
+  }
+ ]
+}

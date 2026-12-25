@@ -1,0 +1,86 @@
+{
+  "slug": "armageddon",
+  "reviewer": "fable",
+  "eraLook": "First full album, 27 May 2024, with Supernova as the pre-release. The official images come in several distinct sets: first teasers with glass or metal face pieces, claw nails and draped satin on a pale grey-green studio backdrop; MY Power with pale blonde or silver wigs, hoodies and face gems on a glowing white platform or under a white ring light on black; Unknown with black leather jackets, braids and piercings in a concrete car park; Find The Authentic with black outfits and silver chain mail in teal-blue light; Superbeing with pink, lilac and silver metallics on white or pink. June 2024 music-show stages reuse the chain and leather outfits. This agrees with the auditor's signatures.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are MY Power on the white glowing platform against a dark backdrop, portrait, leaning or crouching, and a stranger would see a set. featuredMatched is honest with one caveat: Giselle, Winter and Ningning are crisp official 1497x1995 digital files, while Karina is a photo of the printed photobook page (2907x4070, softer, slightly different contrast, small yellow 清 mark at lower right). No digital Karina-on-platform file exists in the pool, so I keep the set. If the scan look bothers the owner, the pool also holds a second fully matched MY Power set with the white ring light on black, all official digital and matching the group hero: Karina group/pinterest/744993963389092419.jpg, Giselle giselle/pinterest/580542208257567608.jpg, Winter winter/pinterest/730709108324680544.jpg, Ningning ningning/pinterest/906138387517986823.jpg. Its framing is less even (Karina and Giselle three-quarter, Winter half, Ningning head and shoulders, dim), so I do not rank it above the platform set. Group hero is the MY Power group image with the ring light, all four visible, portrait 1280x1600; fine, only modest in resolution."
+  },
+  "issues": [
+    {
+      "file": "armageddon/karina/pinterest/178314466489292562.jpg",
+      "slot": "featured.karina",
+      "problem": "low-quality",
+      "evidence": "Photo of a printed photobook page, not the digital teaser: paper softness, lifted blacks and a small yellow 清 collector mark at lower right, next to three crisp digital files. Right shoot and set (blonde fringe wig, nose-bridge gem, black hoodie, white platform). Minor; no digital version of this frame in the pool.",
+      "replacement": null
+    },
+    {
+      "file": "armageddon/ningning/pinterest/769552655107498484.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "Find The Authentic close-up (black top, chain shoulder piece, teal wall) but heavily AI-smoothed or upscaled: waxy skin, painted-looking hair, rounded image corners from a screenshot crop. Same look is already kept in ningning/pinterest/440930619791428672.jpg, so dropping it loses nothing.",
+      "replacement": null
+    },
+    {
+      "file": "armageddon/winter/pinterest/918171442805277728.png",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "Era-correct stage close-up (title says 06/01/24; silver braids, leather jacket, foil top, headset mic) but over-smoothed and sharpened, plastic skin and hair typical of an AI upscale. The other stage keep, winter/pinterest/452752568808355974.jpg, is clean.",
+      "replacement": null
+    },
+    {
+      "file": "armageddon/group/pinterest/302726406224712443.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "Unknown-set Winter (strawberry-blonde braids, lip ring, leather jacket), correct era, but only 736x1104 and the same look as winter/pinterest/118641771430669062.jpg, which is 1168x1752. Two Unknown frames in the list, the weaker at low resolution.",
+      "replacement": null
+    },
+    {
+      "file": "armageddon/karina/pinterest/51580358229424409.jpg",
+      "slot": "keep.karina",
+      "problem": "watermark",
+      "evidence": "Unknown-set close-up (black micro-fringe, nose-bridge piercing, leather jacket), a photobook scan with a faint 清 mark at top right and print softness. Small and off the subject; acceptable, noted so nobody is surprised.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "armageddon/group/pinterest/744993963389092419.jpg",
+      "slot": "keep.karina",
+      "why": "Official digital MY Power Karina, 2000x3000, clean: blonde fringe wig, grey jacket and shorts under the white ring light on black. Pin text says 'Armageddon MY Power KARINA'. Karina's only MY Power keep is the photobook scan; this is the sharp one, sits in the group folder, and was neither kept nor rejected."
+    }
+  ],
+  "confirmed": [
+    "armageddon/giselle/pinterest/242912973647555199.jpg",
+    "armageddon/winter/pinterest/142215300729136823.jpg",
+    "armageddon/group/pinterest/593208582206008600.jpg",
+    "armageddon/group/pinterest/688980443030774694.jpg",
+    "armageddon/group/pinterest/1829656094446564.jpg",
+    "armageddon/karina/pinterest/975029388141789961.jpg",
+    "armageddon/karina/pinterest/281543725155134.jpg",
+    "armageddon/karina/pinterest/749145719311823631.jpg",
+    "armageddon/karina/pinterest/758645499759671177.jpg",
+    "armageddon/group/pinterest/88805423896521221.jpg",
+    "armageddon/giselle/pinterest/440930619791428765.jpg",
+    "armageddon/giselle/pinterest/20477373300625685.jpg",
+    "armageddon/giselle/pinterest/42925002693954823.jpg",
+    "armageddon/giselle/pinterest/408279522490813732.jpg",
+    "armageddon/group/pinterest/42925002693954839.jpg",
+    "armageddon/winter/pinterest/118641771430669062.jpg",
+    "armageddon/group/pinterest/440930619791428690.jpg",
+    "armageddon/winter/pinterest/156570524540609361.jpg",
+    "armageddon/winter/pinterest/452752568808355974.jpg",
+    "armageddon/ningning/pinterest/239535273930098308.jpg",
+    "armageddon/group/pinterest/41376890330265564.jpg",
+    "armageddon/ningning/pinterest/440930619791428747.jpg",
+    "armageddon/ningning/pinterest/440930619791428672.jpg",
+    "armageddon/ningning/pinterest/963911126494607100.jpg",
+    "armageddon/ningning/pinterest/547468898471581639.webp",
+    "armageddon/group/pinterest/218987600627607960.jpg",
+    "armageddon/group/pinterest/41376890330289828.jpg",
+    "armageddon/group/pinterest/440930619791428655.jpg",
+    "armageddon/group/pinterest/548735535868623278.jpg"
+  ],
+  "confidence": "high for era, member and fan-art checks: every featured and keep file was opened at full size and each matches a known official set or a June 2024 stage, with pin text agreeing where present; all 30 contact sheets were read. Medium on two points: member identity under the MY Power wigs rests on outfit and pin text rather than faces, and I judged the hero's streaked motion blur to be the official treatment without tracing it to the source post. No wrong-era, fan art, wrong-member or weak-group problems found. Notes that are not issues: winter/pinterest/156570524540609361.jpg is square (2089x2089), and Karina's list has two Find The Authentic frames in the same outfit on different backdrops."
+}

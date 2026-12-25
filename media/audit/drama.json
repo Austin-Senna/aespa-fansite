@@ -1,0 +1,1541 @@
+{
+  "slug": "drama",
+  "signatures": "The Giant: light-blue studio backdrop and night-city composites, black corsets and leather, blue denim, Karina with a short black bob, Winter with long dark-red hair and a lip piece. The Scene: brown, teal, white and beige layers around a warehouse yard, wrecked cars and swings, Winter in red braids. A later set shows New York streets, dark interiors and vintage cars at night. Music shows: denim corsets and black leather, Winter in bright red hair with a fringe, Giselle in orange hair with a fringe.",
+  "featured": {
+    "karina": "drama/karina/pinterest/663225482663478839.jpg",
+    "giselle": "drama/giselle/press/Giselle_Drama_Concept_Photo_6.jpeg",
+    "winter": "drama/group/pinterest/952441021188202956.webp",
+    "ningning": "drama/ningning/pinterest/762937993150628075.jpg",
+    "group": "drama/group/press/Aespa_Drama_Concept_Photo_2.jpeg"
+  },
+  "featuredMatched": true,
+  "featuredNote": "All four portraits are official The Giant studio photos (Karina 4, Giselle 6, Winter 7, Ningning 6 in the aespa wiki's numbering), with the same light-blue backdrop, and the hero is the group photo from that shoot in the same outfits. Giselle and the hero now use the full-size files (2000x3000 and 2500x3750), and Giselle has a lower crop position so her face sits level with the others. Giselle is still framed a little closer than the rest and Ningning's backdrop is a little greyer.",
+  "keep": {
+    "karina": [
+      "drama/karina/pinterest/663225482663478839.jpg",
+      "drama/group/pinterest/435652963977798565.jpg",
+      "drama/group/pinterest/641833384422766421.jpg",
+      "drama/group/pinterest/440930619791428141.jpg",
+      "drama/karina/pinterest/90283167527463882.jpg",
+      "drama/karina/pinterest/122371314867898615.jpg",
+      "drama/group/pinterest/398568635791187229.jpg"
+    ],
+    "giselle": [
+      "drama/giselle/press/Giselle_Drama_Concept_Photo_6.jpeg",
+      "drama/giselle/pinterest/345299496455411859.jpg",
+      "drama/giselle/press/Giselle_Drama_Concept_Photo_15.jpeg",
+      "drama/giselle/press/Giselle_Drama_Concept_Photo_19.jpeg",
+      "drama/giselle/pinterest/457889487133532352.jpg",
+      "drama/giselle/pinterest/578290408429351185.jpg"
+    ],
+    "winter": [
+      "drama/group/pinterest/952441021188202956.webp",
+      "drama/group/pinterest/380624606034269133.jpg",
+      "drama/winter/press/Winter_Drama_Concept_Photo_8.jpeg",
+      "drama/winter/pinterest/440086194857845201.jpg",
+      "drama/winter/press/Winter_Drama_Concept_Photo_12.jpeg",
+      "drama/winter/pinterest/452752568810508073.jpg",
+      "drama/winter/pinterest/64598575902526794.jpg",
+      "girls/winter/pinterest/37365871902402974.jpg"
+    ],
+    "ningning": [
+      "drama/ningning/pinterest/762937993150628075.jpg",
+      "drama/ningning/press/Ningning_Drama_Concept_Photo_13.jpeg",
+      "drama/ningning/pinterest/74168725107922657.jpg",
+      "drama/group/pinterest/379498706120089386.jpg",
+      "drama/ningning/pinterest/20477373298950813.jpg",
+      "drama/ningning/pinterest/484699978668250790.jpg"
+    ],
+    "group": [
+      "drama/group/press/Aespa_Drama_Concept_Photo_2.jpeg",
+      "drama/group/pinterest/121456521193397694.jpg",
+      "drama/group/pinterest/173247916913860046.jpg",
+      "drama/group/pinterest/515099276158428324.jpg",
+      "drama/group/pinterest/90635011246311350.jpg"
+    ]
+  },
+  "reject": [
+    {
+      "file": "drama/karina/commons/164863074.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/karina/commons/164863072.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/karina/commons/164863073.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/karina/commons/164863075.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/karina/commons/164863076.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/karina/commons/185665073.jpg",
+      "reason": "wrong-era",
+      "note": "October 2024 K-Wonder concert"
+    },
+    {
+      "file": "drama/karina/pinterest/60517188738248045.jpg",
+      "reason": "wrong-era",
+      "note": "titled Switchblade (2026)"
+    },
+    {
+      "file": "drama/karina/pinterest/414683078212636911.png",
+      "reason": "wrong-era",
+      "note": "titled WDA outfit"
+    },
+    {
+      "file": "drama/karina/pinterest/140033869661189015.jpg",
+      "reason": "wrong-era",
+      "note": "caption dates it to the September 2026 tour"
+    },
+    {
+      "file": "drama/karina/pinterest/578923727144358372.jpg",
+      "reason": "wrong-era",
+      "note": "caption dates it to the September 2026 tour"
+    },
+    {
+      "file": "drama/karina/pinterest/17170042325206382.jpg",
+      "reason": "wrong-era",
+      "note": "later concert styling, not a Drama stage"
+    },
+    {
+      "file": "drama/karina/pinterest/88805423898726590.jpg",
+      "reason": "wrong-era",
+      "note": "later concert styling, not a Drama stage"
+    },
+    {
+      "file": "drama/karina/pinterest/431360470578978725.jpg",
+      "reason": "wrong-era",
+      "note": "later concert styling, not a Drama stage"
+    },
+    {
+      "file": "drama/karina/pinterest/602708362678350555.jpg",
+      "reason": "wrong-era",
+      "note": "later concert styling, not a Drama stage"
+    },
+    {
+      "file": "drama/karina/pinterest/298926494041259589.jpg",
+      "reason": "wrong-era",
+      "note": "later concert styling, not a Drama stage"
+    },
+    {
+      "file": "drama/karina/pinterest/984036587352523436.jpg",
+      "reason": "wrong-era",
+      "note": "later concert styling, not a Drama stage"
+    },
+    {
+      "file": "drama/karina/pinterest/10133167906522036.jpg",
+      "reason": "wrong-era",
+      "note": "later concert styling, not a Drama stage"
+    },
+    {
+      "file": "drama/karina/pinterest/1097822846694580535.jpg",
+      "reason": "wrong-era",
+      "note": "red and black leather concert outfit from a later show"
+    },
+    {
+      "file": "drama/karina/pinterest/985725437213445921.jpg",
+      "reason": "wrong-era",
+      "note": "red and black leather concert outfit from a later show"
+    },
+    {
+      "file": "drama/karina/pinterest/620863498663689900.jpg",
+      "reason": "wrong-era",
+      "note": "very long hair, black lips, techwear: no Drama set looks like this"
+    },
+    {
+      "file": "drama/karina/pinterest/59743132552735599.jpg",
+      "reason": "wrong-era",
+      "note": "pigtails and silver claw nails: not a Drama set"
+    },
+    {
+      "file": "drama/karina/pinterest/76631631178865191.jpg",
+      "reason": "wrong-era",
+      "note": "not a Drama set, and has a printed signature"
+    },
+    {
+      "file": "drama/karina/commons/153723215.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/153723072.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/153723200.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/153723201.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/153723207.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/153723208.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/153992241.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/153723202.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/153723206.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/163894136.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/182716759.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, 25 Dec 2023: year-end festival, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/155949051.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/155949052.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/155949053.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/155949058.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/155949059.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/155949060.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/155949062.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/155949063.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/pinterest/70016969203340116.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 styling: awards show, not Drama promotion"
+    },
+    {
+      "file": "drama/karina/commons/141563889.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea Love Your W event"
+    },
+    {
+      "file": "drama/karina/commons/152993333.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea Love Your W event"
+    },
+    {
+      "file": "drama/karina/commons/141563885.png",
+      "reason": "off-era-shoot",
+      "note": "W Korea Love Your W event"
+    },
+    {
+      "file": "drama/karina/pinterest/302444931249478639.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or added lettering"
+    },
+    {
+      "file": "drama/karina/pinterest/150659550029726819.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or added lettering"
+    },
+    {
+      "file": "drama/karina/pinterest/97671885663463613.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or added lettering"
+    },
+    {
+      "file": "drama/karina/pinterest/1028509633672397930.png",
+      "reason": "edit",
+      "note": "fan poster, collage or added lettering"
+    },
+    {
+      "file": "drama/karina/pinterest/58054282691200597.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or added lettering"
+    },
+    {
+      "file": "drama/karina/pinterest/6051780745859923.jpg",
+      "reason": "edit",
+      "note": "video crop with Drama caption burned in"
+    },
+    {
+      "file": "drama/karina/pinterest/743094007312223701.jpg",
+      "reason": "edit",
+      "note": "video crop with Drama caption burned in"
+    },
+    {
+      "file": "drama/karina/pinterest/10696117860241600.jpg",
+      "reason": "edit",
+      "note": "rotated MV wallpaper"
+    },
+    {
+      "file": "drama/karina/pinterest/173247916913861823.jpg",
+      "reason": "edit",
+      "note": "rotated MV wallpaper"
+    },
+    {
+      "file": "drama/karina/pinterest/590112357452397286.jpg",
+      "reason": "low-quality",
+      "note": "upscaled MV frame"
+    },
+    {
+      "file": "drama/karina/pinterest/75927943713428187.jpg",
+      "reason": "low-quality",
+      "note": "upscaled MV frame"
+    },
+    {
+      "file": "drama/karina/pinterest/8725793025683314.jpg",
+      "reason": "low-quality",
+      "note": "upscaled MV frame"
+    },
+    {
+      "file": "drama/karina/pinterest/59743132552762471.jpg",
+      "reason": "dupe",
+      "note": "phone crop of the kept street portrait"
+    },
+    {
+      "file": "drama/karina/pinterest/681873199871129381.png",
+      "reason": "watermark",
+      "note": "broadcaster logo or text on the frame"
+    },
+    {
+      "file": "drama/karina/pinterest/677580706481725792.png",
+      "reason": "watermark",
+      "note": "broadcaster logo or text on the frame"
+    },
+    {
+      "file": "drama/karina/pinterest/250935010481517293.jpg",
+      "reason": "watermark",
+      "note": "broadcaster logo or text on the frame"
+    },
+    {
+      "file": "drama/karina/pinterest/662944007678814044.jpg",
+      "reason": "watermark",
+      "note": "broadcaster logo or text on the frame"
+    },
+    {
+      "file": "drama/giselle/commons/164862750.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/giselle/commons/164862751.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/giselle/commons/164862752.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/giselle/commons/164862753.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/giselle/pinterest/8444318047437084.jpg",
+      "reason": "wrong-era",
+      "note": "pink, orange or red hair from later releases"
+    },
+    {
+      "file": "drama/giselle/pinterest/248612841926908577.png",
+      "reason": "wrong-era",
+      "note": "pink, orange or red hair from later releases"
+    },
+    {
+      "file": "drama/giselle/pinterest/207587864070605263.jpg",
+      "reason": "wrong-era",
+      "note": "pink, orange or red hair from later releases"
+    },
+    {
+      "file": "drama/giselle/pinterest/59743132553833928.jpg",
+      "reason": "wrong-era",
+      "note": "pink, orange or red hair from later releases"
+    },
+    {
+      "file": "drama/giselle/pinterest/452752568813807100.jpg",
+      "reason": "wrong-era",
+      "note": "pink, orange or red hair from later releases"
+    },
+    {
+      "file": "drama/giselle/pinterest/1829656095767210.jpg",
+      "reason": "wrong-era",
+      "note": "titled WDA"
+    },
+    {
+      "file": "drama/giselle/pinterest/8444318047875415.jpg",
+      "reason": "wrong-era",
+      "note": "titled WDA"
+    },
+    {
+      "file": "drama/giselle/pinterest/115264071709439417.png",
+      "reason": "wrong-era",
+      "note": "red track jacket shoot from a later release"
+    },
+    {
+      "file": "drama/giselle/pinterest/8444318048159160.jpg",
+      "reason": "wrong-era",
+      "note": "red track jacket shoot from a later release"
+    },
+    {
+      "file": "drama/giselle/pinterest/282812051596583225.jpg",
+      "reason": "wrong-era",
+      "note": "red track jacket shoot from a later release"
+    },
+    {
+      "file": "drama/giselle/pinterest/675610381652510631.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/476889048067124448.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/597219600629328434.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/648588783883166374.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/648588783883171160.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/918171442805169979.png",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/600949144074562178.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/918171442792479900.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/97320041942809603.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/pinterest/255790453831649763.jpg",
+      "reason": "wrong-era",
+      "note": "later concert, selfie or concept photo"
+    },
+    {
+      "file": "drama/giselle/commons/147237404.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea event photo wall"
+    },
+    {
+      "file": "drama/giselle/pinterest/29977153763381595.jpg",
+      "reason": "off-era-shoot",
+      "note": "blonde awards or concert styling, not a Drama music-show stage"
+    },
+    {
+      "file": "drama/giselle/pinterest/587649451427475422.jpg",
+      "reason": "off-era-shoot",
+      "note": "blonde awards or concert styling, not a Drama music-show stage"
+    },
+    {
+      "file": "drama/giselle/pinterest/50806302041545397.jpg",
+      "reason": "edit",
+      "note": "fan collage poster"
+    },
+    {
+      "file": "drama/giselle/pinterest/592856738484681071.jpg",
+      "reason": "edit",
+      "note": "fan collage poster"
+    },
+    {
+      "file": "drama/giselle/pinterest/335658978504241926.jpg",
+      "reason": "edit",
+      "note": "rotated MV wallpaper"
+    },
+    {
+      "file": "drama/giselle/pinterest/2392606046922698.jpg",
+      "reason": "low-quality",
+      "note": "upscaled MV frame with an edge line"
+    },
+    {
+      "file": "drama/giselle/pinterest/735775657896715127.jpg",
+      "reason": "low-quality",
+      "note": "MV screenshot"
+    },
+    {
+      "file": "drama/giselle/pinterest/966796245022375112.jpg",
+      "reason": "low-quality",
+      "note": "MV screenshot"
+    },
+    {
+      "file": "drama/giselle/pinterest/567242515583452491.jpg",
+      "reason": "low-quality",
+      "note": "washed-out scan"
+    },
+    {
+      "file": "drama/giselle/pinterest/421438477647560982.jpg",
+      "reason": "watermark",
+      "note": "scan with uploader handle"
+    },
+    {
+      "file": "drama/giselle/pinterest/1008384172812772719.jpg",
+      "reason": "watermark",
+      "note": "scan with uploader handle"
+    },
+    {
+      "file": "drama/giselle/pinterest/23995810509334027.jpg",
+      "reason": "watermark",
+      "note": "broadcaster logo on the frame"
+    },
+    {
+      "file": "drama/giselle/pinterest/830562356320616421.png",
+      "reason": "watermark",
+      "note": "broadcaster logo on the frame"
+    },
+    {
+      "file": "drama/giselle/pinterest/788974428516621170.png",
+      "reason": "watermark",
+      "note": "broadcaster logo on the frame"
+    },
+    {
+      "file": "drama/giselle/pinterest/581668108171005639.png",
+      "reason": "watermark",
+      "note": "broadcaster logo on the frame"
+    },
+    {
+      "file": "drama/giselle/pinterest/583779170491026657.png",
+      "reason": "watermark",
+      "note": "broadcaster logo on the frame"
+    },
+    {
+      "file": "drama/giselle/pinterest/322148179616858119.png",
+      "reason": "watermark",
+      "note": "broadcaster logo on the frame"
+    },
+    {
+      "file": "drama/giselle/pinterest/1137862662090294283.jpg",
+      "reason": "watermark",
+      "note": "broadcaster logo on the frame"
+    },
+    {
+      "file": "drama/giselle/pinterest/695595104975285049.jpg",
+      "reason": "watermark",
+      "note": "broadcaster logo on the frame"
+    },
+    {
+      "file": "drama/giselle/pinterest/799951952606733016.jpg",
+      "reason": "dupe",
+      "note": "same pose as the kept broken-wall portrait"
+    },
+    {
+      "file": "drama/giselle/pinterest/579345939593823632.jpg",
+      "reason": "dupe",
+      "note": "square crop of another studio shot"
+    },
+    {
+      "file": "drama/winter/commons/164862923.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/winter/commons/164862937.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/winter/commons/164862925.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/winter/commons/164862930.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/winter/commons/164862931.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/winter/commons/164862924.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/winter/commons/164862932.jpg",
+      "reason": "wrong-era",
+      "note": "March 2025 tour photos"
+    },
+    {
+      "file": "drama/winter/pinterest/952863233687525191.png",
+      "reason": "wrong-era",
+      "note": "titled Armageddon MV"
+    },
+    {
+      "file": "drama/winter/pinterest/708754060184122128.jpg",
+      "reason": "wrong-era",
+      "note": "titled April 2025 UTO Fest"
+    },
+    {
+      "file": "drama/winter/pinterest/163748136446233038.jpg",
+      "reason": "wrong-era",
+      "note": "titled 30 March 2024"
+    },
+    {
+      "file": "drama/winter/pinterest/576742296056062569.jpg",
+      "reason": "wrong-era",
+      "note": "lace dress stage saved September 2023, before Drama teasers"
+    },
+    {
+      "file": "drama/winter/pinterest/860680178832696607.jpg",
+      "reason": "wrong-era",
+      "note": "lace dress stage saved September 2023, before Drama teasers"
+    },
+    {
+      "file": "drama/winter/pinterest/1095430309356829149.jpg",
+      "reason": "wrong-era",
+      "note": "blonde concept photo from a later release"
+    },
+    {
+      "file": "drama/winter/pinterest/597923288072843330.jpg",
+      "reason": "wrong-era",
+      "note": "later concert or concept styling"
+    },
+    {
+      "file": "drama/winter/pinterest/344455071524600648.jpg",
+      "reason": "wrong-era",
+      "note": "later concert or concept styling"
+    },
+    {
+      "file": "drama/winter/pinterest/395050198605183094.jpg",
+      "reason": "wrong-era",
+      "note": "later concert or concept styling"
+    },
+    {
+      "file": "drama/winter/pinterest/578220039704432590.jpg",
+      "reason": "wrong-era",
+      "note": "later concert or concept styling"
+    },
+    {
+      "file": "drama/winter/pinterest/960674164278389427.png",
+      "reason": "wrong-era",
+      "note": "later concert or concept styling"
+    },
+    {
+      "file": "drama/winter/pinterest/661395895318713504.jpg",
+      "reason": "wrong-era",
+      "note": "later concert or concept styling"
+    },
+    {
+      "file": "drama/winter/pinterest/45669383716326924.jpg",
+      "reason": "wrong-era",
+      "note": "later concert or concept styling"
+    },
+    {
+      "file": "drama/winter/pinterest/314829830220490888.jpg",
+      "reason": "wrong-era",
+      "note": "black hair and tee-vest stage; hair was red for Drama"
+    },
+    {
+      "file": "drama/winter/pinterest/597923288067384845.jpg",
+      "reason": "wrong-era",
+      "note": "black hair and tee-vest stage; hair was red for Drama"
+    },
+    {
+      "file": "drama/winter/pinterest/502995852152521365.jpg",
+      "reason": "wrong-era",
+      "note": "black hair and tee-vest stage; hair was red for Drama"
+    },
+    {
+      "file": "drama/winter/pinterest/875950196287497841.jpg",
+      "reason": "wrong-era",
+      "note": "set and styling not in any Drama batch"
+    },
+    {
+      "file": "drama/winter/pinterest/529454499968156182.jpg",
+      "reason": "wrong-era",
+      "note": "set and styling not in any Drama batch"
+    },
+    {
+      "file": "drama/winter/pinterest/315814992643098983.jpg",
+      "reason": "wrong-era",
+      "note": "set and styling not in any Drama batch"
+    },
+    {
+      "file": "drama/winter/pinterest/344455071524593846.jpg",
+      "reason": "off-era-shoot",
+      "note": "2023 SBS Gayo Daejeon performance"
+    },
+    {
+      "file": "drama/winter/pinterest/135530270031100480.jpg",
+      "reason": "off-era-shoot",
+      "note": "2023 SBS Gayo Daejeon performance"
+    },
+    {
+      "file": "drama/winter/pinterest/1116118720191785098.jpg",
+      "reason": "off-era-shoot",
+      "note": "blonde plaid awards styling, not Drama promotion"
+    },
+    {
+      "file": "drama/winter/pinterest/21110691999425943.jpg",
+      "reason": "off-era-shoot",
+      "note": "blonde plaid awards styling, not Drama promotion"
+    },
+    {
+      "file": "drama/winter/pinterest/5136987069235221.jpg",
+      "reason": "edit",
+      "note": "stacked or rotated wallpaper"
+    },
+    {
+      "file": "drama/winter/pinterest/6262886977619635.jpg",
+      "reason": "edit",
+      "note": "stacked or rotated wallpaper"
+    },
+    {
+      "file": "drama/winter/pinterest/3518505954740578.jpg",
+      "reason": "edit",
+      "note": "rounded-corner icon crop"
+    },
+    {
+      "file": "drama/winter/pinterest/355995545563992992.jpg",
+      "reason": "edit",
+      "note": "rounded-corner icon crop"
+    },
+    {
+      "file": "drama/winter/pinterest/699254279672708137.jpg",
+      "reason": "low-quality",
+      "note": "washed-out scan"
+    },
+    {
+      "file": "drama/winter/pinterest/61361613669432886.jpg",
+      "reason": "low-quality",
+      "note": "dark upscaled video frame"
+    },
+    {
+      "file": "drama/winter/pinterest/272678952436900575.jpg",
+      "reason": "low-quality",
+      "note": "skin and hair look artificially upscaled"
+    },
+    {
+      "file": "drama/winter/pinterest/64598575902470019.jpg",
+      "reason": "low-quality",
+      "note": "skin and hair look artificially upscaled"
+    },
+    {
+      "file": "drama/winter/pinterest/1005850898034304267.jpg",
+      "reason": "watermark",
+      "note": "broadcaster or fansite mark on the frame"
+    },
+    {
+      "file": "drama/winter/pinterest/323977766964674988.jpg",
+      "reason": "watermark",
+      "note": "broadcaster or fansite mark on the frame"
+    },
+    {
+      "file": "drama/winter/pinterest/90142430034792066.jpg",
+      "reason": "watermark",
+      "note": "broadcaster or fansite mark on the frame"
+    },
+    {
+      "file": "drama/winter/pinterest/142426406960838091.jpg",
+      "reason": "watermark",
+      "note": "broadcaster or fansite mark on the frame"
+    },
+    {
+      "file": "drama/winter/pinterest/343892121568317683.jpg",
+      "reason": "watermark",
+      "note": "broadcaster or fansite mark on the frame"
+    },
+    {
+      "file": "drama/winter/pinterest/392165080073783819.jpg",
+      "reason": "watermark",
+      "note": "broadcaster or fansite mark on the frame"
+    },
+    {
+      "file": "drama/winter/pinterest/1135751599764694771.jpg",
+      "reason": "watermark",
+      "note": "broadcaster or fansite mark on the frame"
+    },
+    {
+      "file": "drama/winter/pinterest/2392606046305391.jpg",
+      "reason": "dupe",
+      "note": "tighter crop of the featured photo"
+    },
+    {
+      "file": "drama/winter/pinterest/1266706140148292.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept car portrait"
+    },
+    {
+      "file": "drama/ningning/commons/153722888.jpg",
+      "reason": "wrong-era",
+      "note": "October 2024 festival"
+    },
+    {
+      "file": "drama/ningning/pinterest/615445105371085488.jpg",
+      "reason": "wrong-era",
+      "note": "caption dates it to December 2025"
+    },
+    {
+      "file": "drama/ningning/pinterest/744993963405871372.jpg",
+      "reason": "wrong-era",
+      "note": "caption dates it to September 2026 tour"
+    },
+    {
+      "file": "drama/ningning/pinterest/37576978136888618.jpg",
+      "reason": "wrong-era",
+      "note": "metal eye piece concept from another release"
+    },
+    {
+      "file": "drama/ningning/pinterest/473089135882502502.jpg",
+      "reason": "wrong-era",
+      "note": "hair, set or styling not in any Drama batch"
+    },
+    {
+      "file": "drama/ningning/pinterest/476889048068227697.png",
+      "reason": "wrong-era",
+      "note": "hair, set or styling not in any Drama batch"
+    },
+    {
+      "file": "drama/ningning/pinterest/1131951687624745499.jpg",
+      "reason": "wrong-era",
+      "note": "hair, set or styling not in any Drama batch"
+    },
+    {
+      "file": "drama/ningning/pinterest/299419075251896389.jpg",
+      "reason": "wrong-era",
+      "note": "hair, set or styling not in any Drama batch"
+    },
+    {
+      "file": "drama/ningning/pinterest/85216617946287763.jpg",
+      "reason": "wrong-era",
+      "note": "hair, set or styling not in any Drama batch"
+    },
+    {
+      "file": "drama/ningning/pinterest/810648001716233208.jpg",
+      "reason": "wrong-era",
+      "note": "hair, set or styling not in any Drama batch"
+    },
+    {
+      "file": "drama/ningning/pinterest/73465037666829520.jpg",
+      "reason": "wrong-era",
+      "note": "hair, set or styling not in any Drama batch"
+    },
+    {
+      "file": "drama/ningning/pinterest/1027242996247598400.jpg",
+      "reason": "wrong-era",
+      "note": "hair, set or styling not in any Drama batch"
+    },
+    {
+      "file": "drama/ningning/pinterest/248894316902430125.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/450360031508014818.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/901775525387060959.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/1050957263054970191.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/597923288062413203.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/597923288062413212.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/597923288075633447.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/597923288076002223.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/1060034831067209831.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/1060034831058065548.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/pinterest/1060034831053796753.jpg",
+      "reason": "wrong-era",
+      "note": "later stage or photo, not Drama styling"
+    },
+    {
+      "file": "drama/ningning/commons/182717251.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea event"
+    },
+    {
+      "file": "drama/ningning/pinterest/624170829635619486.jpg",
+      "reason": "off-era-shoot",
+      "note": "SBS Gayo Daejeon, with broadcaster logos"
+    },
+    {
+      "file": "drama/ningning/pinterest/56435801575300863.jpg",
+      "reason": "edit",
+      "note": "fan collage or edit"
+    },
+    {
+      "file": "drama/ningning/pinterest/824792119282868931.png",
+      "reason": "edit",
+      "note": "fan collage or edit"
+    },
+    {
+      "file": "drama/ningning/pinterest/887209195383876848.png",
+      "reason": "edit",
+      "note": "fan collage or edit"
+    },
+    {
+      "file": "drama/ningning/pinterest/580682945733262394.jpg",
+      "reason": "edit",
+      "note": "rotated wallpaper"
+    },
+    {
+      "file": "drama/ningning/pinterest/263319909456907155.jpg",
+      "reason": "edit",
+      "note": "rotated wallpaper"
+    },
+    {
+      "file": "drama/ningning/pinterest/1100426490207765071.jpg",
+      "reason": "edit",
+      "note": "rotated wallpaper"
+    },
+    {
+      "file": "drama/ningning/pinterest/613756255510942486.jpg",
+      "reason": "edit",
+      "note": "video crop with Drama caption burned in"
+    },
+    {
+      "file": "drama/ningning/pinterest/125608277103943460.jpg",
+      "reason": "edit",
+      "note": "video crop with Drama caption burned in"
+    },
+    {
+      "file": "drama/ningning/pinterest/918030705278483023.jpg",
+      "reason": "low-quality",
+      "note": "washed-out scan"
+    },
+    {
+      "file": "drama/ningning/pinterest/432416001740583353.jpg",
+      "reason": "low-quality",
+      "note": "small, dark MV screenshot"
+    },
+    {
+      "file": "drama/ningning/pinterest/17240411070238832.jpg",
+      "reason": "watermark",
+      "note": "photocard scan or image with printed text"
+    },
+    {
+      "file": "drama/ningning/pinterest/301389400087978391.jpg",
+      "reason": "watermark",
+      "note": "photocard scan or image with printed text"
+    },
+    {
+      "file": "drama/ningning/pinterest/218495019418420920.jpg",
+      "reason": "watermark",
+      "note": "photocard scan or image with printed text"
+    },
+    {
+      "file": "drama/ningning/pinterest/24277285507279185.jpg",
+      "reason": "watermark",
+      "note": "photocard scan or image with printed text"
+    },
+    {
+      "file": "drama/ningning/pinterest/578853358386511721.jpg",
+      "reason": "watermark",
+      "note": "photocard scan or image with printed text"
+    },
+    {
+      "file": "drama/ningning/pinterest/883831495645465368.jpg",
+      "reason": "watermark",
+      "note": "photocard scan or image with printed text"
+    },
+    {
+      "file": "drama/ningning/pinterest/94434923432006922.jpg",
+      "reason": "watermark",
+      "note": "fansite, app or broadcaster mark"
+    },
+    {
+      "file": "drama/ningning/pinterest/248894316900529957.jpg",
+      "reason": "watermark",
+      "note": "fansite, app or broadcaster mark"
+    },
+    {
+      "file": "drama/ningning/pinterest/639792690848982670.jpg",
+      "reason": "watermark",
+      "note": "fansite, app or broadcaster mark"
+    },
+    {
+      "file": "drama/ningning/pinterest/804525920969206499.jpg",
+      "reason": "watermark",
+      "note": "fansite, app or broadcaster mark"
+    },
+    {
+      "file": "drama/ningning/pinterest/612982199328618706.png",
+      "reason": "watermark",
+      "note": "fansite, app or broadcaster mark"
+    },
+    {
+      "file": "drama/ningning/pinterest/753790056434468734.png",
+      "reason": "watermark",
+      "note": "fansite, app or broadcaster mark"
+    },
+    {
+      "file": "drama/ningning/pinterest/7388786883761659.jpg",
+      "reason": "watermark",
+      "note": "fansite, app or broadcaster mark"
+    },
+    {
+      "file": "drama/ningning/pinterest/286471226294121771.jpg",
+      "reason": "dupe",
+      "note": "same MV red-window shot"
+    },
+    {
+      "file": "drama/ningning/pinterest/1046946244618349894.jpg",
+      "reason": "dupe",
+      "note": "same MV red-window shot"
+    },
+    {
+      "file": "drama/ningning/pinterest/1047368457080212592.jpg",
+      "reason": "dupe",
+      "note": "same MV red-window shot"
+    },
+    {
+      "file": "drama/ningning/pinterest/1123577807019796799.jpg",
+      "reason": "dupe",
+      "note": "same MV red-window shot"
+    },
+    {
+      "file": "drama/group/commons/185664893.jpg",
+      "reason": "wrong-era",
+      "note": "another event, styling not from Drama"
+    },
+    {
+      "file": "drama/group/commons/144705928.jpg",
+      "reason": "wrong-era",
+      "note": "another event, styling not from Drama"
+    },
+    {
+      "file": "drama/group/commons/185664628.jpg",
+      "reason": "wrong-era",
+      "note": "another event, styling not from Drama"
+    },
+    {
+      "file": "drama/group/commons/151389179.png",
+      "reason": "off-era-shoot",
+      "note": "Hanteo Music Awards 2024 video stills"
+    },
+    {
+      "file": "drama/group/commons/151389182.png",
+      "reason": "off-era-shoot",
+      "note": "Hanteo Music Awards 2024 video stills"
+    },
+    {
+      "file": "drama/group/commons/151389180.png",
+      "reason": "off-era-shoot",
+      "note": "Hanteo Music Awards 2024 video stills"
+    },
+    {
+      "file": "drama/group/commons/151389183.png",
+      "reason": "off-era-shoot",
+      "note": "Hanteo Music Awards 2024 video stills"
+    },
+    {
+      "file": "drama/group/commons/151389184.png",
+      "reason": "off-era-shoot",
+      "note": "Hanteo Music Awards 2024 video stills"
+    },
+    {
+      "file": "drama/group/commons/141520963.png",
+      "reason": "off-era-shoot",
+      "note": "W Korea event, 24 Nov 2023"
+    },
+    {
+      "file": "drama/group/commons/141528843.png",
+      "reason": "off-era-shoot",
+      "note": "W Korea event, 24 Nov 2023"
+    },
+    {
+      "file": "drama/group/commons/141563894.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea event, 24 Nov 2023"
+    },
+    {
+      "file": "drama/group/commons/141563892.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea event, 24 Nov 2023"
+    },
+    {
+      "file": "drama/group/commons/141563896.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea event, 24 Nov 2023"
+    },
+    {
+      "file": "drama/group/commons/141563890.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea event, 24 Nov 2023"
+    },
+    {
+      "file": "drama/group/commons/141612954.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea event, 24 Nov 2023"
+    },
+    {
+      "file": "drama/group/commons/141563888.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea event, 24 Nov 2023"
+    },
+    {
+      "file": "drama/group/commons/141667063.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 photo wall"
+    },
+    {
+      "file": "drama/group/commons/141667159.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards 2023 photo wall"
+    },
+    {
+      "file": "drama/group/pinterest/212724782408418646.jpg",
+      "reason": "off-era-shoot",
+      "note": "Melon Music Awards styling"
+    },
+    {
+      "file": "drama/group/commons/142076690.png",
+      "reason": "off-era-shoot",
+      "note": "Karina solo in a coat at a mini fan meeting"
+    },
+    {
+      "file": "drama/group/commons/142076689.png",
+      "reason": "off-era-shoot",
+      "note": "Karina solo in a coat at a mini fan meeting"
+    },
+    {
+      "file": "drama/group/commons/142076691.png",
+      "reason": "off-era-shoot",
+      "note": "Karina solo in a coat at a mini fan meeting"
+    },
+    {
+      "file": "drama/group/commons/142074241.png",
+      "reason": "weak-group",
+      "note": "fan meeting in coats, wide strip"
+    },
+    {
+      "file": "drama/group/commons/142074240.png",
+      "reason": "weak-group",
+      "note": "fan meeting in coats, wide strip"
+    },
+    {
+      "file": "drama/group/pinterest/848576754834781153.jpg",
+      "reason": "wrong-era",
+      "note": "outfits from a later release"
+    },
+    {
+      "file": "drama/group/pinterest/237142736625881540.jpg",
+      "reason": "wrong-era",
+      "note": "outfits from a later release"
+    },
+    {
+      "file": "drama/group/pinterest/1146377280180867031.jpg",
+      "reason": "wrong-era",
+      "note": "fan graphic using other releases"
+    },
+    {
+      "file": "drama/group/pinterest/1133851643717152021.png",
+      "reason": "wrong-era",
+      "note": "fan graphic using other releases"
+    },
+    {
+      "file": "drama/group/pinterest/41376890330265446.jpg",
+      "reason": "edit",
+      "note": "promotional schedule poster, all lettering, no members"
+    },
+    {
+      "file": "drama/group/pinterest/1125125919705312333.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/666251338668290309.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/307370743342291128.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/173247916913877833.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/619667230017861198.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/1129207306688862174.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/1132092425108273932.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/122934264824984977.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/592293788541869442.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/1096556209268183621.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/294774738129358605.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/690035974185419363.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/200058408445647657.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/81627811990656706.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/82050024456255272.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/1121677850973224238.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/703756187615140.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/82050024456255295.jpg",
+      "reason": "edit",
+      "note": "fan poster, collage or text graphic"
+    },
+    {
+      "file": "drama/group/pinterest/1128785094089037749.jpg",
+      "reason": "weak-group",
+      "note": "logo wallpaper with small, soft figures"
+    },
+    {
+      "file": "drama/group/pinterest/995436323872720514.jpg",
+      "reason": "weak-group",
+      "note": "members seen from behind"
+    },
+    {
+      "file": "drama/group/pinterest/10977592837442701.jpg",
+      "reason": "weak-group",
+      "note": "dark MV wide shot, faces unreadable"
+    },
+    {
+      "file": "drama/group/pinterest/15199717487778899.jpg",
+      "reason": "edit",
+      "note": "rotated phone wallpaper"
+    },
+    {
+      "file": "drama/group/pinterest/13229392651656957.jpg",
+      "reason": "edit",
+      "note": "rotated phone wallpaper"
+    },
+    {
+      "file": "drama/group/pinterest/16325617394692795.jpg",
+      "reason": "edit",
+      "note": "rotated phone wallpaper"
+    },
+    {
+      "file": "drama/group/pinterest/218987600628225382.jpg",
+      "reason": "edit",
+      "note": "rotated phone wallpaper"
+    },
+    {
+      "file": "drama/group/pinterest/1098104321626838812.jpg",
+      "reason": "low-quality",
+      "note": "upscaled MV frame"
+    },
+    {
+      "file": "drama/group/pinterest/37506609392124355.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/406168460166926838.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/830562356320616416.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/406168460166858013.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/830562356320616374.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/105482816270814262.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/37506609392124412.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/748512400623334910.jpg",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/649855421278743629.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/23995810511108731.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/476889048068283789.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/23995810511112464.png",
+      "reason": "watermark",
+      "note": "solo fancam still with broadcaster logo"
+    },
+    {
+      "file": "drama/group/pinterest/1062919949539264641.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept Karina fence portrait"
+    },
+    {
+      "file": "drama/group/pinterest/611997036901429892.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept Ningning city portrait"
+    },
+    {
+      "file": "drama/giselle/pinterest/578994095872889342.jpg",
+      "reason": "edit",
+      "note": "portrait crop of the landscape official photo, recoloured teal and enlarged about 2x to 3000x4000"
+    },
+    {
+      "file": "drama/winter/pinterest/509540145363464005.jpg",
+      "reason": "edit",
+      "note": "portrait crop of the landscape official red-car photo with a changed, paler colour grade"
+    },
+    {
+      "file": "drama/ningning/pinterest/160229699236525945.jpg",
+      "reason": "low-quality",
+      "note": "The Giant airport image; soft, smeared copy, not among the still concept photos found"
+    },
+    {
+      "file": "drama/group/pinterest/324470348175192247.jpg",
+      "reason": "low-quality",
+      "note": "official rain photo, but a 736x1104 over-sharpened copy"
+    }
+  ],
+  "currentSiteProblems": [
+    "Featured four do not match: Giselle is from The Scene (broken wall), Winter is a sunlit close-up from another set, Karina and Ningning are from The Giant.",
+    "Featured group image is a logo wallpaper with small, soft figures (group 33).",
+    "Karina gallery is mostly SBS Gayo Daejeon and Melon Music Awards 2023, plus March 2025 tour and October 2024 concert photos.",
+    "Giselle and Winter galleries include March 2025 tour photos and later releases; Ningning gallery includes 2024, 2025 and 2026 photos, a fan edit and a poster.",
+    "Group gallery includes W Korea event portraits of single members, 2024 award-show video stills and fan meeting strips."
+  ],
+  "confidence": "high for the featured set, hero and concept-photo keeps: most were matched to the official Drama concept photos in the aespa wiki's file list. Medium for the older rejects without dates, which the auditor judged on styling from contact sheets and which were not re-checked here.",
+  "resolved": true,
+  "wanted": [],
+  "resolution": [
+    {
+      "point": "Giselle broken-wall portrait 578994095872889342 is an upscale",
+      "raisedBy": "fable",
+      "decision": "Rejected as edit; 440930619791428100 moved from reject to keep in its place",
+      "why": "Compared with the official file: this is a portrait crop of a 3000x2000 landscape photo, enlarged about 2x and recoloured teal. Fable's detail that it came from a 2:3 portrait is wrong, but the conclusion holds. The replacement is the full official frame, though compressed; a clean copy is in wanted."
+    },
+    {
+      "point": "Ningning stage photo 20477373298950813 looks over-smoothed",
+      "raisedBy": "fable",
+      "decision": "Kept",
+      "why": "Compared with the SBS Inkigayo 231112 original: same frame, and the smooth skin is already in the broadcaster photo. The pin is only a tighter, slightly softer crop. It is the only Ningning stage shot in keep; of the other stage shots opened, three carry logos or text and one is landscape."
+    },
+    {
+      "point": "Ningning airport image 160229699236525945 is soft",
+      "raisedBy": "fable",
+      "decision": "Rejected as low-quality; replaced by 533676624613645583",
+      "why": "Face and shoulder are smeared at full size and it is not in the official still set found. The replacement matches official concept photo 3 and is sharp."
+    },
+    {
+      "point": "Winter red-car photo 509540145363464005 is a re-crop with changed grade",
+      "raisedBy": "both",
+      "decision": "Rejected as edit; replaced by 380624606034269133",
+      "why": "Fable raised it, Sonnet noted it as a caveat. The official version is landscape with deeper blue and red; the pin is cropped and paler. The replacement is official concept photo 16 at 2500x3750, same car and outfit, unaltered."
+    },
+    {
+      "point": "Group rain photo 324470348175192247 is small and over-sharpened",
+      "raisedBy": "both",
+      "decision": "Rejected as low-quality; replaced by 90635011246311350",
+      "why": "Fable raised it, Sonnet noted the size. The photo itself is official and good; a clean 2000x3000 copy exists at https://aespa.fandom.com/wiki/File:Aespa_Drama_Concept_Photo_7.jpeg if the owner prefers it to one of the six."
+    },
+    {
+      "point": "Add backstage line-up 90635011246311350",
+      "raisedBy": "fable",
+      "decision": "Added to keep.group",
+      "why": "2048x1366, no watermark, all four clear. Outfits and hair match the SBS Inkigayo 231112 Drama stage photos, so it belongs to the promotion. Exact show and date are not confirmed."
+    },
+    {
+      "point": "Winter close-up 64598575902526794 and Karina street photos rested on captions only",
+      "raisedBy": "fable",
+      "decision": "Kept",
+      "why": "They match official concept photos Winter 21, Karina 18 and Karina 21."
+    },
+    {
+      "point": "Karina city image 43699058879435541 may be a moving-poster frame, slightly soft",
+      "raisedBy": "sonnet",
+      "decision": "Kept",
+      "why": "Face and skyline hold up at full size, much sharper than the Ningning airport image. Outfit is The Giant. It is not among the official stills found, so its exact source is unconfirmed."
+    },
+    {
+      "point": "Group hero is only 800x1200",
+      "raisedBy": "fable",
+      "decision": "Kept as hero; 2500x3750 copy listed in wanted",
+      "why": "Same photo confirmed side by side."
+    }
+  ],
+  "focus": {
+    "giselle": "50% 72%"
+  },
+  "crossEra": [
+    "girls/winter/pinterest/37365871902402974.jpg"
+  ],
+  "standee": {
+    "karina": "drama/karina/pinterest/649644315025357562.jpg",
+    "giselle": "drama/giselle/press/Giselle_Drama_Concept_Photo_6.jpeg",
+    "winter": "drama/group/pinterest/952441021188202956.webp",
+    "ningning": "drama/ningning/pinterest/605874956162437441.jpg"
+  },
+  "standeeNote": "Karina: official The Giant studio photo, thigh-up, facing the lens with one hand on her hip; replaces a side-on pose. Giselle: official The Giant concept photo 6, hip-up, facing the lens; replaces a side-on photo. Winter: kept, the official The Giant photo, thigh-up and facing the lens. Ningning: official The Giant photo, full-length with feet, walking straight at the lens; replaces a bent, turned pose with hair across her face.",
+  "folded": true,
+  "similarityChecked": true,
+  "similarityNote": "One near-duplicate left each of Karina (8 to 7), Ningning (7 to 6) and the group list (6 to 5), and two left Giselle (8 to 6); Winter keeps all 8. Every list was reordered so the same outfit or backdrop is not side by side."
+}

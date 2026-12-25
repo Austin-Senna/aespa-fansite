@@ -1,0 +1,817 @@
+{
+  "slug": "dreams-come-true",
+  "signatures": "Two official looks. First batch (reported 15-16 Dec 2021): fairy styling in a lavender greenhouse with arches, ferns and coral; crystal-beaded pastel mini dresses, head chains and pearls, soft haze and lens flare. Second batch (17-19 Dec): black van, speaker wall and purple graffiti, streetwear, flash and fisheye. Karina has long blue-black hair, Giselle long black, Winter black with bangs, Ningning honey-blonde (updo or two braids). Stages reuse the pastel dresses (31 Dec 2021, 8 Jan 2022) or a colourful fur, denim and plaid set (Inkigayo, 9 Jan 2022).",
+  "featured": {
+    "karina": "dreams-come-true/karina/press/karina.jpeg",
+    "giselle": "dreams-come-true/giselle/pinterest/408279522481332597.jpg",
+    "winter": "dreams-come-true/group/pinterest/334814553568135588.jpg",
+    "ningning": "dreams-come-true/ningning/press/ningning.jpeg",
+    "group": "dreams-come-true/group/pinterest/652670171043901289.jpg"
+  },
+  "featuredMatched": true,
+  "featuredNote": "All four portraits are official solo teasers from the same greenhouse shoot, and the group hero is the official teaser from that set; Karina and Ningning now use the clean 1364x2048 press copies. Karina and Giselle are framed half-body while Winter and Ningning are close-ups, so the faces are not the same size; the focus values bring the eye lines closer. The only half-body Winter from this shoot in the pool is a faded photo of a printed card, so it was not used.",
+  "keep": {
+    "karina": [
+      "dreams-come-true/karina/press/karina.jpeg",
+      "dreams-come-true/group/pinterest/355573333092026700.jpg",
+      "dreams-come-true/group/pinterest/730709108321332606.jpg",
+      "dreams-come-true/karina/pinterest/876020564989600473.jpg",
+      "dreams-come-true/karina/pinterest/579205202097404649.jpg",
+      "dreams-come-true/group/pinterest/730709108321355189.jpg"
+    ],
+    "giselle": [
+      "dreams-come-true/giselle/pinterest/408279522481332597.jpg",
+      "dreams-come-true/giselle/pinterest/854839573053663151.jpg",
+      "dreams-come-true/giselle/pinterest/93942342227061963.jpg",
+      "dreams-come-true/giselle/pinterest/464785624060604160.jpg",
+      "dreams-come-true/giselle/pinterest/730709108321355118.jpg"
+    ],
+    "winter": [
+      "dreams-come-true/group/pinterest/334814553568135588.jpg",
+      "dreams-come-true/group/pinterest/610026712064822188.jpg",
+      "dreams-come-true/giselle/pinterest/952441021188261695.webp",
+      "dreams-come-true/winter/pinterest/730709108321355076.jpg",
+      "dreams-come-true/group/pinterest/36239971991316972.jpg",
+      "dreams-come-true/winter/pinterest/768989705132250621.jpg"
+    ],
+    "ningning": [
+      "dreams-come-true/ningning/press/ningning.jpeg",
+      "dreams-come-true/giselle/pinterest/982769949959482288.jpg",
+      "dreams-come-true/group/pinterest/730709108321348957.jpg",
+      "dreams-come-true/ningning/pinterest/600315825377167781.jpg",
+      "dreams-come-true/group/pinterest/875176140078319102.jpg",
+      "dreams-come-true/group/pinterest/97038566962984777.jpg",
+      "dreams-come-true/ningning/pinterest/444589794475179742.jpg"
+    ],
+    "group": [
+      "dreams-come-true/group/pinterest/652670171043901289.jpg",
+      "dreams-come-true/group/pinterest/40180621666726548.jpg",
+      "dreams-come-true/group/pinterest/393220611231803165.jpg",
+      "dreams-come-true/group/pinterest/682506518540337373.jpg",
+      "dreams-come-true/group/pinterest/4433299627464325.jpg",
+      "dreams-come-true/group/pinterest/579627414570314039.jpg"
+    ]
+  },
+  "reject": [
+    {
+      "file": "dreams-come-true/karina/pinterest/1058627456161357848.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/511862313920293328.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/1014576622276460824.png",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/657877458080024428.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/582301426830339631.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/594193744611055158.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/1025554146370099053.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/488429522097141053.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/651333164891468380.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/409335053651008126.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/691865561546154359.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/582301426830339596.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/1140044093212025030.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/790170697153259803.jpg",
+      "reason": "wrong-member",
+      "note": "Karina in the Giselle folder, and SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/349169777375159591.jpg",
+      "reason": "wrong-member",
+      "note": "Winter in the Giselle folder, and SMTOWN 2022: SMCU EXPRESS concept shoot (purple train / lab set), a different release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/590534569936260036.jpg",
+      "reason": "wrong-era",
+      "note": "caption says S.E.S. cover stage at a later SMTOWN concert"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/621637554850289875.jpg",
+      "reason": "wrong-era",
+      "note": "later promotional shoot (horned headpiece, lilac knit); not this styling"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/425168021087896596.jpg",
+      "reason": "wrong-era",
+      "note": "red-haired stage look, not this release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/642677809321217848.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2020-12, a year before this release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/294774738120620803.jpg",
+      "reason": "wrong-era",
+      "note": "skull-top stage outfit does not match any stage of this release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/1138495980782017544.jpg",
+      "reason": "wrong-era",
+      "note": "skull-top stage outfit does not match any stage of this release"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/777011742012833495.jpg",
+      "reason": "wrong-era",
+      "note": "GOT the beat Step Back stage styling"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/592856738466514277.jpg",
+      "reason": "wrong-era",
+      "note": "GOT the beat Step Back stage styling"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/446278644349044504.jpg",
+      "reason": "wrong-era",
+      "note": "GOT the beat Stamp On It stage"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/679058450102313758.jpg",
+      "reason": "wrong-era",
+      "note": "GOT the beat Stamp On It stage"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/257268197453500598.jpg",
+      "reason": "wrong-era",
+      "note": "210605 Music Core, Next Level era"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/857795060293624773.jpg",
+      "reason": "wrong-era",
+      "note": "summer 2022 Girls / Illusion stage styling"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/74379831362877047.jpg",
+      "reason": "wrong-era",
+      "note": "summer 2022 Girls / Illusion stage styling"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/23995810508358302.jpg",
+      "reason": "wrong-era",
+      "note": "summer 2022 Girls / Illusion stage styling"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/578642252140271131.jpg",
+      "reason": "wrong-era",
+      "note": "caption dated 2022-07-22, Girls era"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/694398836299754471.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2021-05, before this release"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/11610911541009244.jpg",
+      "reason": "wrong-era",
+      "note": "different fairy shoot: other outfits, hair and set from the official Dreams Come True images; origin not identified"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/210613720071489062.jpg",
+      "reason": "wrong-era",
+      "note": "different fairy shoot: other outfits, hair and set from the official Dreams Come True images; origin not identified"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/158048268167638096.jpg",
+      "reason": "edit",
+      "note": "three-frame collage from a different shoot (blonde Winter)"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/886153664220420322.jpg",
+      "reason": "wrong-era",
+      "note": "unrelated later shoot (balloon set)"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/163748136448210014.jpg",
+      "reason": "wrong-era",
+      "note": "later stage; hair and outfit not from this release"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/214202526023195672.jpg",
+      "reason": "wrong-era",
+      "note": "later stage; hair and outfit not from this release"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/744993963394112040.jpg",
+      "reason": "wrong-era",
+      "note": "250111 SMTOWN LIVE 2025"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/355854808087195933.jpg",
+      "reason": "wrong-era",
+      "note": "250111 SMTOWN concert 2025 cover stage"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/648588783883195050.jpg",
+      "reason": "wrong-era",
+      "note": "2026 SYNK aeXIS LINE concert (title)"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/23995810511754706.png",
+      "reason": "wrong-era",
+      "note": "231119 Inkigayo, Drama"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/683843524716298165.jpg",
+      "reason": "wrong-era",
+      "note": "later shoot, not this styling"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/748160556855418892.jpg",
+      "reason": "wrong-era",
+      "note": "211014 M Countdown, Savage"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/225109681369658522.jpg",
+      "reason": "wrong-era",
+      "note": "Life's Too Short teaser (caption)"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/762234305719703009.jpg",
+      "reason": "wrong-era",
+      "note": "ash-blonde pigtails, different stage"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/591871576057070368.jpg",
+      "reason": "off-era-shoot",
+      "note": "casual selfie with no link to the release"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/42291683994882203.jpg",
+      "reason": "wrong-era",
+      "note": "glitter close-up, blonde Winter, other release"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/594545588314297030.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2021-11, before the teasers; Savage-period stage"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/960463058002046170.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2021-11, before the teasers; Savage-period stage"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/578642252133034807.jpg",
+      "reason": "wrong-era",
+      "note": "caption dated 21/10/2021, Savage"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/759982505904526190.jpg",
+      "reason": "wrong-era",
+      "note": "later shoot, black hair on pink"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/293015519518086133.jpg",
+      "reason": "wrong-era",
+      "note": "2022 Illusion / Girls stage styling, pink-blonde hair"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/62065301107987210.jpg",
+      "reason": "wrong-era",
+      "note": "2022 Illusion / Girls stage styling, pink-blonde hair"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/605241637461913252.jpg",
+      "reason": "wrong-era",
+      "note": "2022 Illusion / Girls stage styling, pink-blonde hair"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/735775657884748878.jpg",
+      "reason": "wrong-era",
+      "note": "synk dive shoot, purple hair"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/642396334393623955.jpg",
+      "reason": "edit",
+      "note": "caption says AI-made image"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/579134833361565098.png",
+      "reason": "edit",
+      "note": "Canva collage with name lettering"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/117726977749351229.jpg",
+      "reason": "merch",
+      "note": "fan poster with added lettering"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/598556606747723817.jpg",
+      "reason": "merch",
+      "note": "fan poster with added lettering"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/651333164891468094.jpg",
+      "reason": "merch",
+      "note": "Re:MASTERPIECE project poster with lettering"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/16325617393532633.jpg",
+      "reason": "edit",
+      "note": "music player mockup"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/637681628528865720.png",
+      "reason": "edit",
+      "note": "title lettering only, no photo"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/586312445279579580.jpg",
+      "reason": "edit",
+      "note": "meme text over the cover"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/728457308497220630.jpg",
+      "reason": "edit",
+      "note": "four-photo collage"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/578923727117995267.jpg",
+      "reason": "edit",
+      "note": "fan crop of the group teaser with cut-off members, reprocessed and watermarked"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/676314069060958075.jpg",
+      "reason": "watermark",
+      "note": "account name printed on the image"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/844495367637026386.png",
+      "reason": "watermark",
+      "note": "account name printed on the image"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/844495367640138932.jpg",
+      "reason": "watermark",
+      "note": "account name printed on the image"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/744993963394411950.jpg",
+      "reason": "watermark",
+      "note": "photocard scan with rounded white corners and a name across the subject"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/651685008617856089.jpg",
+      "reason": "watermark",
+      "note": "fan scan with the scanner name on the image"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/308707749475216861.jpg",
+      "reason": "watermark",
+      "note": "fan scan with the scanner name on the image"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/455145106112608200.jpg",
+      "reason": "watermark",
+      "note": "fan scan with the scanner name on the image"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/68747831212.jpg",
+      "reason": "watermark",
+      "note": "fan scan with the scanner name on the image"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/661888476518972394.jpg",
+      "reason": "watermark",
+      "note": "fan scan with the scanner name on the image"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/334814553568135583.jpg",
+      "reason": "watermark",
+      "note": "fan scan with the scanner name on the image"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/408279522494622687.jpg",
+      "reason": "watermark",
+      "note": "book scan with uploader text"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/408279522494622674.jpg",
+      "reason": "watermark",
+      "note": "book scan with uploader text"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/918030705308587309.jpg",
+      "reason": "watermark",
+      "note": "book scan with uploader text"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/210332245089627231.jpg",
+      "reason": "weak-group",
+      "note": "fisheye circle in a black field, faces tiny; the cropped version is kept"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/642748178098685285.jpg",
+      "reason": "weak-group",
+      "note": "fisheye circle in a black field, faces tiny; the cropped version is kept"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/511862313920292119.jpg",
+      "reason": "weak-group",
+      "note": "cover art rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/64246732177841882.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/688347124304467366.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/688347124304485450.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/372672937924278200.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/646266615288768264.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/688347124304467339.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/108508672264831894.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/1052012794178484634.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/20477373296880436.jpg",
+      "reason": "low-quality",
+      "note": "image is rotated sideways"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/715016878358469547.jpg",
+      "reason": "low-quality",
+      "note": "narrow full-body fancam strip, under 600 px wide"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/23995810508112217.jpg",
+      "reason": "low-quality",
+      "note": "narrow full-body fancam strip, under 600 px wide"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/581457001911133551.jpg",
+      "reason": "low-quality",
+      "note": "narrow full-body fancam strip, under 600 px wide"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/23995810508112213.jpg",
+      "reason": "low-quality",
+      "note": "narrow full-body fancam strip, under 600 px wide"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/332984966218014283.jpg",
+      "reason": "low-quality",
+      "note": "narrow full-body fancam strip, under 600 px wide"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/599049187968908780.jpg",
+      "reason": "low-quality",
+      "note": "narrow full-body fancam strip, under 600 px wide"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/1072701204972212628.jpg",
+      "reason": "low-quality",
+      "note": "narrow full-body fancam strip, under 600 px wide"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/373517362867421853.jpg",
+      "reason": "low-quality",
+      "note": "narrow full-body fancam strip, under 600 px wide"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/776589529508346658.jpg",
+      "reason": "low-quality",
+      "note": "over-sharpened MV still with blocky compression"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/997265911207415892.jpg",
+      "reason": "dupe",
+      "note": "same MV behind shot as pin 34973334598114266"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/568790627958462817.jpg",
+      "reason": "dupe",
+      "note": "same MV behind shot as pin 34973334598114266"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/854769204285267007.jpg",
+      "reason": "dupe",
+      "note": "same MV behind shot as pin 34973334598114266"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/1044764813529904022.jpg",
+      "reason": "dupe",
+      "note": "same MV frame as the kept close-up"
+    },
+    {
+      "file": "dreams-come-true/karina/pinterest/349169777375159603.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept van-interior teaser"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/674836325423173599.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept van-interior teaser"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/42080577761229292.jpg",
+      "reason": "watermark",
+      "note": "recoloured copy of the kept van teaser with a small \"KARINA Yaromi\" fan mark, top right"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/1031113277207520891.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept van teaser"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/454089574942691880.jpg",
+      "reason": "dupe",
+      "note": "narrow crop of the featured Karina teaser"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/758997343467362964.jpg",
+      "reason": "dupe",
+      "note": "same MV frame as pin 800514902524171471"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/968625832390260059.jpg",
+      "reason": "dupe",
+      "note": "same MV frame as pin 800514902524171471"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/93942342227061925.jpg",
+      "reason": "dupe",
+      "note": "same MV frame as pin 93942342227061927"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/308707749475080460.jpg",
+      "reason": "dupe",
+      "note": "same MV frame as pin 93942342227061927"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/641692646947545409.jpg",
+      "reason": "dupe",
+      "note": "smaller, wider version of the kept pillar teaser"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/833377106055979544.jpg",
+      "reason": "dupe",
+      "note": "featured Winter teaser with black bars"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/1114148395327414726.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept blue-light teaser"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/326229566771612592.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept blue-light teaser"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/876864989921739883.jpg",
+      "reason": "dupe",
+      "note": "crop of the kept blue-light teaser"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/466263367682586676.jpg",
+      "reason": "dupe",
+      "note": "kept full-body teaser with a watermark"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/3025924742206284.jpg",
+      "reason": "dupe",
+      "note": "bordered copy of the kept fisheye teaser"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/303570831143339782.jpg",
+      "reason": "dupe",
+      "note": "tight crop of the featured group teaser"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/156711262025643083.jpg",
+      "reason": "dupe",
+      "note": "same MV wing scene as the kept Winter image"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/661466264069335042.jpg",
+      "reason": "dupe",
+      "note": "tight crop of the featured Ningning teaser"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/1123648175805899308.jpg",
+      "reason": "dupe",
+      "note": "scan of the kept seated teaser"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/1026187465071639959.jpg",
+      "reason": "dupe",
+      "note": "same MV scene as pin 678002918921201322"
+    },
+    {
+      "file": "dreams-come-true/ningning/pinterest/597571444318510174.jpg",
+      "reason": "dupe",
+      "note": "same MV frame as pin 93942342227061962"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/3377768466697960.jpg",
+      "reason": "dupe",
+      "note": "taller wallpaper version of the kept overhead group shot"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/610026712064822157.jpg",
+      "reason": "dupe",
+      "note": "wide version of the kept greenhouse teaser, faces smaller"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/93942342227061891.jpg",
+      "reason": "dupe",
+      "note": "same MV frame as pin 121597258682571485"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/255086766387070171.jpg",
+      "reason": "low-quality",
+      "note": "phone photo of a printed page: paper texture, lifted blacks, 750x1044"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/97320041939660128.jpg",
+      "reason": "low-quality",
+      "note": "upscaled MV close-up: waxy skin, nails and fingers smeared into green blobs"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/511862313920280416.jpg",
+      "reason": "low-quality",
+      "note": "upscaled, cropped copy of the MV wing frame; the native frame is kept"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/588212401347485388.jpg",
+      "reason": "low-quality",
+      "note": "MV screenshot: motion-blurred arm, mid-word mouth, compression softness"
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/577516352237026697.jpg",
+      "reason": "dupe",
+      "note": "phone-wallpaper crop (853x1875) of the full official teaser now kept at 2500x3750"
+    }
+  ],
+  "currentSiteProblems": [
+    "Featured row is unmatched: Karina is a later promotional shoot (horned headpiece), Giselle is a watermarked fan scan (JELLYSELLE), Winter is the right teaser but a copy with black bars; only Ningning is a clean official teaser.",
+    "SMCU EXPRESS concept photos (purple train set) are shown for Karina and Giselle; they belong to the SMTOWN 2022 release, not this one.",
+    "Wrong-era stage photos on the page include a pre-2021 Karina stage, SMTOWN LIVE 2025 shots of Giselle and Winter, a 2026 concert shot of Giselle, and Savage-period Ningning stages.",
+    "A Canva collage of Winter is on the page.",
+    "All rejected images found on the page now: 1058627456161357848 (off-era-shoot), 511862313920293328 (off-era-shoot), 657877458080024428 (off-era-shoot), 594193744611055158 (off-era-shoot), 590534569936260036 (wrong-era), 621637554850289875 (wrong-era), 425168021087896596 (wrong-era), 642677809321217848 (wrong-era), 294774738120620803 (wrong-era), 210613720071489062 (wrong-era), 886153664220420322 (wrong-era), 744993963394112040 (wrong-era), 355854808087195933 (wrong-era), 648588783883195050 (wrong-era), 762234305719703009 (wrong-era), 594545588314297030 (wrong-era), 578642252133034807 (wrong-era), 759982505904526190 (wrong-era), 735775657884748878 (wrong-era), 579134833361565098 (edit), 637681628528865720 (edit), 578923727117995267 (edit), 651685008617856089 (watermark), 308707749475216861 (watermark), 455145106112608200 (watermark), 334814553568135583 (watermark), 408279522494622687 (watermark), 408279522494622674 (watermark), 918030705308587309 (watermark), 642748178098685285 (weak-group), 997265911207415892 (dupe), 568790627958462817 (dupe), 1044764813529904022 (dupe), 674836325423173599 (dupe), 42080577761229292 (dupe), 758997343467362964 (dupe), 968625832390260059 (dupe), 93942342227061925 (dupe), 833377106055979544 (dupe), 876864989921739883 (dupe), 661466264069335042 (dupe), 597571444318510174 (dupe), 3377768466697960 (dupe), 610026712064822157 (dupe)"
+  ],
+  "confidence": "high for the featured set and the teaser photos, which were compared with published official copies; medium for some rejects, where the exact other release was inferred from styling (the second fairy shoot, pins 11610911541009244 and 210613720071489062, and the skull-top stage were not identified).",
+  "focus": {
+    "karina": "50% 0%",
+    "giselle": "50% 0%",
+    "winter": "50% 40%",
+    "ningning": "50% 35%"
+  },
+  "wanted": [],
+  "resolved": true,
+  "resolution": [
+    {
+      "point": "Featured set: greenhouse teasers or the streetwear batch",
+      "raisedBy": "fable",
+      "decision": "Kept the greenhouse four.",
+      "why": "Built both rows at 3:4. The streetwear row is not more uniform: Giselle is small in the frame, Winter is a close-up, Ningning is on a different set (speaker wall, warm orange light) while the others are at the van, and the colour runs from cold blue to orange. The greenhouse row shares set, dresses and lilac haze and matches the group hero."
+    },
+    {
+      "point": "Scale jump in the greenhouse row",
+      "raisedBy": "both",
+      "decision": "Added focus values: Karina and Giselle 0%, Winter 40%, Ningning 35%.",
+      "why": "At the default 22% the eye lines spread over about 13% of the card height; with these values about 8%, and no head is cut. object-position only slides a 2:3 file in a 3:4 card, so the face sizes stay different. A half-body Ningning from the same batch was tried and left Winter as the only close-up, with a warmer grade."
+    },
+    {
+      "point": "Karina and Ningning featured files are weak copies",
+      "raisedBy": "fable",
+      "decision": "Kept both, listed the official copies under wanted.",
+      "why": "Zoomed crops beside the Soompi copies: Karina has JPEG noise, Ningning has upscaling marks in the eyes and skin. Neither shows at card size."
+    },
+    {
+      "point": "keep.karina 255086766387070171 is a photo of a printed page",
+      "raisedBy": "both",
+      "decision": "Rejected; 730709108321332606 takes its place.",
+      "why": "Paper texture and lifted blacks are plain at full size. The replacement is a sharp 1364x2048 stage photo in the same outfit; it has a small broadcaster logo in the bottom corner and part of another member at the left edge."
+    },
+    {
+      "point": "keep.giselle 97320041939660128 is upscaled",
+      "raisedBy": "both",
+      "decision": "Rejected, not replaced.",
+      "why": "Waxy skin and smeared green nails; six keeps remain."
+    },
+    {
+      "point": "keep.winter 511862313920280416 is upscaled",
+      "raisedBy": "both",
+      "decision": "Rejected; the native frame 36239971991316972 moves from reject to keep.",
+      "why": "The native 1080x1080 frame is softer when zoomed but natural, and shows the whole wing."
+    },
+    {
+      "point": "keep.winter 588212401347485388 is a weak MV screenshot",
+      "raisedBy": "fable (sonnet confirmed it)",
+      "decision": "Rejected.",
+      "why": "The arm is motion-blurred and the mouth mid-word; the fisheye teaser already covers the speaker wall."
+    },
+    {
+      "point": "keep.ningning 97038566962984777 is only 665x1000",
+      "raisedBy": "fable",
+      "decision": "Kept, moved to last.",
+      "why": "Clean and sharp at its size, and the only stage photo of Ningning in the pastel dress."
+    },
+    {
+      "point": "Add group/450430400247111843 to keep.group",
+      "raisedBy": "sonnet",
+      "decision": "Not added; left unrejected as a spare.",
+      "why": "A clean photo, but the same four in nearly the same seated arrangement as the single art already kept, and the group list is at its cap of six."
+    },
+    {
+      "point": "Reject label on group/42080577761229292",
+      "raisedBy": "fable",
+      "decision": "Still rejected; reason changed from dupe to watermark.",
+      "why": "It is a recoloured copy with a fan mark in the top right corner, not a crop."
+    },
+    {
+      "point": "keep.winter 577516352237026697 is a phone-wallpaper crop",
+      "raisedBy": "resolver",
+      "decision": "Swapped for giselle/pinterest/952441021188261695.webp.",
+      "why": "That file is the full official teaser at 2500x3750, clean. It was left off the contact sheets because it is stored in the giselle folder; its caption and the picture both say Winter."
+    }
+  ],
+  "crossEra": [],
+  "standee": {
+    "karina": "dreams-come-true/karina/pinterest/650348002449256669.jpg",
+    "giselle": "dreams-come-true/giselle/pinterest/93942342227061963.jpg",
+    "winter": "dreams-come-true/winter/standee/594193744611054968-thigh.jpg",
+    "ningning": "dreams-come-true/ningning/pinterest/825355069256527279.jpg"
+  },
+  "standeeNote": "Karina: backstage photo in the stage outfit against a plain red wall, thigh-up, body turned to the side with her face and eyes to the camera; replaces a stage photo with a headset microphone, and the official photos are seated, too small or black on black. Giselle: official MV still in the greenhouse dress, hip-up and square on with eyes on the lens; changed to an official, forward-facing photo. Winter: backstage photo in the Inkigayo stage outfit against a plain curtain, thigh-up, hands on hips, eyes on the lens; kept because plants cover one boot in the full-length official greenhouse photo. Ningning: official MV still in the blue greenhouse dress, waist-up and square on with eyes on the lens; changed to match Giselle's photo.",
+  "folded": true,
+  "similarityChecked": true,
+  "similarityNote": "One photo left the Giselle list (a second mid-length greenhouse frame in the same dress as her portrait); no photos left the Karina, Winter, Ningning or group lists. All five lists were reordered so the same outfit or backdrop does not sit side by side."
+}

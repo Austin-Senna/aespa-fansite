@@ -1,0 +1,45 @@
+{
+  "slug": "attitude",
+  "reviewer": "fable",
+  "eraLook": "ATTITUDE (6 March 2026) is a Japanese digital single and the Kill Blue anime opening, with no SMTOWN MV, no per-member teasers and no concept-photo batch that I could find. The only image made for the release is the jacket: black distressed ATTITUDE lettering and bullet holes in cracked glass on a pink-to-blue gradient, no members. Live, it was the second song of the April 2026 Osaka and Tokyo dome shows (Real Sound's Tokyo Dome report: Armageddon, then ATTITUDE and Kill It); Winter had orange hair at those shows.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": false,
+    "note": "The auditor's main conclusion holds: after reading all 23 contact sheets I found no matched four and no per-member ATTITUDE portraits, so nulls for Karina, Giselle and Ningning are right and featuredMatched=false is honest. I disagree on the two slots that were filled. (1) The Winter portrait is a single smoothed 797px stage frame whose link to ATTITUDE is not supported by the pool, and one stage shot cannot make a row anyway, so it should be null. (2) The violet group photo is an official press image that ran with ATTITUDE coverage, but it was shot in 2025 in Rich Man styling, and it is a 1440x810, 134 KB landscape. The jacket is the only release-native image and is 2400x2400, so it is the better hero. Do not crop four portraits out of the violet photo as the auditor suggests: they would be Rich Man portraits about 350px wide.",
+    "proposed": {
+      "karina": null,
+      "giselle": null,
+      "winter": null,
+      "ningning": null,
+      "group": "attitude/group/pinterest/837036280787179232.webp"
+    }
+  },
+  "issues": [
+    {
+      "file": "attitude/group/pinterest/4606478842519750272.jpg",
+      "slot": "featured.group",
+      "problem": "wrong-era",
+      "evidence": "Real photo, all four members, clean, and the pin's origin link is a March 2026 euphoriazine article on ATTITUDE, so it did run with this release. But the shoot is older. Winter's black and blonde streaked hair and Hysteric Glamour tank are identical in attitude/winter/pinterest/579697783325400978.jpg, pinned 2025-09 in front of a drum kit; Ningning's dark red velvet blazer with the cluster of badges is identical in attitude/ningning/pinterest/950189221392855895.jpg (pinned 2025-09, drum kit) and 719379740519057215.jpg (pinned 2025-08). The auditor rejected those three as Rich Man for exactly this reason, then kept the group frame from the same styling as 'the real ATTITUDE group photo'. It is a Rich Man-era artist photo reused by press. Also only 1440x810 and 134 KB, landscape, which is thin for a hero. If kept at all it belongs second in keep.group with a caption saying it is the press photo, or on the Rich Man page.",
+      "replacement": "attitude/group/pinterest/837036280787179232.webp"
+    },
+    {
+      "file": "attitude/winter/pinterest/1097471002985380382.png",
+      "slot": "featured.winter",
+      "problem": "not-matched",
+      "evidence": "Stage photo: orange hair, black studded cropped leather jacket, leather mini skirt, fingerless glove, LED wall with red and yellow blobs. Pin title is only 'AESPA world tour Synk: Aexis Line', pinned 2026-05; nothing names ATTITUDE. The auditor's claim that this is the ATTITUDE outfit is not supported by the pool: the two dated dome photos of Winter, 304133781109792220.jpg (260411 Osaka day 1) and 97038566967769343.jpg (260425 Tokyo day 1), both show a black cut-out bodysuit with a black blazer and thigh boots, and ATTITUDE was the second song of the show. I could not confirm either outfit against ATTITUDE footage, so this is unverified, not disproven. A lone stage frame also cannot be a 'members in this era' row.",
+      "replacement": null
+    },
+    {
+      "file": "attitude/winter/pinterest/1097471002985380382.png",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "797x1154 PNG with waxy, over-smoothed skin and painted-looking hair strands: an upscaled or AI-enhanced repost. Orange hair does place it in spring 2026, so the era is plausible, but the song is unverified (see above). Keep only if the page needs a live image and the caption says 'aeXIS LINE dome tour, April 2026' and not 'ATTITUDE stage'.",
+      "replacement": null
+    }
+  ],
+  "additions": [],
+  "confirmed": [
+    "attitude/group/pinterest/837036280787179232.webp"
+  ],
+  "confidence": "High that the pool holds no matched four and no per-member ATTITUDE imagery: I read every contact sheet and found no era-correct photo wrongly rejected. High that the jacket is correct (pin text 'aespa - ATTITUDE, 2026.03.06', clean 2400x2400, no watermark). High that the violet group photo comes from the 2025 Rich Man styling, based on three pool images with 2025 pin dates showing the same garments; medium on whether SM issued it as the official ATTITUDE artist photo, since I could not open the Japanese press pages that would show it. Medium-low on which dome outfit ATTITUDE was performed in: I found the song's position in the set list but no source describing the costume. Two reject notes are inaccurate though the rejections stand: Karina 766526799125678523.jpg is not 'face cropped off' (it is a sharp 1847x2824 frame, face fully visible, black cut-out halter against a red screen), but her full fringe matches the later COMPLaeXITY tour photos and not her April 2026 airport photo, so it is probably not from the dome shows; and Winter 97038566967769343.jpg and 304133781109792220.jpg are labelled 'a different number from ATTITUDE', which the auditor had no evidence for, but both carry a fansite watermark across the body so they stay out."
+}

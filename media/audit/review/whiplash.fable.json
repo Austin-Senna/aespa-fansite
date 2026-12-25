@@ -1,0 +1,119 @@
+{
+  "slug": "whiplash",
+  "reviewer": "fable",
+  "eraLook": "Whiplash (2024-10-21) is black-on-white techno runway styling: black tactical and leather outfits, black or dark-plum lipstick, chrome visor sunglasses and metal claw nails. Teasers ran 7 to 17 October in named batches: 'Unbeatable Beat' (blown-out white studio with a chrome DJ-deck craft; Karina very long black hair with burgundy ends, Giselle long pink, Winter choppy black bob, Ningning slicked ponytail and silver chest plate), 'Unstoppable Speed' (dark teal studio, glossy outfits, Winter in a red bob, Karina in a red visor, Giselle in a black wig and silver dress), 'Unforgettable' (outdoor hilltop, hard sun, deep blue sky, 032c black outfits), plus a camouflage set on yellow and an orange-backdrop set. This matches the auditor's signatures; I found nothing in them to correct.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "The batch choice is right and featuredMatched is honest: all four are the 'Unbeatable Beat' white studio, black outfits, dark lips, eyes visible, portrait, and each outfit is the one that member wears in the group hero. Side by side a stranger sees a set. The weakness is file quality, not matching: Karina and Giselle are clean 2.7k-px 3:4 originals, Winter is a soft 1168x1752 103 KB copy and Ningning is a glowy, sharpened 1239x1920 scan. I recommend one swap, Winter to whiplash/winter/pinterest/440930619791428798.jpg (2023x2696, 3:4, same shoot and outfit, eyes visible), which matches the Karina and Giselle files in grade and sharpness; the cost is a crouching pose instead of standing. No better eyes-visible Ningning exists in the pool. The yellow camouflage fallback is also a true matched set, but its Karina file (403353710396846911) is AI-upscaled with waxy skin, so keep it as fallback only.",
+    "proposed": {
+      "karina": "whiplash/karina/pinterest/372602569190211023.jpg",
+      "giselle": "whiplash/giselle/pinterest/426364289746363019.jpg",
+      "winter": "whiplash/winter/pinterest/440930619791428798.jpg",
+      "ningning": "whiplash/ningning/pinterest/379498706120089360.jpg",
+      "group": "whiplash/group/pinterest/211174978597605.jpg"
+    }
+  },
+  "issues": [
+    {
+      "file": "whiplash/winter/pinterest/150307706314378276.jpg",
+      "slot": "featured.winter",
+      "problem": "low-quality",
+      "evidence": "Right shoot (white studio, black bob, feathered leather jacket over one shoulder, wire visor, plum lip) but the file is 1168x1752 at 103 KB, hazy and soft, with no pin text. Next to the 2778x3703 Karina and 2730x3641 Giselle it reads as a lower-grade copy. Era and member are correct; only quality is at issue.",
+      "replacement": "whiplash/winter/pinterest/440930619791428798.jpg"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/379498706120089360.jpg",
+      "slot": "featured.ningning",
+      "problem": "low-quality",
+      "evidence": "Correct image (pin text 'Whiplash Unbeatable Beat #NINGNING'; silver chest plate, slicked ponytail, black lip) but it is a re-processed copy: bloom around the body, over-sharpened skin, a dark hairline on the right edge, 1239x1920 at 132 KB. Acceptable because the pool has no cleaner eyes-visible Ningning from this shoot; the clean 2607x4096 file whiplash/group/pinterest/62557882319979403.jpg hides her eyes behind a visor. Crop the right edge.",
+      "replacement": null
+    },
+    {
+      "file": "whiplash/group/pinterest/23081016836950906.jpg",
+      "slot": "keep.group",
+      "problem": "edit",
+      "evidence": "Pin title 'Aespa whiplash wallpaper lockscreen' with wallpaper hashtags. It is the official four-shot recut to 9:16: the top 45% is empty grey backdrop, Karina and Winter are cut at the bottom edge, and it is soft at 1080x1920 and 104 KB. The brief rejects wallpapers; the auditor rejected the sibling wallpapers 120682465014726300 and 15833036183873388 as edits but kept this one.",
+      "replacement": null
+    },
+    {
+      "file": "whiplash/group/pinterest/210332245094299644.jpg",
+      "slot": "keep.group",
+      "problem": "weak-group",
+      "evidence": "1200x675 at 74 KB. Four full-body figures in a 16:9 frame, each about 150 px wide with smeared faces and upscaling haze. Official line-up, but too small and soft to show as a gallery card.",
+      "replacement": null
+    },
+    {
+      "file": "whiplash/group/pinterest/211174978597605.jpg",
+      "slot": "featured.group",
+      "problem": "low-quality",
+      "evidence": "Correct official group shot of all four in the white-studio outfits and well composed, but AI-upscaled: waxy, redrawn faces at full size and blotchy backdrop. Still the best hero in the pool (the only sharp alternative, 44965696275095429, is a black-and-white landscape with every face behind sunglasses). Keep it, but serve it no larger than about 1300 px wide so the upscaling does not show.",
+      "replacement": null
+    },
+    {
+      "file": "whiplash/karina/pinterest/84442561757336926.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "Upscaled video frame (pin title 'WISHPLASH M/V', manifest flag 'unverified', 114 KB for 1567x2785): soft face, smeared tulle and boots, two-thirds empty grey. Outfit matches the white-studio look (thigh bands, tulle train), so the era is right; it is the weakest Karina keep and can be dropped without loss.",
+      "replacement": null
+    },
+    {
+      "file": "whiplash/winter/pinterest/309059593198403554.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "Behind-the-scenes phone snap on the MV set (studio lights and scaffold stairs, bare face styling, no dark lip), upscaled and smeared at 1264x1640, cropped at the thighs. Era and member are right, but it is not an MV still and it is the third image of the same black-bob leather outfit in this list.",
+      "replacement": null
+    },
+    {
+      "file": "whiplash/ningning/pinterest/385198574398571231.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "720x1280 tight crop of the 'Unstoppable Speed' close-up; hair and blue-framed glasses cover most of the face. Smallest file in the keep lists.",
+      "replacement": "whiplash/ningning/pinterest/336433034684413640.jpg"
+    }
+  ],
+  "additions": [
+    {
+      "file": "whiplash/winter/pinterest/440930619791428798.jpg",
+      "slot": "keep.winter",
+      "why": "Official 'Unbeatable Beat' white-studio portrait, 2023x2696, sharp, eyes visible. It is in neither keep nor reject, although the auditor rejected 22306960650347188 as a duplicate of it. Better than the featured Winter file and far better than the behind-the-scenes snap 309059593198403554."
+    },
+    {
+      "file": "whiplash/ningning/pinterest/336433034684413640.jpg",
+      "slot": "keep.ningning",
+      "why": "Rejected for a 'scanner handle bottom left', but the handle is one small faint line in the corner of a 3500x3500 scan, well clear of the subject and removed by any crop. It is the only 'Unstoppable Speed' Ningning in the pool with her whole face visible (teal backdrop, patent black dress, blue claw nails) and clearly beats the kept 385198574398571231."
+    },
+    {
+      "file": "whiplash/ningning/pinterest/449585975323756344.jpg",
+      "slot": "keep.ningning",
+      "why": "'Unstoppable Speed' full-body (teal studio, navy leggings, strapped stilettos, blue glasses), 1163x1783, clean, no text. Ningning has only six keeps and no full-body teal shot; this adds the set properly."
+    }
+  ],
+  "confirmed": [
+    "whiplash/karina/pinterest/372602569190211023.jpg",
+    "whiplash/karina/pinterest/403353710396846911.jpg",
+    "whiplash/karina/pinterest/607493437268794307.jpg",
+    "whiplash/karina/pinterest/842595411578050405.jpg",
+    "whiplash/karina/pinterest/344525440266666664.jpg",
+    "whiplash/karina/pinterest/484348134944926698.jpg",
+    "whiplash/karina/pinterest/598064025550265033.jpg",
+    "whiplash/giselle/pinterest/426364289746363019.jpg",
+    "whiplash/giselle/pinterest/20125529579236121.jpg",
+    "whiplash/giselle/pinterest/599893612901905199.jpg",
+    "whiplash/giselle/pinterest/589971619974549418.jpg",
+    "whiplash/giselle/pinterest/109986415893430879.jpg",
+    "whiplash/giselle/pinterest/837036280775910924.jpg",
+    "whiplash/giselle/pinterest/245235142206179908.jpg",
+    "whiplash/winter/pinterest/624170829644461332.jpg",
+    "whiplash/winter/pinterest/41376890330265646.jpg",
+    "whiplash/winter/pinterest/626281891977710368.jpg",
+    "whiplash/group/pinterest/34269647161194973.jpg",
+    "whiplash/winter/pinterest/180003317636117399.jpg",
+    "whiplash/ningning/pinterest/440930619791428862.jpg",
+    "whiplash/group/pinterest/42925002694586588.jpg",
+    "whiplash/group/pinterest/62557882319979403.jpg",
+    "whiplash/ningning/pinterest/645281452898021227.jpg",
+    "whiplash/group/pinterest/44965696275095429.jpg"
+  ],
+  "confidence": "High on era, member and real-photo checks: every featured and keep file was opened at full size and each matches a known Whiplash set by outfit, hair and backdrop, with no fan art, collage or wrong-era image among them; all 27 contact sheets were read. High on the quality findings, which rest on file size and what is visible at full size. Medium on the Winter featured swap, which trades pose consistency (standing) for file quality, a judgement call. Medium on stage shots (Karina 598064025550265033, Giselle 245235142206179908, Winter 180003317636117399, Ningning 645281452898021227): Karina's is titled '241027 Whiplash at SBS Inkigayo' Winter's and Ningning's share its light-bar stage and stitched black outfits, Giselle's is a blurred-light stage close-up in black mesh, and only Karina's carries a date. Batch names come from pin titles; web search confirmed the batch names and dates, not image-by-image styling. Giselle's black-wig silver-dress 'Unstoppable Speed' identity rests on folder, a Giselle fan handle on sibling copies and elimination, not on a caption on the kept file."
+}

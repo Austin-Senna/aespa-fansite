@@ -8,7 +8,6 @@
   --display:"Saira Condensed",system-ui,sans-serif;
   --serif:"Cormorant Garamond",Georgia,serif;
   --sans:"Inter",system-ui,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,monospace;
   --hud:52px; --gap:clamp(56px,8vw,112px);
   --gutter:clamp(16px,4vw,56px);
 }

@@ -1,0 +1,115 @@
+{
+  "slug": "forever",
+  "reviewer": "fable",
+  "eraLook": "Forever (digital single, 2021-02-05; teasers 02-01 to 02-04) has two official photo looks. One is a soft-focus studio shoot on saturated gradient backdrops with prism flares and kaleidoscope close-ups: Karina in a navy blazer with a gold brooch and plaid skirt on orange-red, Giselle in crescent-print denim on blue-violet bokeh, Winter with a dark beret and long straight honey-blonde hair on pink, Ningning in a lilac ribbed cardigan on pink-orange. The other is the white and ice-blue snow-globe set (ice heart, crescent moon, butterfly) with 'MIKYAKIM COUTURE' sequin and fleece outfits; the MV adds a bedroom with a floral sofa, gifts and a cake, and the performance videos use white knits and a cabin with a chandelier. All members have dark hair except Winter. This agrees with the auditor's signatures.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four opened at full size. Each carries the official name mark top left and the ae logo top right, same soft gradient-backdrop shoot, same prism flare treatment, all 2:3 portrait, all seated or crouched. featuredMatched=true is honest. Two caveats that do not change the verdict: Ningning's file is a tighter bust-to-knee crop and smaller (1281x1920) than the other three (2000x2997, three-quarter length), and Giselle's backdrop is blue-violet against three warm ones, which is how SM shot it. Winter's file sits in the group folder but is plainly Winter (name mark, beret, blonde). Group hero 594264113331889235 is a genuine 2021 print scan (aespa logo, '(C) 2021 SM ENTERTAINMENT', tiny scanner credit bottom right) in the snow-globe sequin outfits, portrait 1288x2048, all four faces large; it is a tight crop that clips the top of Giselle's head and has scan softness, but it beats the official landscape teaser 589408669991814777 as a hero because faces there are tiny. No better hero in the sheets."
+  },
+  "issues": [
+    {
+      "file": "forever/karina/pinterest/373517362867421881.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "Performance-video frame (white one-shoulder knit, mic, blue globe behind) run through an AI upscaler: waxy poreless skin, painted hair strands, smeared knit texture. 1080x1292.",
+      "replacement": "forever/karina/pinterest/782007922813738741.jpg"
+    },
+    {
+      "file": "forever/karina/pinterest/58828338873091423.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "Cozy Winter Cabin performance frame (fair-isle knit, updo, chandelier). Era is right, but it is an 809x1080 upscaled video grab with smeared face and knit pattern. Second waxy performance grab in a row at the end of the list.",
+      "replacement": null
+    },
+    {
+      "file": "forever/karina/pinterest/756886281126169658.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "Real gradient-shoot frame (crouching, blazer, argyle socks, Superstars) but only 720x1280, a 9:16 phone-wallpaper crop with JPEG softness and no official marks. Placed second in the list, ahead of 2000px official files.",
+      "replacement": null
+    },
+    {
+      "file": "forever/winter/pinterest/75998312459074316.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "Snow-globe MV frame (gold sequin halter, white fur) heavily AI-upscaled: plastic skin, sequins turned to blobs, over-sharpened hair. A clean un-upscaled 1080x1080 frame of the same look exists.",
+      "replacement": "forever/winter/pinterest/6122149483345457.jpg"
+    },
+    {
+      "file": "forever/group/pinterest/327848047888352630.jpg",
+      "slot": "keep.winter",
+      "problem": "dupe",
+      "evidence": "Print scan of Winter lying on her front, chin on both hands, beret, pink backdrop: the same pose and moment as 589408669991814799 kept directly above it, only the gaze differs. Smaller (748x1200) with a scanner credit. Third pink gradient frame in the list.",
+      "replacement": null
+    },
+    {
+      "file": "forever/group/pinterest/644225921696749558.jpg",
+      "slot": "keep.group",
+      "problem": "low-quality",
+      "evidence": "Snow-globe MV group frame, all four seated by the ice heart, but AI-upscaled: faces are smoothed and slightly redrawn (Winter and Ningning most). 1571x1152.",
+      "replacement": "forever/group/pinterest/6122149483345455.jpg"
+    },
+    {
+      "file": "forever/group/pinterest/731975745688315003.jpg",
+      "slot": "keep.group",
+      "problem": "dupe",
+      "evidence": "Wide bedroom MV frame, all four on the floral sofa with gifts and cake: the same scene, outfits and seating as 49398927154203221 two places above. In this one the faces are tiny and three members look away; the closer frame is the better of the pair.",
+      "replacement": null
+    },
+    {
+      "file": "forever/group/pinterest/606437906081680425.jpg",
+      "slot": "keep.group",
+      "problem": "weak-group",
+      "evidence": "Glitter Snowball performance video frame (white knits). All four present and 1920x1080, but it is a mid-choreography grab: Ningning's eyes are closed, Winter's mic and hands cover her lower face, Karina is mid-blink. Era-correct, not a composed group shot.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "forever/karina/pinterest/782007922813738741.jpg",
+      "slot": "keep.karina",
+      "why": "Clean 1200x1200 MV frame of Karina smiling in the blue sequin snow-globe outfit by the ice heart, natural skin texture, no upscaling, no black bar (the barred sibling 782007922813738746 was rightly rejected). keep.karina currently has no snow-globe look at all, and this is sharper than both kept performance grabs."
+    },
+    {
+      "file": "forever/winter/pinterest/6122149483345457.jpg",
+      "slot": "keep.winter",
+      "why": "Clean 1080x1080 MV close-up of Winter in the gold sequin top against the prism star, not upscaled. Same look as the kept 75998312459074316 but with real texture."
+    },
+    {
+      "file": "forever/group/pinterest/6122149483345455.jpg",
+      "slot": "keep.group",
+      "why": "1957x1125 MV frame of all four standing at the white mic stands in front of the ice heart, faces large and natural, only a small SM logo top right. Not upscaled, unlike the kept 644225921696749558."
+    }
+  ],
+  "confirmed": [
+    "forever/karina/pinterest/927811960734867056.jpg",
+    "forever/giselle/pinterest/589408669991814784.jpg",
+    "forever/group/pinterest/589408669991814803.jpg",
+    "forever/ningning/pinterest/722827808980507962.jpg",
+    "forever/group/pinterest/594264113331889235.jpg",
+    "forever/karina/pinterest/11822017762663874.jpg",
+    "forever/group/pinterest/409475791127725240.jpg",
+    "forever/karina/pinterest/6122149483345451.jpg",
+    "forever/group/pinterest/626774473203901462.jpg",
+    "forever/giselle/pinterest/373517362867421665.jpg",
+    "forever/giselle/pinterest/409475791127729739.jpg",
+    "forever/giselle/pinterest/373517362867421661.jpg",
+    "forever/giselle/pinterest/373517362867421681.jpg",
+    "forever/giselle/pinterest/373517362867421685.jpg",
+    "forever/group/pinterest/589408669991814799.jpg",
+    "forever/group/pinterest/373517362867421577.jpg",
+    "forever/winter/pinterest/409475791127727369.jpg",
+    "forever/winter/pinterest/257268197452962699.jpg",
+    "forever/winter/pinterest/350014202300919417.jpg",
+    "forever/group/pinterest/160440805469519336.jpg",
+    "forever/group/pinterest/706994841549683718.jpg",
+    "forever/ningning/pinterest/409475791127726203.jpg",
+    "forever/ningning/pinterest/754564112567050287.jpg",
+    "forever/ningning/pinterest/604960162476066457.jpg",
+    "forever/ningning/pinterest/731975745688314789.jpg",
+    "forever/group/pinterest/589408669991814777.jpg",
+    "forever/group/pinterest/49398927154203221.jpg"
+  ],
+  "confidence": "High for the featured set, the hero and era attribution: every featured and keep file (35) was opened at full size, and all 30 contact sheets were read. No wrong-era, fan-art, edit or wrong-member file is in featured or keep. The eight issues are quality and duplication only; the upscaling calls are judged by eye (waxy skin, redrawn sequins and knit), not measured. Minor points not raised as issues: giselle 373517362867421685 and ningning 604960162476066457 are small landscape MV screenshots (about 1260x717 and 1200x675) with the SM logo in the corner; karina 6122149483345451 and giselle 373517362867421681 are mildly smoothed. I found no era-correct photo wrongly rejected; the good Forever frames the auditor skipped are unlisted, not in reject. The pool has no white-set official teaser for Karina, so a second matched set (white snow-globe teasers) is not possible. Web search confirmed dates and the snow-globe concept but not outfit details; outfits were established from the name-marked official files in the pool."
+}

@@ -50,14 +50,6 @@
       "member": null
     },
     {
-      "ytId": "rrlJroR3v0k",
-      "title": "aespa(에스파) - Rich Man Demo Ver. 데모 버전 [원곡]",
-      "channel": "데이모",
-      "kind": "other",
-      "views": 1313621,
-      "member": null
-    },
-    {
       "ytId": "0vPlpfxyaXQ",
       "title": "aespa 에스파 'Rich Man (English Ver.)' Live Stage @Amazon Music Live",
       "channel": "aespa",
@@ -103,114 +95,16 @@
       {
         "member": "karina",
         "kind": "local",
-        "src": "media/rich-man/karina/karina-30bbb27913.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Karina_at_Mise-en-Scene_event_on_19022026_(2).png",
-        "credit": "티비텐 TV10",
-        "width": 1968,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/karina/karina-30bbb27913-480.webp",
-          "w960": "media/rich-man/karina/karina-30bbb27913-960.webp"
-        }
-      },
-      {
-        "member": "karina",
-        "kind": "local",
-        "src": "media/rich-man/karina/karina-eadaf28f0c.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Karina_at_Mise-en-Scene_event_on_19022026_(3).png",
-        "credit": "티비텐 TV10",
-        "width": 1547,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/karina/karina-eadaf28f0c-480.webp",
-          "w960": "media/rich-man/karina/karina-eadaf28f0c-960.webp"
-        }
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/ba/63/30/ba63304dbba1a949edb6f10d12f4afb5.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/641833384436848816/",
-        "credit": "pinterest:iconekpop",
-        "width": 4096,
-        "height": 2731,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/3b/4f/c4/3b4fc4c6cf48a13b01b8cd343541bb97.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/597852919329103728/",
-        "credit": "pinterest:kkam0000_",
-        "width": 3024,
-        "height": 4032,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/cc/d6/e3/ccd6e319cb00a3d9e760824b79f7190f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/695524736242209514/",
-        "credit": "pinterest:showzaxx",
+        "src": "media/rich-man/karina/karina-63a4e372f0.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
         "width": 2731,
         "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/24/37/db/2437db5f4e2dcb797960d44a4f528ea5.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/411164641007590081/",
-        "credit": "pinterest:moonxfaces",
-        "width": 2730,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/51/50/8f/51508f1c6977b499427e5253599d91b1.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/342132902971772911/",
-        "credit": "pinterest:teragamefree",
-        "width": 2730,
-        "height": 3790,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/fc/ad/e2/fcade2f9a2be96cd7aa6fc7cb0c48302.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/41376890330269521/",
-        "credit": "pinterest:dionnefearon",
-        "width": 2730,
-        "height": 3641,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/22/f9/66/22f96603809b7b37eba14dca0ed6a72e.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/586734657761452120/",
-        "credit": "pinterest:kuku2ku",
-        "width": 2730,
-        "height": 3641,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/53/55/dd/5355dd2d31c0dc22066b33f226dab18f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/610378555812977434/",
-        "credit": "pinterest:m1m4k",
-        "width": 2730,
-        "height": 3641,
-        "tags": []
+        "tags": [],
+        "variants": {
+          "w480": "media/rich-man/karina/karina-63a4e372f0-480.webp",
+          "w960": "media/rich-man/karina/karina-63a4e372f0-960.webp"
+        }
       },
       {
         "member": "karina",
@@ -225,131 +119,41 @@
       {
         "member": "karina",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/fb/70/28/fb702822e01022b316ad7f15b642db0c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1829656095101365/",
-        "credit": "pinterest:magaliehu",
-        "width": 2448,
-        "height": 3060,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/5a/77/50/5a775079224d60eba4af2c194c1cf2ef.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/124623114683629930/",
-        "credit": "pinterest:gensai1582",
-        "width": 2304,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/8e/6d/b1/8e6db16633dab19f7490519102150a7d.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/450922981463620953/",
-        "credit": "pinterest:GGKPop1881",
-        "width": 2304,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/90/26/47/902647b6ca57cc205ee1e4f3091319d4.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/41376890330284474/",
-        "credit": "pinterest:dionnefearon",
-        "width": 2226,
-        "height": 3866,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/5f/66/2f/5f662fc4e01a762cfd1eb658b35ffb6b.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/384143043238863769/",
-        "credit": "pinterest:meltedmargarine",
-        "width": 2192,
-        "height": 2192,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/47/86/60/4786606ee801504196e67c99c2b0e476.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/59743132553814257/",
-        "credit": "pinterest:quimaidah",
-        "width": 2049,
-        "height": 2732,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/74/1c/ee/741ceee5a0e9b36de14a2d74a00e1f76.png",
-        "pageUrl": "https://www.pinterest.com/pin/531706299780904263/",
-        "credit": "pinterest:Hikari628",
-        "width": 2048,
+        "remote": "https://i.pinimg.com/originals/8a/6b/14/8a6b1402e4a565392b0eb2c509efb8c8.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/414260865746485070/",
+        "credit": "pinterest:maandork",
+        "width": 1366,
         "height": 2048,
         "tags": []
       },
       {
         "member": "karina",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/2b/02/e8/2b02e82a667ee8ffdb7ae2fcfae401b8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/41376890330269510/",
-        "credit": "pinterest:dionnefearon",
-        "width": 2044,
-        "height": 2724,
+        "remote": "https://i.pinimg.com/originals/b8/76/a9/b876a9caff63949d4d5a77c378b45d10.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/149463281379055997/",
+        "credit": "pinterest:ellagzv",
+        "width": 1604,
+        "height": 1080,
         "tags": []
       },
       {
         "member": "karina",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/f8/00/8c/f8008c2ac495078583f5574d91f13eb7.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/826129125442346437/",
-        "credit": "pinterest:kanyapachza123",
-        "width": 1935,
-        "height": 1936,
+        "remote": "https://i.pinimg.com/originals/6b/42/0d/6b420d5d772efd3bc4b647e105e37124.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/651614639874493903/",
+        "credit": "pinterest:nohsungiez",
+        "width": 1358,
+        "height": 2048,
         "tags": []
       },
       {
         "member": "karina",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/7d/0a/b5/7d0ab5b80a7fb4024fc6e4e813b6ddf3.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/685884218290940549/",
-        "credit": "pinterest:hwangmiyoung890",
-        "width": 1800,
-        "height": 2700,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/eb/88/73/eb8873ec544ad74035e3e2098aeee6e5.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/839569555574691017/",
-        "credit": "pinterest:juanrepubblich",
-        "width": 1800,
-        "height": 2700,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/49/8c/4d/498c4d94323c214336bae5d28faabf48.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/26599454045850845/",
-        "credit": "pinterest:shing951",
-        "width": 1779,
-        "height": 2767,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/f9/15/da/f915da8e8d23736334c9cfd4face2145.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/347269821291399061/",
-        "credit": "pinterest:M_llacsaa",
-        "width": 1776,
-        "height": 2664,
+        "remote": "https://i.pinimg.com/originals/78/a9/18/78a918144175e6fe6bcace1d4b4017b7.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/584623595418209447/",
+        "credit": "pinterest:gd111410",
+        "width": 736,
+        "height": 1103,
         "tags": []
       }
     ],
@@ -357,301 +161,25 @@
       {
         "member": "giselle",
         "kind": "local",
-        "src": "media/rich-man/giselle/giselle-6883c0582f.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg",
-        "credit": "sublimitas viii",
-        "width": 3840,
-        "height": 2560,
+        "src": "media/rich-man/giselle/giselle-220329933d.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 2731,
+        "height": 4096,
         "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "variants": {
-          "w480": "media/rich-man/giselle/giselle-6883c0582f-480.webp",
-          "w960": "media/rich-man/giselle/giselle-6883c0582f-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-1723fb0c60.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_3.jpg",
-        "credit": "sublimitas viii",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-1723fb0c60-480.webp",
-          "w960": "media/rich-man/giselle/giselle-1723fb0c60-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-30929501fe.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_4.jpg",
-        "credit": "sublimitas viii",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-30929501fe-480.webp",
-          "w960": "media/rich-man/giselle/giselle-30929501fe-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-9377aaef4e.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_2.jpg",
-        "credit": "sublimitas viii",
-        "width": 3600,
-        "height": 2400,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-9377aaef4e-480.webp",
-          "w960": "media/rich-man/giselle/giselle-9377aaef4e-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-a489508171.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:241115_aespa_@_2024_TikTok_Awards_Korea_Giselle_2.jpg",
-        "credit": "sublimitas viii",
-        "width": 2400,
-        "height": 3600,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-a489508171-480.webp",
-          "w960": "media/rich-man/giselle/giselle-a489508171-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-6297e9c724.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:241115_aespa_@_2024_TikTok_Awards_Korea_Giselle_1.jpg",
-        "credit": "sublimitas viii",
-        "width": 1800,
-        "height": 2700,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-6297e9c724-480.webp",
-          "w960": "media/rich-man/giselle/giselle-6297e9c724-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-d40ba8cbd1.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:251120_GISELLE.png",
-        "credit": "티비텐 TV10",
-        "width": 1728,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-d40ba8cbd1-480.webp",
-          "w960": "media/rich-man/giselle/giselle-d40ba8cbd1-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-91f07d4858.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Incheon_Airport_on_March_4,_2026.jpg",
-        "credit": "티비텐 TV10",
-        "width": 1290,
-        "height": 1896,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-91f07d4858-480.webp",
-          "w960": "media/rich-man/giselle/giselle-91f07d4858-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-4000c100f3.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Incheon_Airport_on_March_4,_2026_03.jpg",
-        "credit": "티비텐 TV10",
-        "width": 1290,
-        "height": 1896,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-4000c100f3-480.webp",
-          "w960": "media/rich-man/giselle/giselle-4000c100f3-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-40dfa48b39.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Incheon_Airport_on_March_4,_2026_02.jpg",
-        "credit": "티비텐 TV10",
-        "width": 1290,
-        "height": 1896,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-40dfa48b39-480.webp",
-          "w960": "media/rich-man/giselle/giselle-40dfa48b39-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-7e1a37dab9.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Incheon_Airport_on_March_4,_2026_04.jpg",
-        "credit": "티비텐 TV10",
-        "width": 1290,
-        "height": 1896,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-7e1a37dab9-480.webp",
-          "w960": "media/rich-man/giselle/giselle-7e1a37dab9-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-de4c03a134.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1_cropped.png",
-        "credit": "sublimitas viii",
-        "width": 1015,
-        "height": 897,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-de4c03a134-480.webp",
-          "w960": "media/rich-man/giselle/giselle-de4c03a134-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-20e96e4f7f.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Mise-en-Scene_event_on_19022026_(1).png",
-        "credit": "티비텐 TV10",
-        "width": 949,
-        "height": 1395,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-20e96e4f7f-480.webp",
-          "w960": "media/rich-man/giselle/giselle-20e96e4f7f-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-a323d2bce8.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Mise-en-Scene_event_on_19022026_(2).png",
-        "credit": "티비텐 TV10",
-        "width": 751,
-        "height": 1174,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-a323d2bce8-480.webp",
-          "w960": "media/rich-man/giselle/giselle-a323d2bce8-960.webp"
-        }
-      },
-      {
-        "member": "giselle",
-        "kind": "local",
-        "src": "media/rich-man/giselle/giselle-b5a80d9530.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:05032026_aespa_GISELLE_Airport_Departure_1.jpg",
-        "credit": "K-POPIT 케이팝잇",
-        "width": 720,
-        "height": 1004,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/giselle/giselle-b5a80d9530-480.webp",
-          "w960": "media/rich-man/giselle/giselle-b5a80d9530-960.webp"
+          "w480": "media/rich-man/giselle/giselle-220329933d-480.webp",
+          "w960": "media/rich-man/giselle/giselle-220329933d-960.webp"
         }
       },
       {
         "member": "giselle",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/d5/f5/e7/d5f5e789bc23027d326361d02fe46fd7.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/610730399507538544/",
-        "credit": "pinterest:iluvyounme",
-        "width": 4096,
+        "remote": "https://i.pinimg.com/originals/f6/68/dd/f668dd5cc86911e362b29da48bf0723b.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/171629435796769029/",
+        "credit": "pinterest:darkxninetales",
+        "width": 1821,
         "height": 2731,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/71/55/ce/7155cede8990e5ef16d437e5d3dbc66f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/590112357470238320/",
-        "credit": "pinterest:thediaryoftheMoonmaiden",
-        "width": 3472,
-        "height": 3472,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/41/13/41/411341495bd22da13db3a4ddda4e400c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/369858188167083106/",
-        "credit": "pinterest:mmildsun",
-        "width": 3024,
-        "height": 4032,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/10/1f/47/101f47e0bf714e97ff63c63d1d9b69ec.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/913456736943181849/",
-        "credit": "pinterest:AerichanDesuHannie",
-        "width": 3000,
-        "height": 4000,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/60/3c/6e/603c6e99a98c6defcad36b9b471df635.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/198439927327604691/",
-        "credit": "pinterest:rabbitsreverie",
-        "width": 2924,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/03/6c/5f/036c5f960e1595c6a9ba5f63bb44f9ce.png",
-        "pageUrl": "https://www.pinterest.com/pin/894527544784338401/",
-        "credit": "pinterest:Wonseya_4",
-        "width": 2910,
-        "height": 4096,
         "tags": []
       },
       {
@@ -666,22 +194,40 @@
       },
       {
         "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/95/f1/73/95f173948b0eb173c03e947a5449f3f6.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/648588783883247987/",
-        "credit": "pinterest:misachandesu",
-        "width": 2730,
-        "height": 4095,
-        "tags": []
+        "kind": "local",
+        "src": "media/rich-man/giselle/giselle-301b116c42.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 1366,
+        "height": 2048,
+        "tags": [],
+        "variants": {
+          "w480": "media/rich-man/giselle/giselle-301b116c42-480.webp",
+          "w960": "media/rich-man/giselle/giselle-301b116c42-960.webp"
+        }
+      },
+      {
+        "member": "giselle",
+        "kind": "local",
+        "src": "media/rich-man/giselle/giselle-830007aaa0.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 2731,
+        "height": 4096,
+        "tags": [],
+        "variants": {
+          "w480": "media/rich-man/giselle/giselle-830007aaa0-480.webp",
+          "w960": "media/rich-man/giselle/giselle-830007aaa0-960.webp"
+        }
       },
       {
         "member": "giselle",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/37/69/5c/37695cbac620bbd4bb45157237bf5ae2.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/582934745569708513/",
-        "credit": "pinterest:adrianomovefitness",
-        "width": 2730,
-        "height": 3641,
+        "remote": "https://i.pinimg.com/originals/38/b0/0a/38b00a038f8296050c10bdfbdcca4861.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/626281891972927447/",
+        "credit": "pinterest:maimiaumai",
+        "width": 1312,
+        "height": 1748,
         "tags": []
       }
     ],
@@ -689,165 +235,25 @@
       {
         "member": "winter",
         "kind": "local",
-        "src": "media/rich-man/winter/winter-92cac804af.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Kilian_Paris_event_on_27012026_(5).png",
-        "credit": "티비텐 TV10",
-        "width": 2557,
-        "height": 2160,
+        "src": "media/rich-man/winter/winter-3d013bb3b5.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 2731,
+        "height": 4096,
         "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "variants": {
-          "w480": "media/rich-man/winter/winter-92cac804af-480.webp",
-          "w960": "media/rich-man/winter/winter-92cac804af-960.webp"
-        }
-      },
-      {
-        "member": "winter",
-        "kind": "local",
-        "src": "media/rich-man/winter/winter-97d22bd0e5.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Mise-en-Scene_event_on_19022026_(1).png",
-        "credit": "티비텐 TV10",
-        "width": 2275,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/winter/winter-97d22bd0e5-480.webp",
-          "w960": "media/rich-man/winter/winter-97d22bd0e5-960.webp"
-        }
-      },
-      {
-        "member": "winter",
-        "kind": "local",
-        "src": "media/rich-man/winter/winter-10dbad1e19.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Mise-en-Scene_event_on_19022026_(2).png",
-        "credit": "티비텐 TV10",
-        "width": 2096,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/winter/winter-10dbad1e19-480.webp",
-          "w960": "media/rich-man/winter/winter-10dbad1e19-960.webp"
-        }
-      },
-      {
-        "member": "winter",
-        "kind": "local",
-        "src": "media/rich-man/winter/winter-f8d91f855d.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Kilian_Paris_event_on_27012026_(4).png",
-        "credit": "티비텐 TV10",
-        "width": 2066,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/winter/winter-f8d91f855d-480.webp",
-          "w960": "media/rich-man/winter/winter-f8d91f855d-960.webp"
-        }
-      },
-      {
-        "member": "winter",
-        "kind": "local",
-        "src": "media/rich-man/winter/winter-6c37b5318e.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Kilian_Paris_event_on_27012026_(3).png",
-        "credit": "티비텐 TV10",
-        "width": 1996,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/winter/winter-6c37b5318e-480.webp",
-          "w960": "media/rich-man/winter/winter-6c37b5318e-960.webp"
-        }
-      },
-      {
-        "member": "winter",
-        "kind": "local",
-        "src": "media/rich-man/winter/winter-fcf8a52350.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Kilian_Paris_event_on_27012026_(2).png",
-        "credit": "티비텐 TV10",
-        "width": 1906,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/winter/winter-fcf8a52350-480.webp",
-          "w960": "media/rich-man/winter/winter-fcf8a52350-960.webp"
-        }
-      },
-      {
-        "member": "winter",
-        "kind": "local",
-        "src": "media/rich-man/winter/winter-8f73d598a7.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Kilian_Paris_event_on_27012026_(1).png",
-        "credit": "티비텐 TV10",
-        "width": 1695,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/winter/winter-8f73d598a7-480.webp",
-          "w960": "media/rich-man/winter/winter-8f73d598a7-960.webp"
-        }
-      },
-      {
-        "member": "winter",
-        "kind": "local",
-        "src": "media/rich-man/winter/winter-291026897b.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Kilian_Paris_event_on_27012026_(4)_(cropped).png",
-        "credit": "티비텐 TV10",
-        "width": 1517,
-        "height": 2158,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/winter/winter-291026897b-480.webp",
-          "w960": "media/rich-man/winter/winter-291026897b-960.webp"
-        }
-      },
-      {
-        "member": "winter",
-        "kind": "local",
-        "src": "media/rich-man/winter/winter-039147fde8.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Mise-en-Scene_event_on_19022026_(3).png",
-        "credit": "티비텐 TV10",
-        "width": 1433,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/winter/winter-039147fde8-480.webp",
-          "w960": "media/rich-man/winter/winter-039147fde8-960.webp"
+          "w480": "media/rich-man/winter/winter-3d013bb3b5-480.webp",
+          "w960": "media/rich-man/winter/winter-3d013bb3b5-960.webp"
         }
       },
       {
         "member": "winter",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/6e/a3/01/6ea301820bf59dd3d909220fb2d194d5.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/637400153557355079/",
-        "credit": "pinterest:samblitzy",
-        "width": 4096,
-        "height": 2731,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/e3/ad/c2/e3adc2ec1e143e6046596d4013d9ba64.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/649081365085668265/",
-        "credit": "pinterest:KHZLANA",
-        "width": 3849,
-        "height": 2566,
+        "remote": "https://i.pinimg.com/originals/db/97/dd/db97dd83424cd29187f9da2616e5fe0c.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/961870432941098795/",
+        "credit": "pinterest:tzrahscript",
+        "width": 2048,
+        "height": 1366,
         "tags": []
       },
       {
@@ -863,42 +269,26 @@
       {
         "member": "winter",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/c3/30/73/c33073b589789850971eddd7a8550f46.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/159314905563425669/",
-        "credit": "pinterest:moss13ya",
-        "width": 2730,
-        "height": 3641,
+        "remote": "https://i.pinimg.com/originals/38/00/7a/38007a724bd88f76e535cc0ffd3d3778.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/150307706315877414/",
+        "credit": "pinterest:ddalgifields",
+        "width": 1555,
+        "height": 1078,
         "tags": []
       },
       {
         "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/28/13/45/281345bb33ecaa5ed73de2b88aef26f2.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/212584044906152696/",
-        "credit": "pinterest:ramoblue",
-        "width": 2730,
-        "height": 3641,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/26/80/d8/2680d89782852a0eb9c371937e92a67b.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/441775044722739580/",
-        "credit": "pinterest:ackermansg1rl",
-        "width": 2730,
-        "height": 3641,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/e0/d8/71/e0d8716042f4ca0e676607729e14450e.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/592223419796289548/",
-        "credit": "pinterest:alesyb7",
-        "width": 2730,
-        "height": 3641,
-        "tags": []
+        "kind": "local",
+        "src": "media/rich-man/winter/winter-a16c8eec07.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 2731,
+        "height": 4096,
+        "tags": [],
+        "variants": {
+          "w480": "media/rich-man/winter/winter-a16c8eec07-480.webp",
+          "w960": "media/rich-man/winter/winter-a16c8eec07-960.webp"
+        }
       },
       {
         "member": "winter",
@@ -913,71 +303,11 @@
       {
         "member": "winter",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/e6/12/f5/e612f5a0b8e76106a35c5c6de44b666e.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/830843831296184119/",
-        "credit": "pinterest:eddieeddie2005",
-        "width": 2730,
-        "height": 3641,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/59/15/a1/5915a1e164a76c4a9f63e958869c41ff.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/173881235608138616/",
-        "credit": "pinterest:dreemdaytoo",
-        "width": 2656,
-        "height": 3984,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/67/2a/92/672a929ee1c5a52d3a17aee972e12248.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/931048922991040921/",
-        "credit": "pinterest:difapurnama0",
-        "width": 2560,
-        "height": 1706,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/31/9e/a3/319ea36c7b4b9fb6f61777cf05ff5a6c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/596515913195674418/",
-        "credit": "pinterest:norensitos",
-        "width": 2304,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/5a/4d/f7/5a4df7322372b7e30e3f6388527fa4b8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/580823683238948026/",
-        "credit": "pinterest:tnalpsp",
-        "width": 2250,
-        "height": 1500,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/5b/16/be/5b16be2da2e5c2528cfa9bb19b2a7570.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/603130575138985693/",
-        "credit": "pinterest:MY_DZY",
-        "width": 2048,
-        "height": 1366,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/09/c6/e0/09c6e06ef5ef8426e5c3cb02943e0108.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/374854369008368103/",
-        "credit": "pinterest:liangzhao1293",
-        "width": 2043,
-        "height": 2724,
+        "remote": "https://i.pinimg.com/originals/04/f3/05/04f305ec255a4dba507169a1001333ca.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/776026579583670370/",
+        "credit": "pinterest:lastche0101",
+        "width": 1500,
+        "height": 2250,
         "tags": []
       }
     ],
@@ -985,163 +315,25 @@
       {
         "member": "ningning",
         "kind": "local",
-        "src": "media/rich-man/ningning/ningning-dc20ae5131.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Incheon_Airport_on_25022026_(2).png",
-        "credit": "티비텐 TV10",
-        "width": 1742,
-        "height": 2065,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/ningning/ningning-dc20ae5131-480.webp",
-          "w960": "media/rich-man/ningning/ningning-dc20ae5131-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/rich-man/ningning/ningning-23db45357c.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Incheon_Airport_on_25022026_(1).png",
-        "credit": "티비텐 TV10",
-        "width": 1534,
-        "height": 1908,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/ningning/ningning-23db45357c-480.webp",
-          "w960": "media/rich-man/ningning/ningning-23db45357c-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/rich-man/ningning/ningning-907a76b891.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Incheon_Airport_on_25022026_(4).png",
-        "credit": "티비텐 TV10",
-        "width": 1255,
-        "height": 1555,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/ningning/ningning-907a76b891-480.webp",
-          "w960": "media/rich-man/ningning/ningning-907a76b891-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/rich-man/ningning/ningning-dc6da0a1fe.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Incheon_Airport_on_25022026_(3).png",
-        "credit": "티비텐 TV10",
-        "width": 1233,
-        "height": 1430,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/ningning/ningning-dc6da0a1fe-480.webp",
-          "w960": "media/rich-man/ningning/ningning-dc6da0a1fe-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/rich-man/ningning/ningning-f82fd49f2c.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Mise-en-Scene_event_on_19022026_(3).png",
-        "credit": "티비텐 TV10",
-        "width": 1163,
-        "height": 1730,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/ningning/ningning-f82fd49f2c-480.webp",
-          "w960": "media/rich-man/ningning/ningning-f82fd49f2c-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/rich-man/ningning/ningning-a7130280bd.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Mise-en-Scene_event_on_19022026_(2).png",
-        "credit": "티비텐 TV10",
-        "width": 1105,
-        "height": 1567,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/ningning/ningning-a7130280bd-480.webp",
-          "w960": "media/rich-man/ningning/ningning-a7130280bd-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/rich-man/ningning/ningning-a3c66b9195.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Mise-en-Scene_event_on_19022026_(1).png",
-        "credit": "티비텐 TV10",
-        "width": 1080,
-        "height": 1507,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/ningning/ningning-a3c66b9195-480.webp",
-          "w960": "media/rich-man/ningning/ningning-a3c66b9195-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/b6/a0/97/b6a09795b7f42585bcac3eb19e2452e4.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/385198574400569026/",
-        "credit": "pinterest:liadadamos",
-        "width": 2732,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/14/c9/ca/14c9ca25ce04f2405ee6ac8b5d39c2c8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/102738435244520125/",
-        "credit": "pinterest:rhysand4eva",
+        "src": "media/rich-man/ningning/ningning-a469b35702.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
         "width": 2731,
         "height": 4096,
-        "tags": []
+        "tags": [],
+        "variants": {
+          "w480": "media/rich-man/ningning/ningning-a469b35702-480.webp",
+          "w960": "media/rich-man/ningning/ningning-a469b35702-960.webp"
+        }
       },
       {
         "member": "ningning",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/04/e6/ad/04e6ada771a6f64cc414915e708b2795.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/410531322306079104/",
-        "credit": "pinterest:Flowerlillyrose",
-        "width": 2731,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/59/fd/c1/59fdc1da036aecfb1d160f54b9c2f2a8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/410531322306079108/",
-        "credit": "pinterest:Flowerlillyrose",
-        "width": 2731,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/47/26/58/472658027cbd237400e8362b70fa70b9.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/637400153557355109/",
-        "credit": "pinterest:samblitzy",
-        "width": 2731,
-        "height": 4096,
+        "remote": "https://i.pinimg.com/originals/4a/21/ec/4a21ec6c34c1f32c44da3f9111949db6.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/590112357471908811/",
+        "credit": "pinterest:thediaryoftheMoonmaiden",
+        "width": 2730,
+        "height": 3641,
         "tags": []
       },
       {
@@ -1157,41 +349,21 @@
       {
         "member": "ningning",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/4a/21/ec/4a21ec6c34c1f32c44da3f9111949db6.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/590112357471908811/",
-        "credit": "pinterest:thediaryoftheMoonmaiden",
-        "width": 2730,
-        "height": 3641,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/54/50/08/545008eb6e3b4ac42e43fb081be75b3c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/695524736242219312/",
-        "credit": "pinterest:showzaxx",
-        "width": 2316,
-        "height": 3088,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/5a/7d/6f/5a7d6f24174fd8177c9e96d39112e9fa.png",
-        "pageUrl": "https://www.pinterest.com/pin/1084734260261611147/",
-        "credit": "pinterest:raagif4",
-        "width": 2048,
-        "height": 1365,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
         "remote": "https://i.pinimg.com/originals/8f/30/de/8f30de184b87d0c68f2410e7f1f07ed0.jpg",
         "pageUrl": "https://www.pinterest.com/pin/411797959700743512/",
         "credit": "pinterest:Sanaislovely",
         "width": 2048,
         "height": 1744,
+        "tags": []
+      },
+      {
+        "member": "ningning",
+        "kind": "remote",
+        "remote": "https://i.pinimg.com/originals/14/c9/ca/14c9ca25ce04f2405ee6ac8b5d39c2c8.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/102738435244520125/",
+        "credit": "pinterest:rhysand4eva",
+        "width": 2731,
+        "height": 4096,
         "tags": []
       },
       {
@@ -1207,61 +379,21 @@
       {
         "member": "ningning",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/93/18/0b/93180bbfbc9f8ca1e7ec77ea0475d0b3.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/650840583698287572/",
+        "remote": "https://i.pinimg.com/originals/f5/df/bf/f5dfbf2474d11a22feff86fa98152786.png",
+        "pageUrl": "https://www.pinterest.com/pin/650840583698287578/",
         "credit": "pinterest:eryshine",
-        "width": 2044,
-        "height": 2724,
+        "width": 1200,
+        "height": 1781,
         "tags": []
       },
       {
         "member": "ningning",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/a9/54/21/a954213cdc34b20643fcc5c2bd47be57.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1014646991095202291/",
-        "credit": "pinterest:essy73781",
-        "width": 2014,
-        "height": 2014,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/18/85/1a/18851a3722ad13f621ce6e00116b362c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1124140757055239561/",
-        "credit": "pinterest:allynvana",
-        "width": 1964,
-        "height": 2922,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/cb/6e/03/cb6e03c8259830e6ca95a26dcaa8f181.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/657314508156007209/",
-        "credit": "pinterest:hatamky",
-        "width": 1900,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/5f/4a/07/5f4a0754803787324eb0eb515df9a455.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1124140757054671188/",
-        "credit": "pinterest:allynvana",
-        "width": 1880,
-        "height": 2916,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/6e/b8/f2/6eb8f204a2739310d5762465dfdec52a.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1124140757054649100/",
-        "credit": "pinterest:allynvana",
-        "width": 1850,
-        "height": 2970,
+        "remote": "https://i.pinimg.com/originals/73/05/18/73051883b02415a476048766074cc08b.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/626492998205146846/",
+        "credit": "pinterest:vvipr0oms",
+        "width": 1500,
+        "height": 2250,
         "tags": []
       }
     ],
@@ -1269,383 +401,71 @@
       {
         "member": "group",
         "kind": "local",
-        "src": "media/rich-man/group/group-c661ef46c8.jpg",
-        "pageUrl": "https://aespa-official.jp/discography/richman/",
-        "credit": "SM Entertainment / aespa-official.jp",
-        "width": 2000,
-        "height": 2000,
+        "src": "media/rich-man/group/group-733da343b1.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 4096,
+        "height": 2731,
         "tags": [],
         "variants": {
-          "w480": "media/rich-man/group/group-c661ef46c8-480.webp",
-          "w960": "media/rich-man/group/group-c661ef46c8-960.webp"
+          "w480": "media/rich-man/group/group-733da343b1-480.webp",
+          "w960": "media/rich-man/group/group-733da343b1-960.webp"
         }
       },
       {
         "member": "group",
         "kind": "local",
-        "src": "media/rich-man/group/group-ceec635473.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54995788852).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
+        "src": "media/rich-man/group/group-274ac9148a.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 4096,
+        "height": 2731,
         "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "variants": {
-          "w480": "media/rich-man/group/group-ceec635473-480.webp",
-          "w960": "media/rich-man/group/group-ceec635473-960.webp"
+          "w480": "media/rich-man/group/group-274ac9148a-480.webp",
+          "w960": "media/rich-man/group/group-274ac9148a-960.webp"
         }
       },
       {
         "member": "group",
         "kind": "local",
-        "src": "media/rich-man/group/group-2a80cf93e1.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54995789082).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
+        "src": "media/rich-man/group/group-28dd34b48b.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 2731,
+        "height": 4096,
         "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "variants": {
-          "w480": "media/rich-man/group/group-2a80cf93e1-480.webp",
-          "w960": "media/rich-man/group/group-2a80cf93e1-960.webp"
+          "w480": "media/rich-man/group/group-28dd34b48b-480.webp",
+          "w960": "media/rich-man/group/group-28dd34b48b-960.webp"
         }
       },
       {
         "member": "group",
         "kind": "local",
-        "src": "media/rich-man/group/group-253a727bfb.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54995790977).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
+        "src": "media/rich-man/group/group-c55fecb886.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 2731,
+        "height": 4096,
         "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "variants": {
-          "w480": "media/rich-man/group/group-253a727bfb-480.webp",
-          "w960": "media/rich-man/group/group-253a727bfb-960.webp"
+          "w480": "media/rich-man/group/group-c55fecb886-480.webp",
+          "w960": "media/rich-man/group/group-c55fecb886-960.webp"
         }
       },
       {
         "member": "group",
         "kind": "local",
-        "src": "media/rich-man/group/group-73dbd2e3ef.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996971470).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
+        "src": "media/rich-man/group/group-19a94eef68.jpg",
+        "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+        "credit": "SM Entertainment, via soompi.com",
+        "width": 4096,
+        "height": 2731,
         "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "variants": {
-          "w480": "media/rich-man/group/group-73dbd2e3ef-480.webp",
-          "w960": "media/rich-man/group/group-73dbd2e3ef-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-63578ae5b0.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996971635).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-63578ae5b0-480.webp",
-          "w960": "media/rich-man/group/group-63578ae5b0-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-7675382ca2.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996848963).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-7675382ca2-480.webp",
-          "w960": "media/rich-man/group/group-7675382ca2-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-cbc0714628.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996849313).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-cbc0714628-480.webp",
-          "w960": "media/rich-man/group/group-cbc0714628-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-a866769669.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996972680).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-a866769669-480.webp",
-          "w960": "media/rich-man/group/group-a866769669-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-ede4b3f420.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996932314).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-ede4b3f420-480.webp",
-          "w960": "media/rich-man/group/group-ede4b3f420-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-2edee5046d.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996673471).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-2edee5046d-480.webp",
-          "w960": "media/rich-man/group/group-2edee5046d-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-969df90de0.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996673636).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-969df90de0-480.webp",
-          "w960": "media/rich-man/group/group-969df90de0-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-9d19ee4568.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996850638).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3840,
-        "height": 2560,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-9d19ee4568-480.webp",
-          "w960": "media/rich-man/group/group-9d19ee4568-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-a4d5e1d985.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_(3).png",
-        "credit": "티비텐 TV10",
-        "width": 3840,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-a4d5e1d985-480.webp",
-          "w960": "media/rich-man/group/group-a4d5e1d985-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-755580a611.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_(2).png",
-        "credit": "티비텐 TV10",
-        "width": 3840,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-755580a611-480.webp",
-          "w960": "media/rich-man/group/group-755580a611-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-2ebcf6b07a.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_(1).png",
-        "credit": "티비텐 TV10",
-        "width": 3840,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-2ebcf6b07a-480.webp",
-          "w960": "media/rich-man/group/group-2ebcf6b07a-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-428d3340ee.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_(4).png",
-        "credit": "티비텐 TV10",
-        "width": 3840,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-428d3340ee-480.webp",
-          "w960": "media/rich-man/group/group-428d3340ee-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-4378d5a7cb.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_(5).png",
-        "credit": "티비텐 TV10",
-        "width": 3840,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-4378d5a7cb-480.webp",
-          "w960": "media/rich-man/group/group-4378d5a7cb-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-91f298f637.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_(7).png",
-        "credit": "티비텐 TV10",
-        "width": 3840,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-91f298f637-480.webp",
-          "w960": "media/rich-man/group/group-91f298f637-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-7ccbdee56f.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_(8).png",
-        "credit": "티비텐 TV10",
-        "width": 3840,
-        "height": 2160,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-7ccbdee56f-480.webp",
-          "w960": "media/rich-man/group/group-7ccbdee56f-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-c374765276.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54995789257).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3304,
-        "height": 1859,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-c374765276-480.webp",
-          "w960": "media/rich-man/group/group-c374765276-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-995d04894c.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996849318).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3301,
-        "height": 1857,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-995d04894c-480.webp",
-          "w960": "media/rich-man/group/group-995d04894c-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-6c50daca4a.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996671896).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3200,
-        "height": 1800,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-6c50daca4a-480.webp",
-          "w960": "media/rich-man/group/group-6c50daca4a-960.webp"
-        }
-      },
-      {
-        "member": "group",
-        "kind": "local",
-        "src": "media/rich-man/group/group-4a31dedc08.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54995788267).jpg",
-        "credit": "Justin Higuchi",
-        "width": 3200,
-        "height": 1800,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/rich-man/group/group-4a31dedc08-480.webp",
-          "w960": "media/rich-man/group/group-4a31dedc08-960.webp"
+          "w480": "media/rich-man/group/group-19a94eef68-480.webp",
+          "w960": "media/rich-man/group/group-19a94eef68-960.webp"
         }
       }
     ]
@@ -1653,78 +473,95 @@
   "featured": {
     "karina": {
       "member": "karina",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/50/e9/8f/50e98f4b5832f6b46ae1d428e62a783e.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/445786063140601495/",
-      "credit": "pinterest:VanessaMaria99",
-      "width": 1639,
-      "height": 2048,
-      "tags": []
+      "kind": "local",
+      "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+      "credit": "SM Entertainment, via soompi.com",
+      "width": 2731,
+      "height": 4096,
+      "tags": [],
+      "src": "media/rich-man/karina/karina-63a4e372f0.jpg",
+      "variants": {
+        "w480": "media/rich-man/karina/karina-63a4e372f0-480.webp",
+        "w960": "media/rich-man/karina/karina-63a4e372f0-960.webp"
+      },
+      "focus": "50% 0%"
     },
     "giselle": {
       "member": "giselle",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/a4/14/e0/a414e05701764a4d99a99b7a51ebeb49.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/559431584985002307/",
-      "credit": "pinterest:esquivelmarin23",
+      "kind": "local",
+      "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+      "credit": "SM Entertainment, via soompi.com",
       "width": 2731,
       "height": 4096,
-      "tags": []
+      "tags": [],
+      "src": "media/rich-man/giselle/giselle-220329933d.jpg",
+      "variants": {
+        "w480": "media/rich-man/giselle/giselle-220329933d-480.webp",
+        "w960": "media/rich-man/giselle/giselle-220329933d-960.webp"
+      },
+      "focus": "50% 0%"
     },
     "winter": {
       "member": "winter",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/60/87/ec/6087ec6c34c9ad2c550bc87cb214ee83.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/212584044906152688/",
-      "credit": "pinterest:ramoblue",
-      "width": 1502,
-      "height": 2108,
-      "tags": []
+      "kind": "local",
+      "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+      "credit": "SM Entertainment, via soompi.com",
+      "width": 2731,
+      "height": 4096,
+      "tags": [],
+      "src": "media/rich-man/winter/winter-3d013bb3b5.jpg",
+      "variants": {
+        "w480": "media/rich-man/winter/winter-3d013bb3b5-480.webp",
+        "w960": "media/rich-man/winter/winter-3d013bb3b5-960.webp"
+      },
+      "focus": "50% 0%"
     },
     "ningning": {
       "member": "ningning",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/d8/43/34/d843342d93c78dd86d2c5470b458c4f7.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/8444318047413914/",
-      "credit": "pinterest:DearNaevis",
+      "kind": "local",
+      "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+      "credit": "SM Entertainment, via soompi.com",
       "width": 2731,
       "height": 4096,
-      "tags": []
+      "tags": [],
+      "src": "media/rich-man/ningning/ningning-a469b35702.jpg",
+      "variants": {
+        "w480": "media/rich-man/ningning/ningning-a469b35702-480.webp",
+        "w960": "media/rich-man/ningning/ningning-a469b35702-960.webp"
+      },
+      "focus": "50% 0%"
     },
     "group": {
       "member": "group",
       "kind": "local",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996848733).jpg",
-      "credit": "Justin Higuchi",
-      "width": 3200,
-      "height": 3200,
+      "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+      "credit": "SM Entertainment, via soompi.com",
+      "width": 4096,
+      "height": 2731,
       "tags": [],
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "src": "media/rich-man/group/group-b8ea474c01.jpg",
+      "src": "media/rich-man/group/group-733da343b1.jpg",
       "variants": {
-        "w480": "media/rich-man/group/group-b8ea474c01-480.webp",
-        "w960": "media/rich-man/group/group-b8ea474c01-960.webp"
+        "w480": "media/rich-man/group/group-733da343b1-480.webp",
+        "w960": "media/rich-man/group/group-733da343b1-960.webp"
       }
     },
+    "matched": true,
     "hero": {
       "member": "group",
       "kind": "local",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aespa_@_East_End_Studios_11_13_2025_(54996848733).jpg",
-      "credit": "Justin Higuchi",
-      "width": 3200,
-      "height": 3200,
+      "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+      "credit": "SM Entertainment, via soompi.com",
+      "width": 4096,
+      "height": 2731,
       "tags": [],
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "src": "media/rich-man/group/group-b8ea474c01.jpg",
+      "src": "media/rich-man/group/group-733da343b1.jpg",
       "variants": {
-        "w480": "media/rich-man/group/group-b8ea474c01-480.webp",
-        "w960": "media/rich-man/group/group-b8ea474c01-960.webp"
+        "w480": "media/rich-man/group/group-733da343b1-480.webp",
+        "w960": "media/rich-man/group/group-733da343b1-960.webp"
       }
     }
   },
   "title": "Rich Man",
   "releaseDate": "2025-09-05",
-  "generatedAt": "2026-10-06T06:05:57.157Z"
+  "generatedAt": "2026-12-25T00:33:58.921Z"
 }

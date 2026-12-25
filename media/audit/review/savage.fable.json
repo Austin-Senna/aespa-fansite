@@ -1,0 +1,91 @@
+{
+  "slug": "savage",
+  "reviewer": "fable",
+  "eraLook": "Savage (1st mini album, 2021-10-05) was teased in distinct official sets: Hallucination Quest (Sept 22-25 and 29), an all-white studio with giant snakes and dark outfits (Karina black with white fringe, Giselle navy with blue flames, Winter black heart bodice with yellow lightning, Ningning green code print); SYNK DIVE (Sept 26), off-white/silver-blue headshots in white, cream and lilac embellished outfits with a unique metallic headpiece each, plus darker hazy and light-trail stills in the same outfits; streetwear on flat neon backdrops and the dark cable-and-wheel set for the group teaser and MV; pink camo on stages. Hair: Karina long dark wine, Giselle long dark with light streaks, Winter black blunt bob or small updo, Ningning honey blonde to light ginger.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "The four are one set: the SYNK DIVE headpiece headshots (same silver-blue seamless backdrop, one chrome/floral headpiece each, cream/lilac outfits, head-and-shoulders, portrait). A stranger would read them as a set. Point 1: Karina (828x1159) does belong to the same shoot (same backdrop, heart-and-wing chrome headpiece, pearl necklaces, cream top), but it is not the still photo: 828 px is an iPhone screenshot width and the softness and compression say it is a frame from the SYNK DIVE concept clip, while the other three are sharp stills / photocard scans at about 1170x1750. So the match is real by shoot and styling, with a visible quality gap on Karina. No clean Karina still of this set exists in the pool: karina no. 17 (675x1200) is a softer frontal frame of the same clip, no. 62 is the same frame smaller with rounded corners, and no. 31 is the actual frontal still but stretched into a 1080x2340 wallpaper with a maker's signature and darkened hair. Best fix is to source the official Karina SYNK DIVE teaser still (released 2021-09-26) from outside the pool. If a pool-only all-stills set is wanted instead, the hazy dark-room SYNK DIVE stills also form a matched four: karina/pinterest/693976623881566882.jpg (1200x1800), giselle/pinterest/954763189746180010.jpg (800x1200), winter/pinterest/440930619791427325.jpg (1200x1800), ningning/pinterest/440930619791426522.jpg (1200x1800); I rate it second because the soft-focus haze reads weaker as cards and Giselle is the small one there. The auditor's note ties the set to 'P.O.S'; P.O.S is an album version whose photocards reuse these images, the teaser batch itself is SYNK DIVE. Point 3: yes, a group image from the same shoot exists in the pool: group/pinterest/41376890330265310.jpg (group no. 69), all four in the same cream/lilac outfits without headpieces on a dark navy backdrop, clean, no text. It is only 800x1067, too small for a full-width hero, so I would keep the wheel-set teaser (1367x2048) as hero unless a larger copy of no. 69 is sourced; it is the only same-shoot group frame in the pool.",
+    "proposed": {
+      "karina": "savage/karina/pinterest/658088564309267782.jpg",
+      "giselle": "savage/giselle/pinterest/239113061460297488.jpg",
+      "winter": "savage/winter/pinterest/884324076829408915.jpg",
+      "ningning": "savage/group/pinterest/511862313920196803.jpg",
+      "group": "savage/group/pinterest/422282902584759279.jpg"
+    }
+  },
+  "issues": [
+    {
+      "file": "savage/karina/pinterest/658088564309267782.jpg",
+      "slot": "featured.karina",
+      "problem": "low-quality",
+      "evidence": "Correct shoot (silver-blue backdrop, chrome heart-and-wing headpiece, pearl necklaces, cream top), but 828x1159 with video-compression softness: a phone screenshot of a SYNK DIVE clip frame, not the teaser still. Headpiece tips cropped at the top. Next to the 1170x1750 stills of the other three it is visibly softer. No better copy in the pool; source the official still externally.",
+      "replacement": null
+    },
+    {
+      "file": "savage/ningning/pinterest/746682813228766138.jpg",
+      "slot": "keep.ningning",
+      "problem": "watermark",
+      "evidence": "M COUNTDOWN broadcaster logo block in the top-left corner; 736x1104. Correct era (pink camo stage outfit, honey ponytail). The other Ningning stage frames I opened (no. 13, 27, 28) carry the same kind of logo, so there is no clean swap; drop it if the gallery should be logo-free.",
+      "replacement": null
+    },
+    {
+      "file": "savage/winter/pinterest/345299496445707459.jpg",
+      "slot": "keep.winter",
+      "problem": "watermark",
+      "evidence": "Small press-site logo (PD Note robot mark with URL) in the top-right corner. Correct era (GGRN navy/neon stage outfit, black bob) and sharp. Minor; acceptable if corner marks are tolerated.",
+      "replacement": null
+    },
+    {
+      "file": "savage/karina/pinterest/632826185180586655.jpg",
+      "slot": "keep.karina",
+      "problem": "watermark",
+      "evidence": "Small fansite text 'Obvious // for Karina' top-left. Correct era (black cross-halter stage outfit with silver chain, wine hair). Minor.",
+      "replacement": null
+    }
+  ],
+  "additions": [],
+  "confirmed": [
+    "savage/giselle/pinterest/239113061460297488.jpg",
+    "savage/winter/pinterest/884324076829408915.jpg",
+    "savage/group/pinterest/511862313920196803.jpg",
+    "savage/group/pinterest/422282902584759279.jpg",
+    "savage/karina/pinterest/693976623881566915.jpg",
+    "savage/karina/pinterest/693976623881566882.jpg",
+    "savage/karina/pinterest/199213983510317204.jpg",
+    "savage/group/pinterest/422071796336792698.jpg",
+    "savage/karina/pinterest/130885932910904796.jpg",
+    "savage/giselle/pinterest/621989398543802966.jpg",
+    "savage/giselle/pinterest/954763189746180010.jpg",
+    "savage/giselle/pinterest/108579041006796042.jpg",
+    "savage/giselle/pinterest/362328732530209296.jpg",
+    "savage/giselle/pinterest/549157748327860649.jpg",
+    "savage/giselle/pinterest/563018694565295.jpg",
+    "savage/winter/pinterest/665266176248017676.jpg",
+    "savage/winter/pinterest/589479038742873429.jpg",
+    "savage/group/pinterest/25755029109777886.jpg",
+    "savage/winter/pinterest/627548529371085209.jpg",
+    "savage/group/pinterest/720435271648885188.png",
+    "savage/ningning/pinterest/577938564715872345.jpg",
+    "savage/ningning/pinterest/678988081365053307.jpg",
+    "savage/ningning/pinterest/489696159507565077.jpg",
+    "savage/ningning/pinterest/20195898322882493.jpg",
+    "savage/ningning/pinterest/1018024690786561816.jpg",
+    "savage/group/pinterest/91620173664269808.jpg",
+    "savage/group/pinterest/41376890330265310.jpg",
+    "savage/group/pinterest/763500943093159589.jpg",
+    "savage/group/pinterest/8444318042311351.jpg",
+    "savage/group/pinterest/1030972539705885674.jpg"
+  ],
+  "purpleMeadowDecision": {
+    "files": [
+      "savage/giselle/pinterest/616289530268006782.jpg",
+      "savage/giselle/pinterest/700450548343637989.jpg",
+      "savage/winter/pinterest/440930619791427351.jpg",
+      "savage/ningning/pinterest/310466968072832624.jpg"
+    ],
+    "verdict": "Keep rejected. Not an official Savage teaser set.",
+    "evidence": "Opened all four at full size: violet-to-pink gradient sky with CG lilac frond plants; Giselle in black one-shoulder leather with fingerless gloves and a spiked crystal cuff, Winter in a white one-shoulder dress with hair up, Ningning in a lilac knit dress and long lilac gloves, all wearing heavy silver chain-link necklaces and cuffs (Givenchy-style hardware). None of this matches any documented Savage batch: Hallucination Quest is the white snake studio, SYNK DIVE is the headpiece headshots and dark hazy stills, the Oct 2 avatar photos are flat neon backdrops, the group teaser is the wheel set. The earliest pin is 2021-12-19 (title 'Aespa is back', no release named); the two 'Savage' labels come from a wallpaper board and a generic 'aespa savage concept photo' description, i.e. repinner guesses. I also compared against labelled SMTOWN 2022 SMCU Express concept photos in the pool (purple train interior, different outfits) and the Dreams Come True sheets (Winter long hair, Ningning ginger pigtails): no match there either. Hair (Winter short black, Ningning light ginger) puts it in late 2021, so it is period-correct but most likely a brand or platform shoot. Exact source not identified; the reason 'off-era-shoot' is the right label, not 'wrong-era'. Note the two Giselle files are the same frame (no. 32 is a tighter crop with rounded corners)."
+  },
+  "confidence": "high for the featured set being one shoot and for every kept file being Savage-era, the right member and a real photo: all 5 featured and all 29 other distinct keeps were opened enlarged (about 1050 px tall), and all 20 contact sheets were read. High that Karina's featured file is a clip frame rather than a still (828 px width, softness, tighter crop than the still seen in karina no. 31). Medium on the purple set: I am confident it matches no official Savage teaser batch, but I could not name its true source."
+}

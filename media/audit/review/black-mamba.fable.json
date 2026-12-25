@@ -1,0 +1,101 @@
+{
+  "slug": "black-mamba",
+  "reviewer": "fable",
+  "eraLook": "Debut single, 17 Nov 2020; members revealed from 27 Oct 2020 in the order Winter, Karina, Ningning, Giselle. The official stills fall into four worlds, each stamped with a thin NAME and ae mark: a neon alien garden under a purple starry sky with sequin and fringe outfits (this is also the group teaser and the look of the first stages), a flat lime-green studio with a mirrored floor, a grungy green-walled record and video shop shot with direct flash, and red/purple light-flare close-ups. Hair: Karina long black with a grey-blue tint, Giselle long light brown, Winter blonde with blue ends, Ningning dark hair in a top bun or low ponytail. This agrees with the auditor's signatures.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": true,
+    "note": "The lime four are genuinely one official shoot, so featuredMatched=true is honest about origin and the note discloses the weak points. But as a row they are the weaker of the two sets. Lime: Karina is a full-length mirror composition with her face in the top third and the reflection filling the bottom half; Giselle is a straight half-body; Winter is a tight unstamped face crop at 775x1364, the only file under 800 px wide; Ningning is a half-body with sunglasses over her eyes. So the framing runs mirror-full / half / close / half, one tile is low-res and one hides the face. The one thing lime does better is the identical flat background. Garden: Karina n72 and Giselle n1 are stamped close-ups (1000x1499, 2000x2997), Winter n25 and Ningning group-n29 are half and three-quarter body at 2997x3996. All four faces are clear, three of four are very high resolution, the outfits are the sequin set, and it is the same set as the group hero. Its weak points: two files are 2:3 and two are 3:4 (the card must cover-crop), framing runs close / close / half / three-quarter, the two 3:4 files carry no stamp, and Karina n72 has a paler lilac background than the other three. I checked the pool for fixes to the lime set and found none: the other lime Winter files (winter n22 698x1040, n17 676x1200, group n117 727x1110) are smaller or smeared, and the only lime Ningning without sunglasses in portrait (ningning n21, 750x1018) is AI-smoothed; ningning n2 is sharp and shows her face but is landscape. Recommendation: use the garden four. If a wider Karina is preferred to match Winter and Ningning's saturated starry background, karina n71 (211458144994018966, full body, 1000x1499) is the alternative, but she is small in the frame.",
+    "proposed": {
+      "karina": "black-mamba/group/pinterest/672091944389633288.jpg",
+      "giselle": "black-mamba/giselle/pinterest/373517362867421635.jpg",
+      "winter": "black-mamba/winter/pinterest/10133167901851234.jpg",
+      "ningning": "black-mamba/group/pinterest/33214115990418691.jpg",
+      "group": "black-mamba/group/pinterest/930767447981348517.png"
+    }
+  },
+  "issues": [
+    {
+      "file": "black-mamba/ningning/pinterest/832954893624403421.jpg",
+      "slot": "featured.ningning",
+      "problem": "not-matched",
+      "evidence": "Official lime studio shot (NINGNING and ae stamps, pink fur coat, orange beaded top, top bun), but she is pulling rhinestone sunglasses down over her eyes and looking away, so the member's face is not readable in a row meant to introduce the members. 800x1200. Fine as a keep, weak as the featured tile.",
+      "replacement": "black-mamba/group/pinterest/33214115990418691.jpg"
+    },
+    {
+      "file": "black-mamba/winter/pinterest/849491548459731764.jpg",
+      "slot": "featured.winter",
+      "problem": "low-quality",
+      "evidence": "Lime studio, purple tee, pearl hair clip, blonde hair with blue ends: correct shoot and member. But 775x1364, no NAME or ae stamp, cropped to face and hand at 9:16, while the other three lime tiles are stamped 2:3 files showing half or full body. It will look soft and tighter than its neighbours.",
+      "replacement": "black-mamba/winter/pinterest/10133167901851234.jpg"
+    },
+    {
+      "file": "black-mamba/winter/pinterest/577305246014485819.jpg",
+      "slot": "keep.winter",
+      "problem": "dupe",
+      "evidence": "Same frame as winter n25 (10133167901851234): Winter in the gold sequin dress reaching up under the starry sky. This copy is the landscape version at 1080x712 and soft; n25 is 2997x3996. Both are in keep.winter, so the list shows one moment twice.",
+      "replacement": null
+    },
+    {
+      "file": "black-mamba/winter/pinterest/121456521189211809.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "Era-correct (black beaded fringe stage outfit, head mic, blonde hair with blue ends, music-show backdrop, pinned 2020-11) but the file is an upscaled wallpaper crop: skin is plastic-smooth, hair strands are painted, 1404x2496 at 9:16. Reads as processed next to the official stills.",
+      "replacement": null
+    },
+    {
+      "file": "black-mamba/group/pinterest/22095854414675586.jpg",
+      "slot": "keep.group",
+      "problem": "low-quality",
+      "evidence": "All four on the purple wisteria stage in white and blush fringe outfits (SBS Gayo Daejeon, Dec 2020), well composed, but the 1030x1280 file is an AI upscale: faces and legs have the painted, over-smoothed look. The two other stage pictures in keep.group (290482244725938932 backstage, 28569778877407905 The Show) are clean originals and already cover the stage look.",
+      "replacement": null
+    },
+    {
+      "file": "black-mamba/giselle/pinterest/303148618689981944.jpg",
+      "slot": "keep.giselle",
+      "problem": "low-quality",
+      "evidence": "Official garden full-body (GISELLE stamp bottom left) but this copy is a soft 1080x1614 screenshot-grade file; the stamp and the foreground flowers are visibly blurred. Minor: acceptable in a grid, should sit last or drop if the list is trimmed.",
+      "replacement": null
+    },
+    {
+      "file": "black-mamba/ningning/pinterest/471259548521267840.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "Official red/purple light-flare teaser, but a 1200x1200 square crop in which the rhinestone glove and a star flare cover her nose and mouth; the face is barely readable. With eight ningning keeps and an owner complaint of too many cards, this is the one to drop first.",
+      "replacement": null
+    }
+  ],
+  "additions": [],
+  "confirmed": [
+    "black-mamba/group/pinterest/654851602063898694.jpg",
+    "black-mamba/giselle/pinterest/373517362867421613.jpg",
+    "black-mamba/group/pinterest/930767447981348517.png",
+    "black-mamba/karina/pinterest/382031980897177722.jpg",
+    "black-mamba/group/pinterest/728457308530649610.jpg",
+    "black-mamba/group/pinterest/672091944389633288.jpg",
+    "black-mamba/karina/pinterest/33214115990418672.jpg",
+    "black-mamba/karina/pinterest/211458144994018966.jpg",
+    "black-mamba/group/pinterest/94575660914325018.jpg",
+    "black-mamba/karina/pinterest/276056652151958646.jpg",
+    "black-mamba/giselle/pinterest/373517362867421635.jpg",
+    "black-mamba/giselle/pinterest/746401338286738958.jpg",
+    "black-mamba/giselle/pinterest/607423068491363717.jpg",
+    "black-mamba/giselle/pinterest/301952350026758804.jpg",
+    "black-mamba/giselle/pinterest/11188699064221908.jpg",
+    "black-mamba/winter/pinterest/10133167901851234.jpg",
+    "black-mamba/winter/pinterest/653373858475091016.jpg",
+    "black-mamba/winter/pinterest/440156563587725577.jpg",
+    "black-mamba/group/pinterest/33214115990418691.jpg",
+    "black-mamba/ningning/pinterest/19914423342502396.jpg",
+    "black-mamba/ningning/pinterest/440930619791400541.jpg",
+    "black-mamba/ningning/pinterest/626774473203901346.jpg",
+    "black-mamba/ningning/pinterest/6122149483036465.jpg",
+    "black-mamba/ningning/pinterest/601652831478061404.jpg",
+    "black-mamba/group/pinterest/25755029108828318.jpg",
+    "black-mamba/group/pinterest/409475791126757611.jpg",
+    "black-mamba/group/pinterest/290482244725938932.jpg",
+    "black-mamba/group/pinterest/28569778877407905.jpg"
+  ],
+  "groupHeroNote": "The hero (group n6, 2000x2997, portrait, aespa and ae stamps) is the official garden group teaser: all four members, clean, well composed. It is the best group image in the pool and I found nothing better; group n4 (25755029108828318, landscape 2997x2000, faces much larger) is the only real alternative and is already the second keep. The mismatch with lime portraits does matter a little: the page would open on purple and pink and then show a lime row from a different shoot. It cannot be fixed from the lime side, because the pool has no lime-studio group picture (the official group teasers are the garden and the record shop). Switching the portraits to the garden set removes the mismatch.",
+  "confidence": "medium-high. Every featured and keep file was opened at full size, as were the garden fallback four and the rejected lime and garden alternatives I name; all 30 contact sheets were read. Era, member and real-photo calls are high confidence: every kept studio image carries official stamps or matches a stamped sibling, and the stage shots show Dec 2020 outfits and hair. No wrong-era, fan art, wrong-member or watermark problems found in featured or keep. The lime-versus-garden call is a judgment about which row reads better, not a correctness error; I could not render the two rows side by side (no image tool available), so it rests on viewing the eight files individually. ningning n15 (440930619791400541, 839x1200) and n84 (601652831478061404, 1192x864 MV still) are soft but usable."
+}

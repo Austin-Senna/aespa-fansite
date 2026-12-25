@@ -1,0 +1,587 @@
+{
+ "cutouts": {
+  "black-mamba": {
+   "winter": {
+    "src": "cutouts/black-mamba/winter.webp",
+    "face": "cutouts/black-mamba/winter-face.webp",
+    "width": 634,
+    "height": 1596,
+    "cutBottom": true,
+    "from": "black-mamba/group/pinterest/345229127700274841.jpg",
+    "credit": "pinterest:ra1nb0w_d4sh666",
+    "pageUrl": "https://www.pinterest.com/pin/345229127700274841/"
+   }
+  },
+  "dreams-come-true": {
+   "karina": {
+    "src": "cutouts/dreams-come-true/karina.webp",
+    "face": "cutouts/dreams-come-true/karina-face.webp",
+    "width": 522,
+    "height": 1348,
+    "cutBottom": true,
+    "from": "dreams-come-true/karina/pinterest/650348002449256669.jpg",
+    "credit": "pinterest:lyzee_00",
+    "pageUrl": "https://www.pinterest.com/pin/650348002449256669/"
+   },
+   "giselle": {
+    "src": "cutouts/dreams-come-true/giselle.webp",
+    "face": "cutouts/dreams-come-true/giselle-face.webp",
+    "width": 884,
+    "height": 1079,
+    "cutBottom": true,
+    "from": "dreams-come-true/giselle/pinterest/93942342227061963.jpg",
+    "credit": "pinterest:nealain8",
+    "pageUrl": "https://www.pinterest.com/pin/93942342227061963/"
+   },
+   "winter": {
+    "src": "cutouts/dreams-come-true/winter.webp",
+    "face": "cutouts/dreams-come-true/winter-face.webp",
+    "width": 780,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "dreams-come-true/winter/pinterest/730709108321355784.jpg",
+    "credit": "pinterest:lavenderheish",
+    "pageUrl": "https://www.pinterest.com/pin/730709108321355784/"
+   }
+  },
+  "girls": {
+   "karina": {
+    "src": "cutouts/girls/karina.webp",
+    "face": "cutouts/girls/karina-face.webp",
+    "width": 685,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "girls/karina/press/Karina-4.jpg",
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1532898wpp/watch-aespas-winter-transforms-into-a-game-character-in-exciting-1st-teasers-for-girls"
+   },
+   "giselle": {
+    "src": "cutouts/girls/giselle.webp",
+    "face": "cutouts/girls/giselle-face.webp",
+    "width": 660,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "girls/giselle/press/Giselle-22.jpg",
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1532898wpp/watch-aespas-winter-transforms-into-a-game-character-in-exciting-1st-teasers-for-girls"
+   },
+   "winter": {
+    "src": "cutouts/girls/winter.webp",
+    "face": "cutouts/girls/winter-face.webp",
+    "width": 694,
+    "height": 1150,
+    "cutBottom": false,
+    "from": "girls/winter/pinterest/615867317818057039.jpg",
+    "credit": "pinterest:imyouralanaaa",
+    "pageUrl": "https://www.pinterest.com/pin/615867317818057039/"
+   },
+   "ningning": {
+    "src": "cutouts/girls/ningning.webp",
+    "face": "cutouts/girls/ningning-face.webp",
+    "width": 586,
+    "height": 1062,
+    "cutBottom": true,
+    "from": "girls/ningning/pinterest/673780794286946390.jpg",
+    "credit": "Pinterest",
+    "pageUrl": "https://www.pinterest.com/pin/673780794286946390/"
+   }
+  },
+  "better-things": {
+   "karina": {
+    "src": "cutouts/better-things/karina.webp",
+    "face": "cutouts/better-things/karina-face.webp",
+    "width": 861,
+    "height": 1213,
+    "cutBottom": true,
+    "from": "better-things/karina/pinterest/973340538200892165.jpg",
+    "credit": "pinterest:milenaimaeva9",
+    "pageUrl": "https://www.pinterest.com/pin/973340538200892165/"
+   },
+   "giselle": {
+    "src": "cutouts/better-things/giselle.webp",
+    "face": "cutouts/better-things/giselle-face.webp",
+    "width": 597,
+    "height": 1168,
+    "cutBottom": true,
+    "from": "better-things/giselle/pinterest/587719820150122659.jpg",
+    "credit": "pinterest:KLYST_EW",
+    "pageUrl": "https://www.pinterest.com/pin/587719820150122659/"
+   },
+   "winter": {
+    "src": "cutouts/better-things/winter.webp",
+    "face": "cutouts/better-things/winter-face.webp",
+    "width": 500,
+    "height": 1382,
+    "cutBottom": false,
+    "from": "better-things/karina/pinterest/490751690663824791.jpg",
+    "credit": "pinterest:SylvyRenee",
+    "pageUrl": "https://www.pinterest.com/pin/490751690663824791/"
+   },
+   "ningning": {
+    "src": "cutouts/better-things/ningning.webp",
+    "face": "cutouts/better-things/ningning-face.webp",
+    "width": 349,
+    "height": 819,
+    "cutBottom": false,
+    "from": "better-things/ningning/pinterest/245235142204531025.jpg",
+    "credit": "Pinterest",
+    "pageUrl": "https://www.pinterest.com/pin/245235142204531025/"
+   }
+  },
+  "drama": {
+   "karina": {
+    "src": "cutouts/drama/karina.webp",
+    "face": "cutouts/drama/karina-face.webp",
+    "width": 543,
+    "height": 1038,
+    "cutBottom": true,
+    "from": "drama/karina/pinterest/649644315025357562.jpg",
+    "credit": "pinterest:mariajoseseguranieto",
+    "pageUrl": "https://www.pinterest.com/pin/649644315025357562/"
+   },
+   "giselle": {
+    "src": "cutouts/drama/giselle.webp",
+    "face": "cutouts/drama/giselle-face.webp",
+    "width": 958,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "drama/giselle/press/Giselle_Drama_Concept_Photo_6.jpeg",
+    "credit": "SM Entertainment, via aespa.fandom.com",
+    "pageUrl": "https://aespa.fandom.com/wiki/File:Giselle_Drama_Concept_Photo_6.jpeg"
+   },
+   "winter": {
+    "src": "cutouts/drama/winter.webp",
+    "face": "cutouts/drama/winter-face.webp",
+    "width": 739,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "drama/group/pinterest/952441021188202956.webp",
+    "credit": "pinterest:sp4rkverse_",
+    "pageUrl": "https://www.pinterest.com/pin/952441021188202956/"
+   },
+   "ningning": {
+    "src": "cutouts/drama/ningning.webp",
+    "face": "cutouts/drama/ningning-face.webp",
+    "width": 530,
+    "height": 1486,
+    "cutBottom": false,
+    "from": "drama/ningning/pinterest/605874956162437441.jpg",
+    "credit": "pinterest:OnionyBeomgyu",
+    "pageUrl": "https://www.pinterest.com/pin/605874956162437441/"
+   }
+  },
+  "armageddon": {
+   "karina": {
+    "src": "cutouts/armageddon/karina.webp",
+    "face": "cutouts/armageddon/karina-face.webp",
+    "width": 459,
+    "height": 1262,
+    "cutBottom": false,
+    "from": "armageddon/karina/pinterest/310818811807205625.jpg",
+    "credit": "pinterest:gemmaarmstrong8",
+    "pageUrl": "https://www.pinterest.com/pin/310818811807205625/"
+   },
+   "giselle": {
+    "src": "cutouts/armageddon/giselle.webp",
+    "face": "cutouts/armageddon/giselle-face.webp",
+    "width": 456,
+    "height": 1113,
+    "cutBottom": false,
+    "from": "armageddon/giselle/pinterest/578642252155956912.jpg",
+    "credit": "pinterest:lukmanhakim_mlh",
+    "pageUrl": "https://www.pinterest.com/pin/578642252155956912/"
+   },
+   "winter": {
+    "src": "cutouts/armageddon/winter.webp",
+    "face": "cutouts/armageddon/winter-face.webp",
+    "width": 1017,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "armageddon/winter/pinterest/851180398352780580.jpg",
+    "credit": "pinterest:ruoowan",
+    "pageUrl": "https://www.pinterest.com/pin/851180398352780580/"
+   },
+   "ningning": {
+    "src": "cutouts/armageddon/ningning.webp",
+    "face": "cutouts/armageddon/ningning-face.webp",
+    "width": 556,
+    "height": 1600,
+    "cutBottom": false,
+    "from": "armageddon/ningning/pinterest/23995810509390993.jpg",
+    "credit": "pinterest:daniaverylav",
+    "pageUrl": "https://www.pinterest.com/pin/23995810509390993/"
+   }
+  },
+  "dirty-work": {
+   "karina": {
+    "src": "cutouts/dirty-work/karina.webp",
+    "face": "cutouts/dirty-work/karina-face.webp",
+    "width": 867,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "dirty-work/karina/pinterest/385198574399904625.jpg",
+    "credit": "pinterest:liadadamos",
+    "pageUrl": "https://www.pinterest.com/pin/385198574399904625/"
+   },
+   "giselle": {
+    "src": "cutouts/dirty-work/giselle.webp",
+    "face": "cutouts/dirty-work/giselle-face.webp",
+    "width": 715,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "dirty-work/giselle/pinterest/869757746828481821.jpg",
+    "credit": "pinterest:ngonzalez0092",
+    "pageUrl": "https://www.pinterest.com/pin/869757746828481821/"
+   },
+   "winter": {
+    "src": "cutouts/dirty-work/winter.webp",
+    "face": "cutouts/dirty-work/winter-face.webp",
+    "width": 961,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "dirty-work/group/pinterest/306878162130303113.jpg",
+    "credit": "pinterest:viswaambalavana",
+    "pageUrl": "https://www.pinterest.com/pin/306878162130303113/"
+   },
+   "ningning": {
+    "src": "cutouts/dirty-work/ningning.webp",
+    "face": "cutouts/dirty-work/ningning-face.webp",
+    "width": 648,
+    "height": 1086,
+    "cutBottom": false,
+    "from": "dirty-work/giselle/pinterest/217298750766221928.jpg",
+    "credit": "pinterest:emmywxo",
+    "pageUrl": "https://www.pinterest.com/pin/217298750766221928/"
+   }
+  },
+  "kiss-n-tell": {
+   "karina": {
+    "src": "cutouts/kiss-n-tell/karina.webp",
+    "face": "cutouts/kiss-n-tell/karina-face.webp",
+    "width": 595,
+    "height": 1600,
+    "cutBottom": false,
+    "from": "kiss-n-tell/karina/pinterest/621778292357479401.jpg",
+    "credit": "pinterest:duluvr",
+    "pageUrl": "https://www.pinterest.com/pin/621778292357479401/"
+   },
+   "giselle": {
+    "src": "cutouts/kiss-n-tell/giselle.webp",
+    "face": "cutouts/kiss-n-tell/giselle-face.webp",
+    "width": 644,
+    "height": 1600,
+    "cutBottom": false,
+    "from": "kiss-n-tell/giselle/pinterest/455074737371493388.jpg",
+    "credit": "pinterest:luvlilue",
+    "pageUrl": "https://www.pinterest.com/pin/455074737371493388/"
+   }
+  }
+ },
+ "heads": {
+  "media/armageddon/karina/karina-31ced466a3.jpg": {
+   "x": 0.6582,
+   "y": 0.1369,
+   "side": 0.1752
+  },
+  "https://i.pinimg.com/originals/f9/b5/a7/f9b5a7679fc97a9528b237298c1321b1.jpg": {
+   "x": 0.3695,
+   "y": 0.2276,
+   "side": 0.3633
+  },
+  "https://i.pinimg.com/originals/3d/fb/e0/3dfbe0a0bda109c1726027873835680c.jpg": {
+   "x": 0.2946,
+   "y": 0.2694,
+   "side": 0.4012
+  },
+  "https://i.pinimg.com/originals/a3/11/7f/a3117f693dba725b8160abcf9862074e.jpg": {
+   "x": 0.2253,
+   "y": 0.2439,
+   "side": 0.3976
+  },
+  "https://i.pinimg.com/originals/8f/31/32/8f3132194f091740f0239118b33619f9.jpg": {
+   "x": 0.3005,
+   "y": 0.0919,
+   "side": 0.3845
+  },
+  "https://i.pinimg.com/originals/e9/11/33/e91133a5fe2e64eaa4c851d2d30c7f73.jpg": {
+   "x": 0.3417,
+   "y": 0.0947,
+   "side": 0.339
+  },
+  "https://i.pinimg.com/originals/c4/bb/b3/c4bbb33b314a38db1d8c971d37080833.jpg": {
+   "x": 0.3296,
+   "y": 0.1042,
+   "side": 0.348
+  },
+  "https://i.pinimg.com/originals/a3/40/10/a34010ec55269d7b2ef3b1618ee94d37.jpg": {
+   "x": 0.3271,
+   "y": 0.1257,
+   "side": 0.3824
+  },
+  "media/black-mamba/karina/karina-f765b33929.jpg": {
+   "x": 0,
+   "y": 0.2211,
+   "side": 0.8455
+  },
+  "https://i.pinimg.com/originals/55/b6/a0/55b6a0d3fb81b3374c70118120524438.jpg": {
+   "x": 0.0375,
+   "y": 0.1273,
+   "side": 0.788
+  },
+  "media/black-mamba/winter/winter-5ebcfae62d.jpg": {
+   "x": 0.1071,
+   "y": 0.2127,
+   "side": 0.7383
+  },
+  "media/black-mamba/ningning/ningning-63d8547201.jpg": {
+   "x": 0,
+   "y": 0.3171,
+   "side": 1
+  },
+  "https://i.pinimg.com/originals/1e/a5/10/1ea510121765de16e5c68fa3fd865c1f.jpg": {
+   "x": 0.0913,
+   "y": 0.1168,
+   "side": 0.6503
+  },
+  "https://i.pinimg.com/originals/4d/d1/76/4dd17613b12308d117c37bafaf6cb130.jpg": {
+   "x": 0.2405,
+   "y": 0.1336,
+   "side": 0.4427
+  },
+  "https://i.pinimg.com/originals/f2/77/09/f2770946ea640b9838e751daa8569d44.jpg": {
+   "x": 0.2931,
+   "y": 0.1566,
+   "side": 0.4071
+  },
+  "https://i.pinimg.com/originals/1c/ec/db/1cecdb93ddf553571f7ce9233648d742.jpg": {
+   "x": 0.1236,
+   "y": 0.1125,
+   "side": 0.587
+  },
+  "https://i.pinimg.com/originals/02/55/cc/0255cc40b3274833d4393d804d509810.jpg": {
+   "x": 0.2762,
+   "y": 0.0534,
+   "side": 0.4135
+  },
+  "media/drama/giselle/giselle-f1bd518080.jpg": {
+   "x": 0.1889,
+   "y": 0.2189,
+   "side": 0.6043
+  },
+  "https://i.pinimg.com/originals/37/80/59/37805949a048f05e73db181896978a70.webp": {
+   "x": 0.2746,
+   "y": 0.1387,
+   "side": 0.4033
+  },
+  "https://i.pinimg.com/originals/d4/ae/f7/d4aef7ec3ac871721208424e3f0375ef.jpg": {
+   "x": 0.0742,
+   "y": 0.1663,
+   "side": 0.5354
+  },
+  "media/dreams-come-true/karina/karina-34db542268.jpg": {
+   "x": 0.1362,
+   "y": 0.1083,
+   "side": 0.6931
+  },
+  "https://i.pinimg.com/originals/a4/07/a8/a407a891b4a604045d1582545b53000f.jpg": {
+   "x": 0.2153,
+   "y": 0.1327,
+   "side": 0.5164
+  },
+  "https://i.pinimg.com/originals/07/b3/6d/07b36de1195f094a2caab6ce06a720ea.jpg": {
+   "x": 0,
+   "y": 0.1091,
+   "side": 0.9485
+  },
+  "media/dreams-come-true/ningning/ningning-aae663f839.jpg": {
+   "x": 0,
+   "y": 0.0851,
+   "side": 0.9995
+  },
+  "https://i.pinimg.com/originals/1f/9f/fd/1f9ffd6be0c3cc3fdc7ce392d23ab76d.jpg": {
+   "x": 0.2332,
+   "y": 0.0618,
+   "side": 0.6148
+  },
+  "https://i.pinimg.com/originals/65/3e/45/653e455ba0fbba0b8a125972149ea35a.jpg": {
+   "x": 0.2792,
+   "y": 0.1975,
+   "side": 0.3761
+  },
+  "https://i.pinimg.com/originals/f3/f9/23/f3f923d13a53ab6200419d4a98041ef3.jpg": {
+   "x": 0.2671,
+   "y": 0.0777,
+   "side": 0.4363
+  },
+  "https://i.pinimg.com/originals/6e/11/16/6e1116ae6b467af60c022078711a93bc.jpg": {
+   "x": 0.0821,
+   "y": 0.1236,
+   "side": 0.4094
+  },
+  "media/girls/karina/karina-187fb53c0b.jpg": {
+   "x": 0.2899,
+   "y": 0.1687,
+   "side": 0.3163
+  },
+  "media/girls/giselle/giselle-2f681b7360.jpg": {
+   "x": 0.3305,
+   "y": 0.2477,
+   "side": 0.213
+  },
+  "media/girls/winter/winter-fe3c9a45f8.jpg": {
+   "x": 0.2604,
+   "y": 0.499,
+   "side": 0.3963
+  },
+  "media/girls/ningning/ningning-321defd372.jpg": {
+   "x": 0.2434,
+   "y": 0.2862,
+   "side": 0.4059
+  },
+  "media/kiss-n-tell/karina/karina-a4f3248e3d.jpg": {
+   "x": 0.3304,
+   "y": 0.2232,
+   "side": 0.3595
+  },
+  "media/kiss-n-tell/giselle/giselle-923f877b26.jpg": {
+   "x": 0.3309,
+   "y": 0.2556,
+   "side": 0.3681
+  },
+  "https://i.pinimg.com/originals/98/dc/56/98dc566e4052805b8011a38585df4804.jpg": {
+   "x": 0.2902,
+   "y": 0.1686,
+   "side": 0.3791
+  },
+  "media/kiss-n-tell/ningning/ningning-2c9ad19696.jpg": {
+   "x": 0.2897,
+   "y": 0.2134,
+   "side": 0.4087
+  },
+  "https://i.pinimg.com/originals/6c/60/51/6c6051f776248c2d16df0ea5bf3c2413.jpg": {
+   "x": 0.2194,
+   "y": 0.1997,
+   "side": 0.6347
+  },
+  "https://i.pinimg.com/originals/13/e8/17/13e817bb74e5d5ab922748812ea9260c.jpg": {
+   "x": 0.2363,
+   "y": 0.1598,
+   "side": 0.5546
+  },
+  "https://i.pinimg.com/originals/b9/66/e3/b966e36abcf5ec16ba1a5fa4dc78e414.jpg": {
+   "x": 0.0484,
+   "y": 0.1252,
+   "side": 0.6709
+  },
+  "https://i.pinimg.com/originals/60/28/6d/60286dfcdb51f2ecc06ed8e957d79de1.jpg": {
+   "x": 0.1189,
+   "y": 0.2543,
+   "side": 0.6456
+  },
+  "media/my-world/karina/karina-24b4c2a133.jpg": {
+   "x": 0.2559,
+   "y": 0.353,
+   "side": 0.4298
+  },
+  "media/my-world/giselle/giselle-0ae0ebd0cc.jpg": {
+   "x": 0.3072,
+   "y": 0.0443,
+   "side": 0.2914
+  },
+  "media/my-world/winter/winter-543579cfbc.jpg": {
+   "x": 0.2391,
+   "y": 0.0446,
+   "side": 0.5058
+  },
+  "media/my-world/ningning/ningning-8e4a8a74d5.jpg": {
+   "x": 0.171,
+   "y": 0.1453,
+   "side": 0.5613
+  },
+  "media/next-level/karina/karina-3b1c359ca5.jpg": {
+   "x": 0.1223,
+   "y": 0.2819,
+   "side": 0.6718
+  },
+  "https://i.pinimg.com/originals/d1/67/10/d16710af714e36acb169e99e3bceacaf.jpg": {
+   "x": 0.1138,
+   "y": 0.2073,
+   "side": 0.5374
+  },
+  "https://i.pinimg.com/originals/e4/86/35/e4863588e94f4de0424fb5bf21aee008.jpg": {
+   "x": 0.2443,
+   "y": 0.1153,
+   "side": 0.454
+  },
+  "https://i.pinimg.com/originals/6d/7a/c5/6d7ac55a0766c6a156673c60b7b0a8d8.jpg": {
+   "x": 0.1939,
+   "y": 0.186,
+   "side": 0.5303
+  },
+  "media/rich-man/karina/karina-63a4e372f0.jpg": {
+   "x": 0.278,
+   "y": 0,
+   "side": 0.4325
+  },
+  "media/rich-man/giselle/giselle-220329933d.jpg": {
+   "x": 0.2621,
+   "y": 0.0597,
+   "side": 0.4706
+  },
+  "media/rich-man/winter/winter-3d013bb3b5.jpg": {
+   "x": 0.0362,
+   "y": 0.0323,
+   "side": 0.3988
+  },
+  "media/rich-man/ningning/ningning-a469b35702.jpg": {
+   "x": 0.2132,
+   "y": 0.0746,
+   "side": 0.4995
+  },
+  "media/savage/karina/karina-aebf2e99b4.jpg": {
+   "x": 0.1255,
+   "y": 0.4377,
+   "side": 0.6493
+  },
+  "media/savage/giselle/giselle-1e91afd5ad.jpg": {
+   "x": 0.2271,
+   "y": 0.4326,
+   "side": 0.488
+  },
+  "media/savage/winter/winter-20bf3b0cfa.jpg": {
+   "x": 0.0985,
+   "y": 0.2904,
+   "side": 0.6885
+  },
+  "media/savage/ningning/ningning-ec78b2e695.jpg": {
+   "x": 0.1551,
+   "y": 0.4428,
+   "side": 0.5749
+  },
+  "https://i.pinimg.com/originals/70/a3/35/70a335992c1015a7b8caca6cf047edb3.jpg": {
+   "x": 0.24,
+   "y": 0.046,
+   "side": 0.4957
+  },
+  "https://i.pinimg.com/originals/4f/87/ce/4f87ce9bf65f015d73a2b50b7257919b.jpg": {
+   "x": 0.295,
+   "y": 0.0222,
+   "side": 0.4248
+  },
+  "https://i.pinimg.com/originals/1d/6d/5f/1d6d5f0f1427433ac04c644a11e58832.jpg": {
+   "x": 0.2218,
+   "y": 0.1195,
+   "side": 0.452
+  },
+  "media/whiplash/ningning/ningning-0ef8be9e28.jpg": {
+   "x": 0.1396,
+   "y": 0.093,
+   "side": 0.503
+  },
+  "https://i.pinimg.com/originals/a0/3c/df/a03cdf883660292e403028c4cb754484.jpg": {
+   "x": 0.2062,
+   "y": 0.1745,
+   "side": 0.5551
+  }
+ }
+}

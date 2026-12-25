@@ -1,0 +1,90 @@
+{
+ "slug": "black-mamba",
+ "reviewer": "sonnet",
+ "eraLook": "Debut, 17 November 2020. The stamped official stills in the pool show a pink-and-violet alien garden under a starry sky (sequin, fringe and floral pieces), a lime-green mirrored studio and a green/red retro record and video shop (lilac, neon-green sweatshirt, pink fur with ripped denim), red light-flare close-ups and a black-and-gold crown set; Karina's hair is long and dark, Giselle's long brown, Winter's blonde with blue/lilac ends, Ningning's dark in a top bun or ponytail. Web search gave no set-by-set description, so this rests on the official NAME/ae stamps and stage photos.",
+ "featured": {
+  "verdict": "disagree",
+  "matched": true,
+  "note": "The current lime four are a genuine matched batch (identical backdrop, official stamps, Winter's copy unstamped), so featuredMatched is honest. The neon-garden four make the better row, narrowly. (1) Faces: all four look clear and unobstructed; lime has Ningning behind sunglasses looking sideways, Karina's face shrunk into the top third because half the frame is her reflection, and Winter's head filling hers. (2) Resolution: garden is 1000x1499, 2000x2997, 2997x3996, 2997x3996 against lime 1366x2048, 1200x1800, 775x1364, 800x1200. (3) Same set and styling as the group hero. Cost of switching: the lime set reads as a set more instantly. Garden framing also varies (Karina head-and-shoulders, Giselle turned over the shoulder, Winter waist-up looking upward, Ningning thigh-up) and Karina's backdrop is paler and hazier than the other three. If identical backdrops matter most, keeping lime is defensible. Group hero: keep it. It has all four, is clean, portrait and 2000x2997. It does not match the lime row (different set), which the garden row fixes. No better hero exists in the pool; the garden landscape 25755029108828318 is the alternative only if the hero slot is wide.",
+  "proposed": {
+   "karina": "black-mamba/group/pinterest/672091944389633288.jpg",
+   "giselle": "black-mamba/giselle/pinterest/373517362867421635.jpg",
+   "winter": "black-mamba/winter/pinterest/10133167901851234.jpg",
+   "ningning": "black-mamba/group/pinterest/33214115990418691.jpg",
+   "group": "black-mamba/group/pinterest/930767447981348517.png"
+  }
+ },
+ "issues": [
+  {
+   "file": "black-mamba/ningning/pinterest/832954893624403421.jpg",
+   "slot": "featured.ningning",
+   "problem": "not-matched",
+   "evidence": "Sunglasses cover the eyes and she looks off-camera with pursed lips; the other three face the lens with eyes visible. 800x1200.",
+   "replacement": "black-mamba/group/pinterest/33214115990418691.jpg"
+  },
+  {
+   "file": "black-mamba/winter/pinterest/849491548459731764.jpg",
+   "slot": "featured.winter",
+   "problem": "not-matched",
+   "evidence": "775x1364 (narrower than 2:3), no NAME/ae stamp, and a much tighter head-and-hands crop than Karina, Giselle and Ningning.",
+   "replacement": "black-mamba/winter/pinterest/10133167901851234.jpg"
+  },
+  {
+   "file": "black-mamba/ningning/pinterest/440930619791400541.jpg",
+   "slot": "keep.ningning",
+   "problem": "dupe",
+   "evidence": "It is a crop of Ningning out of the kept garden group shot 25755029108828318: same reclining pose on the rock, gloved hand at the temple, same flowers and light.",
+   "replacement": null
+  },
+  {
+   "file": "black-mamba/winter/pinterest/121456521189211809.jpg",
+   "slot": "keep.winter",
+   "problem": "low-quality",
+   "evidence": "Visibly AI-upscaled at full size: waxy skin and painted-looking hair strands and edges. Other similarly processed Winter files were rejected for this. Minor; dropping it leaves five.",
+   "replacement": null
+  }
+ ],
+ "additions": [
+  {
+   "file": "black-mamba/group/pinterest/240590805089741591.jpg",
+   "slot": "keep.group",
+   "why": "Official stamped 3000x2000 teaser of all four members with their ae avatars in the record shop, the central idea of the debut. It was neither kept nor rejected. Swap it for the music-show shot with the THE SHOW logo (28569778877407905) to stay at six. The avatars are SM's official CG, not fan art."
+  }
+ ],
+ "confirmed": [
+  "black-mamba/group/pinterest/654851602063898694.jpg",
+  "black-mamba/karina/pinterest/382031980897177722.jpg",
+  "black-mamba/group/pinterest/728457308530649610.jpg",
+  "black-mamba/group/pinterest/672091944389633288.jpg",
+  "black-mamba/karina/pinterest/33214115990418672.jpg",
+  "black-mamba/karina/pinterest/211458144994018966.jpg",
+  "black-mamba/group/pinterest/94575660914325018.jpg",
+  "black-mamba/karina/pinterest/276056652151958646.jpg",
+  "black-mamba/giselle/pinterest/373517362867421613.jpg",
+  "black-mamba/giselle/pinterest/373517362867421635.jpg",
+  "black-mamba/giselle/pinterest/746401338286738958.jpg",
+  "black-mamba/giselle/pinterest/607423068491363717.jpg",
+  "black-mamba/giselle/pinterest/303148618689981944.jpg",
+  "black-mamba/giselle/pinterest/301952350026758804.jpg",
+  "black-mamba/giselle/pinterest/11188699064221908.jpg",
+  "black-mamba/winter/pinterest/849491548459731764.jpg",
+  "black-mamba/winter/pinterest/10133167901851234.jpg",
+  "black-mamba/winter/pinterest/653373858475091016.jpg",
+  "black-mamba/winter/pinterest/440156563587725577.jpg",
+  "black-mamba/winter/pinterest/577305246014485819.jpg",
+  "black-mamba/ningning/pinterest/832954893624403421.jpg",
+  "black-mamba/group/pinterest/33214115990418691.jpg",
+  "black-mamba/ningning/pinterest/19914423342502396.jpg",
+  "black-mamba/ningning/pinterest/626774473203901346.jpg",
+  "black-mamba/ningning/pinterest/6122149483036465.jpg",
+  "black-mamba/ningning/pinterest/601652831478061404.jpg",
+  "black-mamba/ningning/pinterest/471259548521267840.jpg",
+  "black-mamba/group/pinterest/930767447981348517.png",
+  "black-mamba/group/pinterest/25755029108828318.jpg",
+  "black-mamba/group/pinterest/409475791126757611.jpg",
+  "black-mamba/group/pinterest/22095854414675586.jpg",
+  "black-mamba/group/pinterest/290482244725938932.jpg",
+  "black-mamba/group/pinterest/28569778877407905.jpg"
+ ],
+ "confidence": "medium-high on era, identity and authenticity (stamps, pin text and matching stage outfits); medium on the lime-versus-garden call, which is a design judgement."
+}

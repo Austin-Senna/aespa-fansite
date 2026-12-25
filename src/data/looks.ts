@@ -1,5 +1,6 @@
 // The visual vocabulary an era picks from. An era's `look` names one entry of each kind; nothing here is specific to a single page.
 import type { EraLook, EraTheme } from './types';
+import { isDark, paperOf } from '../lib/era-theme.ts';
 
 // `family` is the Google Fonts request; it is omitted when the base stylesheet already loads the face.
 // `adv` is the measured average advance per character, in em, of the titles set in it. Titles are sized from it, so they fit without script.
@@ -43,12 +44,11 @@ export type HeroLayout = typeof HEROES[number];
 export const DEFAULT_LOOK: EraLook = { face: 'saira', fill: 'chrome', pattern: 'liquid', frame: 'plain', hero: 'split' };
 
 export const face = (name: FaceName): Face => FACES[name];
-const isDark = (hex: string) => parseInt(hex.slice(1, 3), 16) < 128;
 // The custom properties an era sets, for the whole page or for one element that previews it.
 export function skin(t: EraTheme, look: EraLook): string {
   const f = face(look.face);
   return Object.entries({
-    '--era-a': t.a, '--era-b': t.b, '--era-glow': t.glow, '--ink': t.ink, '--paper': isDark(t.ink) ? `color-mix(in oklab,${t.a} 20%,#fff)` : `color-mix(in oklab,${t.a} 26%,#0B0B10)`,
+    '--era-a': t.a, '--era-b': t.b, '--era-glow': t.glow, '--ink': t.ink, '--paper': paperOf(t),
     '--face': f.css, '--face-weight': f.weight ?? 400, '--face-style': f.italic ? 'italic' : 'normal', '--face-case': f.caps ? 'uppercase' : 'none', '--adv': f.adv,
   }).map(([k, v]) => `${k}:${v}`).join(';');
 }

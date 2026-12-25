@@ -1,0 +1,2151 @@
+{
+ "slug": "attitude",
+ "signatures": "ATTITUDE is a Japanese digital single with almost no imagery. The artist photo used for the 6 March 2026 announcement (kill-blue.jp, Barks, Dengeki Online) is a portrait full-length shot of all four on a violet backdrop, left to right Ningning (baker-boy cap, dark red velvet blazer), Winter (streaked hair, Hysteric Glamour tank, pink satin coat), Karina (choppy bangs, black leather) and Giselle (braids, spotted fur). It comes from the August 2025 Rich Man shoot. The jacket is type and bullet holes on a pink-to-blue gradient with no members. Live, the song debuted at the April 2026 Kyocera Dome shows in black studded leather, Winter with orange hair, against a red screen.",
+ "featured": {
+  "karina": null,
+  "giselle": null,
+  "winter": null,
+  "ningning": null,
+  "group": "attitude/group/press/photo-bdc407b9.jpg"
+ },
+ "featuredMatched": false,
+ "featuredNote": "The group hero is the artist photo that ran with the ATTITUDE announcement on 6 March 2026: all four members full length on violet, 1000x1500, no text or watermark. It comes from the August 2025 Rich Man shoot, so the outfits are older than the single. The member row is empty on purpose, because no per-member ATTITUDE photos were released and Rich Man teasers were not borrowed.",
+ "keep": {
+  "karina": [],
+  "giselle": [],
+  "winter": [
+   "attitude/winter/pinterest/1097471002985380382.png"
+  ],
+  "ningning": [],
+  "group": [
+   "attitude/group/press/photo-bdc407b9.jpg",
+   "attitude/group/pinterest/837036280787179232.webp"
+  ]
+ },
+ "reject": [
+  {
+   "file": "attitude/karina/commons/191778681.png",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/261842165832947600.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/644929609146430348.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/726768458660025750.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/647814727664429326.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/103723597663072166.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/921478773785006931.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/60235713761324063.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/916764067868074064.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/870179959258715149.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/450922981464636430.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/340866265567090013.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/889109151458205961.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/766526799125678522.jpg",
+   "reason": "low-quality",
+   "note": "face cropped off; tour outfit is not the ATTITUDE stage look"
+  },
+  {
+   "file": "attitude/karina/pinterest/766526799125678523.jpg",
+   "reason": "off-era-shoot",
+   "note": "concert photo in a black cut-out dress, not the studded leather worn for ATTITUDE in the Barks photo of the Kyocera Dome show; which show it is from was not confirmed. Face is visible, top of the head is cropped"
+  },
+  {
+   "file": "attitude/karina/pinterest/375206212728928037.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/748793875589956544.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green, neon or pink-hair styling"
+  },
+  {
+   "file": "attitude/karina/pinterest/268597565273751052.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/885590714248683957.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/237142736625994051.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/414683078213406002.jpg",
+   "reason": "low-quality",
+   "note": "face cropped off; tour outfit is not the ATTITUDE stage look"
+  },
+  {
+   "file": "attitude/karina/pinterest/1089589703631771767.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/28429041394869803.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/88805423898726588.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/929289704386274676.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/20125529581727209.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/796855727865934053.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/794533559308836306.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/301600506318131738.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/9922061675301817.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/340162578127788908.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/597923288057286406.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/687291593191532540.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/462744930485308382.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/588423507614278539.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/744993963405895048.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/29203097581655217.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/889109151455585586.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green, neon or pink-hair styling"
+  },
+  {
+   "file": "attitude/karina/pinterest/1086563847657159320.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/227291112442957129.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/80220437108855327.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/1030620696039138744.jpg",
+   "reason": "edit",
+   "note": "collage, cut-out or sticker edit"
+  },
+  {
+   "file": "attitude/karina/pinterest/336714509706016866.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/14636767537400479.jpg",
+   "reason": "edit",
+   "note": "collage, cut-out or sticker edit"
+  },
+  {
+   "file": "attitude/karina/pinterest/67554063156933926.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/684265737180426409.jpg",
+   "reason": "watermark",
+   "note": "app watermark across the subject"
+  },
+  {
+   "file": "attitude/karina/pinterest/58757970137102753.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/222787512811331349.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/456130268533941510.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/659003358023519248.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/741897738661303422.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/73605775156021180.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/1061371837201575210.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green, neon or pink-hair styling"
+  },
+  {
+   "file": "attitude/karina/pinterest/1125759238153228928.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/487585097179392315.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/342132902971904304.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green, neon or pink-hair styling"
+  },
+  {
+   "file": "attitude/karina/pinterest/179721841376013735.png",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green, neon or pink-hair styling"
+  },
+  {
+   "file": "attitude/karina/pinterest/60517188738014878.png",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green, neon or pink-hair styling"
+  },
+  {
+   "file": "attitude/karina/pinterest/10133167905408884.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/80220437108855326.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/839921399294302092.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/1122874119631410766.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/2674081026650135.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/962222276663760449.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green, neon or pink-hair styling"
+  },
+  {
+   "file": "attitude/karina/pinterest/392165080074943458.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/891572057487973844.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/153966881011478881.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/168885054774039245.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/414683078213454888.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/662944007674843667.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/685743480790569394.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/744993963405841156.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/290482244740700479.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green, neon or pink-hair styling"
+  },
+  {
+   "file": "attitude/karina/pinterest/248894316902459673.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/10836855347971145.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/296393219260171833.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport, brand, event or magazine image, not this release"
+  },
+  {
+   "file": "attitude/karina/pinterest/787144841142551374.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/934708097640344608.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/766526799125668942.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/karina/pinterest/748793875588004385.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/812196114081704592.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1145673592739361158.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand or styled shoot, not this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/171840542029276760.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/604186106308819117.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1088745278691661806.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/889109151458186262.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/918171442805048707.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/610730399514397129.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/926334217117169753.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/661044051584299781.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/675610381652274361.png",
+   "reason": "merch",
+   "note": "fan-made poster with added lettering"
+  },
+  {
+   "file": "attitude/giselle/pinterest/612982199331078175.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/880313058435303300.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1115063189015248058.png",
+   "reason": "merch",
+   "note": "fan-made poster with added lettering"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1093108140841325226.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand or styled shoot, not this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/12947917675074111.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/686024955786254195.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/595601119516263118.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/889109151454494708.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/8444318048202576.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/17240411070967614.jpg",
+   "reason": "edit",
+   "note": "collage, screenshot strip or quote text"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1095430309394913855.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/23995810509788366.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/391953973843586765.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/296956169206547654.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand or styled shoot, not this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/918171442805357719.png",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/38210296834869162.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/171840542029274834.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand or styled shoot, not this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/21532904465505176.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/5699937025124095.jpg",
+   "reason": "edit",
+   "note": "collage, screenshot strip or quote text"
+  },
+  {
+   "file": "attitude/giselle/pinterest/61080138757843464.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/977773769121338570.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand or styled shoot, not this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/22518066882810487.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/121175046222015635.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/597923288047069538.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/918171442792699684.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/661466264070007674.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA purple-hair styling"
+  },
+  {
+   "file": "attitude/giselle/pinterest/168603579800421378.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/719379740512981219.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/752312312795283109.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/970385050991534295.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/387731849198818042.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/744993963405859813.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/261631059598365628.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand or styled shoot, not this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/207587864071516629.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/648588783883259337.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/180777372539486008.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA purple-hair styling"
+  },
+  {
+   "file": "attitude/giselle/pinterest/296393219259656774.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA purple-hair styling"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1095641415625048234.png",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA purple-hair styling"
+  },
+  {
+   "file": "attitude/giselle/pinterest/548735535871320114.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/21532904465421841.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/408279522498123409.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/337770040829315712.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand or styled shoot, not this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/345299496447291094.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/913175261964613209.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/206884176632715169.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/596445544451798052.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/595601119517830173.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand or styled shoot, not this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/17099673583269279.jpg",
+   "reason": "edit",
+   "note": "collage, screenshot strip or quote text"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1085367578980330020.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1059331143628663323.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/40462096656627581.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/1064468061964809494.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/178525572726584619.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/15058980001159992.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/183662491066086013.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/giselle/pinterest/848998967274451381.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/giselle/pinterest/600738037840859899.png",
+   "reason": "merch",
+   "note": "fan-made poster with added lettering"
+  },
+  {
+   "file": "attitude/giselle/pinterest/353391902029739828.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/4594305019878356864.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand, press or event photo, not this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/743586588521017583.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/340866265572338376.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/889390626398669133.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1125968697982288.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/685743480802891503.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/50947039528849026.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/772859986099580036.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/925841635922791432.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/392165080072236058.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/23995810509698222.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/617978380159172066.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/581597739429071665.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/420453315235153295.png",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/779263541821856842.jpg",
+   "reason": "merch",
+   "note": "necklace product shot / poster graphic, not a photo of this era"
+  },
+  {
+   "file": "attitude/winter/pinterest/896286763340797167.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/294774738130061250.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1130262837737471511.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/978266350317110171.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1081145454293537768.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1151725304740275911.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/979744093955275545.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1089589703599589015.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/822469950755490811.jpg",
+   "reason": "merch",
+   "note": "necklace product shot / poster graphic, not a photo of this era"
+  },
+  {
+   "file": "attitude/winter/pinterest/649151733836060164.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/828240187769543819.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/163748136448108569.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/159314905563990341.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/889109151458528301.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/97038566967769343.jpg",
+   "reason": "watermark",
+   "note": "April 2026 dome concert, but a different number from ATTITUDE, with a watermark over the subject"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442805132372.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/904238431434328371.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1134133118698279453.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/1134133118698326727.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/1134133118698435129.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/353180795796912137.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1031394752199063964.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/29484572558806972.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/3870349673705089.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1134133118698617399.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/302726406227441382.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/420242209003522409.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/960955639258602153.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1088252697477942126.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/612208143141741968.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442800640767.jpg",
+   "reason": "watermark",
+   "note": "April 2026 dome concert, but a different number from ATTITUDE, with a watermark over the subject"
+  },
+  {
+   "file": "attitude/winter/pinterest/574209021262645937.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/599963981653516083.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/245235142207618950.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/8444318048162158.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1134133118698326729.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/670825307035755850.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/304133781109792220.jpg",
+   "reason": "watermark",
+   "note": "April 2026 dome concert, but a different number from ATTITUDE, with a watermark over the subject"
+  },
+  {
+   "file": "attitude/winter/pinterest/889109151454563463.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/889109151454563514.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/597923288071411067.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/597923288073980695.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1102467183806795808.png",
+   "reason": "edit",
+   "note": "collage or meme text"
+  },
+  {
+   "file": "attitude/winter/pinterest/24277285508327549.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442805544075.png",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442805522840.png",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/977562662884802345.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442805169196.png",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand, press or event photo, not this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/1122381538417327777.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/750904937914185887.jpg",
+   "reason": "edit",
+   "note": "collage or meme text"
+  },
+  {
+   "file": "attitude/winter/pinterest/334673816077944525.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/789467009725123932.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/23995810511247019.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/840132505513023679.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/100064422968705970.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand, press or event photo, not this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/49469295905367478.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/999376973626124585.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/58054282692328249.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/584131014216262523.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/163748136448887181.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/512284526394670758.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/397161260912402333.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/744993963405896333.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/744993963405859937.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/595671488261297693.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442803846203.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442804087759.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442805254724.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand, press or event photo, not this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442805336200.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand, press or event photo, not this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/943856034425928670.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442805608788.png",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/163748136448674886.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA promotions (black cut-out or neon green outfits)"
+  },
+  {
+   "file": "attitude/winter/pinterest/12877548933542473.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/515662226105853478.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/579697783325400978.jpg",
+   "reason": "wrong-era",
+   "note": "same Hysteric Glamour outfit as the ATTITUDE press photo, but saved 2025-09, before this release; drum-kit set, looks like Rich Man"
+  },
+  {
+   "file": "attitude/winter/pinterest/727612883593413243.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/105905028734849087.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/263671753181381175.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, backstage or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/1048142513304136805.jpg",
+   "reason": "off-era-shoot",
+   "note": "magazine, brand, press or event photo, not this release"
+  },
+  {
+   "file": "attitude/winter/pinterest/964403707722509576.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/509962357833190630.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/744993963405859991.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/76561262411641626.jpg",
+   "reason": "off-era-shoot",
+   "note": "pink lace outfit matches the 25 Apr 2026 dome photo, not the ATTITUDE number; heavily smoothed"
+  },
+  {
+   "file": "attitude/winter/pinterest/162059286584283403.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/682013937365491887.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/580260733293776480.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/744993963405841127.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/744993963405841129.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/744993963405859916.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/590956782373634605.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1023020871631896790.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/1138003399625429343.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/7881368096197179.jpg",
+   "reason": "edit",
+   "note": "collage or meme text"
+  },
+  {
+   "file": "attitude/winter/pinterest/918171442805641487.png",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/744993963405819653.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/163748136448886978.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/winter/pinterest/353391902033405671.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/commons/186041280.jpg",
+   "reason": "off-era-shoot",
+   "note": "Discovery Expedition event or campaign"
+  },
+  {
+   "file": "attitude/ningning/commons/186041281.jpg",
+   "reason": "off-era-shoot",
+   "note": "Discovery Expedition event or campaign"
+  },
+  {
+   "file": "attitude/ningning/commons/186041283.jpg",
+   "reason": "off-era-shoot",
+   "note": "Discovery Expedition event or campaign"
+  },
+  {
+   "file": "attitude/ningning/commons/186041290.jpg",
+   "reason": "off-era-shoot",
+   "note": "Discovery Expedition event or campaign"
+  },
+  {
+   "file": "attitude/ningning/pinterest/59954238841245202.jpg",
+   "reason": "edit",
+   "note": "quote text, collage or meme edit"
+  },
+  {
+   "file": "attitude/ningning/pinterest/597923288072265078.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/742882901083090198.jpg",
+   "reason": "edit",
+   "note": "quote text, collage or meme edit"
+  },
+  {
+   "file": "attitude/ningning/pinterest/576601558577712968.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/13581236384778760.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/408279522498269093.jpg",
+   "reason": "off-era-shoot",
+   "note": "Discovery Expedition event or campaign"
+  },
+  {
+   "file": "attitude/ningning/pinterest/337770040829005578.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/248894316899889894.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/950189221392855895.jpg",
+   "reason": "wrong-era",
+   "note": "same red velvet blazer as the ATTITUDE press photo, but saved 2025, before this release; drum-kit set, looks like Rich Man"
+  },
+  {
+   "file": "attitude/ningning/pinterest/495747871503746071.jpg",
+   "reason": "edit",
+   "note": "quote text, collage or meme edit"
+  },
+  {
+   "file": "attitude/ningning/pinterest/580964420726843842.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/1149614242413894070.jpg",
+   "reason": "edit",
+   "note": "quote text, collage or meme edit"
+  },
+  {
+   "file": "attitude/ningning/pinterest/1048635094510343865.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/38773246789051202.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/641833384427875888.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/1048635094510343833.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/38491771813099030.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/215539532170603917.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/489344315780959047.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/60306082507276723.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/59743132552849968.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/597923288071047417.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/889109151451821487.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/381609768453093889.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/395472411052859180.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/249598004344624863.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/1060034831057181127.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/27584616462906751.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/719379740525475930.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/719379740519057215.jpg",
+   "reason": "wrong-era",
+   "note": "same red velvet blazer as the ATTITUDE press photo, but saved 2025, before this release; drum-kit set, looks like Rich Man"
+  },
+  {
+   "file": "attitude/ningning/pinterest/744993963405894949.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/23855073023549848.png",
+   "reason": "edit",
+   "note": "quote text, collage or meme edit"
+  },
+  {
+   "file": "attitude/ningning/pinterest/364299057383451040.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/744993963405861040.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/570127634100462108.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/221872719139313286.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/677439968989217726.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/620722761170749884.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/70437491020328.png",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/576671927343192849.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/6544361955554551.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/936045103810332410.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/102879172734066708.jpg",
+   "reason": "edit",
+   "note": "quote text, collage or meme edit"
+  },
+  {
+   "file": "attitude/ningning/pinterest/391813236349994206.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/618541330118326941.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/248894316902339892.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/590745676170544413.png",
+   "reason": "edit",
+   "note": "quote text, collage or meme edit"
+  },
+  {
+   "file": "attitude/ningning/pinterest/116319602870941509.jpg",
+   "reason": "edit",
+   "note": "quote text, collage or meme edit"
+  },
+  {
+   "file": "attitude/ningning/pinterest/1093178509585385276.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/680676931276223834.jpg",
+   "reason": "off-era-shoot",
+   "note": "selfie, event, practice or casual photo, no link to this release"
+  },
+  {
+   "file": "attitude/ningning/pinterest/685743480800840579.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/790874384595204468.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/197314027419266537.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/364299057382287125.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/744993963405765897.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/651122058886979689.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/ningning/pinterest/922323198780804987.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/36310340745356299.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/50947039529763123.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/469359592441017712.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/744993963389460413.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/32228953579227195.png",
+   "reason": "wrong-era",
+   "note": "KISS N TELL concept imagery"
+  },
+  {
+   "file": "attitude/group/pinterest/616148792800692708.png",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/1088815647440114556.jpg",
+   "reason": "wrong-era",
+   "note": "KISS N TELL concept imagery"
+  },
+  {
+   "file": "attitude/group/pinterest/211669251233687176.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/1033998395725012891.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/649081365092575984.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/77757531064153841.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/1055531231419457385.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/19351473395445687.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/581879214401215957.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/581879214401216054.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/581879214401216478.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/889038782735930429.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/2181499815997253.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/411657222207703818.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/1151866042223288965.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/889038782733335219.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/2885187258599128.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/691724824064904240.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/328692472827546661.png",
+   "reason": "fanart",
+   "note": "AI image: carries the Gemini sparkle mark"
+  },
+  {
+   "file": "attitude/group/pinterest/962151907923471798.png",
+   "reason": "fanart",
+   "note": "AI image: carries the Gemini sparkle mark"
+  },
+  {
+   "file": "attitude/group/pinterest/255790453831065793.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/163044449007891413.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/1068760555343716420.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/408279522498082257.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/600526931608547513.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/640777853281859607.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/699535754669880421.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/819444094744411235.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/514254851225994446.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/1126885138008632742.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/645211084160843722.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/696509898656480669.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/745908757069794006.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/9992430419046251.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/77053843619839809.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/607423068543122390.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/746893919499048830.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/584693964159690023.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/789467009725123938.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/114419646779548501.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/902338475405576197.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/675891856617660786.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/559853797447998929.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/76561262411924363.jpg",
+   "reason": "wrong-era",
+   "note": "KISS N TELL concept imagery"
+  },
+  {
+   "file": "attitude/group/pinterest/38351034325592197.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/1266706140547251.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/1080512135587657979.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/28006828928374097.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/909093874800908404.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/327566572909057002.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/257338566205217709.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/257338566205281181.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/1055531231432897944.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/1121255638525273844.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/904308800200344419.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/90142430037912639.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/943856034425928701.jpg",
+   "reason": "edit",
+   "note": "heavily processed single-member Karina image, looks AI-altered"
+  },
+  {
+   "file": "attitude/group/pinterest/982769949960991484.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/752312312790309345.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/239324167991928128.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/356065914313473370.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/383580093286868766.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/604256475051318858.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/120471358777902265.jpg",
+   "reason": "off-era-shoot",
+   "note": "later backstage or festival photo (Lollapalooza, COMPLaeXITY tour, awards, fan meeting)"
+  },
+  {
+   "file": "attitude/group/pinterest/33847434696698954.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/228205906115273001.jpg",
+   "reason": "edit",
+   "note": "heavily processed single-member Karina image, looks AI-altered"
+  },
+  {
+   "file": "attitude/group/pinterest/1004513891902056219.png",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/792352128220877362.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/982558843737030347.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/933582197753789342.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/706220785359522019.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/924856473496746725.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/1065593961851507007.jpg",
+   "reason": "wrong-era",
+   "note": "LEMONADE / WDA green or neon car set"
+  },
+  {
+   "file": "attitude/group/pinterest/752312312790294014.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/1151091986034091454.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/1477812375675461.jpg",
+   "reason": "watermark",
+   "note": "trading-card scan with uploader watermark"
+  },
+  {
+   "file": "attitude/group/pinterest/20547742044679612.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/908953138012287338.jpg",
+   "reason": "edit",
+   "note": "collage, meme text or player screenshot"
+  },
+  {
+   "file": "attitude/group/pinterest/360147301470564995.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/716987203222845039.jpg",
+   "reason": "weak-group",
+   "note": "tiny figures shot from the crowd"
+  },
+  {
+   "file": "attitude/group/pinterest/36451078225355709.jpg",
+   "reason": "wrong-member",
+   "note": "single member filed under group, and not this era"
+  },
+  {
+   "file": "attitude/group/pinterest/1027805946222605364.jpg",
+   "reason": "wrong-era",
+   "note": "no text or styling ties it to ATTITUDE; outfit, hair or set belongs to another release or tour"
+  },
+  {
+   "file": "attitude/group/pinterest/4606478842519750272.jpg",
+   "reason": "wrong-era",
+   "note": "official Rich Man group teaser, released 28 August 2025 (same frame, uncropped, in https://www.soompi.com/article/1764205wpp); a March 2026 Euphoria article reused a crop of it for ATTITUDE"
+  }
+ ],
+ "currentSiteProblems": [
+  "Featured four do not match and none is from ATTITUDE: Karina (647814727664429326) was saved 2022-08 and titled GIRLS MV, Giselle (812196114081704592) was saved 2024-08, Winter (743586588521017583) is an unrelated studio shot, Ningning (408279522498269093) is a Discovery Expedition campaign photo.",
+  "Hero and featured group (36310340745356299) is stored rotated sideways and is not the ATTITUDE artist photo; group 50947039529763123 is the same shoot, also sideways.",
+  "Fan-made Giselle posters are on the page: 675610381652274361 and 1115063189015248058. So is a Winter poster graphic, 822469950755490811.",
+  "Group 328692472827546661 is an AI image with the Gemini sparkle in the corner.",
+  "Commons photos of Karina at Gimpo Airport and Ningning at a Discovery Expedition event are not from this release.",
+  "Three WDA / LEMONADE green-light solo shots sit in the group gallery (581879214401215957, 581879214401216054, 581879214401216478).",
+  "The artist photo used for the ATTITUDE announcement is not on the page or in the pool; see wanted."
+ ],
+ "confidence": "High that the pool's violet group photo is a Rich Man teaser: it is the same frame as one in Soompi's 28 August 2025 group teasers. High that the portrait frame in wanted was the artist photo for this release: the anime's official music page shows it under ATTITUDE, and Barks and Dengeki Online ran it with the 6 March 2026 announcement, Barks with the filename 'aespa artist photo'. No page states in words that the label supplied it; that is inferred from those three uses. High that Winter's outfit is the ATTITUDE costume; the exact show and song in that pin are not confirmed. High that the pool has no per-member ATTITUDE teasers. Most other reject notes come from the first auditor's contact-sheet pass and were not rechecked.",
+ "wanted": [
+  {
+   "slot": "keep.group",
+   "url": "https://new-img.barks.jp/wp-content/uploads/2026/04/12192356/aespa%E3%83%A9%E3%82%A4%E3%83%96%E5%86%99%E7%9C%9F%EF%BC%93.jpg",
+   "page": "https://barks.jp/news/1061408",
+   "what": "aespa performing ATTITUDE live, all four in the stage costumes on the red screen (Barks live report, April 2026)",
+   "replaces": null,
+   "verified": "Opened by the fold-in agent: 1024x682 landscape, all four members, no watermark. The only group photo seen that is really from this release."
+  }
+ ],
+ "resolved": true,
+ "resolution": [
+  {
+   "point": "Is the violet group photo 4606478842519750272 official ATTITUDE material and fit to be the hero?",
+   "raisedBy": "both",
+   "decision": "Removed from featured and keep, moved to reject; featured.group is null",
+   "why": "Both reviewers were partly right. The press pages do run a violet artist photo for ATTITUDE, but it is a different frame: portrait, full length, Ningning on the left. The pool file (landscape, Winter on the left) matches, pose for pose, a Rich Man group teaser in Soompi's 28 August 2025 set. The only ATTITUDE page found using it is the Euphoria magazine article the pin links to."
+  },
+  {
+   "point": "Is there a better copy of the real artist photo?",
+   "raisedBy": "both",
+   "decision": "Listed under wanted for featured.group",
+   "why": "Barks serves it at 1000x1500 with no watermark. The anime official site uses the same frame under Opening Theme, aespa, ATTITUDE."
+  },
+  {
+   "point": "Use the jacket as the hero",
+   "raisedBy": "fable",
+   "decision": "Jacket kept in keep.group only",
+   "why": "It is the correct cover, 2400x2400 and clean, but it has no members, and the brief rules out cover artwork without members as the group hero."
+  },
+  {
+   "point": "Fill the member row with Rich Man solo teasers",
+   "raisedBy": "sonnet",
+   "decision": "Not done; four nulls, featuredMatched false",
+   "why": "They match each other but are teasers for another release, which is the owner's main complaint."
+  },
+  {
+   "point": "Winter stage photo 1097471002985380382: is it the ATTITUDE outfit, and should it be featured?",
+   "raisedBy": "both",
+   "decision": "Kept in keep.winter, removed from featured",
+   "why": "Compared side by side with the photo in https://barks.jp/news/1061408 of the group doing the finger-gun move on the red screen. Same cropped jacket with studded collar and curved zip trim, same skirt with ring buckle and stud rows, same orange hair. The article reports the ATTITUDE debut and describes that move. The file looks smoothed, and the pin names only the aeXIS LINE tour, so a caption should say ATTITUDE stage outfit, aeXIS LINE tour, not claim the exact song. One stage photo cannot make a row."
+  },
+  {
+   "point": "Restore Winter 579697783325400978 and Ningning 950189221392855895",
+   "raisedBy": "sonnet",
+   "decision": "Both stay rejected",
+   "why": "Drum-kit portraits in the Rich Man wardrobe, saved in 2025. The group frame they were compared with is now rejected on the same ground, so the treatment is consistent."
+  },
+  {
+   "point": "Reject notes on Karina 766526799125678523 and Winter 97038566967769343, 304133781109792220 are inaccurate",
+   "raisedBy": "fable",
+   "decision": "Karina note and reason corrected; the two Winter notes left as they are",
+   "why": "Karina's face is fully visible, so the old note was wrong, but the cut-out dress is not the ATTITUDE costume. The Winter photos show a cut-out bodysuit and blazer, not the studded leather in the Barks photo, and both have a fansite watermark, so those notes hold."
+  }
+ ],
+ "crossEra": [],
+ "standee": {
+  "karina": null,
+  "giselle": null,
+  "winter": null,
+  "ningning": null
+ },
+ "standeeNote": "Karina: none, no solo photo of her from this release. Giselle: none, no solo photo of her from this release. Winter: none, the only photo in the stage outfit is a stage photo with a headset microphone and the top of her head at the frame edge. Ningning: none, no solo photo of her from this release.",
+ "folded": true
+}

@@ -1,28 +1,52 @@
 ---
-// Four portraits from one shoot, shown as a single framed set. Each opens that member's photo tab.
+// The four members of an era. A matched set of portraits (one shoot) is shown as a single framed row; without one there are names only, so
+// photos that do not belong together are never lined up as a set.
+// A portrait opens the select view on that member in this era; a name without a portrait opens that member's gallery tab.
 import Mark from './Mark.astro';
 import { pinVariant, isPin } from '@/lib/pin';
-const MEMBERS = [['karina','Karina'],['giselle','Giselle'],['winter','Winter'],['ningning','Ningning']] as const;
-const { featured } = Astro.props as { featured: Record<string, any> };
+import { objectPosition } from '@/lib/photo';
+import { selectUrl, type MemberSlug } from '@/lib/era-select';
+const MEMBERS: [MemberSlug, string][] = [['karina','Karina'],['giselle','Giselle'],['winter','Winter'],['ningning','Ningning']];
+const { featured, images, eraSlug } = Astro.props as { featured: Record<string, any>; images: Record<string, any[]>; eraSlug: string };
 const base = import.meta.env.BASE_URL;
 const thumb = (img: any) => img.kind === 'local' ? base + (img.variants?.w960 ?? img.src) : (isPin(img.remote) ? pinVariant(img.remote, 736) : img.remote);
+const full = (img: any) => img.kind === 'local' ? base + img.src : img.remote;
+const asSet = featured.matched && MEMBERS.every(([m]) => featured[m]);
 ---
-<section class="sec members" aria-label="Members in this era">
-  <div class="frame set">
-    {MEMBERS.map(([m, label]) => <button type="button" data-select-tab={m} data-member={m} aria-label={`${label}, open photos`}><img src={thumb(featured[m])} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.members').remove()" /></button>)}
-  </div>
-  <ul>
-    {MEMBERS.map(([m, label]) => <li><span class="label"><Mark member={m} />{label}</span><span class="credit">{featured[m].pageUrl ? <a href={featured[m].pageUrl} target="_blank" rel="noopener">{featured[m].credit ?? 'source'}</a> : featured[m].credit}</span></li>)}
-  </ul>
+<section class="sec members" aria-labelledby="members-h">
+  <h2 id="members-h" class="sr">Members</h2>
+  {asSet ? <>
+    <div class="frame set">
+      {MEMBERS.map(([m, label]) => { const img = featured[m]; return (
+        <figure class="photo-card" data-full={full(img)} data-name={label}>
+          <a class="pic" href={selectUrl(base, m, eraSlug)} data-member={m} aria-label={label}><img src={thumb(img)} style={objectPosition(img)} alt="" width={img.width} height={img.height} loading="lazy" decoding="async" referrerpolicy="no-referrer" data-orig={img.remote} onerror="if(this.dataset.orig&&this.src!==this.dataset.orig)this.src=this.dataset.orig" /></a>
+          <span class="chip label" aria-hidden="true">{label}</span>
+          <figcaption class="credit">{img.pageUrl ? <a href={img.pageUrl} target="_blank" rel="noopener">{img.credit ?? 'source'}</a> : <span>{img.credit ?? ''}{img.license ? `, ${img.license}` : ''}</span>}</figcaption>
+        </figure>); })}
+    </div>
+    <ul class="under" aria-hidden="true">{MEMBERS.map(([m, label]) => <li class="label"><Mark member={m} />{label}</li>)}</ul>
+  </> : (
+    <ul class="names">
+      {MEMBERS.map(([m, label]) => <li>{images[m]?.length
+        ? <button type="button" class="label" data-select-tab={m}><Mark member={m} />{label}</button>
+        : <a class="label" href={`${base}member/${m}/`}><Mark member={m} />{label}</a>}</li>)}
+    </ul>
+  )}
 </section>
 <style>
-  .members{--cols:4}
-  .set{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px}
-  button{position:relative;appearance:none;border:0;padding:0;background:transparent;cursor:pointer;overflow:hidden;aspect-ratio:2/3;min-width:0}
-  button:focus-visible{outline-offset:-4px}
-  .set img{border-radius:0;object-position:center 20%}
-  .label{display:flex;align-items:center;gap:8px}
-  ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px}
-  li{display:grid;min-width:0;padding-right:8px}
-  @media (max-width:560px){li .credit{font-size:10px}.label{font-size:12px;letter-spacing:.06em}}
+  .set{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+  figure{position:relative;margin:0;min-width:0}
+  .pic{display:block;position:relative;overflow:hidden;aspect-ratio:2/3}
+  .pic:focus-visible{outline-offset:-4px}
+  .set img{border-radius:0}
+  ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+  .under li,.names :is(a,button){display:flex;align-items:center;gap:8px}
+  .chip{display:none}
+  .names :is(a,button){appearance:none;border:0;padding:12px 0;background:none;color:var(--ink);cursor:pointer;text-decoration:none;font-size:clamp(18px,2vw,26px)}
+  .names :is(a,button):hover{text-decoration:underline;text-underline-offset:.2em}
+  /* Phones: two by two, so a portrait is wide enough to see, with the name on the photo. */
+  @media (max-width:560px){
+    .set,.names{grid-template-columns:repeat(2,1fr)} .under{display:none}
+    .chip{display:block;position:absolute;z-index:2;left:50%;bottom:0;translate:-50% 0;padding:4px 12px;background:var(--paper);color:var(--ink);pointer-events:none}
+  }
 </style>

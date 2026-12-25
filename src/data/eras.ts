@@ -94,7 +94,7 @@ const BASE_ERAS: Era[] = [
     spotify: { album: '5NMtxQJy4wq3mpo3ERVnLs', tracks: [{ id: '5XWlyfo0kZ8LF7VSyfS4Ew', title: 'Drama' }] },
     story: { loreStatus: 'season-2', text: [
       'SM\'s teaser text has the members breaking out of the trauma left by Season 1\'s SYNK OUT and Hallucination Quest and the anomalies of Season 2, writing their stories in their own way. That is the only lore framing.',
-      'The concept is cinema: gritty urban sets, a red car, deer antlers, and a femme fatale read that reviewers compared to Kill Bill. The lyric line is "every story begins with you".' ],
+      'The concept is cinema: gritty urban sets, a red car, deer antlers, and a femme fatale read that reviewers compared to Kill Bill. The title track is about the confidence that every story begins with me.' ],
       sources: [src('Wikipedia, Drama (aespa EP)', 'https://en.wikipedia.org/wiki/Drama_(Aespa_EP)'), src('Hallyucon review', 'https://www.hallyucon.co.uk/post/aespa-drama-album-review')] },
     membersEra: true },
   { slug: 'armageddon', tier: 'era', title: 'Armageddon', shortTitle: 'Armageddon', releaseDate: '2024-05-27', year: '2024', type: '1st full album',
@@ -103,7 +103,7 @@ const BASE_ERAS: Era[] = [
     look: { face: 'wallpoet', fill: 'chrome', pattern: 'orbits', frame: 'bracket', hero: 'center' },
     spotify: { album: '4SboBpuYojDm02qS4iFeJC', tracks: [{ id: '5lKnZbdGCBViitE1Ce5TZh', title: 'Supernova' }, { id: '4b2fMv44GAYpsDSK4ihbsI', title: 'Armageddon' }] },
     story: { loreStatus: 'season-2', text: [
-      'SM described the album as carrying the second season of the worldview, expanding into a multiverse beyond the real and digital worlds, under the slogan "I define myself".',
+      'SM described the album as carrying the second season of the worldview, expanding into a multiverse beyond the real and digital worlds. Its message is that only you can define yourself.',
       'Supernova treats the stellar explosion as a door to another dimension and heralds the start of Season 2. Armageddon positions aespa as the predator. No named lore entity appears in either single.',
       'Spotify lists two full copies of this album; the one used here is the one whose tracks appear in aespa\'s top tracks.' ],
       sources: [src('Wikipedia, Armageddon (aespa album)', 'https://en.wikipedia.org/wiki/Armageddon_(Aespa_album)'), src('Seoulbeats on Supernova', 'https://seoulbeats.com/2024/05/supernova-is-campy-chaotic-and-peak-aespa/')] },
@@ -153,8 +153,8 @@ const BASE_ERAS: Era[] = [
     theme: { a: '#2E8BF0', b: '#FFE81C', glow: '#B6FF3B', ink: '#14203C', mode: 3 },
     look: { face: 'shrikhand', fill: 'pop', pattern: 'sky', frame: 'round', hero: 'center', shelf: true },
     spotify: { album: '1GjT1mri5wvJAYZ3rnZamk', tracks: [{ id: '6vjt2smGK75oc9r2OGFfgp', title: 'LEMONADE' }, { id: '6QkyFjUMmncXzu6oSWKwHQ', title: 'WDA (Whole Different Animal) feat. G-DRAGON' }] },
-    story: { loreStatus: 'season-2', text: [
-      'WDA, the pre-release with G-DRAGON, returns to the worldview visually: a world where digital and physical blur, entities resembling aespa yet separate from them create conflict, and the group breaks through a fracture named Complaexity. That name became the 2026-27 tour.',
+    story: { loreStatus: 'chapter-3', text: [
+      'The worldview returns as a third chapter: crossing between worlds has cracked reality. The WDA MV, with G-DRAGON, shows a world where digital and physical blur, entities resembling aespa yet separate from them create conflict, and the group breaks through a fracture named Complaexity. That name became the 2026-27 tour.',
       'LEMONADE itself is a "when life gives you lemons" EDM track about turning hardship into opportunity: retro candy colors, mod silhouettes, lace boots. Features from Ty Dolla $ign and Becky G. Number nine on the Billboard 200.' ],
       sources: [src('Wikipedia, WDA', 'https://en.wikipedia.org/wiki/WDA_(Whole_Different_Animal)'), src('Wikipedia, Lemonade (aespa album)', 'https://en.wikipedia.org/wiki/Lemonade_(Aespa_album)'), src('Vogue Singapore on the styling', 'https://vogue.sg/aespa-lemonade-fashion/')] },
     membersEra: true },
@@ -164,9 +164,9 @@ const BASE_ERAS: Era[] = [
     look: { face: 'oleo', fill: 'pop', pattern: 'hearts', frame: 'round', hero: 'split', shelf: true },
     spotify: { album: '5pwhf4kv2qX10i6k2uJsFp', tracks: [{ id: '3Fse9qXqMNey4TL5mLy8IF', title: 'KISS N TELL' }] },
     story: { loreStatus: 'none', text: [
-      'The first Japanese mini album swaps the futuristic image for pink, sweet styling over a house-rooted dance-pop lead. Number one on Oricon.',
+      'The first Japanese mini album pairs pink-toned styling with dance-pop rooted in house. Number one on Oricon\'s daily album ranking and number two on the weekly chart.',
       'No lore.' ],
-      sources: [src('Complex on KISS N TELL', 'https://www.complex.com/music/a/alex-ocho/aespa-kiss-n-tell-japanese-mini-album'), src('Oricon', 'https://www.oricon.co.jp/news/2460510/full/')] },
+      sources: [src('Kyunghyang Sports on KISS N TELL', 'https://sports.khan.co.kr/en/article/202607251037007')] },
     membersEra: true },
   { slug: 'winter-solo', tier: 'release', title: 'Winter', shortTitle: 'Winter solo', releaseDate: '2022-05-22', year: '2022-2026', type: 'solo, OST and collaborations',
     kicker: 'Spark, BLUE, Speed of Summer, Saddle Up, and the OSTs.', concept: 'white bow, black cowboy hat',
@@ -187,8 +187,8 @@ const copyFor = (slug: string) => (COPY.eras as Record<string, { kicker: string;
 // Written copy overlays the base data: kicker, story paragraphs and sources. Concept words and themes stay with the base.
 export const ERAS: Era[] = BASE_ERAS.map(e => { const c = copyFor(e.slug); return c ? { ...e, kicker: c.kicker, story: { ...e.story, text: [...c.story], sources: [...c.sources] } } : e; });
 
-export function eraBySlug(slug: string): Era | undefined { return ERAS.find(e => e.slug === slug); }
-export const MAIN_ERAS = (): Era[] => ERAS.filter(e => e.tier === 'era');
-export const OTHER_RELEASES = (): Era[] => ERAS.filter(e => e.tier === 'release' && e.membersEra);
-// Next in the main era chain; a minor release points at the next main era after it.
-export function nextEra(slug: string): Era { const main = MAIN_ERAS(); const i = ERAS.findIndex(e => e.slug === slug); const after = main.find(e => ERAS.indexOf(e) > i); return after ?? main[0]; }
+// What the site shows: pages, reel, select view, top bar, next-era links and member pages all read this list.
+// To bring a release back, change its `tier` to 'era'.
+export const SHOWN_ERAS: Era[] = ERAS.filter(e => e.tier === 'era');
+// Next shown era; one that is not shown points at the next shown one after it.
+export function nextEra(slug: string): Era { const i = ERAS.findIndex(e => e.slug === slug); const after = SHOWN_ERAS.find(e => ERAS.indexOf(e) > i); return after ?? SHOWN_ERAS[0]; }

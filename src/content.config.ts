@@ -14,6 +14,7 @@ const image = z.object({
   license: z.string().optional(),
   licenseUrl: z.string().nullable().optional(),
   variants: z.object({ w480: z.string(), w960: z.string() }).optional(),
+  focus: z.string().regex(/^\d{1,3}% \d{1,3}%$/).optional(), // object-position for a featured portrait
 }).refine(i => (i.kind === 'local' ? !!i.src : !!i.remote), { message: 'local needs src, remote needs remote' });
 
 const video = z.object({
@@ -28,8 +29,7 @@ const eras = defineCollection({
     videos: z.array(video),
     images: z.object({ karina: z.array(image), giselle: z.array(image), winter: z.array(image), ningning: z.array(image), group: z.array(image) }),
     featured: z.object({ karina: image.nullable(), giselle: image.nullable(), winter: image.nullable(), ningning: image.nullable(), group: image.nullable(), hero: image.nullable(),
-      matched: z.boolean().default(true), // false when the four member portraits are not one set from the same shoot
-    }),
+      matched: z.boolean() }), // false when the audit could not confirm that the four member portraits come from one shoot
   }),
 });
 

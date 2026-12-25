@@ -1,0 +1,76 @@
+{
+  "slug": "my-world",
+  "reviewer": "fable",
+  "eraLook": "MY WORLD (8 May 2023) has three official looks. Intro: white dresses on a sunlit Australian coast (Karina long black hair, Winter black bob, Giselle long brown, Ningning long auburn). A Strange Phenomenon: Sydney streets and car parks, Karina in a silver Balenciaga x Adidas top, Winter in a camo dress, Giselle in a white RUSHOUR football shirt, Ningning in a brown one-shoulder top. Spicy: Californian high-teen campus with all four in the same white track jacket with navy stripes (Karina blonde with a pink headband, Winter black bob, Giselle long black with pink strands and glasses, Ningning black updo), plus a darker mansion set (Karina wavy blonde with fringe, Winter messy bun and fishnets, Ningning pigtails and leopard top). This agrees with the auditor's signatures.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are official Spicy campus teasers in the same white track jacket with navy stripes, same film grade, portrait orientation, all real photographs with no watermark. A stranger would read them as a set because of the jacket. Two honest caveats: (1) Winter is the odd one out on background, indoors against teal lockers and framed to the knee, while Karina (palms), Giselle (steps and lawn) and Ningning (garden) are sunlit outdoors and framed to the waist; cropping Winter to 3:4 from the top, as the auditor suggests, is needed. The only outdoor Winter jacket portraits in the pool are square crops (winter/pinterest/113645590589766430.jpg 1200x1200, winter/pinterest/114138171799561627.jpg 1141x1141) or a full-body street shot where she is small (winter/pinterest/641833384418763134.jpg), so the locker frame is still the best choice. (2) Karina is only 800x1200 and Giselle 939x1200 (a crop of a landscape original), so they will be softer than Winter's 2000x3000 if shown large. Group hero is the clean staircase photo in the same jackets, 2854x4281, all four faces large: correct pick."
+  },
+  "issues": [
+    {
+      "file": "my-world/group/pinterest/706431891577795579.jpg",
+      "slot": "keep.group",
+      "problem": "weak-group",
+      "evidence": "Melon exclusive photo on a white outdoor staircase: all four are in profile looking away, faces small in the lower half of a frame that is mostly sky, and the 929x1280 file is soft and compressed. Era-correct (Karina blonde) but the weakest group keep by a clear margin.",
+      "replacement": "my-world/group/pinterest/703124560611395964.jpg"
+    },
+    {
+      "file": "my-world/winter/pinterest/743586588519710843.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "Era-correct Spicy mansion-set photo (messy bun, black 'never too late to have a happy childhood' top, fishnets) but it is a 1080x1920 phone-wallpaper crop of the 2:3 official frame: both sides trimmed, elbow and knees cut. Usable; no uncropped copy of this frame is in the pool, so no replacement. Minor.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "my-world/group/pinterest/703124560611395964.jpg",
+      "slot": "keep.group",
+      "why": "Official A Strange Phenomenon group teaser on the car-park roof, 3000x2000, clean, all four faces large and looking at camera. Not in keep or reject. Clearly better than the Melon staircase photo it should replace. It is landscape and a third Strange Phenomenon image, so use it instead of 706431891577795579, not in addition to everything."
+    },
+    {
+      "file": "my-world/group/pinterest/382806037097954795.png",
+      "slot": "keep.group",
+      "why": "Official A Strange Phenomenon kitchen group photo, 2000x3000 portrait, clean, all four faces large and lively. Not in keep or reject. A different set (indoor flash) from the two street shots already kept, so it adds variety; a good swap for the second street shot (276971445830153653) if the list must stay at six."
+    }
+  ],
+  "confirmed": [
+    "my-world/giselle/pinterest/268245721550528418.jpg",
+    "my-world/giselle/pinterest/33917803438681772.jpg",
+    "my-world/giselle/pinterest/555420566563632679.jpg",
+    "my-world/giselle/pinterest/661888476514277055.jpg",
+    "my-world/giselle/pinterest/669136457173814615.jpg",
+    "my-world/giselle/pinterest/842595411575832567.jpg",
+    "my-world/giselle/pinterest/918171442798047563.jpg",
+    "my-world/group/pinterest/276971445830153653.jpg",
+    "my-world/group/pinterest/313703930309078190.jpg",
+    "my-world/group/pinterest/41376890330265396.jpg",
+    "my-world/group/pinterest/421227371411161417.jpg",
+    "my-world/group/pinterest/457889487137963160.jpg",
+    "my-world/group/pinterest/592153051027797199.jpg",
+    "my-world/group/pinterest/595460382019655499.jpg",
+    "my-world/group/pinterest/621989398559374647.jpg",
+    "my-world/group/pinterest/636977941069059865.jpg",
+    "my-world/group/pinterest/707698529006133058.jpg",
+    "my-world/group/pinterest/971933163312894233.jpg",
+    "my-world/karina/pinterest/1090223022274803366.jpg",
+    "my-world/karina/pinterest/293085888283572984.jpg",
+    "my-world/karina/pinterest/440930619791427663.jpg",
+    "my-world/karina/pinterest/594193744611503332.jpg",
+    "my-world/karina/pinterest/599682506676647004.jpg",
+    "my-world/karina/pinterest/715931672049583280.jpg",
+    "my-world/ningning/pinterest/1084030572882085348.jpg",
+    "my-world/ningning/pinterest/302656037471440152.jpg",
+    "my-world/ningning/pinterest/374432156534177526.jpg",
+    "my-world/ningning/pinterest/673780794286948048.jpg",
+    "my-world/ningning/pinterest/693976623881570493.jpg",
+    "my-world/ningning/pinterest/769552655103888086.jpg",
+    "my-world/winter/pinterest/113645590589766430.jpg",
+    "my-world/winter/pinterest/608197124722538865.jpg",
+    "my-world/winter/pinterest/72690981478958154.jpg",
+    "my-world/winter/pinterest/743586588519710843.jpg",
+    "my-world/winter/pinterest/768989705145205583.jpg"
+  ],
+  "confidence": "high. Every featured and keep file was opened at full size and all 30 contact sheets were read. Era and member were judged from outfit, hair, set and pin text; none of the kept files is from another release, fan art, an edit or a collage. I did not trace each official image back to SM's own posts, and the member in the untitled Intro close-up (karina/pinterest/715931672049583280.jpg) is taken from styling (long black hair, white high-neck top, which only Karina wears in the Intro set) rather than text."
+}

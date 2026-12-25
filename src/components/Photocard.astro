@@ -1,24 +1,26 @@
 ---
 import { memberBySlug } from '@/data/members';
 import { pinVariant, pinSrcset, isPin } from '@/lib/pin';
-interface Img { member: string; kind: 'local' | 'remote'; src?: string; remote?: string; variants?: { w480: string; w960: string }; pageUrl: string | null; credit: string | null; width: number | null; height: number | null; tags: string[]; license?: string }
+import { objectPosition } from '@/lib/photo';
+interface Img { member: string; kind: 'local' | 'remote'; src?: string; remote?: string; variants?: { w480: string; w960: string }; pageUrl: string | null; credit: string | null; width: number | null; height: number | null; tags: string[]; license?: string; focus?: string }
 // `ratio` is the card's width/height and `share` the part of the row it fills.
 const { img, era, ratio, share, eager = false } = Astro.props as { img: Img; era: string; ratio: number; share: number; eager?: boolean };
 const sizes = `(max-width: 700px) ${ratio > 1.1 ? 92 : 46}vw, ${Math.ceil(share * 92)}vw`;
 const base = import.meta.env.BASE_URL;
 const w = img.width ?? 3, h = img.height ?? 4;
-const alt = `${img.member === 'group' ? 'aespa' : img.member}, ${era}${img.tags.length ? ', ' + img.tags.join(', ') : ''}`;
+const position = objectPosition(img); // only phones crop, to 3:4
+const alt = `${memberBySlug(img.member)?.name ?? 'aespa'}, ${era}${img.tags.length ? ', ' + img.tags.join(', ') : ''}`;
 const full = img.kind === 'local' ? base + img.src : img.remote;
 // Pinterest serves a 736px variant at the same hash path; the original is the fallback and the lightbox source.
 const grid = isPin(img.remote) ? pinVariant(img.remote!, 736) : img.remote;
 const gridSet = isPin(img.remote) ? pinSrcset(img.remote!, [474, 736]) : undefined;
 const localSet = img.variants ? `${base}${img.variants.w480} 480w, ${base}${img.variants.w960} 960w, ${base}${img.src} 1600w` : undefined;
 ---
-<figure class:list={['card', { wide: ratio > 1.1 }]} style={`--ar:${ratio.toFixed(3)}`} data-full={full} data-member={img.member} data-name={memberBySlug(img.member)?.name ?? 'aespa'}>
+<figure class:list={['card', 'photo-card', { wide: ratio > 1.1 }]} style={`--ar:${ratio.toFixed(3)}`} data-full={full} data-member={img.member} data-name={memberBySlug(img.member)?.name ?? 'aespa'}>
   <button type="button" class="view frame" aria-label={`View full size: ${alt}`}>
   {img.kind === 'local'
-    ? <img src={base + img.src} srcset={localSet} sizes={localSet ? sizes : undefined} alt={alt} width={w} height={h} loading={eager ? 'eager' : 'lazy'} decoding="async" />
-    : <img src={grid} srcset={gridSet} sizes={gridSet ? sizes : undefined} data-orig={img.remote} alt={alt} width={w} height={h} loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.orig&&this.src!==this.dataset.orig){this.removeAttribute('srcset');this.src=this.dataset.orig}else{this.closest('.card').remove()}" />}
+    ? <img src={base + img.src} style={position} srcset={localSet} sizes={localSet ? sizes : undefined} alt={alt} width={w} height={h} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+    : <img src={grid} style={position} srcset={gridSet} sizes={gridSet ? sizes : undefined} data-orig={img.remote} alt={alt} width={w} height={h} loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.orig&&this.src!==this.dataset.orig){this.removeAttribute('srcset');this.src=this.dataset.orig}else{this.closest('.card').remove()}" />}
   <span class="shine"></span><span class="glare"></span>
   </button>
   <figcaption class="credit">{img.pageUrl ? <a href={img.pageUrl} target="_blank" rel="noopener">{img.credit ?? 'source'}</a> : <span>{img.credit ?? ''}{img.license ? `, ${img.license}` : ''}</span>}</figcaption>
@@ -26,14 +28,12 @@ const localSet = img.variants ? `${base}${img.variants.w480} 480w, ${base}${img.
 <style>
   .card{margin:0;flex:var(--ar) 1 0;min-width:0}
   .view{appearance:none;width:100%;aspect-ratio:var(--ar);border:0;cursor:zoom-in;font:inherit;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-  .view img{object-position:center 20%}
   .view:focus-visible{outline-offset:-4px}
   .active .view{transition:transform .08s linear;z-index:2}
   .shine,.glare{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s}
   .shine{mix-blend-mode:color-dodge;background:repeating-linear-gradient(110deg,#ff4d4d 0%,#ffd84d 6%,#5dff9a 12%,#4dd2ff 18%,#b24dff 24%,#ff4d4d 30%),repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0 1px,transparent 1px 3px);background-size:300% 300%,100% 100%;background-position:var(--mx,50%) var(--my,50%),0 0;filter:brightness(.55) contrast(1.6) saturate(1.1)}
   .glare{background:radial-gradient(farthest-corner circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.5) 0%,rgba(255,255,255,.08) 30%,rgba(0,0,0,.35) 100%);mix-blend-mode:overlay}
   .active .shine{opacity:.3}.active .glare{opacity:.8}
-  .credit{margin-top:7px}
   @media (max-width:700px){.card:not(.wide) .view{aspect-ratio:3/4}.wide{grid-column:1/-1}}
   @media (prefers-reduced-motion:reduce){.view,.active .view{transition:none;transform:none}}
 </style>

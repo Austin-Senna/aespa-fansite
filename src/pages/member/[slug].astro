@@ -6,20 +6,21 @@ import Feature from '@/components/Feature.astro';
 import { pinVariant, isPin } from '@/lib/pin';
 import { MEMBERS } from '@/data/members';
 import { houseLook } from '@/data/looks';
-import { ERAS, eraBySlug } from '@/data/eras';
+import { SHOWN_ERAS } from '@/data/eras';
+import { objectPosition, withFocus } from '@/lib/photo';
+import { writtenDate } from '@/lib/date';
 import type { Era } from '@/data/types';
 import { getCollection } from 'astro:content';
 export function getStaticPaths() { return MEMBERS.map(m => ({ params: { slug: m.slug }, props: { member: m } })); }
 const { member } = Astro.props;
 const entries = await getCollection('eras');
-const latest = entries.filter(e => e.data.images[member.slug].length).sort((a, b) => b.data.releaseDate.localeCompare(a.data.releaseDate))[0];
-const soloEra = member.slug === 'winter' ? eraBySlug('winter-solo')! : undefined;
+const shown = SHOWN_ERAS.map(era => ({ era, data: entries.find(e => e.data.slug === era.slug)!.data })); // in release order
+const latest = shown.findLast(e => e.data.images[member.slug].length);
 const theme = member.theme, look = houseLook(theme, member.look);
-const trackEra: Era = soloEra ?? { ...ERAS[0], title: member.name, spotify: { tracks: member.solo.filter(s => s.spotifyTrack).map(s => ({ id: s.spotifyTrack!, title: s.title })) } };
+const trackEra: Era = { ...SHOWN_ERAS[0], title: member.name, spotify: { tracks: member.solo.filter(s => s.spotifyTrack).map(s => ({ id: s.spotifyTrack!, title: s.title })) } };
 const base = import.meta.env.BASE_URL;
-const byDate = [...entries].sort((a, b) => a.data.releaseDate.localeCompare(b.data.releaseDate));
-const featuredAcross = byDate.filter(e => e.data.featured?.[member.slug] && eraBySlug(e.data.slug)?.tier === 'era').map(e => ({ slug: e.data.slug, title: eraBySlug(e.data.slug)?.title ?? e.data.title, year: eraBySlug(e.data.slug)?.year ?? '', img: e.data.featured[member.slug]! }));
-const portrait = [...featuredAcross].reverse()[0]?.img ?? null;
+const featuredAcross = shown.flatMap(({ era, data }) => { const img = data.featured[member.slug]; return img ? [{ slug: era.slug, title: era.title, year: era.year, img }] : []; });
+const portrait = featuredAcross.at(-1)?.img ?? null;
 const thumb = (img: any) => img.kind === 'local' ? base + (img.variants?.w960 ?? img.src) : (isPin(img.remote) ? pinVariant(img.remote, 736) : img.remote);
 const emptyImages = { karina: [], giselle: [], winter: [], ningning: [], group: [] } as Record<string, any[]>;
 ---
@@ -31,28 +32,29 @@ const emptyImages = { karina: [], giselle: [], winter: [], ningning: [], group: 
     <p class="kicker" data-synk>{member.intro ?? `${member.hangul}. ${member.position}.`}</p>
     <h1 class="title" data-decode>{member.name}</h1>
     <div class="strip">
-      <div data-synk>born<b>{member.born.replaceAll('-', '.')}, {member.birthplace}</b></div>
+      <div class="born" data-synk>Born <time datetime={member.born}>{writtenDate(member.born)}</time>, {member.birthplace}</div>
       <div data-synk>lore role<b>{member.loreRole}</b></div>
       <div data-synk>fan-sourced<b>{member.fanSourced.symbol}, {member.fanSourced.color}, {member.fanSourced.animal}</b></div>
     </div>
     </div>
   </section>
+  <div class="sheet">
   {featuredAcross.length > 0 && <>
-    <section class="sec"><h2>Across eras</h2></section>
+    <h2 class="sr">Across eras</h2>
     <nav class="across" aria-label={`${member.name} by era`}>
-      {featuredAcross.map(f => <a data-member={member.slug} href={`${base}era/${f.slug}/`}><span class="frame"><img src={thumb(f.img)} alt={`${member.name}, ${f.title}`} loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()" /></span><b>{f.title}</b><small>{f.year}</small></a>)}
+      {featuredAcross.map(f => <a data-member={member.slug} href={`${base}era/${f.slug}/`}><span class="frame"><img src={thumb(f.img)} style={objectPosition(f.img)} alt={`${member.name}, ${f.title}`} loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()" /></span><b>{f.title}</b><small>{f.year}</small></a>)}
     </nav>
   </>}
   <section class="notes"><div>
-    <h2>Role</h2><p>{member.loreNote}</p>
+    {member.loreNote && <><h2>Role</h2><p>{member.loreNote}</p></>}
     <h2>Solo</h2>
-    <ul class="solo">{member.solo.map(s => <li><b>{s.title}</b><small>{s.date}</small><span>{s.note}</span></li>)}</ul>
+    <ul class="solo">{member.solo.map(s => <li><b>{s.title}</b><small><time datetime={s.date}>{writtenDate(s.date)}</time></small><span>{s.note}</span></li>)}</ul>
     <h2>Moments</h2><ul class="solo">{member.moments.map(m => <li><span>{m}</span></li>)}</ul>
     <p class="src">Sources: {member.sources.map((s, i) => <><a href={s.url} target="_blank" rel="noopener">{s.label}</a>{i < member.sources.length - 1 ? '; ' : ''}</>)}</p>
   </div></section>
   <Listen era={trackEra} />
-  {soloEra && <section class="sec"><p class="lede"><a href={`${base}era/${soloEra.slug}/`}>Solo releases, OSTs and collaborations</a>.</p></section>}
-  {latest && <><section class="sec"><p class="lede">Latest photos: <a href={`${base}era/${latest.data.slug}/`}>{eraBySlug(latest.data.slug)?.title ?? latest.data.title}</a>.</p></section><Photocards images={{ ...emptyImages, [member.slug]: latest.data.images[member.slug] }} eraSlug={latest.data.slug} /></>}
+  {latest && <Photocards heading={{ text: `Latest photos: ${latest.era.title}`, href: `${base}era/${latest.era.slug}/` }} images={withFocus({ ...emptyImages, [member.slug]: latest.data.images[member.slug] }, latest.data.featured)} era={latest.era} />}
+  </div>
 </Base>
 <style>
   .hero{position:relative;min-height:92svh;display:grid;align-content:end;padding:0 var(--gutter) clamp(24px,5vh,56px)}
@@ -63,19 +65,20 @@ const emptyImages = { karina: [], giselle: [], winter: [], ningning: [], group: 
   .across{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:clamp(10px,1.4vw,20px);padding:clamp(16px,3vh,32px) var(--gutter) 0;align-items:start}
   .across a{text-decoration:none;color:inherit;display:grid;gap:6px}
   .across .frame{display:block;position:relative;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
-  .across img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
-  .across b{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px} .across small{font-family:var(--mono);font-size:11px;color:var(--ink-dim)}
+  .across img{width:100%;height:100%;object-fit:cover;display:block}
+  .across b{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px} .across small{font-size:13px;color:var(--ink-dim)}
   .kicker{font-family:var(--serif);font-style:italic;font-size:clamp(19px,1.7vw,26px);line-height:1.25;margin:0 0 .5em}
   h1{margin:0;font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(56px,9vw,150px);line-height:.86;overflow-wrap:anywhere}
-  .strip{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:clamp(16px,4vw,64px);margin-top:clamp(20px,3vh,36px);padding-top:14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--ink-dim)}
+  .strip{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:clamp(16px,4vw,64px);margin-top:clamp(20px,3vh,36px);padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-dim)}
+  .born{color:var(--ink)}
   .strip b{display:block;font-weight:400;color:var(--ink);margin-top:2px}
   .notes{padding:clamp(56px,10vh,120px) var(--gutter) 0;max-width:64ch}
   .notes h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(24px,3vw,40px);line-height:1;margin:1.2em 0 .4em}
   .notes p{font-size:clamp(16px,1.3vw,19px)}
   .solo{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-  .solo li{display:grid;grid-template-columns:auto auto;gap:4px 12px;align-items:baseline;border-top:1px solid var(--line);padding-top:8px}
-  .solo b{font-weight:500} .solo small{font-family:var(--mono);color:var(--ink-dim)} .solo span{grid-column:1/-1;color:var(--ink-dim)}
-  .src{font-family:var(--mono);font-size:11px;color:var(--ink-dim)} .src a{color:inherit}
+  .solo li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;border-top:1px solid var(--line);padding-top:8px}
+  .solo b{font-weight:500} .solo small{color:var(--ink-dim)} .solo span{grid-column:1/-1;color:var(--ink-dim)}
+  .src{font-size:13px;color:var(--ink-dim)} .src a{color:inherit}
   @media (max-width:720px){.strip{grid-template-columns:1fr}}
 </style>
 <script>

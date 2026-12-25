@@ -1,0 +1,61 @@
+{
+  "slug": "girls",
+  "reviewer": "sonnet",
+  "eraLook": "Girls (8 July 2022) is a battle-and-digital-world release: tactical black and khaki outfits with glowing gear on black volcanic rock under a grey sky, red-backdrop close-ups with face gems and drawn-on eye makeup, a green server room, and a pastel Y2K arcade and bedroom world (the latter shared with the pre-release English single Life's Too Short). Hair: Karina black-purple, Giselle red to red-brown, Winter ash blonde (short bob on music shows), Ningning peach-pink to blonde.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are the official red-backdrop Girls teasers: same wall, all close portrait crops, styling from one series. The auditor is honest about the weakness: Karina and Winter are lit neutrally, Giselle and Ningning are washed red, and Giselle is a downward near-profile that is the hardest of the four to recognise. I found no neutral-lit red Giselle or Ningning in the pool (other red Giselle shots are 2026 Switchblade). The black-rock alternative is not more even: Karina and Ningning have a pale sky while Giselle and Winter have a near-black one, and Winter is a chest-up crop with large headroom against three thigh-up shots. It is a reasonable second choice if the site prefers all faces lit alike and a match with the hero; it is a taste call, not a fix."
+  },
+  "issues": [
+    {
+      "file": "girls/karina/pinterest/865676359603259599.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "Opened at 1000x1066: visibly over-processed upscale of what looks like a scanned print (painted, smeared skin and hair, blotchy red background), tight near-square crop. Same defect the auditor used to reject three Karina MV stills. I also could not tie the red streaked backdrop to a specific Girls teaser; the hair colour fits, so wrong-era is not claimed.",
+      "replacement": "girls/karina/pinterest/651051689897026707.jpg"
+    }
+  ],
+  "additions": [
+    {
+      "file": "girls/karina/pinterest/651051689897026707.jpg",
+      "slot": "keep.karina",
+      "why": "Girls-period stage: black-purple waves, black crescent-print leather top, headset, red-orange stage wall. Cleaner than the smoothed close-up it replaces and adds a second stage look. 856x1080."
+    },
+    {
+      "file": "girls/giselle/pinterest/482588916332981472.jpg",
+      "slot": "keep.giselle",
+      "why": "Optional, to thicken a four-photo gallery: sharp 930x1200 full shot with Girls-era dark red hair and bangs, pink corset and black leather skirt on a stairwell, pinned July 2022. It was neither kept nor rejected. Caveat: it is a backstage or SNS photo, not a teaser, MV or stage, so it only qualifies if behind-the-scenes shots from promotions are allowed."
+    }
+  ],
+  "confirmed": [
+    "girls/karina/pinterest/678988081350052930.jpg",
+    "girls/group/pinterest/455004368623087448.jpg",
+    "girls/karina/pinterest/293648838223818757.jpg",
+    "girls/karina/pinterest/70016969198639349.jpg",
+    "girls/karina/pinterest/610800768245000554.jpg",
+    "girls/karina/pinterest/99853316733191249.jpg",
+    "girls/giselle/pinterest/616289530271920053.jpg",
+    "girls/giselle/pinterest/580542208231758522.jpg",
+    "girls/giselle/pinterest/1152780835845868518.jpg",
+    "girls/giselle/pinterest/728949889709565591.jpg",
+    "girls/winter/pinterest/207165651604334559.jpg",
+    "girls/winter/pinterest/117375134029808727.jpg",
+    "girls/winter/pinterest/278519558199436173.jpg",
+    "girls/winter/pinterest/646266615296102381.jpg",
+    "girls/winter/pinterest/225109681369658516.jpg",
+    "girls/ningning/pinterest/673780794286947584.jpg",
+    "girls/ningning/pinterest/828662400200118617.jpg",
+    "girls/ningning/pinterest/399835273184163177.jpg",
+    "girls/ningning/pinterest/758786237232948221.jpg",
+    "girls/ningning/pinterest/511299363961124566.jpg",
+    "girls/ningning/pinterest/616289530271918727.jpg",
+    "girls/ningning/pinterest/1063271793250623654.jpg",
+    "girls/ningning/pinterest/143974519332450914.jpg",
+    "girls/group/pinterest/407083253839954910.jpg",
+    "girls/group/pinterest/344384702771070615.jpg",
+    "girls/group/pinterest/118852877664053631.jpg",
+    "girls/group/pinterest/927811960754874168.jpg"
+  ],
+  "confidence": "medium-high. All 28 featured and kept files opened at full size and every contact sheet read. Release attribution for teasers and MCountdown stages is strong (matching outfits across members and the group hero); weaker for Winter 278519558199436173 (graffiti-wall vertical frame, matched by the sketched-print top only) and the Giselle stairwell addition (hair colour and pin month only). I did not compare against an official SM gallery of the red set; the Giselle gallery is thin because the pool has very few red-haired Giselle photos from this release, not because the auditor missed many."
+}

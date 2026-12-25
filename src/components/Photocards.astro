@@ -1,15 +1,17 @@
 ---
 import Photocard from './Photocard.astro';
 import Mark from './Mark.astro';
-import { eraBySlug } from '@/data/eras';
 import { rowLengths } from '@/lib/rows';
+import { capFor } from '@/lib/gallery';
+import { writtenDate } from '@/lib/date';
+import type { Era } from '@/data/types';
 const MEMBERS = [['karina','Karina'],['giselle','Giselle'],['winter','Winter'],['ningning','Ningning'],['group','Group']] as const;
-const LIMIT = { member: 8, group: 6 }; // most photos a tab shows, whatever the data holds
 const ROW = 3.1; // summed width/height ratio that fills one desktop row
-const { images, eraSlug } = Astro.props as { images: Record<string, any[]>; eraSlug: string };
+// `heading` shows a linked heading (member pages); without one the tabs name the photos and the heading is for screen readers.
+const { images, era, heading } = Astro.props as { images: Record<string, any[]>; era: Era; heading?: { text: string; href: string } };
 const ratio = (img: any) => Math.min(1.9, Math.max(.6, (img.width ?? 3) / (img.height ?? 4)));
 const panels = MEMBERS.filter(([m]) => images[m]?.length).map(([m, label]) => {
-  const photos = images[m].slice(0, m === 'group' ? LIMIT.group : LIMIT.member).map(img => ({ img, ratio: ratio(img) }));
+  const photos = images[m].slice(0, capFor(m)).map(img => ({ img, ratio: ratio(img) }));
   let at = 0;
   const rows = rowLengths(photos.map(p => p.ratio), ROW).map(n => { const items = photos.slice(at, at += n); return { items, sum: items.reduce((s, p) => s + p.ratio, 0) }; });
   return { m, label, rows };
@@ -18,20 +20,20 @@ const tabs = panels.length > 1;
 ---
 {panels.length > 0 && <>
 <section class="sec" aria-labelledby="gal-h" data-tabs={tabs ? 'photocards' : undefined}>
-  <h2 id="gal-h">Photocards</h2>
+  <h2 id="gal-h" class:list={{ sr: !heading }}>{heading ? <a href={heading.href}>{heading.text}</a> : 'Photos'}</h2>
   {tabs ? <div class="tabs" role="tablist" aria-label="Member">
     {panels.map(({ m, label }, i) => <button role="tab" class="label" id={`tab-${m}`} aria-controls={`panel-${m}`} data-tab={m} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{m !== 'group' && <Mark member={m} />}{label}</button>)}
   </div> : <div class="rule"></div>}
   {panels.map(({ m, rows }, i) => (
     <div role={tabs ? 'tabpanel' : undefined} id={tabs ? `panel-${m}` : undefined} aria-labelledby={tabs ? `tab-${m}` : undefined} data-panel={m} hidden={i !== 0} class="gallery">
-      {rows.map(({ items, sum }, r) => <div class="row" style={`--sum:${sum.toFixed(3)}`}>{items.map(p => <Photocard img={p.img} era={eraSlug} ratio={p.ratio} share={p.ratio / sum} eager={i === 0 && r === 0} />)}</div>)}
+      {rows.map(({ items, sum }, r) => <div class="row" style={`--sum:${sum.toFixed(3)}`}>{items.map(p => <Photocard img={p.img} era={era.title} ratio={p.ratio} share={p.ratio / sum} eager={i === 0 && r === 0} />)}</div>)}
     </div>
   ))}
 </section>
 <dialog id="lightbox" aria-label="Photo">
   <div class="scene"><div class="big">
     <div class="front"><img alt="" referrerpolicy="no-referrer" /><span class="sheen"></span></div>
-    <div class="rear"><div class="marks" aria-hidden="true">{(['karina', 'giselle', 'winter', 'ningning'] as const).map(m => <Mark member={m} />)}</div><b class="who"></b><span>{eraBySlug(eraSlug)!.title}, {eraBySlug(eraSlug)!.releaseDate.replaceAll('-', '.')}</span><span>Photo: <span class="from"></span></span></div>
+    <div class="rear"><div class="marks" aria-hidden="true">{(['karina', 'giselle', 'winter', 'ningning'] as const).map(m => <Mark member={m} />)}</div><b class="who"></b><span>{era.title}, {writtenDate(era.releaseDate)}</span><span>Photo: <span class="from"></span></span></div>
   </div></div>
   <div class="controls"><span class="from"></span><span class="count" aria-live="polite"></span><button type="button" class="label prev">Previous</button><button type="button" class="label turn" aria-pressed="false">Turn over</button><button type="button" class="label next-photo">Next</button><form method="dialog"><button class="label">Close</button></form></div>
 </dialog>
@@ -55,7 +57,7 @@ const tabs = panels.length > 1;
   .front,.rear{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;border-radius:min(var(--fr-r),18px);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
   .front img{width:100%;height:100%;object-fit:contain;display:block;background:#000}
   .sheen{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;background:linear-gradient(105deg,transparent 30%,#fff 48%,var(--era-b) 54%,transparent 70%);background-size:260% 100%;background-position:var(--mx,50%) 0;opacity:.45}
-  .rear{transform:rotateY(180deg);background:var(--paper);border:10px solid var(--era-b);display:grid;align-content:end;gap:6px;padding:clamp(16px,3vw,32px);font-family:var(--mono);font-size:13px;overflow-wrap:anywhere}
+  .rear{transform:rotateY(180deg);background:var(--paper);border:10px solid var(--era-b);display:grid;align-content:end;gap:6px;padding:clamp(16px,3vw,32px);font-size:15px;overflow-wrap:anywhere}
   .who{font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:min(9vw,calc(var(--h)*var(--ar,1)*.86/(8*var(--adv))));line-height:1.1}
   .marks{position:absolute;inset:0 0 34%;display:grid;place-items:center;font-size:min(30vh,38vw)}
   .marks :global(svg){display:none;color:var(--era-b)}
@@ -63,7 +65,7 @@ const tabs = panels.length > 1;
   .controls{display:flex;justify-content:center;align-items:center;gap:4px;padding:10px 12px 18px}
   .controls button{appearance:none;border:0;background:transparent;color:inherit;padding:12px 14px;cursor:pointer}
   .controls button:hover{background:var(--ink);color:var(--paper)}
-  .controls{flex-wrap:wrap} .from,.count{font-family:var(--mono);font-size:12px;min-width:5ch}
+  .controls{flex-wrap:wrap} .from,.count{font-size:14px;min-width:5ch}
   @media (max-width:560px){.controls button{padding:12px 8px;letter-spacing:.04em}}
   @media (prefers-reduced-motion:reduce){.big{transition:none}}
 </style>

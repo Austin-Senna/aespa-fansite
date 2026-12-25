@@ -1,0 +1,72 @@
+---
+// Character select, but the choices are eras: one member's cut-out moves through every release.
+import '@/styles/era-select.css';
+import { MEMBERS } from '@/data/members';
+import { firstEra, faceFor, selectEras } from '@/lib/select-data';
+import { MEMBER_SLUGS, type MemberSlug } from '@/lib/era-select';
+import { selectVars } from '@/lib/era-theme';
+interface Props { member?: MemberSlug }
+const { member = 'winter' } = Astro.props;
+const eras = await selectEras();
+const era = firstEra(eras, member);
+const photo = era.photos[member];
+const nameOf = (m: MemberSlug) => MEMBERS.find(x => x.slug === m)!.name;
+const members = MEMBER_SLUGS.map(slug => ({ slug, name: nameOf(slug), start: firstEra(eras, slug).slug, fallbackFace: faceFor(eras, slug) }));
+const data = { eras, members, member, era: era.slug };
+const json = JSON.stringify(data).replaceAll('<', '\\u003c');
+// Each member's fan symbol (src/data/members.ts) stands behind her as a flat shape.
+const SYMBOLS: Record<MemberSlug, string> = {
+  karina: 'M50 90C20 66 5 50 5 31 5 17 16 8 28 8c10 0 18 6 22 15C54 14 62 8 72 8c12 0 23 9 23 23 0 19-15 35-45 59Z',
+  giselle: 'M62 4A47 47 0 1 0 96 66 40 40 0 0 1 62 4Z',
+  winter: 'M50 3l11.6 34.8 36.4.4-29.2 21.8L79.7 95 50 74 20.3 95l10.9-35L2 38.2l36.4-.4Z',
+  ningning: 'M50 42C43 14 9 5 5 23 2 42 17 54 37 54 20 57 13 71 21 83c10 13 25-3 29-21 4 18 19 34 29 21 8-12 1-26-16-29 20 0 35-12 32-31C91 5 57 14 50 42Z',
+};
+---
+<section class="es" id="select" tabindex="-1" aria-label="Members by era" style={selectVars(era.colours)} data-who={member} data-era-select>
+  <div class="es-bg" data-bg></div>
+  <div class="es-stage">
+    <svg class="es-symbol" viewBox="0 0 100 100" aria-hidden="true" data-symbol>
+      {MEMBER_SLUGS.map(m => <path d={SYMBOLS[m]} data-for={m} />)}
+    </svg>
+    <div class="es-title" aria-hidden="true" data-title><span class="es-line" style={`font-size:min(30svh,calc(90vw/${Math.max(4, era.title.length)}/.5))`}>{era.title}</span></div>
+    <div class="es-figure" data-figure>
+      {photo && <div class={`es-card is-${photo.kind}${photo.cutBottom ? ' is-cut' : ''}`}><img src={photo.src} style={photo.focus && `object-position:${photo.focus}`} alt={`${nameOf(member)}, ${era.title}`} width={photo.width} height={photo.height} referrerpolicy="no-referrer" /><a class="es-credit" href={photo.pageUrl ?? undefined} target="_blank" rel="noopener">{photo.credit}</a></div>}
+    </div>
+  </div>
+  <div class="es-eras" role="listbox" aria-label="Era" data-eras data-lenis-prevent>
+    {eras.map(e => (
+      <button type="button" role="option" class="es-era" data-era={e.slug} data-has={e.photos[member]?.kind ?? 'none'} aria-selected={String(e.slug === era.slug)} tabindex={e.slug === era.slug ? 0 : -1}>
+        <span class="es-era-title">{e.title}</span>
+        <span class="es-flag" data-flag></span>
+        <span class="es-year">{e.year}</span>
+      </button>
+    ))}
+  </div>
+  <div class="es-side">
+    <div class="es-members" role="radiogroup" aria-label="Member">
+      {members.map(m => { const face = era.photos[m.slug]?.face ?? m.fallbackFace; return (
+        <button type="button" role="radio" class="es-member" data-member-pick={m.slug} aria-checked={String(m.slug === member)} tabindex={m.slug === member ? 0 : -1}>
+          <span class="es-face"><img src={face?.src} style={face?.crop} alt="" referrerpolicy="no-referrer" data-face /></span>
+          <span class="es-name">{m.name}</span>
+        </button>
+      ); })}
+    </div>
+    <div class="es-panel">
+      <h2 class="sr" data-panel-title>{era.title}</h2>
+      <p data-panel-date>{era.dateText}</p>
+      <div class="es-actions">
+        <a class="es-open" href={era.href} data-open>Open era</a>
+        <button type="button" class="es-step" data-step="-1" aria-label="Previous era"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" /></svg></button>
+        <button type="button" class="es-step" data-step="1" aria-label="Next era"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" /></svg></button>
+      </div>
+    </div>
+  </div>
+  <p class="sr" aria-live="polite" data-live></p>
+  <script type="application/json" set:html={json} data-json is:inline></script>
+</section>
+<script>
+  import { mountEraSelect } from '@/scripts/era-select';
+  mountEraSelect(); // the router's page-load waits for every image on the page
+  document.addEventListener('astro:after-swap', mountEraSelect);
+  document.addEventListener('astro:page-load', mountEraSelect);
+</script>

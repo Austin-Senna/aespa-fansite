@@ -1,0 +1,58 @@
+{
+  "slug": "better-things",
+  "reviewer": "fable",
+  "eraLook": "English digital single released 2023-08-18, teasers from 2023-08-11 (Soompi/allkpop confirm three teaser drops on 08-11, 08-14, 08-16; no outfit text online, so looks were established from the images plus pin text). Four looks appear: (1) tropical jungle and retro living-room set in warm green light, with Karina in a pink floral-sleeve top, Giselle in a lime ribbed cardigan and denim shorts, Winter in a blue ribbed cardigan with long copper waves, Ningning in a red tie-dye mesh tee; (2) a pastel yellow-green-blue gradient studio with bright knit pieces; (3) a pale blue studio with CGI chrome/water bubbles and purple metallic ruffle outfits, which are also the M Countdown stage outfits; (4) the Performance Video look, a blue-walled room with white/denim corsets and pearls. Karina, Giselle and Ningning have black hair, Winter copper-brown. This matches the auditor's signatures; the auditor omits look (4) and I could not verify the exact M Countdown date they give.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are the purple bubble-set individual teasers: same pale blue backdrop, same CGI chrome droplets, purple metallic outfits, 3:4 portrait, thigh-up framing. A stranger would read them as one set. Member assignment is backed by pin text for Karina ('aespa karina yoo jimin better things concept photo'), Giselle ('Better Things Scan Giselle', and no scan text or uploader mark is visible at full size), Winter ('winter aespa', copper hair) and by outfit continuity with the M Countdown photos. Two small caveats, neither worth a swap: Winter's file is only 902x1200 (no larger clean 3:4 copy in the pool; winter n4 and group n59 are tight wallpaper crops), and Ningning's file has a deeper, more vignetted blue than the other three. If exact grade match matters, group/pinterest/340162578123460405.jpg (Ningning over-the-shoulder, 1224x1632, same pale grade and same source batch as Karina and Giselle) is a drop-in alternative. Group hero (living-room teaser, 1752x1168) is a clean official shot of all four; landscape, and a tight waist-up crop. The jungle teaser 106116134968614171.jpg (1679x1200, full-body) is an equally valid hero."
+  },
+  "issues": [
+    {
+      "file": "better-things/group/pinterest/780319072970822300.jpg",
+      "slot": "keep.group",
+      "problem": "weak-group",
+      "evidence": "Era-correct (Performance Video: blue painted room, white/denim corsets, layered pearls) but it is a mid-choreography video frame: two members have eyes closed or looking down, the left member is cropped at the shoulder, backup dancers' arms show behind, and the 1600x1280 frame is visibly sharpened. It is the weakest of the five group keeps and the only non-photograph.",
+      "replacement": null
+    },
+    {
+      "file": "better-things/ningning/pinterest/746682813250205153.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "Minor. Correct M Countdown stage photo (official logo top-left, purple wrap skirt, twin braids), sharp, but another performer's blue sleeve and black-clad leg intrude along the whole right edge. Acceptable if the card crop trims the right side; otherwise drop it (it is last in the list).",
+      "replacement": null
+    }
+  ],
+  "additions": [],
+  "confirmed": [
+    "better-things/group/pinterest/614178467956916664.jpg",
+    "better-things/giselle/pinterest/408279522494622756.jpg",
+    "better-things/winter/pinterest/505880970663831167.jpg",
+    "better-things/ningning/pinterest/707698529006149164.jpg",
+    "better-things/group/pinterest/224124518952756530.jpg",
+    "better-things/karina/pinterest/322711129570834988.jpg",
+    "better-things/karina/pinterest/973340538200892165.jpg",
+    "better-things/karina/pinterest/633107660148827200.jpg",
+    "better-things/karina/pinterest/857795060304173552.jpg",
+    "better-things/karina/pinterest/918030705308617746.jpg",
+    "better-things/giselle/pinterest/602708362671297733.jpg",
+    "better-things/giselle/pinterest/440930619791427913.jpg",
+    "better-things/group/pinterest/595108538286735858.jpg",
+    "better-things/giselle/pinterest/599471400436021813.jpg",
+    "better-things/giselle/pinterest/290834088450771608.jpg",
+    "better-things/karina/pinterest/336995984632917775.jpg",
+    "better-things/winter/pinterest/644085184240669364.jpg",
+    "better-things/winter/pinterest/370632244350192257.jpg",
+    "better-things/winter/pinterest/803400021064233601.jpg",
+    "better-things/winter/pinterest/813884963943780515.jpg",
+    "better-things/karina/pinterest/490751690663824791.jpg",
+    "better-things/group/pinterest/934496991440949825.jpg",
+    "better-things/ningning/pinterest/1149262398645813241.jpg",
+    "better-things/group/pinterest/340162578123460405.jpg",
+    "better-things/ningning/pinterest/440930619791427807.jpg",
+    "better-things/group/pinterest/106116134968614171.jpg",
+    "better-things/group/pinterest/1013098878692676659.jpg",
+    "better-things/group/pinterest/12736811441209621.png"
+  ],
+  "confidence": "high. Every featured and keep file was opened (five very large files viewed downscaled to 1600px), and all 24 contact sheets were read. No wrong-era, fan art, edit or wrong-member image found in featured or keep; the two re-homed files (karina/336995984632917775 and karina/490751690663824791 moved to Winter) are correctly Winter by copper hair and outfit. No near duplicates inside any keep list: where a list has two images from one shoot they are different frames (close-up vs full-body). Limits: member identity rests on pin text, hair colour and outfit continuity, not on an official source page; web search gave teaser dates but no outfit descriptions. Small notes not raised as issues: karina/322711129570834988 is a slightly soft 9:16 crop of the jungle teaser (no cleaner uncropped copy in the pool), giselle's pastel-set file is only 769x1024, and the auditor's 'wrong-era' label on the orange-knit hillside shoot is unproven as to which shoot it is, but it is not a Better Things set so the rejection stands."
+}

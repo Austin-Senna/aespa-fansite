@@ -50,14 +50,6 @@
       "member": "winter"
     },
     {
-      "ytId": "LhQPQDrt-eU",
-      "title": "COUPLE REACTS TO aespa エスパ 'KISS N TELL' MV",
-      "channel": "Kess and Han Reacts",
-      "kind": "other",
-      "views": 132879,
-      "member": null
-    },
-    {
       "ytId": "qHN-gAk5QXo",
       "title": "aespa 'KISS N TELL' MV Behind The Scenes #1",
       "channel": "Warner Music Japan",
@@ -74,28 +66,12 @@
       "member": null
     },
     {
-      "ytId": "0VLsjB5WSHE",
-      "title": "aespa エスパ 'KISS N TELL' MV",
-      "channel": "Differently Alike",
-      "kind": "other",
-      "views": 91266,
-      "member": null
-    },
-    {
       "ytId": "E5e9gBdNGaI",
       "title": "260807 에스파 윈터 KISS N TELL 직캠 4K60p aespa fancam",
       "channel": "걸그룹갤러리",
       "kind": "fancam",
       "views": 68142,
       "member": "winter"
-    },
-    {
-      "ytId": "7sWc2Tw8d1w",
-      "title": "AESPA \"KISS N TELL\" LIVE at MY CLASSMaeTE Japan Fanmeeting 2026",
-      "channel": "EV BLUU",
-      "kind": "other",
-      "views": 59672,
-      "member": null
     }
   ],
   "images": {
@@ -103,121 +79,25 @@
       {
         "member": "karina",
         "kind": "local",
-        "src": "media/kiss-n-tell/karina/karina-089d39e11a.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Prada_Paragon_Singapore_-_Karina_(Aespa)_(A).jpg",
-        "credit": "Asalover2004",
-        "width": 3840,
-        "height": 2560,
+        "src": "media/kiss-n-tell/karina/karina-a4f3248e3d.jpg",
+        "pageUrl": "https://aespa-official.jp/",
+        "credit": "SM Entertainment, via aespa-official.jp",
+        "width": 1500,
+        "height": 2000,
         "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "variants": {
-          "w480": "media/kiss-n-tell/karina/karina-089d39e11a-480.webp",
-          "w960": "media/kiss-n-tell/karina/karina-089d39e11a-960.webp"
-        }
-      },
-      {
-        "member": "karina",
-        "kind": "local",
-        "src": "media/kiss-n-tell/karina/karina-2376e0f47f.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Prada_Paragon_Singapore_-_Karina_(Aespa)_(D).jpg",
-        "credit": "Asalover2004",
-        "width": 3068,
-        "height": 4602,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/kiss-n-tell/karina/karina-2376e0f47f-480.webp",
-          "w960": "media/kiss-n-tell/karina/karina-2376e0f47f-960.webp"
-        }
-      },
-      {
-        "member": "karina",
-        "kind": "local",
-        "src": "media/kiss-n-tell/karina/karina-5d9b311ad4.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Prada_Paragon_Singapore_-_Karina_(Aespa)_(C).jpg",
-        "credit": "Asalover2004",
-        "width": 1280,
-        "height": 853,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/kiss-n-tell/karina/karina-5d9b311ad4-480.webp",
-          "w960": "media/kiss-n-tell/karina/karina-5d9b311ad4-960.webp"
-        }
-      },
-      {
-        "member": "karina",
-        "kind": "local",
-        "src": "media/kiss-n-tell/karina/karina-5c62e63211.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Prada_Paragon_Singapore_-_Karina_(Aespa)_(B).jpg",
-        "credit": "Asalover2004",
-        "width": 1280,
-        "height": 853,
-        "tags": [],
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "variants": {
-          "w480": "media/kiss-n-tell/karina/karina-5c62e63211-480.webp",
-          "w960": "media/kiss-n-tell/karina/karina-5c62e63211-960.webp"
-        }
-      },
-      {
-        "member": "karina",
-        "kind": "local",
-        "src": "media/kiss-n-tell/karina/karina-b31ae3dcb4.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:082026_aespa_KARINA_Incheon_Airport_Departure_2.jpg",
-        "credit": "K-POPIT 케이팝잇",
-        "width": 724,
-        "height": 1005,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/kiss-n-tell/karina/karina-b31ae3dcb4-480.webp",
-          "w960": "media/kiss-n-tell/karina/karina-b31ae3dcb4-960.webp"
+          "w480": "media/kiss-n-tell/karina/karina-a4f3248e3d-480.webp",
+          "w960": "media/kiss-n-tell/karina/karina-a4f3248e3d-960.webp"
         }
       },
       {
         "member": "karina",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/47/85/83/47858312ad435ae56b1435112a095367.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/180777372539485956/",
-        "credit": "pinterest:chocojaychip",
-        "width": 4560,
-        "height": 3648,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/7f/4c/f8/7f4cf8568fa2911163a8b6e962017078.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/589549407519814923/",
-        "credit": "pinterest:dafuqdafuq67",
-        "width": 4096,
-        "height": 2306,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/f5/b0/ab/f5b0ab18c15bcf4ed019709152a9c1aa.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/744993963404429434/",
-        "credit": "pinterest:aespamyaycia",
-        "width": 4096,
-        "height": 2730,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/db/45/22/db4522894f8ace628bf8f224359f8c14.png",
-        "pageUrl": "https://www.pinterest.com/pin/848787861066552170/",
-        "credit": "pinterest:swifthyns",
-        "width": 4095,
-        "height": 6144,
+        "remote": "https://i.pinimg.com/originals/97/58/b2/9758b274eba9de88bc64e68cde902035.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/253186810296692043/",
+        "credit": "pinterest:carlosamorim",
+        "width": 1536,
+        "height": 2048,
         "tags": []
       },
       {
@@ -233,31 +113,21 @@
       {
         "member": "karina",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/87/d6/7d/87d67db797485fe15a0c689b4ce8aef7.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/776941373264282047/",
-        "credit": "pinterest:peachcney",
-        "width": 3279,
-        "height": 2624,
+        "remote": "https://i.pinimg.com/originals/50/eb/46/50eb4673edbef3aabb4ee0cf99bfcbea.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/758434393543585104/",
+        "credit": "pinterest:theempress2311",
+        "width": 1170,
+        "height": 1560,
         "tags": []
       },
       {
         "member": "karina",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/da/01/b8/da01b81f822c770d72e9940e00fd42e4.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/423056958768794280/",
-        "credit": "pinterest:jiminpiroca",
-        "width": 3072,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/13/21/0c/13210c18a8f6fad372f4ee930448487d.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/748019819579761444/",
-        "credit": "pinterest:jennieyaaa",
-        "width": 2947,
-        "height": 2947,
+        "remote": "https://i.pinimg.com/originals/73/a9/6e/73a96e10d7929a1fa8237bfe3713925d.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/580260733293296888/",
+        "credit": "pinterest:alexacasallo2000",
+        "width": 4096,
+        "height": 2730,
         "tags": []
       },
       {
@@ -273,143 +143,37 @@
       {
         "member": "karina",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/0f/b2/1c/0fb21c487d5182632816a890191d0dab.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/641833384443170774/",
-        "credit": "pinterest:iconekpop",
-        "width": 2736,
-        "height": 3648,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/88/21/a7/8821a7dd70ad613d168433050cd2a7d3.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/847802698651784742/",
-        "credit": "pinterest:falkkii",
-        "width": 2736,
-        "height": 2736,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/ea/3d/e4/ea3de4f680484461e653ea35c8a3a398.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/926756429594444877/",
-        "credit": "pinterest:jinx2ning",
-        "width": 2630,
-        "height": 3505,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/87/66/69/87666954dcd8ce361f6096e7cbc3dfa9.png",
-        "pageUrl": "https://www.pinterest.com/pin/902338475408443241/",
-        "credit": "pinterest:n4ttz4",
-        "width": 2250,
-        "height": 3000,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/47/e6/62/47e6629c09c127b662360a17d05d1c07.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/590956782398892639/",
-        "credit": "pinterest:cinnamonaori",
-        "width": 2071,
-        "height": 3107,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/1b/5d/f2/1b5df295d118f5db7dc4edeafbed5717.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/587579082683225253/",
-        "credit": "pinterest:M4th_1lde",
-        "width": 2048,
-        "height": 1536,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/3d/d4/98/3dd498b3daa511c3cdf0493cc74bd661.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/912401205781651034/",
-        "credit": "pinterest:ges_ssi",
-        "width": 2048,
-        "height": 1366,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/cc/85/56/cc8556cea1cf8483f25d155c6bf368bc.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/649081365092154099/",
-        "credit": "pinterest:ZHKLANA",
-        "width": 2000,
-        "height": 2998,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/a1/c9/7f/a1c97f27466a3ffaf532444bd8f8ea07.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/823173638186516355/",
-        "credit": "pinterest:buuyoin",
-        "width": 2000,
-        "height": 1333,
-        "tags": []
-      },
-      {
-        "member": "karina",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/ba/82/8c/ba828c3d34d5cd1faaddef177e5d3afb.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/375980268916386044/",
-        "credit": "pinterest:papayexpat",
-        "width": 1912,
-        "height": 4096,
+        "remote": "https://i.pinimg.com/originals/67/c3/ed/67c3ed328ba3460db741b7f130c9983b.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/559431584987425460/",
+        "credit": "pinterest:esquivelmarin23",
+        "width": 894,
+        "height": 1229,
         "tags": []
       }
     ],
     "giselle": [
       {
         "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/4e/ba/86/4eba8655e5ed04cbd14114401f60c728.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/161637074237009657/",
-        "credit": "pinterest:writebuns",
-        "width": 6000,
-        "height": 7222,
-        "tags": []
+        "kind": "local",
+        "src": "media/kiss-n-tell/giselle/giselle-923f877b26.jpg",
+        "pageUrl": "https://aespa-official.jp/",
+        "credit": "SM Entertainment, via aespa-official.jp",
+        "width": 1500,
+        "height": 2000,
+        "tags": [],
+        "variants": {
+          "w480": "media/kiss-n-tell/giselle/giselle-923f877b26-480.webp",
+          "w960": "media/kiss-n-tell/giselle/giselle-923f877b26-960.webp"
+        }
       },
       {
         "member": "giselle",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/87/30/18/873018c8ca44be5bfc3ee92a02fdea26.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1150529036086438058/",
-        "credit": "pinterest:livkatecookie",
-        "width": 3072,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/dd/d5/64/ddd564ae26601efac860f2333b7b494c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/476889048068801903/",
-        "credit": "pinterest:aerisphere00",
-        "width": 3072,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/69/41/f2/6941f28b1714a6f8ce8680edbab07050.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/582864376820506721/",
-        "credit": "pinterest:lilakkumaa",
-        "width": 3072,
-        "height": 4096,
+        "remote": "https://i.pinimg.com/originals/2c/a0/5a/2ca05a0babc6d76b23735c2946dd048c.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/343258802875550248/",
+        "credit": "pinterest:stefaniequin",
+        "width": 1536,
+        "height": 2048,
         "tags": []
       },
       {
@@ -425,191 +189,31 @@
       {
         "member": "giselle",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/f9/5a/c4/f95ac46de6b6fabd700b9fb1521b8dbe.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/862439397439123538/",
-        "credit": "pinterest:imwhoeveriwant",
-        "width": 3072,
-        "height": 4096,
+        "remote": "https://i.pinimg.com/originals/c0/6c/f2/c06cf2177d787ece1fbf7b955b35c0ac.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/1145673592734264049/",
+        "credit": "pinterest:kpopupdatee",
+        "width": 4096,
+        "height": 2730,
         "tags": []
       },
       {
         "member": "giselle",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/17/b8/e9/17b8e998430b6c576afe13acbaf0b213.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/593208582212752379/",
-        "credit": "pinterest:blossomquilala",
-        "width": 3072,
-        "height": 4096,
+        "remote": "https://i.pinimg.com/originals/7b/f6/db/7bf6db67c12bc6b635c839f1b4641be3.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/680043612529850673/",
+        "credit": "pinterest:jaz_min_100",
+        "width": 1536,
+        "height": 2048,
         "tags": []
       },
       {
         "member": "giselle",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/ec/47/36/ec47362ff6c70b82957d75883920657a.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/5559199538659132/",
-        "credit": "pinterest:yvibillys_",
-        "width": 3072,
-        "height": 2184,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/6b/67/67/6b676795f008189e2b13a09bb34a4f6d.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/294563631905988182/",
-        "credit": "pinterest:Babyyysz",
-        "width": 2828,
-        "height": 2828,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/d7/08/3b/d7083b251dcef6848a55303c705f29e4.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/59954238841678450/",
-        "credit": "pinterest:yves_aquarium_",
-        "width": 2736,
-        "height": 3648,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/c6/8d/4c/c68d4c6c9d95ff0f09d3780a78a5e899.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/630855860351438135/",
-        "credit": "pinterest:hayleyk2793",
-        "width": 2736,
-        "height": 3648,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/2b/3e/54/2b3e54f70d273b02343feaec3148656f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/883831495648514607/",
-        "credit": "pinterest:chie_huahua",
-        "width": 2618,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/d6/88/c9/d688c91b79a52aff31c235f00f624282.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/883831495648514631/",
-        "credit": "pinterest:chie_huahua",
-        "width": 2592,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/9e/2a/41/9e2a41d9a9cf78c45e807f8efcdc7f0f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/883831495648514538/",
-        "credit": "pinterest:chie_huahua",
-        "width": 2588,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/29/00/1e/29001e2c92933083bc548acc2bbba297.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/708965166387975836/",
-        "credit": "pinterest:sophviox10",
-        "width": 2500,
-        "height": 2500,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/42/6d/52/426d5200e7bb2c116295a216d499953f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1114570607816510438/",
-        "credit": "pinterest:hsanmartiinn",
-        "width": 2340,
-        "height": 3205,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/8f/19/79/8f197928cc91f9a5e35dd9a3df40ca71.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/660410732904435753/",
-        "credit": "pinterest:talullahroll",
-        "width": 2048,
-        "height": 1536,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/d9/bc/74/d9bc74a33f62521f65e7d7ecbbb79d34.png",
-        "pageUrl": "https://www.pinterest.com/pin/32228953579366878/",
-        "credit": "pinterest:ahyolia",
-        "width": 2000,
-        "height": 1414,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/80/48/f7/8048f7f886ccbf1112832b297ec24bc9.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/325596248086882885/",
-        "credit": "pinterest:raeshade99",
-        "width": 2000,
-        "height": 1334,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/45/6a/00/456a00abfd0a7e00a108b94f648e1e29.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/325596248086882884/",
-        "credit": "pinterest:raeshade99",
-        "width": 1921,
-        "height": 2560,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/0a/28/38/0a283851d262ff1a764b9bd604119ca7.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/613685886771029365/",
-        "credit": "pinterest:likxxsyk",
-        "width": 1912,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/85/87/51/858751c699d54fd2674d4b7b9da6d027.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/171629435796440743/",
-        "credit": "pinterest:darkxninetales",
-        "width": 1800,
-        "height": 2700,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/16/7f/a9/167fa9131cddf2fc0c2a27446c3f918b.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1087619378792795379/",
-        "credit": "pinterest:bemykyuu",
-        "width": 1706,
-        "height": 2560,
-        "tags": []
-      },
-      {
-        "member": "giselle",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/e7/cd/09/e7cd09360eb7304797ddb50ad7b69ddb.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/219339444348538876/",
-        "credit": "pinterest:honeyjoo100",
-        "width": 1591,
-        "height": 2387,
+        "remote": "https://i.pinimg.com/originals/f6/22/95/f62295d129d91ed7c4a407255ae9597d.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/371476669290300599/",
+        "credit": "pinterest:bellad14325",
+        "width": 1144,
+        "height": 1812,
         "tags": []
       }
     ],
@@ -617,241 +221,51 @@
       {
         "member": "winter",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/76/ec/a5/76eca5e7c340d5d7852dc18d58332439.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/910993830896304521/",
-        "credit": "pinterest:sofiasolivajsova",
-        "width": 3840,
-        "height": 5120,
+        "remote": "https://i.pinimg.com/originals/98/dc/56/98dc566e4052805b8011a38585df4804.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/365002744825484063/",
+        "credit": "pinterest:sachaangles",
+        "width": 3069,
+        "height": 4091,
         "tags": []
       },
       {
         "member": "winter",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/76/4f/58/764f58ab801a8ada0ea5b60351618ef4.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/299419075251891291/",
-        "credit": "pinterest:Yoonkookieste",
-        "width": 3276,
-        "height": 2620,
+        "remote": "https://i.pinimg.com/originals/42/75/ec/4275ec085942a775d5706ae8f251f855.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/51439620740689360/",
+        "credit": "pinterest:tiyoni213",
+        "width": 1187,
+        "height": 1747,
         "tags": []
       },
       {
         "member": "winter",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/8f/81/1d/8f811d7b3b55dbe6acbf9bfdf2e1946f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/491455378110889186/",
-        "credit": "pinterest:lazypeachi",
-        "width": 3219,
-        "height": 4096,
+        "remote": "https://i.pinimg.com/originals/77/5b/37/775b37689af05d2eace898f9a7636c6b.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/484629609926889492/",
+        "credit": "pinterest:gloriousland",
+        "width": 1144,
+        "height": 1812,
         "tags": []
       },
       {
         "member": "winter",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/20/0c/2e/200c2e33d288cf1d1debb9daefd5b6c8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/757871443587522512/",
-        "credit": "pinterest:Ysatis_the_killer",
-        "width": 3072,
-        "height": 4096,
+        "remote": "https://i.pinimg.com/originals/36/71/e3/3671e3b6c1324186264b1cb22649528d.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/1123648175808224845/",
+        "credit": "pinterest:wishddstar",
+        "width": 1224,
+        "height": 1632,
         "tags": []
       },
       {
         "member": "winter",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/9a/c2/2c/9ac22cb6e26a7c87c7bdf763aa076166.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/710442910017789139/",
-        "credit": "pinterest:gardeiins",
-        "width": 3072,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/bd/e4/64/bde4641011fe50e6c54f0c954327885c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/880453795924270397/",
-        "credit": "pinterest:evemp3exe",
-        "width": 3058,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/87/a6/37/87a637a359bb4bfe86afa2b8e381c230.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/180777372539485451/",
-        "credit": "pinterest:chocojaychip",
-        "width": 2736,
-        "height": 2736,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/53/04/ca/5304caeded053e9541f0ec1028e4d82e.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1150529036085638651/",
-        "credit": "pinterest:livkatecookie",
-        "width": 2730,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/a1/15/f6/a115f6e235aeb1326c1a567beee9d644.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/790874384612084742/",
-        "credit": "pinterest:ehp1993",
-        "width": 2728,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/33/c5/db/33c5db2e771ceec68e500a94e51d4f4b.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/654288652162114772/",
-        "credit": "pinterest:polly94100",
-        "width": 2316,
-        "height": 2316,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/0b/7a/3b/0b7a3ba0e3957cad9c53cd444aeebf0f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/338192253293338438/",
-        "credit": "pinterest:gfchilde",
-        "width": 2305,
-        "height": 2304,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/99/24/fb/9924fba4aca6eb3efbe0782e920fadb1.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/143974519332705547/",
-        "credit": "pinterest:VRPD_NF",
-        "width": 2304,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/cc/f8/af/ccf8af802d2327e436599e799de730fb.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/360780620175042432/",
-        "credit": "pinterest:magdaannichino",
-        "width": 2252,
-        "height": 3752,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/41/11/ce/4111ce335dea271b9be253f88be2fb7d.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/180777372539485600/",
-        "credit": "pinterest:chocojaychip",
-        "width": 2048,
-        "height": 1536,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/56/e8/b1/56e8b143e02577395dca301dc8d9f711.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/682787993555294812/",
-        "credit": "pinterest:lzytvxq",
-        "width": 2048,
-        "height": 1536,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/38/0f/c5/380fc5387b526576a6c102cb99d57e8c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/977844137866435137/",
-        "credit": "pinterest:miruno2011",
-        "width": 1920,
-        "height": 1920,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/21/63/3c/21633cade9ee78c8c8f2f85fcec72fe9.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/422282902584859598/",
-        "credit": "pinterest:wiki_97",
-        "width": 1912,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/22/86/65/2286651401935c2758e44eef7053258f.png",
-        "pageUrl": "https://www.pinterest.com/pin/895512707182248471/",
-        "credit": "pinterest:amel1a_angel1c",
-        "width": 1800,
-        "height": 1760,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/61/b4/4f/61b44f9f57268af1682200cf9e5bc5ea.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/877990889876859871/",
-        "credit": "pinterest:aliendepizza",
-        "width": 1791,
-        "height": 2388,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/3d/bc/1c/3dbc1c220955f2384620b51012d71c8d.png",
-        "pageUrl": "https://www.pinterest.com/pin/620089442492875605/",
-        "credit": "pinterest:cristellsanchezsierra",
-        "width": 1701,
-        "height": 2376,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/a4/2f/e5/a42fe5723a6b6c498fa6fbbaab69e6ff.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/110901209571427896/",
-        "credit": "pinterest:sksmsrh3",
-        "width": 1604,
-        "height": 1604,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/60/86/55/6086558cf6daeafd7e14466d99e6985f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/664914332534317283/",
-        "credit": "pinterest:itsvcut",
-        "width": 1567,
-        "height": 1567,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/5b/cf/ce/5bcfcec02f1bb2e829b4c414e5f8beb7.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/362891682498776146/",
-        "credit": "pinterest:polaroidl2ve",
-        "width": 1566,
-        "height": 1566,
-        "tags": []
-      },
-      {
-        "member": "winter",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/68/5c/b1/685cb16db3fd86d553ce3cfddfaed0ee.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/113434484359308663/",
-        "credit": "pinterest:iaklink",
-        "width": 1537,
-        "height": 1537,
+        "remote": "https://i.pinimg.com/originals/99/af/fd/99affd5a7629915ce9f44e1494f271e7.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/1059260774915187500/",
+        "credit": "pinterest:kpopconceptgroup",
+        "width": 1536,
+        "height": 2048,
         "tags": []
       }
     ],
@@ -859,211 +273,25 @@
       {
         "member": "ningning",
         "kind": "local",
-        "src": "media/kiss-n-tell/ningning/ningning-38ff45344e.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:072926_Ningning_at_Gucci_photocall_01.jpg",
-        "credit": "K-POPIT 케이팝잇",
-        "width": 1533,
-        "height": 2045,
+        "src": "media/kiss-n-tell/ningning/ningning-2c9ad19696.jpg",
+        "pageUrl": "https://aespa-official.jp/",
+        "credit": "SM Entertainment, via aespa-official.jp",
+        "width": 1500,
+        "height": 2000,
         "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "variants": {
-          "w480": "media/kiss-n-tell/ningning/ningning-38ff45344e-480.webp",
-          "w960": "media/kiss-n-tell/ningning/ningning-38ff45344e-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/kiss-n-tell/ningning/ningning-ad8dc08fc2.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:072926_Ningning_at_Gucci_photocall_03.png",
-        "credit": "K-POPIT 케이팝잇",
-        "width": 1505,
-        "height": 2006,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/kiss-n-tell/ningning/ningning-ad8dc08fc2-480.webp",
-          "w960": "media/kiss-n-tell/ningning/ningning-ad8dc08fc2-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/kiss-n-tell/ningning/ningning-10ca7c6011.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:072926_Ningning_at_Gucci_photocall_02.jpg",
-        "credit": "K-POPIT 케이팝잇",
-        "width": 1451,
-        "height": 1935,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/kiss-n-tell/ningning/ningning-10ca7c6011-480.webp",
-          "w960": "media/kiss-n-tell/ningning/ningning-10ca7c6011-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/kiss-n-tell/ningning/ningning-23e51f5bb4.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:072926_Ningning_at_Gucci_photocall_05.png",
-        "credit": "K-POPIT 케이팝잇",
-        "width": 1450,
-        "height": 1934,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/kiss-n-tell/ningning/ningning-23e51f5bb4-480.webp",
-          "w960": "media/kiss-n-tell/ningning/ningning-23e51f5bb4-960.webp"
-        }
-      },
-      {
-        "member": "ningning",
-        "kind": "local",
-        "src": "media/kiss-n-tell/ningning/ningning-e7cdd699d0.jpg",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:072926_Ningning_at_Gucci_photocall_04.jpg",
-        "credit": "K-POPIT 케이팝잇",
-        "width": 1421,
-        "height": 1895,
-        "tags": [],
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "variants": {
-          "w480": "media/kiss-n-tell/ningning/ningning-e7cdd699d0-480.webp",
-          "w960": "media/kiss-n-tell/ningning/ningning-e7cdd699d0-960.webp"
+          "w480": "media/kiss-n-tell/ningning/ningning-2c9ad19696-480.webp",
+          "w960": "media/kiss-n-tell/ningning/ningning-2c9ad19696-960.webp"
         }
       },
       {
         "member": "ningning",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/2e/79/69/2e79698d04a46fba0e938b92339f755c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/923589836104927837/",
-        "credit": "pinterest:rosseslily",
-        "width": 4096,
-        "height": 3072,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/a7/cf/c6/a7cfc623fde898791da1f37bc07178e8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/808255464421153267/",
-        "credit": "pinterest:ador1ly",
-        "width": 4096,
-        "height": 2730,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/70/b4/11/70b4111b3f94f933c7d69ea1d6a743ec.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1018587640745756854/",
-        "credit": "pinterest:sheyzuu",
-        "width": 3840,
-        "height": 5120,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/b7/39/13/b73913deac30832fa2d1042bc66e5a0e.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/501869952249206791/",
-        "credit": "pinterest:arakkh",
-        "width": 3462,
-        "height": 2308,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/3e/d6/14/3ed61408dd9234d7d8a1374348d68007.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/510525307782711893/",
-        "credit": "pinterest:sofia_kioko",
-        "width": 3072,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/f9/03/3b/f9033b97cb0010d21ea1dc57933bdf51.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/664703226301047009/",
-        "credit": "pinterest:wousnii",
-        "width": 2948,
-        "height": 3275,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/a5/98/a1/a598a1c8c2cb15353bb5371e7ecd4dbd.png",
-        "pageUrl": "https://www.pinterest.com/pin/939070959833760013/",
-        "credit": "pinterest:saturnlopi",
-        "width": 2900,
-        "height": 3700,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/06/a7/4f/06a74fdc3e96e3312dbf6225bd5adee4.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/722053752811179787/",
-        "credit": "pinterest:qqhaoyu",
-        "width": 2736,
-        "height": 3648,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/81/0d/c2/810dc2b60ea38fd7ce3d7e6649e64e67.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/913034524510769746/",
-        "credit": "pinterest:ayaelxz",
-        "width": 2736,
-        "height": 2736,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/18/58/b4/1858b4214350a63b48aad4e72d4b018f.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/984669906052538966/",
-        "credit": "pinterest:eewznby",
-        "width": 2630,
-        "height": 3505,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/10/4a/c2/104ac225daf341d0ad81ace7b015a795.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/799600108893386614/",
-        "credit": "pinterest:Sweetlightbae",
-        "width": 2592,
-        "height": 3887,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/a2/87/22/a287223cdb156cbd5a98b55819dc1f81.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/333547916174512815/",
-        "credit": "pinterest:cutienoire",
-        "width": 2448,
-        "height": 2448,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/57/31/9b/57319b3b4b8c1becfae1efc6980f4872.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/249949848065028248/",
-        "credit": "pinterest:brainzzpark",
-        "width": 2376,
-        "height": 2376,
+        "remote": "https://i.pinimg.com/originals/f8/cd/a6/f8cda690c279a4fc69152001e29be319.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/532480355969176488/",
+        "credit": "pinterest:jsuubi",
+        "width": 1536,
+        "height": 2048,
         "tags": []
       },
       {
@@ -1079,253 +307,101 @@
       {
         "member": "ningning",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/96/2c/cd/962ccd57c40a18d2237ecb5662174caf.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/409475791144941051/",
-        "credit": "pinterest:e_deblasis",
-        "width": 2048,
-        "height": 1544,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/c6/5e/d8/c65ed8e5b935b18a531d40d3c2f0d3ce.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/473089135882455897/",
-        "credit": "pinterest:3456788765432n",
-        "width": 2048,
-        "height": 1544,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/82/a1/e8/82a1e837466f30fee4485b117899c246.png",
-        "pageUrl": "https://www.pinterest.com/pin/989947561894428102/",
-        "credit": "pinterest:hssb57342",
-        "width": 2048,
-        "height": 2048,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/77/65/1f/77651f20affbc1381f0ec99f90bc8878.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/559431584987431865/",
-        "credit": "pinterest:esquivelmarin23",
-        "width": 1918,
-        "height": 1918,
-        "tags": []
-      },
-      {
-        "member": "ningning",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/29/e5/f1/29e5f10f547b62ac9173ce0437852203.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/127930445663650981/",
-        "credit": "pinterest:JJJEALOUSOFMY_SANDWITCH143",
-        "width": 1912,
-        "height": 4096,
-        "tags": []
-      }
-    ],
-    "group": [
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/2c/99/9e/2c999e4b2166d8b41eed1d60f52ea282.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/178032991517636583/",
-        "credit": "pinterest:asiaphyle",
-        "width": 3888,
-        "height": 5184,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/04/78/49/047849ab7079855a174707102cf31dec.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/1139481143250790080/",
-        "credit": "pinterest:jshyn3",
-        "width": 3840,
-        "height": 5120,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/f7/80/2f/f7802f604680f905789eaecb519f68f4.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/368098969567167176/",
+        "remote": "https://i.pinimg.com/originals/6f/76/82/6f7682706765e15916e2f41d1f69c4be.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/368098969567167064/",
         "credit": "pinterest:Ambaa_1324",
         "width": 3072,
         "height": 4096,
         "tags": []
       },
       {
-        "member": "group",
+        "member": "ningning",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/10/b9/43/10b9438d87e0b903b9eda0a1eb2407f5.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/5559199538659137/",
-        "credit": "pinterest:yvibillys_",
+        "remote": "https://i.pinimg.com/originals/06/a7/4f/06a74fdc3e96e3312dbf6225bd5adee4.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/722053752811179787/",
+        "credit": "pinterest:qqhaoyu",
+        "width": 2736,
+        "height": 3648,
+        "tags": []
+      },
+      {
+        "member": "ningning",
+        "kind": "remote",
+        "remote": "https://i.pinimg.com/originals/3e/d6/14/3ed61408dd9234d7d8a1374348d68007.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/510525307782711893/",
+        "credit": "pinterest:sofia_kioko",
         "width": 3072,
         "height": 4096,
         "tags": []
       },
       {
-        "member": "group",
+        "member": "ningning",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/59/bd/a2/59bda288b79e11e78e90b0bf0727f400.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/744993963404429521/",
-        "credit": "pinterest:aespamyaycia",
-        "width": 3072,
-        "height": 4096,
+        "remote": "https://i.pinimg.com/originals/3d/4d/20/3d4d206be25d664fe68d9a1d894d40a7.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/367395282123964726/",
+        "credit": "pinterest:carolineblxe",
+        "width": 1290,
+        "height": 1918,
         "tags": []
+      }
+    ],
+    "group": [
+      {
+        "member": "group",
+        "kind": "local",
+        "src": "media/kiss-n-tell/group/group-9881cc18ba.jpg",
+        "pageUrl": "https://aespa-official.jp/",
+        "credit": "SM Entertainment, via aespa-official.jp",
+        "width": 4500,
+        "height": 3000,
+        "tags": [],
+        "variants": {
+          "w480": "media/kiss-n-tell/group/group-9881cc18ba-480.webp",
+          "w960": "media/kiss-n-tell/group/group-9881cc18ba-960.webp"
+        }
       },
       {
         "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/50/ae/dc/50aedc7e39f34c7bd64c023f4c26f3e5.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/818740407303877677/",
-        "credit": "pinterest:ChoiSeungcheol_SCoups",
-        "width": 3072,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/e6/b6/9a/e6b69a14bd8696863eefde165fd2916c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/818740407303877738/",
-        "credit": "pinterest:ChoiSeungcheol_SCoups",
-        "width": 3072,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/b3/08/b8/b308b8b0e139bde44a135674a295fb98.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/579838520827654884/",
-        "credit": "pinterest:lovuuue",
-        "width": 3072,
-        "height": 2224,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/98/dc/56/98dc566e4052805b8011a38585df4804.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/365002744825484063/",
-        "credit": "pinterest:sachaangles",
-        "width": 3069,
-        "height": 4091,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/22/59/0e/22590eb2221be4fa42302fc25ca79dd7.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/639792690859072053/",
-        "credit": "pinterest:gabrielraulston",
-        "width": 2730,
-        "height": 4096,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/71/fb/b2/71fbb2fb349d9ed94801d5838d902392.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/623185667234885749/",
-        "credit": "pinterest:karmakrushkk",
-        "width": 2630,
-        "height": 3505,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/c0/0a/08/c00a08d5cfa17b3b9a73abe8f0dadd60.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/2111131073977003/",
-        "credit": "pinterest:rachaeljoy27",
-        "width": 2496,
-        "height": 2471,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/89/06/25/89062531463416862754cf0dc967d65c.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/432275264258757796/",
-        "credit": "pinterest:meremlee",
-        "width": 2448,
-        "height": 3264,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/ec/43/4c/ec434c9885fb6837a1ae7de6cee07ec8.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/569283209172260062/",
-        "credit": "pinterest:dianaph21",
-        "width": 2427,
-        "height": 3181,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/6a/c2/a2/6ac2a2419d5495188f0ee0876f89c505.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/113434484359308639/",
-        "credit": "pinterest:iaklink",
-        "width": 2393,
-        "height": 2393,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/2d/17/2d/2d172d0f5d1df63a66c2c41b9d183bbc.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/580331102029911064/",
-        "credit": "pinterest:hamsterpt",
-        "width": 2365,
-        "height": 2365,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/f3/e8/c3/f3e8c365b551fa6259c321f5ba23e60e.png",
-        "pageUrl": "https://www.pinterest.com/pin/923941679834788213/",
-        "credit": "pinterest:jellifiiish",
-        "width": 2304,
-        "height": 3072,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/55/0d/77/550d77f31f4de0fcf1ad14af595c0c9b.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/41165784091403980/",
-        "credit": "pinterest:sydneylgibson",
-        "width": 2132,
-        "height": 2132,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/a1/a0/65/a1a06528ea6f65f2666d79f214cc2892.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/240168592623600318/",
-        "credit": "pinterest:ellaacaroline",
+        "kind": "local",
+        "src": "media/kiss-n-tell/group/group-4c945dae44.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/566538828150561388/",
+        "credit": "SM Entertainment, via pinterest.com",
         "width": 2048,
-        "height": 2027,
+        "height": 1366,
+        "tags": [],
+        "variants": {
+          "w480": "media/kiss-n-tell/group/group-4c945dae44-480.webp",
+          "w960": "media/kiss-n-tell/group/group-4c945dae44-960.webp"
+        }
+      },
+      {
+        "member": "group",
+        "kind": "remote",
+        "remote": "https://i.pinimg.com/originals/95/de/4f/95de4f761e82cd629a8216de47e73d71.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/240168592623627658/",
+        "credit": "pinterest:ellaacaroline",
+        "width": 1290,
+        "height": 1614,
         "tags": []
       },
       {
         "member": "group",
         "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/39/2d/e3/392de397cae005d59884e1e68690d7a5.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/240168592623600319/",
-        "credit": "pinterest:ellaacaroline",
-        "width": 2048,
-        "height": 2048,
+        "remote": "https://i.pinimg.com/originals/b2/03/1f/b2031f0966ce366e34908918e08b5048.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/1109081845767455896/",
+        "credit": "pinterest:zinebabdla9",
+        "width": 3541,
+        "height": 2656,
+        "tags": []
+      },
+      {
+        "member": "group",
+        "kind": "remote",
+        "remote": "https://i.pinimg.com/originals/db/c1/48/dbc148db092ef4d2e3803e6d990946f1.jpg",
+        "pageUrl": "https://www.pinterest.com/pin/1030620696037256963/",
+        "credit": "pinterest:Rosiesrposies",
+        "width": 1600,
+        "height": 1066,
         "tags": []
       },
       {
@@ -1337,102 +413,93 @@
         "width": 2048,
         "height": 1366,
         "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/e8/4e/4f/e84e4fb011eb4ad1887f8f6feb5b35d5.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/5559199538659127/",
-        "credit": "pinterest:yvibillys_",
-        "width": 2038,
-        "height": 2038,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/96/69/bd/9669bd77af412e02b1cd84b08bdd1d12.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/32228953579232890/",
-        "credit": "pinterest:ahyolia",
-        "width": 1963,
-        "height": 1963,
-        "tags": []
-      },
-      {
-        "member": "group",
-        "kind": "remote",
-        "remote": "https://i.pinimg.com/originals/20/ae/bb/20aebb3b2e0722452017702759fdc3b3.jpg",
-        "pageUrl": "https://www.pinterest.com/pin/127930445663719496/",
-        "credit": "pinterest:JJJEALOUSOFMY_SANDWITCH143",
-        "width": 1911,
-        "height": 4096,
-        "tags": []
       }
     ]
   },
   "featured": {
     "karina": {
       "member": "karina",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/0f/b2/1c/0fb21c487d5182632816a890191d0dab.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/641833384443170774/",
-      "credit": "pinterest:iconekpop",
-      "width": 2736,
-      "height": 3648,
-      "tags": []
+      "kind": "local",
+      "pageUrl": "https://aespa-official.jp/",
+      "credit": "SM Entertainment, via aespa-official.jp",
+      "width": 1500,
+      "height": 2000,
+      "tags": [],
+      "src": "media/kiss-n-tell/karina/karina-a4f3248e3d.jpg",
+      "variants": {
+        "w480": "media/kiss-n-tell/karina/karina-a4f3248e3d-480.webp",
+        "w960": "media/kiss-n-tell/karina/karina-a4f3248e3d-960.webp"
+      }
     },
     "giselle": {
       "member": "giselle",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/8d/b4/a0/8db4a0a5795b3f4b7d63796bdf9108f6.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/700661654577953643/",
-      "credit": "pinterest:anacarolinabggg",
-      "width": 3072,
-      "height": 4096,
-      "tags": []
+      "kind": "local",
+      "pageUrl": "https://aespa-official.jp/",
+      "credit": "SM Entertainment, via aespa-official.jp",
+      "width": 1500,
+      "height": 2000,
+      "tags": [],
+      "src": "media/kiss-n-tell/giselle/giselle-923f877b26.jpg",
+      "variants": {
+        "w480": "media/kiss-n-tell/giselle/giselle-923f877b26-480.webp",
+        "w960": "media/kiss-n-tell/giselle/giselle-923f877b26-960.webp"
+      }
     },
     "winter": {
       "member": "winter",
       "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/20/0c/2e/200c2e33d288cf1d1debb9daefd5b6c8.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/757871443587522512/",
-      "credit": "pinterest:Ysatis_the_killer",
-      "width": 3072,
-      "height": 4096,
+      "remote": "https://i.pinimg.com/originals/98/dc/56/98dc566e4052805b8011a38585df4804.jpg",
+      "pageUrl": "https://www.pinterest.com/pin/365002744825484063/",
+      "credit": "pinterest:sachaangles",
+      "width": 3069,
+      "height": 4091,
       "tags": []
     },
     "ningning": {
       "member": "ningning",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/1a/21/8a/1a218af18566ce1c6d5ee36fdbbde631.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/261842165833211433/",
-      "credit": "pinterest:akwon1230221",
-      "width": 1179,
-      "height": 1809,
-      "tags": []
+      "kind": "local",
+      "pageUrl": "https://aespa-official.jp/",
+      "credit": "SM Entertainment, via aespa-official.jp",
+      "width": 1500,
+      "height": 2000,
+      "tags": [],
+      "src": "media/kiss-n-tell/ningning/ningning-2c9ad19696.jpg",
+      "variants": {
+        "w480": "media/kiss-n-tell/ningning/ningning-2c9ad19696-480.webp",
+        "w960": "media/kiss-n-tell/ningning/ningning-2c9ad19696-960.webp"
+      }
     },
     "group": {
       "member": "group",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/2c/99/9e/2c999e4b2166d8b41eed1d60f52ea282.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/178032991517636583/",
-      "credit": "pinterest:asiaphyle",
-      "width": 3888,
-      "height": 5184,
-      "tags": []
+      "kind": "local",
+      "pageUrl": "https://aespa-official.jp/",
+      "credit": "SM Entertainment, via aespa-official.jp",
+      "width": 4500,
+      "height": 3000,
+      "tags": [],
+      "src": "media/kiss-n-tell/group/group-9881cc18ba.jpg",
+      "variants": {
+        "w480": "media/kiss-n-tell/group/group-9881cc18ba-480.webp",
+        "w960": "media/kiss-n-tell/group/group-9881cc18ba-960.webp"
+      }
     },
+    "matched": true,
     "hero": {
       "member": "group",
-      "kind": "remote",
-      "remote": "https://i.pinimg.com/originals/2c/99/9e/2c999e4b2166d8b41eed1d60f52ea282.jpg",
-      "pageUrl": "https://www.pinterest.com/pin/178032991517636583/",
-      "credit": "pinterest:asiaphyle",
-      "width": 3888,
-      "height": 5184,
-      "tags": []
+      "kind": "local",
+      "pageUrl": "https://aespa-official.jp/",
+      "credit": "SM Entertainment, via aespa-official.jp",
+      "width": 4500,
+      "height": 3000,
+      "tags": [],
+      "src": "media/kiss-n-tell/group/group-9881cc18ba.jpg",
+      "variants": {
+        "w480": "media/kiss-n-tell/group/group-9881cc18ba-480.webp",
+        "w960": "media/kiss-n-tell/group/group-9881cc18ba-960.webp"
+      }
     }
   },
   "title": "Kiss n Tell (JP mini)",
   "releaseDate": "2026-07-24",
-  "generatedAt": "2026-10-06T06:05:57.160Z"
+  "generatedAt": "2026-12-25T00:33:58.934Z"
 }

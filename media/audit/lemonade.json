@@ -1,0 +1,1220 @@
+{
+ "slug": "lemonade",
+ "signatures": "Two official album shoots plus the WDA pre-release. 'LEMONADE Is Ready': crashed yellow car, dripping yellow slime, saturated blue sky; Karina hot pink hair and red leather coat, Giselle purple hair, white top and tie, Winter platinum bob, black vinyl jacket and lime bandeau, Ningning bright yellow hair and pink top. 'Make It LEMONADE': black and neon-green outfits against liquid green light. WDA is dark creature styling (claws, horned winged horse, red or monochrome sets); the MV adds a retro diner with 60s mod dresses. 'Switchblade' (MV 2026-08-04, a track on this album) is a school-gang look: red backdrop with Karina in a black tank with red trim and Giselle in a red track top, or a classroom and gym with Giselle in a black top with white collar and chain choker and Ningning in a navy blazer.",
+ "featured": {
+  "karina": "attitude/group/pinterest/289004501113409953.jpg",
+  "giselle": "lemonade/giselle/pinterest/85357355435431566.jpg",
+  "winter": "lemonade/winter/pinterest/561542647313919541.jpg",
+  "ningning": "lemonade/group/pinterest/272890058673360198.jpg",
+  "group": "lemonade/group/press/aespa-1.jpg"
+ },
+ "featuredMatched": true,
+ "featuredNote": "All four portraits are official 'LEMONADE Is Ready' photos from the crashed-car shoot, waist-up at a similar face size, with the same saturated colours and yellow slime. Winter's file is a crop of the official group teaser, so a sliver of Karina's red coat shows at its left edge. The group hero is the official teaser from the same shoot, with all four members seen from above in the open yellow car. Karina uses the selfie frame from the same crashed-car shoot, so all four cards share the blue sky.",
+ "keep": {
+  "karina": [
+   "attitude/group/pinterest/289004501113409953.jpg",
+   "black-mamba/group/pinterest/905434700102722733.jpg",
+   "attitude/group/pinterest/228205906115273001.jpg",
+   "black-mamba/karina/pinterest/273171533645595390.jpg",
+   "lemonade/karina/pinterest/729653577172613318.jpg",
+   "lemonade/karina/pinterest/548524429637000625.jpg"
+  ],
+  "giselle": [
+   "lemonade/giselle/pinterest/85357355435431566.jpg",
+   "lemonade/giselle/pinterest/847661961161575493.jpg",
+   "armageddon/giselle/pinterest/33706697208142011.jpg",
+   "girls/giselle/pinterest/955255771128555747.jpg",
+   "attitude/group/pinterest/579627414587978822.jpg",
+   "lemonade/giselle/pinterest/602637993939128970.jpg",
+   "lemonade/giselle/pinterest/649785052532820675.jpg"
+  ],
+  "winter": [
+   "lemonade/winter/pinterest/561542647313919541.jpg",
+   "lemonade/group/pinterest/478718635416875758.jpg",
+   "lemonade/winter/pinterest/665125438765772839.jpg",
+   "lemonade/winter/pinterest/310818811808199982.jpg",
+   "girls/winter/pinterest/797840890281608238.jpg",
+   "girls/winter/pinterest/605593481190061940.jpg",
+   "lemonade/winter/pinterest/1019995015646321092.jpg"
+  ],
+  "ningning": [
+   "lemonade/group/pinterest/272890058673360198.jpg",
+   "next-level/ningning/pinterest/930767448264267978.webp",
+   "lemonade/group/pinterest/405183297749129065.jpg",
+   "savage/ningning/pinterest/245798092159669881.jpg",
+   "lemonade/ningning/pinterest/90635011247413007.jpg",
+   "girls/ningning/pinterest/548735535870448464.jpg",
+   "lemonade/ningning/pinterest/107101297385342248.jpg",
+   "lemonade/ningning/pinterest/624100460906873743.jpg"
+  ],
+  "group": [
+   "lemonade/group/press/aespa-1.jpg",
+   "lemonade/group/press/aespa-3-1.jpeg",
+   "lemonade/group/pinterest/12314598978780972.jpg",
+   "lemonade/group/pinterest/185492078403262177.jpg",
+   "attitude/group/pinterest/76561262411924363.jpg",
+   "lemonade/group/press/aespa_d45c7d.jpg"
+  ]
+ },
+ "reject": [
+  {
+   "file": "lemonade/karina/commons/200729929.jpg",
+   "reason": "off-era-shoot",
+   "note": "airport photo"
+  },
+  {
+   "file": "lemonade/winter/commons/195535207.png",
+   "reason": "off-era-shoot",
+   "note": "airport photo"
+  },
+  {
+   "file": "lemonade/winter/commons/195535238.png",
+   "reason": "off-era-shoot",
+   "note": "airport photo"
+  },
+  {
+   "file": "lemonade/karina/pinterest/210613720071558595.jpg",
+   "reason": "edit",
+   "note": "two-photo collage, camo/yellow shoot with no LEMONADE styling"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1046312925948192484.jpg",
+   "reason": "off-era-shoot",
+   "note": "Waterbomb 2026 festival"
+  },
+  {
+   "file": "lemonade/karina/pinterest/163748136448690674.jpg",
+   "reason": "wrong-era",
+   "note": "Kiss n Tell (text or on-image sign says so)"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/180777372539485891.jpg",
+   "reason": "wrong-era",
+   "note": "Kiss n Tell (text or on-image sign says so)"
+  },
+  {
+   "file": "lemonade/karina/pinterest/339740365651422470.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/476889048065484270.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1107181889663065361.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/winter/pinterest/597923288059745018.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1000995454669908228.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/winter/pinterest/111253053293684336.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/winter/pinterest/417990409178540658.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/52917364367534358.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/709035535120104278.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/313422455341057279.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/994240055240352118.jpg",
+   "reason": "wrong-era",
+   "note": "pin predates LEMONADE; older stage"
+  },
+  {
+   "file": "lemonade/karina/pinterest/515451119874970255.jpg",
+   "reason": "wrong-era",
+   "note": "stage styling matches no LEMONADE or WDA stage in the pool"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/875316877597270224.jpg",
+   "reason": "wrong-era",
+   "note": "stage styling matches no LEMONADE or WDA stage in the pool"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1111404014323080263.jpg",
+   "reason": "wrong-era",
+   "note": "stage styling matches no LEMONADE or WDA stage in the pool"
+  },
+  {
+   "file": "lemonade/winter/pinterest/69524387998289439.jpg",
+   "reason": "wrong-era",
+   "note": "stage styling matches no LEMONADE or WDA stage in the pool"
+  },
+  {
+   "file": "lemonade/winter/pinterest/790452172145564095.jpg",
+   "reason": "wrong-era",
+   "note": "tour stage (text names a SYNK tour)"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/286471226294089497.jpg",
+   "reason": "wrong-era",
+   "note": "tour stage (text names a SYNK tour)"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/621919029836444456.jpg",
+   "reason": "wrong-era",
+   "note": "university festival stage"
+  },
+  {
+   "file": "lemonade/karina/pinterest/445786063140601226.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/karina/pinterest/783767141448795423.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1095641415628015506.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/karina/pinterest/578571883433505896.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/karina/pinterest/143693044357990149.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/karina/pinterest/918030705325140339.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/karina/pinterest/918030705325140354.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/karina/pinterest/639440847140633450.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/22095854417222986.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/98657048085352085.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/1017039528369876848.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/294563631905918765.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/1017039528369876620.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/183873597282692601.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/145874475427420740.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/408279522497942663.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/918030705324409748.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/299419075251883771.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/918030705325140383.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/408279522497942788.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/476889048068442346.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/408279522497942686.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/189362359327544786.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/918030705325140425.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/918030705325176207.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/918030705325140421.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/548735535871122021.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/189362359327544727.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/408279522497942677.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/918030705325176700.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/272890058673360197.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/408279522497942656.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/918030705325193617.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/918030705325140489.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/group/pinterest/929993391884210534.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/group/pinterest/918030705325140478.jpg",
+   "reason": "watermark",
+   "note": "album scan with uploader watermark on image"
+  },
+  {
+   "file": "lemonade/winter/pinterest/97038566967721496.jpg",
+   "reason": "watermark",
+   "note": "app or fan watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1134133118699759491.jpg",
+   "reason": "watermark",
+   "note": "app or fan watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/996914067535640226.jpg",
+   "reason": "watermark",
+   "note": "app or fan watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/408279522497541889.jpg",
+   "reason": "watermark",
+   "note": "music-platform logo on image"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/408279522497568603.jpg",
+   "reason": "watermark",
+   "note": "music-platform logo on image"
+  },
+  {
+   "file": "lemonade/karina/pinterest/825777281731990798.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/602637993939128939.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/825777281731990775.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/310185493112129162.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/361836151334939623.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/1104437508654520492.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/40884309114912297.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/76631631199041072.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/825777281731332196.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/958774208189983010.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/534802524526012996.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/winter/pinterest/865113409690227880.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1044483338601546760.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/450430400255683422.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/310185493112129156.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/63613413482115425.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/726275877462150378.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/434667801561655672.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/865113409690227887.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/604537950028009131.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/818177457359798024.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/917608492854964933.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/314407617759505340.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/33214116019097121.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/245516617182371391.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/311733605483540518.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/345229127709836935.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/20547742048403919.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/277112183317380106.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/888405464019566338.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/874261346442423425.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or recoloured edit"
+  },
+  {
+   "file": "lemonade/winter/pinterest/780319072989994479.png",
+   "reason": "fanart",
+   "note": "illustration"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1121677850975061094.jpg",
+   "reason": "edit",
+   "note": "meme cutout"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/975381231871120429.jpg",
+   "reason": "edit",
+   "note": "meme cutout"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1148629079995041550.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/karina/pinterest/3025924747248133.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/507147608062297990.png",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/3025924747228541.png",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/8444318048159178.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/317151998788986102.png",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/winter/pinterest/883831495647294827.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/winter/pinterest/477170523043188920.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/82050024458425412.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/3025924747248139.png",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/66991113213035383.png",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/927671223265996486.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/93942342227154398.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/3025924747228529.png",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/3025924747239980.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1061442205946743076.jpg",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/372884044188512955.png",
+   "reason": "merch",
+   "note": "photocard scan"
+  },
+  {
+   "file": "lemonade/karina/pinterest/579627414588189501.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/1045257394790157948.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/15833036185458747.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/13510867628860865.png",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/59039445112172833.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/4596345724234423680.png",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/610378555812977264.png",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/295548794325533553.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/62698619808767882.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/584342120444164653.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/583145851799464205.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/1047931407066106283.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/914230793141106341.jpg",
+   "reason": "merch",
+   "note": "logo, packaging or graphic, not a photo of the members"
+  },
+  {
+   "file": "lemonade/group/pinterest/299841287713705542.jpg",
+   "reason": "weak-group",
+   "note": "no visible members or faces"
+  },
+  {
+   "file": "lemonade/group/pinterest/1030972539718843855.jpg",
+   "reason": "weak-group",
+   "note": "no visible members or faces"
+  },
+  {
+   "file": "lemonade/group/pinterest/490048003228571835.jpg",
+   "reason": "weak-group",
+   "note": "no visible members or faces"
+  },
+  {
+   "file": "lemonade/group/pinterest/1107111520931786966.jpg",
+   "reason": "weak-group",
+   "note": "no visible members or faces"
+  },
+  {
+   "file": "lemonade/group/pinterest/393150242493242019.jpg",
+   "reason": "weak-group",
+   "note": "no visible members or faces"
+  },
+  {
+   "file": "lemonade/group/pinterest/758504762287052209.jpg",
+   "reason": "weak-group",
+   "note": "no visible members or faces"
+  },
+  {
+   "file": "lemonade/group/pinterest/1087056428838928196.jpg",
+   "reason": "weak-group",
+   "note": "members tiny in a wide car shot"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/161848180356858308.jpg",
+   "reason": "off-era-shoot",
+   "note": "fansign event"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/648588783883435908.jpg",
+   "reason": "off-era-shoot",
+   "note": "fansign event"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/744993963403929847.jpg",
+   "reason": "off-era-shoot",
+   "note": "pop-up store visit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/559431584987034256.jpg",
+   "reason": "wrong-member",
+   "note": "Winter (black jacket, lime bandeau, purple stockings) in the Ningning folder"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1094304409480256301.jpg",
+   "reason": "low-quality",
+   "note": "soft or upscaled frame"
+  },
+  {
+   "file": "lemonade/karina/pinterest/387731849199554832.jpg",
+   "reason": "low-quality",
+   "note": "soft or upscaled frame"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1140536674424246451.jpg",
+   "reason": "low-quality",
+   "note": "soft or upscaled frame"
+  },
+  {
+   "file": "lemonade/karina/pinterest/578712620917784483.jpg",
+   "reason": "low-quality",
+   "note": "soft or upscaled frame"
+  },
+  {
+   "file": "lemonade/karina/pinterest/155092780916420014.jpg",
+   "reason": "low-quality",
+   "note": "soft or upscaled frame"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/410531322308402558.jpg",
+   "reason": "low-quality",
+   "note": "back view, face hidden"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1130473943994436300.jpg",
+   "reason": "low-quality",
+   "note": "back view, face hidden"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/410531322308402560.jpg",
+   "reason": "low-quality",
+   "note": "back view, face hidden"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/410531322308520606.jpg",
+   "reason": "low-quality",
+   "note": "back view, face hidden"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1132936850038869943.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/karina/pinterest/331507222597080748.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/karina/pinterest/39828777964184742.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/karina/pinterest/687361961931680314.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/karina/pinterest/340866265571616707.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/476889048068328567.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/469359592441017757.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/317151998788482332.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/774478467214999446.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/610378555811396830.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/581879214401215949.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/904379168940203844.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/821625525814210642.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/127297126964920639.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/272890058673360203.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/603271312647987262.png",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/665758757463315491.png",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/578220039704006491.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/935622891354787992.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/677721443976415312.png",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/72761350251524808.png",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/636766834859877452.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/312507661668055351.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/237142736625773531.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/581879214401216290.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/41376890330380467.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/902760687835266078.png",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/259871840994631602.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/402298179245839360.png",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/winter/pinterest/366339750965967196.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/180777372539485947.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/612841461840849981.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/627196685650029910.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/314407617759498636.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/340866265571711089.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1092967403342091399.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/349943833570891746.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/599963981654848300.webp",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/765682374195427545.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/585679126603164454.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/582160689390339589.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/636766834859878245.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/695876579970196874.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/18225573489113402.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/289004501113409955.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/441915782209717393.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/456200637281460907.jpg",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/650840583698287696.png",
+   "reason": "dupe",
+   "note": "same frame or a crop of another copy"
+  },
+  {
+   "file": "lemonade/group/pinterest/189362359327544745.jpg",
+   "reason": "edit",
+   "note": "fan composite: solo-teaser cut-outs pasted on one background, 'icurina' watermark on Giselle's sleeve"
+  },
+  {
+   "file": "lemonade/group/pinterest/739786676335519666.jpg",
+   "reason": "low-quality",
+   "note": "AI-upscaled copy of the official car photo: painted-looking faces and smeared car; mostly car"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1095641415625075313.png",
+   "reason": "edit",
+   "note": "AI-regenerated: teal/coral smooth fabric and a face that is not the member, next to genuine photos of the same diner outfit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1095641415625072304.png",
+   "reason": "edit",
+   "note": "AI-regenerated: teal/coral smooth fabric and a face that is not the member, next to genuine photos of the same diner outfit"
+  },
+  {
+   "file": "lemonade/group/pinterest/1095641415625075363.png",
+   "reason": "edit",
+   "note": "AI-regenerated: teal/coral smooth fabric and a face that is not the member, next to genuine photos of the same diner outfit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1095641415625072298.png",
+   "reason": "edit",
+   "note": "AI-regenerated: teal/coral smooth fabric and a face that is not the member, next to genuine photos of the same diner outfit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1095641415625072278.png",
+   "reason": "edit",
+   "note": "AI-regenerated: teal/coral smooth fabric and a face that is not the member, next to genuine photos of the same diner outfit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/130182245479265383.png",
+   "reason": "edit",
+   "note": "AI-regenerated: teal/coral smooth fabric and a face that is not the member, next to genuine photos of the same diner outfit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1095641415625075295.png",
+   "reason": "edit",
+   "note": "same uploader and look as the regenerated diner set; face is not Karina"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1095641415624998480.png",
+   "reason": "edit",
+   "note": "same uploader; waxy regenerated face that is not Winter"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/126874914497954967.jpg",
+   "reason": "low-quality",
+   "note": "rotated 90 degrees: the official teaser is a landscape of her lying on a lounger"
+  }
+ ],
+ "currentSiteProblems": [
+  "featured row does not match: Karina and Ningning are from the crashed-car 'LEMONADE Is Ready' shoot (Ningning has a CAUTION banner across the frame) while Winter is a white-background 'Make It LEMONADE' photo with a different look and hair.",
+  "dupe: same frame or a crop of another copy (15): lemonade/karina/pinterest/331507222597080748.jpg, lemonade/karina/pinterest/39828777964184742.jpg, lemonade/giselle/pinterest/476889048068328567.jpg, lemonade/giselle/pinterest/317151998788482332.jpg, lemonade/giselle/pinterest/610378555811396830.jpg, lemonade/giselle/pinterest/904379168940203844.jpg, lemonade/winter/pinterest/312507661668055351.jpg, lemonade/winter/pinterest/902760687835266078.png, lemonade/ningning/pinterest/180777372539485947.jpg, lemonade/group/pinterest/599963981654848300.webp, lemonade/group/pinterest/765682374195427545.jpg, lemonade/group/pinterest/585679126603164454.jpg, lemonade/group/pinterest/582160689390339589.jpg, lemonade/group/pinterest/289004501113409955.jpg, lemonade/group/pinterest/441915782209717393.jpg",
+  "edit: fan-made poster, collage or recoloured edit (7): lemonade/giselle/pinterest/1104437508654520492.jpg, lemonade/winter/pinterest/865113409690227880.jpg, lemonade/ningning/pinterest/450430400255683422.png, lemonade/ningning/pinterest/726275877462150378.jpg, lemonade/ningning/pinterest/434667801561655672.jpg, lemonade/ningning/pinterest/865113409690227887.jpg, lemonade/group/pinterest/314407617759505340.jpg",
+  "edit: meme cutout (1): lemonade/ningning/pinterest/975381231871120429.jpg",
+  "edit: two-photo collage, camo/yellow shoot with no LEMONADE styling (1): lemonade/karina/pinterest/210613720071558595.jpg",
+  "merch: logo, packaging or graphic, not a photo of the members (3): lemonade/group/pinterest/1045257394790157948.jpg, lemonade/group/pinterest/15833036185458747.jpg, lemonade/group/pinterest/59039445112172833.jpg",
+  "off-era-shoot: airport photo (3): lemonade/karina/commons/200729929.jpg, lemonade/winter/commons/195535207.png, lemonade/winter/commons/195535238.png",
+  "watermark: album scan with uploader watermark on image (19): lemonade/karina/pinterest/783767141448795423.jpg, lemonade/karina/pinterest/1095641415628015506.jpg, lemonade/karina/pinterest/578571883433505896.jpg, lemonade/karina/pinterest/918030705325140339.jpg, lemonade/karina/pinterest/918030705325140354.jpg, lemonade/giselle/pinterest/22095854417222986.jpg, lemonade/giselle/pinterest/98657048085352085.jpg, lemonade/giselle/pinterest/1017039528369876848.jpg, lemonade/giselle/pinterest/294563631905918765.jpg, lemonade/giselle/pinterest/1017039528369876620.jpg, lemonade/giselle/pinterest/183873597282692601.jpg, lemonade/giselle/pinterest/145874475427420740.jpg, lemonade/winter/pinterest/408279522497942686.jpg, lemonade/winter/pinterest/189362359327544786.jpg, lemonade/winter/pinterest/918030705325140425.jpg, lemonade/winter/pinterest/189362359327544727.jpg, lemonade/ningning/pinterest/272890058673360197.jpg, lemonade/ningning/pinterest/408279522497942656.jpg, lemonade/group/pinterest/929993391884210534.jpg",
+  "weak-group: no visible members or faces (3): lemonade/group/pinterest/299841287713705542.jpg, lemonade/group/pinterest/1030972539718843855.jpg, lemonade/group/pinterest/490048003228571835.jpg",
+  "wrong-era: Kiss n Tell (text or on-image sign says so) (1): lemonade/ningning/pinterest/180777372539485891.jpg",
+  "wrong-era: pin predates LEMONADE; older stage (1): lemonade/ningning/pinterest/709035535120104278.jpg"
+ ],
+ "confidence": "high for the featured four, the hero and the official teasers (compared with the Soompi originals); medium for the AI-regeneration calls (by eye) and for the four Switchblade photos placed by outfit rather than pin text.",
+ "focus": {
+  "winter": "50% 0%"
+ },
+ "crossEra": [
+  "armageddon/giselle/pinterest/33706697208142011.jpg",
+  "attitude/group/pinterest/228205906115273001.jpg",
+  "attitude/group/pinterest/289004501113409953.jpg",
+  "attitude/group/pinterest/3518505955867876.jpg",
+  "attitude/group/pinterest/579627414587978822.jpg",
+  "attitude/group/pinterest/76561262411924363.jpg",
+  "attitude/karina/pinterest/885590714248683957.jpg",
+  "black-mamba/group/pinterest/905434700102722733.jpg",
+  "black-mamba/karina/pinterest/273171533645595390.jpg",
+  "girls/giselle/pinterest/955255771128555747.jpg",
+  "girls/ningning/pinterest/548735535870448464.jpg",
+  "girls/winter/pinterest/605593481190061940.jpg",
+  "girls/winter/pinterest/797840890281608238.jpg",
+  "next-level/ningning/pinterest/930767448264267978.webp",
+  "savage/ningning/pinterest/245798092159669881.jpg"
+ ],
+ "wanted": [],
+ "resolution": [
+  {
+   "point": "group 189362359327544745: fan composite, or the best hero?",
+   "raisedBy": "both (sonnet: composite; fable: hero)",
+   "decision": "Rejected as an edit",
+   "why": "Enlarged: Karina, Winter and Ningning are the exact poses of their solo teasers, light and scale do not agree between the four, edges are cut out, and \"icurina\" is printed on Giselle's sleeve."
+  },
+  {
+   "point": "Group hero 739786676335519666 weak or upscaled",
+   "raisedBy": "both",
+   "decision": "Rejected; hero is now attitude/group/pinterest/90142430037912639.jpg",
+   "why": "Both were right: beside the genuine copy (group/18225573489113402) its faces look painted and the car is smeared. The replacement is the same official photo with natural grain, cropped closer so the four faces read. sonnet's proposal (185492078403262177) is genuine but all four wear dark sunglasses; kept, not hero."
+  },
+  {
+   "point": "Three PNGs from one uploader may be AI-regenerated",
+   "raisedBy": "sonnet (fable had confirmed them)",
+   "decision": "All three rejected, plus five more in the pool with the same look",
+   "why": "Against genuine photos of the same outfits: cloth is smooth teal/coral instead of woven blue/red, and the faces are different people. Visual judgement, no forensic tool. Replaced by winter/310818811808199982, ningning/107101297385342248 and group/12314598978780972."
+  },
+  {
+   "point": "Featured Karina and Ningning",
+   "raisedBy": "sonnet",
+   "decision": "Neither row as proposed; built a closer matched row and changed three of the four",
+   "why": "At 3:4 the original row has Ningning kneeling full-body beside three thigh-up shots. The proposed row makes Karina smaller and Ningning much larger, so it matches less. Karina 152207662402519864, Giselle 85357355435431566, Winter 561542647313919541 and Ningning 272890058673360198 are all close, with similar face size. Karina 581034789471110462 stays in keep; 664351382574069276 dropped because she is small in the frame."
+  },
+  {
+   "point": "Winter 646618459044157306 (B&W WDA)",
+   "raisedBy": "fable",
+   "decision": "Replaced by 665125438765772839",
+   "why": "Her face is partly visible, not hidden as claimed, but the red portrait is larger and clearer."
+  },
+  {
+   "point": "Ningning 627196685649997457 only 800x1037",
+   "raisedBy": "fable",
+   "decision": "Kept, last",
+   "why": "It is the only clean WDA photo of her in the list, and is large enough for a card."
+  },
+  {
+   "point": "Group 1083186147900804891 small and uneven",
+   "raisedBy": "fable",
+   "decision": "Kept, with a larger official copy under wanted",
+   "why": "It is a genuine official group teaser from the featured shoot."
+  },
+  {
+   "point": "Add Karina 593630794680421874 (trailer behind the scenes)",
+   "raisedBy": "sonnet (optional; fable against)",
+   "decision": "Not added",
+   "why": "Tracking markers and a crew arm in frame; stronger photos fill the cap."
+  },
+  {
+   "point": "Ningning 126874914497954967",
+   "raisedBy": "resolver",
+   "decision": "Rejected",
+   "why": "The official teaser on Soompi is landscape; the pool file is turned on its side."
+  },
+  {
+   "point": "Switchblade photos filed under other eras",
+   "raisedBy": "fable",
+   "decision": "Seven added through crossEra: two Karina, two Giselle, one Winter, one Ningning, one group",
+   "why": "UPI and others date the MV to 2026-08-04 and place the track on LEMONADE. Karina 228205906115273001, Winter 797840890281608238 and the classroom group photo are named Switchblade in their pin text. Karina 885590714248683957, Giselle 955255771128555747 and 33706697208142011, and Ningning 245798092159669881 have no such text and are placed by identical outfit and set. The gym still savage/ningning/476889048068521438 was left out as dark and soft; the framed polaroid winter-solo/163748136448844406 for its border."
+  },
+  {
+   "point": "Hero taken from another era folder though not Switchblade",
+   "raisedBy": "resolver",
+   "decision": "attitude/group/pinterest/90142430037912639.jpg listed in crossEra",
+   "why": "The attitude audit had already rejected it there as LEMONADE."
+  }
+ ],
+ "resolved": true,
+ "standee": {
+  "karina": "lemonade/karina/pinterest/664351382574069276.jpg",
+  "giselle": "lemonade/giselle/pinterest/597501075611029690.jpg",
+  "winter": "lemonade/winter/pinterest/237142736625773531.jpg",
+  "ningning": "lemonade/ningning/pinterest/180777372539485947.jpg"
+ },
+ "standeeNote": "Karina: official 'LEMONADE Is Ready' concept photo, thigh-up, face and eyes straight to the lens. Giselle: official 'LEMONADE Is Ready' photo by the vending machine, full-length with feet, purple hair, white top and tie, eyes on the lens; replaces the Genie photo in the black and neon-green outfit so all four come from one shoot. Winter: official 'LEMONADE Is Ready' frame in the black vinyl jacket (fan wallpaper copy, handle on the grass and not on her), cut at the knee, eyes on the lens. Ningning: official 'LEMONADE Is Ready' photo with yellow hair, cut at the hip, aiming a garden hose at the camera with the nozzle just in front of her chin; replaces a photobook scan of dark hair on a dark backdrop so all four come from one shoot.",
+ "folded": true,
+ "similarityChecked": true,
+ "similarityNote": "Two photos left the Karina list, one left the Giselle list and one left the Winter list (second frames of the same teaser look or the same red-backdrop look); none left the Ningning or group lists. The Ningning list was reordered so the same outfit does not sit side by side."
+}

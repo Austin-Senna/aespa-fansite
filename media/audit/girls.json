@@ -1,0 +1,2292 @@
+{
+  "slug": "girls",
+  "signatures": "Official Girls images come in four looks: black volcanic rock under a grey sky with tactical black and khaki outfits and glowing weapons; an arcade and retro living room in pastel Y2K outfits; a green-lit steel server room in white shirts with sketched prints; and tight portraits on a saturated red backdrop with face gems and drawn-on makeup. Hair: Karina black-purple, Giselle red-brown (streaked in the red set), Winter ash blonde (short bob on music shows), Ningning pink-peach to blonde. The pre-release Life's Too Short adds a pink bedroom set.",
+  "featured": {
+    "karina": "girls/karina/press/Karina-4.jpg",
+    "giselle": "girls/giselle/press/Giselle-22.jpg",
+    "winter": "girls/winter/press/Winter-31.jpg",
+    "ningning": "girls/ningning/press/Ningning-2.jpeg",
+    "group": "girls/group/pinterest/407083253839954910.jpg"
+  },
+  "featuredMatched": true,
+  "featuredNote": "The four portraits are the official black-rock (KWANGYA) Girls teasers, one per member, all on the same volcanic set under a grey sky with the same warm light, waist-up to thigh-up. The group hero is the official group teaser from the same set. Karina's sky is lighter than the others and Winter stands a little closer and lower in her card; the focus values bring the faces as near to one height as the files allow.",
+  "keep": {
+    "karina": [
+      "girls/karina/press/Karina-4.jpg",
+      "girls/karina/pinterest/678988081350052930.jpg",
+      "girls/karina/pinterest/293648838223818757.jpg",
+      "girls/karina/pinterest/70016969198639349.jpg",
+      "girls/karina/pinterest/610800768245000554.jpg",
+      "girls/karina/pinterest/99853316733191249.jpg",
+      "girls/karina/pinterest/651051689897026707.jpg"
+    ],
+    "giselle": [
+      "girls/giselle/press/Giselle-22.jpg",
+      "girls/giselle/press/Giselle-23.jpg",
+      "girls/giselle/press/Giselle-3.jpeg",
+      "girls/giselle/press/Giselle5.jpg",
+      "girls/giselle/pinterest/1152780835845868518.jpg",
+      "girls/giselle/press/Giselle2.jpg",
+      "girls/giselle/pinterest/728949889709565591.jpg",
+      "forever/giselle/pinterest/280278776800883403.jpg"
+    ],
+    "winter": [
+      "girls/winter/press/Winter-31.jpg",
+      "girls/winter/pinterest/207165651604334559.jpg",
+      "girls/ningning/pinterest/682717624774224142.jpg",
+      "girls/winter/pinterest/646266615296102381.jpg",
+      "girls/winter/pinterest/612630355574998014.jpg",
+      "girls/winter/pinterest/278519558199436173.jpg",
+      "girls/winter/pinterest/225109681369658516.jpg",
+      "black-mamba/winter/pinterest/790733647147731100.jpg"
+    ],
+    "ningning": [
+      "girls/ningning/press/Ningning-2.jpeg",
+      "girls/ningning/pinterest/673780794286947584.jpg",
+      "girls/ningning/pinterest/399835273184163177.jpg",
+      "girls/ningning/pinterest/511299363961124566.jpg",
+      "girls/ningning/pinterest/758786237232948221.jpg",
+      "girls/ningning/pinterest/616289530271918727.jpg",
+      "girls/ningning/pinterest/143974519332450914.jpg"
+    ],
+    "group": [
+      "girls/group/pinterest/407083253839954910.jpg",
+      "girls/group/pinterest/344384702771070615.jpg",
+      "girls/group/pinterest/118852877664053631.jpg",
+      "girls/group/pinterest/927811960754874168.jpg",
+      "girls/group/pinterest/450360031498086371.jpg"
+    ]
+  },
+  "reject": [
+    {
+      "file": "girls/karina/commons/150003812.jpg",
+      "reason": "wrong-era",
+      "note": "Circle Chart Music Awards, 18 Feb 2023"
+    },
+    {
+      "file": "girls/karina/commons/150002877.jpg",
+      "reason": "wrong-era",
+      "note": "Circle Chart Music Awards, 18 Feb 2023"
+    },
+    {
+      "file": "girls/karina/commons/130127972.jpg",
+      "reason": "off-era-shoot",
+      "note": "Acqua di Parma brand event, Nov 2022"
+    },
+    {
+      "file": "girls/karina/commons/130128060.jpg",
+      "reason": "off-era-shoot",
+      "note": "Acqua di Parma brand event, Nov 2022"
+    },
+    {
+      "file": "girls/karina/commons/163893584.jpg",
+      "reason": "wrong-era",
+      "note": "Circle Chart Music Awards, 18 Feb 2023"
+    },
+    {
+      "file": "girls/karina/pinterest/223631937742108066.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/29203097580905976.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/633740978979186903.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/927811960745547547.jpg",
+      "reason": "wrong-era",
+      "note": "2021: pinned or dated before Girls (Savage era)"
+    },
+    {
+      "file": "girls/karina/pinterest/647814727664427290.jpg",
+      "reason": "low-quality",
+      "note": "Girls MV still, but painterly AI-upscale smoothing"
+    },
+    {
+      "file": "girls/karina/pinterest/20195898323022060.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/202732420719903967.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/2462974789002781.jpg",
+      "reason": "off-era-shoot",
+      "note": "pink metallic studio shoot, not in the Girls teaser sets"
+    },
+    {
+      "file": "girls/karina/pinterest/514184482482477568.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/66920744458583035.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/1022880134109328282.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/3307399722869506.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/611645193185900706.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/49469295905035775.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/1132585006321742504.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/24910604186508033.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/14003448836562062.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/692428511506234205.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/571746115208293411.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/600738037832041883.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/1040472320209632063.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/80220437108841404.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/740701470000062915.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/276056652155489868.jpg",
+      "reason": "wrong-era",
+      "note": "2021: pinned or dated before Girls (Savage era)"
+    },
+    {
+      "file": "girls/karina/pinterest/155866837099307885.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/979532987727276140.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/979532987727276145.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/17029304838363893.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/14003448837426060.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/889109151454706579.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/758997343475101643.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/782993085262237490.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/1095359940654032958.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/918171442805609582.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/399272323244971547.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/411727590961774507.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/1125407394386671536.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/3307399721620404.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/49469295904198468.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/603904631313079854.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/20547742044555995.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/304133781110897635.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/924363892293372271.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/66920744458582916.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/296393219260171841.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/236509417929773742.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/305963368461516173.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/822962531955011146.jpg",
+      "reason": "edit",
+      "note": "titled as a wallpaper"
+    },
+    {
+      "file": "girls/karina/pinterest/296393219259656792.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/616782111513145816.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/764274999312051265.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/766526799125660246.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/90142430037999205.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/647814727664429335.jpg",
+      "reason": "low-quality",
+      "note": "Girls MV still, but painterly AI-upscale smoothing"
+    },
+    {
+      "file": "girls/karina/pinterest/180003317661872133.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/298011700364933840.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/35677022045697871.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/269441990204455992.jpg",
+      "reason": "edit",
+      "note": "stacked collage"
+    },
+    {
+      "file": "girls/karina/pinterest/1003528729489042203.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/647814727664429329.jpg",
+      "reason": "low-quality",
+      "note": "Girls MV still, but painterly AI-upscale smoothing"
+    },
+    {
+      "file": "girls/karina/pinterest/21251429488078588.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/370139663141694623.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/766526799125647102.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/293226625763551361.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/431360470576490567.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/988610555694613151.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/31032684928910494.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal selfie or snapshot, not release material"
+    },
+    {
+      "file": "girls/karina/pinterest/17170042325535627.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/748160556855094628.jpg",
+      "reason": "wrong-era",
+      "note": "2021: pinned or dated before Girls (Savage era)"
+    },
+    {
+      "file": "girls/karina/pinterest/979532987727276777.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/584623595419540498.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/683773155971757418.png",
+      "reason": "edit",
+      "note": "titled \"karina-Al\", reads as an AI image"
+    },
+    {
+      "file": "girls/karina/pinterest/973551644462065190.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/754634481351314958.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/143693044357999474.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/574912708691186477.jpg",
+      "reason": "wrong-era",
+      "note": "2021: pinned or dated before Girls (Savage era)"
+    },
+    {
+      "file": "girls/karina/pinterest/1101341283912822319.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/730357264627796733.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/1104578246120281664.jpg",
+      "reason": "wrong-era",
+      "note": "Circle Chart Music Awards, 18 Feb 2023"
+    },
+    {
+      "file": "girls/karina/pinterest/82612974412698789.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/465489311506532354.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal selfie or snapshot, not release material"
+    },
+    {
+      "file": "girls/karina/pinterest/5348093304832488.jpg",
+      "reason": "edit",
+      "note": "stacked collage"
+    },
+    {
+      "file": "girls/karina/pinterest/715720565788316016.jpg",
+      "reason": "wrong-era",
+      "note": "2021: pinned or dated before Girls (Savage era)"
+    },
+    {
+      "file": "girls/karina/pinterest/739927413794409408.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal selfie or snapshot, not release material"
+    },
+    {
+      "file": "girls/karina/pinterest/867998528226081947.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal selfie or snapshot, not release material"
+    },
+    {
+      "file": "girls/karina/pinterest/38773246788040488.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal selfie or snapshot, not release material"
+    },
+    {
+      "file": "girls/karina/pinterest/828240187769496520.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/commons/150003437.jpg",
+      "reason": "wrong-era",
+      "note": "18 Feb 2023 award show"
+    },
+    {
+      "file": "girls/giselle/commons/130128253.jpg",
+      "reason": "off-era-shoot",
+      "note": "Acqua di Parma brand event, Nov 2022"
+    },
+    {
+      "file": "girls/giselle/commons/182716988.jpg",
+      "reason": "off-era-shoot",
+      "note": "Acqua di Parma brand event, Nov 2022"
+    },
+    {
+      "file": "girls/giselle/pinterest/582864376818591015.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/587438345195243306.jpg",
+      "reason": "wrong-era",
+      "note": "red tracksuit look from Switchblade (2026)"
+    },
+    {
+      "file": "girls/giselle/pinterest/1829656095547733.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/248894316901009955.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/597923288065429521.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/71916925295763950.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/584201382928231445.jpg",
+      "reason": "edit",
+      "note": "twilight Girls teaser recoloured into a wallpaper; crushed blacks cut across the arms"
+    },
+    {
+      "file": "girls/giselle/pinterest/1140888518110158408.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update photo, not release material"
+    },
+    {
+      "file": "girls/giselle/pinterest/180777372539279413.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/53621051809135922.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/43910165113450743.jpg",
+      "reason": "wrong-era",
+      "note": "red tracksuit look from Switchblade (2026)"
+    },
+    {
+      "file": "girls/giselle/pinterest/79727855904215345.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/648588783883233069.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/580823683231420062.webp",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/145874475427420745.png",
+      "reason": "edit",
+      "note": "fan-edited or generated image"
+    },
+    {
+      "file": "girls/giselle/pinterest/577516352250949220.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/955255771128555747.jpg",
+      "reason": "wrong-era",
+      "note": "red tracksuit look from Switchblade (2026)"
+    },
+    {
+      "file": "girls/giselle/pinterest/198017714864226262.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/88735055153961444.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/1111404014320786885.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/408279522487065307.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/648588783883194766.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/476889048068791834.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/8444318048158815.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/21532904465459413.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/111253053294734106.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/773704410992369728.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2020-2021, before Girls"
+    },
+    {
+      "file": "girls/giselle/pinterest/15058980001160001.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/113715959338370676.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/744993963386507788.jpg",
+      "reason": "off-era-shoot",
+      "note": "Acqua di Parma brand event, Nov 2022"
+    },
+    {
+      "file": "girls/giselle/pinterest/189362359327533033.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/32651166044215996.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/842665780317133745.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/609534130857826297.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/85005511714152342.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/120682465014841722.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/191614159140523150.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/757449231124617062.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/918171442804070960.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/261631059598361339.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/118641771430669459.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/121245414963817381.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/2814818512864932.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/15903404931095997.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/78883430969511039.png",
+      "reason": "wrong-era",
+      "note": "red tracksuit look from Switchblade (2026)"
+    },
+    {
+      "file": "girls/giselle/pinterest/118641771431070567.png",
+      "reason": "wrong-era",
+      "note": "Thirsty stage, May 2023"
+    },
+    {
+      "file": "girls/giselle/pinterest/71283606602957985.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/639018634676138813.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/28851253859774201.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/161777811610879255.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/54324739251997406.jpg",
+      "reason": "edit",
+      "note": "collage"
+    },
+    {
+      "file": "girls/giselle/pinterest/323485185758562942.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/83457399336691114.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update photo, not release material"
+    },
+    {
+      "file": "girls/giselle/pinterest/49328558414599054.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/582794008077056830.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/981010731370189426.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/742038476118856172.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update photo, not release material"
+    },
+    {
+      "file": "girls/giselle/pinterest/261631059598348983.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/677158493996202168.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/14144186327102965.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/1011480397635439851.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/20125529579236122.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/1142155155530520817.png",
+      "reason": "edit",
+      "note": "fan-edited or generated image"
+    },
+    {
+      "file": "girls/giselle/pinterest/98234835618125193.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/22729173117141269.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/68961438045303975.jpg",
+      "reason": "off-era-shoot",
+      "note": "Paris Fashion Week, press watermark"
+    },
+    {
+      "file": "girls/giselle/pinterest/51087777020286329.jpg",
+      "reason": "edit",
+      "note": "collage"
+    },
+    {
+      "file": "girls/giselle/pinterest/603482418845945333.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/617908011377952704.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2020-2021, before Girls"
+    },
+    {
+      "file": "girls/giselle/pinterest/607563805988072426.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2020-2021, before Girls"
+    },
+    {
+      "file": "girls/giselle/pinterest/1001628773379361343.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/257268197453711454.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2020-2021, before Girls"
+    },
+    {
+      "file": "girls/giselle/pinterest/584623595420233861.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/113715959338370668.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/666321707378868663.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update photo, not release material"
+    },
+    {
+      "file": "girls/giselle/pinterest/317644579991328775.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/965951820073947068.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/475974254383323440.jpg",
+      "reason": "wrong-era",
+      "note": "Thirsty stage, May 2023"
+    },
+    {
+      "file": "girls/giselle/pinterest/207587864071212587.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update photo, not release material"
+    },
+    {
+      "file": "girls/giselle/pinterest/651825746063902673.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2020-2021, before Girls"
+    },
+    {
+      "file": "girls/giselle/pinterest/1049901731890941710.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/659214464241299043.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/giselle/pinterest/8444318043732587.jpg",
+      "reason": "wrong-era",
+      "note": "MBC Gayo Daejejeon, Dec 2022"
+    },
+    {
+      "file": "girls/giselle/pinterest/1145321749016405752.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/47217496091739400.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/605593481190061940.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/635007616254364755.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/401664860538831362.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/918171442805260797.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/918171442805260798.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/918171442805277789.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/583356958016246545.jpg",
+      "reason": "wrong-era",
+      "note": "text says Hot Mess (Japan debut, 2024)"
+    },
+    {
+      "file": "girls/winter/pinterest/161848180356782536.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/625437467045804762.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/29484572558806970.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/128985976824168340.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/823314375643998485.jpg",
+      "reason": "low-quality",
+      "note": "Girls MV behind photo, but smoothed by upscaling"
+    },
+    {
+      "file": "girls/winter/pinterest/685743480792522576.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/958633470703543969.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/726486983696762612.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/559431584987888402.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/175147873004183823.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/642607440626447886.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/847661961162661456.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/414331234490992121.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/581316264451838042.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/428053139610514801.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/927671223267785624.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/787285578657883711.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/1148980923715336129.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/1148980923715336160.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/711005859959822462.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/1132585006321858822.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/577938564723660321.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/692709986466827320.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/953637289863164193.jpg",
+      "reason": "dupe",
+      "note": "same moment as 300685712643390423"
+    },
+    {
+      "file": "girls/winter/pinterest/259871840993662747.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/300544975152152572.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/175921929192489387.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/10133167904768432.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/102245854036338410.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/117515871534047374.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/655062708343487378.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/771734086163224058.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN Live concert shirt, not a Girls stage"
+    },
+    {
+      "file": "girls/winter/pinterest/984740274794711975.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/64598575902470012.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/42291683996577456.jpg",
+      "reason": "edit",
+      "note": "collage"
+    },
+    {
+      "file": "girls/winter/pinterest/692358142749112033.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/169518373467885055.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/45880489948674129.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/30469734972251940.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/788763322251124522.jpg",
+      "reason": "wrong-era",
+      "note": "pinned before Girls, black hair"
+    },
+    {
+      "file": "girls/winter/pinterest/711005859959822270.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN Live concert shirt, not a Girls stage"
+    },
+    {
+      "file": "girls/winter/pinterest/711005859959822272.jpg",
+      "reason": "off-era-shoot",
+      "note": "SMTOWN Live concert shirt, not a Girls stage"
+    },
+    {
+      "file": "girls/winter/pinterest/918171442805260795.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/918171442805260799.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/27373510231441737.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/591941944825673894.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/689824867973652662.jpg",
+      "reason": "edit",
+      "note": "collage"
+    },
+    {
+      "file": "girls/winter/pinterest/958633470702488976.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/343258802875550192.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/364299057379767938.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/471681760996472472.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/885379608016701424.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/885379608016701421.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/476889048067899778.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/744993963405859947.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/197454764911030216.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/582723639301398542.jpg",
+      "reason": "low-quality",
+      "note": "Girls MV behind photo, but smoothed by upscaling"
+    },
+    {
+      "file": "girls/winter/pinterest/3518505955922102.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/372884044187959326.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/76561262411869821.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/986077280937447078.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/239535273930181074.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/1048635094510218447.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/42291683994855503.jpg",
+      "reason": "off-era-shoot",
+      "note": "fan meeting, 30 July 2022"
+    },
+    {
+      "file": "girls/winter/pinterest/1108026314609677280.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/797840890281608238.jpg",
+      "reason": "wrong-era",
+      "note": "text says Switchblade (2026)"
+    },
+    {
+      "file": "girls/winter/pinterest/61080138758521250.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/1077697385853596741.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/1051098000557341176.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/1141029255626158824.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/105553185012859787.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/315955730133952328.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/643662971788984317.jpg",
+      "reason": "edit",
+      "note": "collage"
+    },
+    {
+      "file": "girls/winter/pinterest/434667801560399858.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/547468898462790362.jpg",
+      "reason": "wrong-era",
+      "note": "pinned before Girls, black hair"
+    },
+    {
+      "file": "girls/winter/pinterest/70437490604267.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update or event photo, not release material"
+    },
+    {
+      "file": "girls/winter/pinterest/214624738485609838.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/492722015496427130.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update or event photo, not release material"
+    },
+    {
+      "file": "girls/winter/pinterest/1015491416028360208.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/25403185394013128.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/4222193392125641.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update or event photo, not release material"
+    },
+    {
+      "file": "girls/winter/pinterest/744993963405841140.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/958633470703543964.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/17873729763944806.jpg",
+      "reason": "wrong-era",
+      "note": "text says Thirsty stage, May 2023"
+    },
+    {
+      "file": "girls/winter/pinterest/3940718418125779.jpg",
+      "reason": "wrong-era",
+      "note": "text says Thirsty stage, May 2023"
+    },
+    {
+      "file": "girls/winter/pinterest/120049146312135959.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/24980972929389884.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/618682067601212869.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/428616089554659462.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal update or event photo, not release material"
+    },
+    {
+      "file": "girls/winter/pinterest/744993963405859941.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/winter/pinterest/41658365299797416.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1004865735631986715.jpg",
+      "reason": "edit",
+      "note": "Hot Mess fan design with lettering"
+    },
+    {
+      "file": "girls/ningning/pinterest/744993963389861334.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/70437490828562.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/173247916913561299.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/38351034325481658.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/855543260500619766.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/848154542339926199.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/603271312604300240.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/419468152809072116.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1020206121858589901.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1148980923715321807.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/649081365092837677.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/652670171034178117.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/947515209128378629.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/10836855346843157.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/39969515439165999.jpg",
+      "reason": "edit",
+      "note": "titled as an AI image"
+    },
+    {
+      "file": "girls/ningning/pinterest/814377545155660022.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/70437491253855.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/3518505954398472.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/99571841762381090.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1048635094510322405.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1266706140168644.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/355151120641691365.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/82190761942947387.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/929430441867113072.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/985725437226093106.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/772648879864711614.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/323414817013258148.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1088604541230280763.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/764204630556301963.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/505036545737487714.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/119486196358390273.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/327496204178445683.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/399272323244971596.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/138274651055873473.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/570831321531591013.jpg",
+      "reason": "watermark",
+      "note": "wallpaper crop with an \"aespawallpapers\" mark"
+    },
+    {
+      "file": "girls/ningning/pinterest/583708801715248201.jpg",
+      "reason": "wrong-era",
+      "note": "pinned before the Girls teasers"
+    },
+    {
+      "file": "girls/ningning/pinterest/33847434696700478.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/959196420660469283.png",
+      "reason": "edit",
+      "note": "fan edit"
+    },
+    {
+      "file": "girls/ningning/pinterest/1151021617298565022.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/626492998212148326.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/827255025349317314.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/385198574400649771.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1047438825869827495.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/405394403984641205.png",
+      "reason": "edit",
+      "note": "fan edit"
+    },
+    {
+      "file": "girls/ningning/pinterest/781093129136819245.jpg",
+      "reason": "edit",
+      "note": "teaser poster with large lettering over it"
+    },
+    {
+      "file": "girls/ningning/pinterest/649855421271694618.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1122029694695135366.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/774124931963347.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1089378597336510928.jpg",
+      "reason": "wrong-era",
+      "note": "pinned before the Girls teasers"
+    },
+    {
+      "file": "girls/ningning/pinterest/153263193564067958.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal snapshot, not release material"
+    },
+    {
+      "file": "girls/ningning/pinterest/379498706120410199.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal snapshot, not release material"
+    },
+    {
+      "file": "girls/ningning/pinterest/186547609560524263.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/975099756843162051.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/197243658674030713.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1044061126131355785.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal snapshot, not release material"
+    },
+    {
+      "file": "girls/ningning/pinterest/150307706314396223.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal snapshot, not release material"
+    },
+    {
+      "file": "girls/ningning/pinterest/293226625760751514.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal snapshot, not release material"
+    },
+    {
+      "file": "girls/ningning/pinterest/577094139793203438.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal snapshot, not release material"
+    },
+    {
+      "file": "girls/ningning/pinterest/848084173594068028.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal snapshot, not release material"
+    },
+    {
+      "file": "girls/ningning/pinterest/821203313321296796.jpg",
+      "reason": "dupe",
+      "note": "same frame as 828662400200118617"
+    },
+    {
+      "file": "girls/ningning/pinterest/281404676711620955.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/1060034831062091612.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/372884044187772978.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/927249010792077278.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/683139837257274274.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/563018694565259.jpg",
+      "reason": "wrong-era",
+      "note": "pinned before the Girls teasers"
+    },
+    {
+      "file": "girls/ningning/pinterest/1088604541229959272.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/765189792958085293.jpg",
+      "reason": "off-era-shoot",
+      "note": "personal snapshot, not release material"
+    },
+    {
+      "file": "girls/ningning/pinterest/1088604541230282462.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/ningning/pinterest/408279522487000018.jpg",
+      "reason": "wrong-era",
+      "note": "press photo in 2023 styling"
+    },
+    {
+      "file": "girls/group/commons/150652324.jpg",
+      "reason": "wrong-era",
+      "note": "18 Feb 2023 award show"
+    },
+    {
+      "file": "girls/group/commons/150652325.jpg",
+      "reason": "wrong-era",
+      "note": "18 Feb 2023 award show"
+    },
+    {
+      "file": "girls/group/commons/150652329.jpg",
+      "reason": "wrong-era",
+      "note": "18 Feb 2023 award show"
+    },
+    {
+      "file": "girls/group/commons/133415089.png",
+      "reason": "off-era-shoot",
+      "note": "YSL Beauty event, Jan 2023"
+    },
+    {
+      "file": "girls/group/commons/125647949.jpg",
+      "reason": "off-era-shoot",
+      "note": "Acqua di Parma event, Nov 2022"
+    },
+    {
+      "file": "girls/group/commons/125648123.jpg",
+      "reason": "off-era-shoot",
+      "note": "Acqua di Parma event, Nov 2022"
+    },
+    {
+      "file": "girls/group/pinterest/906349493760973358.jpg",
+      "reason": "edit",
+      "note": "fan-made cover (\"album cover by AZY\", board \"fan edit\")"
+    },
+    {
+      "file": "girls/group/pinterest/88383211434390065.png",
+      "reason": "merch",
+      "note": "album cover object, no members"
+    },
+    {
+      "file": "girls/group/pinterest/1140325568181877709.png",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/724094446357599255.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/466122630198006252.jpg",
+      "reason": "wrong-era",
+      "note": "robes read \"Thirsty\": MY WORLD (2023)"
+    },
+    {
+      "file": "girls/group/pinterest/970033207256263672.jpg",
+      "reason": "watermark",
+      "note": "backstage selfie with an SM Japan caption"
+    },
+    {
+      "file": "girls/group/pinterest/686024955786239910.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/655977502023924764.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1113374339160691726.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1113374339160691725.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/501869952249200834.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/272327108715750781.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1040190845223609445.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/1149684611157202953.png",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/850758185902984504.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/12033124000004423.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1088745278702568618.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/399694535698072851.jpg",
+      "reason": "weak-group",
+      "note": "solo shot from another release filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/531847037259407801.jpg",
+      "reason": "weak-group",
+      "note": "solo shot from another release filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/673428950552405591.jpg",
+      "reason": "weak-group",
+      "note": "solo shot from another release filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/640777853281764279.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/606015693652349892.webp",
+      "reason": "weak-group",
+      "note": "solo shot from another release filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/392165080075223650.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/401242648073962773.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/2111131073762405.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/1057008975015835175.jpg",
+      "reason": "off-era-shoot",
+      "note": "April 2022 festival snapshots"
+    },
+    {
+      "file": "girls/group/pinterest/179721841373631143.jpg",
+      "reason": "weak-group",
+      "note": "solo shot from another release filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/591590101082459663.jpg",
+      "reason": "weak-group",
+      "note": "solo shot from another release filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/1136173812242995628.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1092897034684147268.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/616782111514690844.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1088534172471141304.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1140607043153253997.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/869898484271183995.jpg",
+      "reason": "weak-group",
+      "note": "solo shot from another release filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/744993963405794589.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/23995810509562182.jpg",
+      "reason": "weak-group",
+      "note": "solo music-show shot filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/1086493478889452491.png",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/50947039529982068.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/23995810510918416.png",
+      "reason": "weak-group",
+      "note": "solo music-show shot filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/1048635094510156952.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/392165080075239685.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/740701469968990895.jpg",
+      "reason": "wrong-era",
+      "note": "2021"
+    },
+    {
+      "file": "girls/group/pinterest/997617755020879471.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/37154765672199621.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/983544006107326254.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/121456521190790944.jpg",
+      "reason": "wrong-era",
+      "note": "2021"
+    },
+    {
+      "file": "girls/group/pinterest/4011087182156909.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/592716001006383940.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1013098878717609800.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/152489137385547567.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/709457747596302498.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/20477373297133096.jpg",
+      "reason": "low-quality",
+      "note": "Girls MV behind photo, but faces smeared by upscaling"
+    },
+    {
+      "file": "girls/group/pinterest/917749230395841394.png",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/43910165113516317.png",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/920915823836636641.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/1023091240358553958.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/110830840827390260.png",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/642607440627237216.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/396176098492149168.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/744993963405573399.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/893753488607386613.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/863776403544899368.jpg",
+      "reason": "weak-group",
+      "note": "cropped five-person selfie"
+    },
+    {
+      "file": "girls/group/pinterest/23995810510199471.png",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/142074563240633872.jpg",
+      "reason": "weak-group",
+      "note": "solo shot from another release filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/344806915231233507.jpg",
+      "reason": "weak-group",
+      "note": "solo music-show shot filed as group"
+    },
+    {
+      "file": "girls/group/pinterest/688347124309692311.jpg",
+      "reason": "weak-group",
+      "note": "partial line-up, Winter with Ningning turned away"
+    },
+    {
+      "file": "girls/group/pinterest/639792690859776961.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/945263409273004107.jpg",
+      "reason": "edit",
+      "note": "collage, meme, captioned image or fan graphic"
+    },
+    {
+      "file": "girls/group/pinterest/41658365299661989.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/639792690859784310.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/group/pinterest/697917273514307569.jpg",
+      "reason": "wrong-era",
+      "note": "2021"
+    },
+    {
+      "file": "girls/group/pinterest/599752875389593876.jpg",
+      "reason": "off-era-shoot",
+      "note": "April 2022 festival snapshots"
+    },
+    {
+      "file": "girls/group/pinterest/739927413798407718.jpg",
+      "reason": "wrong-era",
+      "note": "18 Feb 2023 award show"
+    },
+    {
+      "file": "girls/group/pinterest/1144195849115857854.jpg",
+      "reason": "wrong-era",
+      "note": "hair, styling or stage does not match any Girls teaser, MV or music-show look"
+    },
+    {
+      "file": "girls/karina/pinterest/865676359603259599.jpg",
+      "reason": "low-quality",
+      "note": "over-processed upscale of a print scan: smeared hair, broken nail and finger edges"
+    },
+    {
+      "file": "girls/ningning/pinterest/1063271793250623654.jpg",
+      "reason": "low-quality",
+      "note": "soft MV frame grab, mid-lyric, second member out of focus at the left edge"
+    }
+  ],
+  "currentSiteProblems": [
+    "Featured Giselle (587438345195243306) is a Switchblade concept photo from 2026, per its own pin title.",
+    "The featured four do not match: Karina is a red-set close-up, Giselle is Switchblade, Winter is the black-rock teaser, Ningning is the green server-room teaser.",
+    "Karina, Giselle and group galleries open with Commons photos from the Feb 2023 Circle Chart awards and Nov 2022 Acqua di Parma event.",
+    "Giselle gallery also shows other 2026 Switchblade images (43910165113450743, 955255771128555747).",
+    "Ningning gallery includes a Hot Mess fan design (1004865735631986715) and an image titled as AI (39969515439165999).",
+    "Group gallery includes a WhatsApp recruitment poster, a 'pretty girls stan aespa' moodboard, a fan-edited cover and 2026 tour shots."
+  ],
+  "confidence": "high for the featured four, hero and teaser keeps (ten of them matched image-for-image to the teasers published by Soompi); medium for the Giselle stairwell photo, the lockscreen crop 728949889709565591 and Karina 651051689897026707, which are dated by styling and pin date; medium for the bulk wrong-era rejects, many judged from contact sheets",
+  "focus": {
+    "karina": "50% 0%",
+    "giselle": "50% 10%",
+    "winter": "50% 100%",
+    "ningning": "50% 50%"
+  },
+  "wanted": [],
+  "resolution": [
+    {
+      "point": "Which row reads better as a set: red backdrop or black rock",
+      "raisedBy": "both",
+      "decision": "Kept the red row from the pool, with focus crops. Recommended the black-rock row once the wanted files are in.",
+      "why": "Built both at 3:4. The solid red ground ties the first row together at a glance. In the pool black-rock row Winter's head sits halfway down the card and Ningning is much closer than the others; the Winter file is almost exactly 3:4, so no focus value can fix it. With the official uncropped files the black-rock row has even light, similar framing and four visible faces, and beats the red one."
+    },
+    {
+      "point": "Neutrally lit red-set Giselle or Ningning",
+      "raisedBy": "both",
+      "decision": "None listed; none found.",
+      "why": "The full teaser run republished by Soompi has one red-backdrop image per member, and Giselle and Ningning are the red-lit ones we already have. Photobook images were not found, so they remain possible."
+    },
+    {
+      "point": "Karina 865676359603259599 is a poor upscale",
+      "raisedBy": "both",
+      "decision": "Removed and rejected as low-quality.",
+      "why": "At full size the hair is smeared and the nails and fingers have broken, painted edges."
+    },
+    {
+      "point": "Add Karina 651051689897026707",
+      "raisedBy": "sonnet",
+      "decision": "Added to keep.karina.",
+      "why": "The black crescent-print leather outfit and purple waves match Karina in the backstage group photo 622622717279664399, with Girls-period hair on all four. Pinned 21 Jul 2022. Its alt text mentions Got the Beat's Stamp On It, but that song came out after the pin date."
+    },
+    {
+      "point": "Ningning 1063271793250623654 is weak",
+      "raisedBy": "fable",
+      "decision": "Removed and rejected as low-quality.",
+      "why": "Right era, but a soft frame caught mid-lyric with a blurred second member at the edge. Seven stronger images remain."
+    },
+    {
+      "point": "Add Giselle stairwell photo 482588916332981472",
+      "raisedBy": "both",
+      "decision": "Added last in keep.giselle.",
+      "why": "Sharp, no watermark or text. Dark red hair with bangs matches Giselle's Girls music-show look, stage make-up and nails, pinned 24 Jul 2022. No caption names the event, so it is a behind-the-scenes photo dated by look and pin month only."
+    },
+    {
+      "point": "Add backstage group photo 450360031498086371",
+      "raisedBy": "fable",
+      "decision": "Added last in keep.group.",
+      "why": "All four full-length, clean, headsets on. Winter's chain-front black top is the one worn on stage in the pool's Aug 2022 pins. The similar pink-wall photo 622622717279664399 was left out as softer and the same idea."
+    }
+  ],
+  "resolved": true,
+  "standee": {
+    "karina": "girls/karina/press/Karina-4.jpg",
+    "giselle": "girls/giselle/press/Giselle-22.jpg",
+    "winter": "girls/winter/pinterest/615867317818057039.jpg",
+    "ningning": "girls/ningning/pinterest/673780794286946390.jpg"
+  },
+  "standeeNote": "Karina: official black-rock teaser, thigh-up, standing with her head turned to the side and eyes off the lens; replaces an empty pick, because a turned head is now accepted in a good official photo, and it matches the other three. Giselle: official black-rock teaser, thigh-up with eyes on the lens; kept. Winter: official black-rock teaser, full-length with both feet, square on with eyes on the lens; changed to an official, forward-facing photo. Ningning: official black-rock teaser, thigh-up and square on with arms behind the back; changed because the earlier photo had a hand at the chin and eyes off the lens.",
+  "crossEra": [
+    "forever/giselle/pinterest/280278776800883403.jpg",
+    "black-mamba/winter/pinterest/790733647147731100.jpg"
+  ],
+  "folded": true,
+  "similarityChecked": true,
+  "similarityNote": "No photos left any list: every list already had at most two photos of one outfit and set, with clearly different framing. The Winter and Ningning lists were reordered so similar backdrops do not sit side by side."
+}

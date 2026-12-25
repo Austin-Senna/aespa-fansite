@@ -1,0 +1,82 @@
+{
+  "slug": "dirty-work",
+  "reviewer": "sonnet",
+  "eraLook": "Single released 2025-06-27. The 'Dirty Worker' teasers (about June 16-18) are warm studio concept photos on orange, tan and white with gothic 'Dirty Work' lettering, grillz and tattoos: Karina short black bob, Giselle orange, Winter dark curls, Ningning long black. 'Dirty Code' (about June 25) is a flash-lit mansion set with leopard print (Karina platinum bob, Giselle scarlet, Winter red-brown, Ningning brown), and the MV/performance side is mud, a steel mill and white or black utility stage wear.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "Karina, Winter, Ningning and Giselle are the same official 2731x4096 'Dirty Worker' studio batch in the matching outfits seen in the group shots. Giselle is the loosest: yellow-orange instead of red-orange, thigh-up, hat and tinted goggles. I checked the Giselle sheets and the group/other folders for a red-orange, goggle-free, half-body frame and found none. 870179959277241440 is a half-body frame from her same setup but is square with the same goggles and backdrop. 490259109455699543 shows her eyes, but it is a head-and-chest close-up on a dark-to-cream backdrop, which matches worse. The name-board batch (white) has no solo Winter frame in the pool. 597923288070451584 is the best available."
+  },
+  "issues": [
+    {
+      "file": "dirty-work/group/pinterest/59954238840530989.jpg",
+      "slot": "keep.group",
+      "problem": "weak-group",
+      "evidence": "Square crop that cuts off the outer members: Winter (left) loses part of the head/arm and body at the left edge and Ningning (right) is cut at the right edge. 2731px does not make up for the crop.",
+      "replacement": "dirty-work/group/pinterest/13440498884261456.jpg"
+    },
+    {
+      "file": "dirty-work/ningning/pinterest/893542382330444514.jpg",
+      "slot": "keep.ningning",
+      "problem": "edit",
+      "evidence": "Manifest description is 'Ningning aespa \"dirty work\" wallpaper'. 1200x2133 9:16 phone crop with smoothed upscaled texture and the piano brand cut to 'YOUNG CHA'. The auditor rejected other phone-wallpaper versions for this reason.",
+      "replacement": "dirty-work/ningning/pinterest/30680841209246998.jpg"
+    }
+  ],
+  "additions": [
+    {
+      "file": "dirty-work/group/pinterest/13440498884261456.jpg",
+      "slot": "keep.group",
+      "why": "Full-length, all four, evenly spaced and uncut, orange-tan 'Dirty Worker' backdrop matching the featured portraits. Clean, 1280x1280. Also a reasonable hero if the white sofa shot's large empty top is a problem in the layout."
+    },
+    {
+      "file": "dirty-work/ningning/pinterest/30680841209246998.jpg",
+      "slot": "keep.ningning",
+      "why": "2926x4096 official-looking 'Dirty Code' portrait (cap, leopard top, stone wall), pin names Ningning; sharper and more complete than the wallpaper crop."
+    },
+    {
+      "file": "dirty-work/giselle/pinterest/490259109455699543.jpg",
+      "slot": "keep.giselle",
+      "why": "2731x4096 'Dirty Worker' teaser with eyes visible and no goggles; the keep list has goggles in its first and third frames. Would replace 451837775140575696 (goggles, eyes down, same setup as others)."
+    }
+  ],
+  "confirmed": [
+    "dirty-work/group/pinterest/309763280641147513.jpg",
+    "dirty-work/giselle/pinterest/597923288070451584.jpg",
+    "dirty-work/group/pinterest/306878162130303113.jpg",
+    "dirty-work/group/pinterest/1043005594966636635.jpg",
+    "dirty-work/group/pinterest/584764332931770493.jpg",
+    "dirty-work/karina/pinterest/385198574399904625.jpg",
+    "dirty-work/karina/pinterest/147633694031735026.jpg",
+    "dirty-work/karina/pinterest/641833384435595815.jpg",
+    "dirty-work/karina/pinterest/524739794104569862.jpg",
+    "dirty-work/karina/pinterest/33706697207990044.jpg",
+    "dirty-work/karina/pinterest/410531322305349320.jpg",
+    "dirty-work/karina/pinterest/1067493917934123475.jpg",
+    "dirty-work/giselle/pinterest/218917231886276183.jpg",
+    "dirty-work/giselle/pinterest/451837775140575696.jpg",
+    "dirty-work/giselle/pinterest/556405728984363413.jpg",
+    "dirty-work/giselle/pinterest/17521886048449556.jpg",
+    "dirty-work/giselle/pinterest/703054191882854833.jpg",
+    "dirty-work/giselle/pinterest/576601558579970171.jpg",
+    "dirty-work/giselle/pinterest/894105332284205960.jpg",
+    "dirty-work/winter/pinterest/593490057183143032.jpg",
+    "dirty-work/winter/pinterest/373517362866552772.jpg",
+    "dirty-work/group/pinterest/738027457723054318.jpg",
+    "dirty-work/winter/pinterest/167688786128298458.jpg",
+    "dirty-work/winter/pinterest/280982464249140366.jpg",
+    "dirty-work/winter/pinterest/333055334963616995.jpg",
+    "dirty-work/ningning/pinterest/836684437062666369.jpg",
+    "dirty-work/group/pinterest/18225573489113410.jpg",
+    "dirty-work/ningning/pinterest/286471226294198833.png",
+    "dirty-work/ningning/pinterest/805581452132472776.jpg",
+    "dirty-work/group/pinterest/408279522494696664.jpg",
+    "dirty-work/ningning/pinterest/41376890330269567.png",
+    "dirty-work/ningning/pinterest/639792690851821776.jpg",
+    "dirty-work/group/pinterest/18225573489113407.jpg",
+    "dirty-work/group/pinterest/41376890330275815.jpg",
+    "dirty-work/group/pinterest/613404411788603168.jpg",
+    "dirty-work/group/pinterest/41376890330269547.jpg"
+  ],
+  "confidence": "Medium-high. All featured and keep files were opened and all sheets read. I could not view the official teaser images online (search text only), so batch membership rests on matching outfits, sets, resolution and pin text. 524739794104569862 (Karina, 735x1103, dark warehouse) is era-consistent but small and its exact official batch is unconfirmed."
+}

@@ -1,0 +1,1047 @@
+{
+  "slug": "savage",
+  "signatures": "SYNK DIVE: silver-blue studio busts with a chrome or floral headpiece each and white, cream or lilac stitched outfits, then light-trail and navy-backdrop shots in the same outfits. Hallucination Quest 1: a white studio with giant snakes and dark outfits (Karina white fringe, Giselle blue flames, Winter heart bodice, Ningning green code print). Hallucination Quest 2: hazy dark-blue studio and CG landscapes. The last set is streetwear on neon backdrops and a cable-and-wheel set; MV and stages add pink camo. Hair: Karina long dark wine, Giselle long dark with light streaks, Winter a black blunt bob or small updo, Ningning honey blonde.",
+  "featured": {
+    "karina": "savage/karina/press/aespa_savage_teaser_synk_dive_karina.jpg",
+    "giselle": "savage/giselle/press/aespa_savage_teaser_synk_dive_giselle.jpg",
+    "winter": "savage/winter/press/aespa_savage_teaser_synk_dive_winter.jpg",
+    "ningning": "savage/ningning/press/aespa_savage_teaser_synk_dive_ningning.jpg",
+    "group": "savage/group/press/aespa_savage_teaser_SYNK_DIVE_all_group_1.jpg"
+  },
+  "featuredMatched": true,
+  "featuredNote": "The hero and all four portraits are the official SYNK DIVE teasers from September 2021: the portraits share one silver-blue backdrop, light and head-and-shoulders framing, with one headpiece each, at 1280x1920. The group hero is the 2625x3500 SYNK DIVE group teaser, where all four wear the same outfits without headpieces on a navy backdrop. The focus values bring the four pairs of eyes to nearly the same height; without them Karina and Ningning sit clearly lower than Winter.",
+  "keep": {
+    "karina": [
+      "savage/karina/press/aespa_savage_teaser_synk_dive_karina.jpg",
+      "savage/karina/pinterest/693976623881566915.jpg",
+      "savage/karina/pinterest/199213983510317204.jpg",
+      "savage/group/pinterest/422071796336792698.jpg",
+      "savage/karina/pinterest/693976623881566882.jpg",
+      "savage/karina/pinterest/130885932910904796.jpg",
+      "savage/karina/pinterest/856106210461334207.jpg"
+    ],
+    "giselle": [
+      "savage/giselle/press/aespa_savage_teaser_synk_dive_giselle.jpg",
+      "savage/giselle/pinterest/621989398543802966.jpg",
+      "savage/giselle/pinterest/108579041006796042.jpg",
+      "savage/giselle/pinterest/954763189746180010.jpg",
+      "savage/giselle/pinterest/362328732530209296.jpg",
+      "savage/giselle/pinterest/563018694565295.jpg"
+    ],
+    "winter": [
+      "savage/winter/press/aespa_savage_teaser_synk_dive_winter.jpg",
+      "savage/winter/pinterest/665266176248017676.jpg",
+      "savage/winter/pinterest/589479038742873429.jpg",
+      "savage/group/pinterest/720435271648885188.png",
+      "savage/group/pinterest/25755029109777886.jpg",
+      "savage/giselle/pinterest/237564949089851606.jpg",
+      "savage/winter/pinterest/440930619791427325.jpg"
+    ],
+    "ningning": [
+      "savage/ningning/press/aespa_savage_teaser_synk_dive_ningning.jpg",
+      "savage/ningning/pinterest/489696159507565077.jpg",
+      "savage/ningning/pinterest/678988081365053307.jpg",
+      "savage/ningning/pinterest/440930619791426522.jpg",
+      "savage/ningning/pinterest/20195898322882493.jpg"
+    ],
+    "group": [
+      "savage/group/press/aespa_savage_teaser_SYNK_DIVE_all_group_1.jpg",
+      "savage/group/pinterest/91620173664269808.jpg",
+      "savage/group/pinterest/422282902584759279.jpg",
+      "savage/group/pinterest/763500943093159589.jpg",
+      "savage/group/pinterest/8444318042311351.jpg",
+      "savage/group/pinterest/1030972539705885674.jpg"
+    ]
+  },
+  "reject": [
+    {
+      "file": "savage/karina/commons/117416837.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/karina/commons/117416844.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/giselle/commons/117416830.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/winter/commons/117416831.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/ningning/commons/117416839.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/ningning/commons/117416838.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/ningning/commons/117416843.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/group/commons/117073180.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/group/commons/117072568.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/group/commons/117072015.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/group/commons/117070056.jpg",
+      "reason": "off-era-shoot",
+      "note": "Eternal Return game campaign, November 2021"
+    },
+    {
+      "file": "savage/group/commons/111125050.jpg",
+      "reason": "weak-group",
+      "note": "SBS radio booth strip"
+    },
+    {
+      "file": "savage/group/commons/111125049.jpg",
+      "reason": "weak-group",
+      "note": "SBS radio booth strip"
+    },
+    {
+      "file": "savage/group/commons/111124679.jpg",
+      "reason": "weak-group",
+      "note": "SBS radio booth strip"
+    },
+    {
+      "file": "savage/karina/pinterest/868068896906084464.jpg",
+      "reason": "wrong-era",
+      "note": "Glowing hologram arm on dark dunes, Girls 2022 concept set"
+    },
+    {
+      "file": "savage/karina/pinterest/919789923953486697.jpg",
+      "reason": "wrong-era",
+      "note": "Blue collar shoot pinned 2026, not Savage styling"
+    },
+    {
+      "file": "savage/karina/pinterest/15058979994878161.jpg",
+      "reason": "wrong-era",
+      "note": "Black fur scan, matches no Savage set; exact source not identified"
+    },
+    {
+      "file": "savage/karina/pinterest/10133167905674380.jpg",
+      "reason": "wrong-era",
+      "note": "Sepia bangs shot, not Savage styling"
+    },
+    {
+      "file": "savage/karina/pinterest/822469950755475013.jpg",
+      "reason": "merch",
+      "note": "Fan-made Redbubble collage poster with lettering"
+    },
+    {
+      "file": "savage/giselle/pinterest/822469950755474833.jpg",
+      "reason": "merch",
+      "note": "Fan-made Redbubble collage poster with lettering"
+    },
+    {
+      "file": "savage/karina/pinterest/470344754854979885.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage outfit"
+    },
+    {
+      "file": "savage/karina/pinterest/1083960204087217640.jpg",
+      "reason": "wrong-era",
+      "note": "Black thorn close-up from a later release"
+    },
+    {
+      "file": "savage/karina/pinterest/20125529579185742.jpg",
+      "reason": "wrong-era",
+      "note": "Black lipstick and white vehicle set from a later release"
+    },
+    {
+      "file": "savage/karina/pinterest/156922368261912486.jpg",
+      "reason": "wrong-era",
+      "note": "Black lipstick and white vehicle set from a later release"
+    },
+    {
+      "file": "savage/karina/pinterest/54324739250756091.jpg",
+      "reason": "wrong-era",
+      "note": "Black lipstick and white vehicle set from a later release"
+    },
+    {
+      "file": "savage/karina/pinterest/1055599908773684.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from a later release or stage"
+    },
+    {
+      "file": "savage/karina/pinterest/23995810509382722.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from a later release or stage"
+    },
+    {
+      "file": "savage/karina/pinterest/248894316898967808.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from a later release or stage"
+    },
+    {
+      "file": "savage/karina/pinterest/1011480397636421922.webp",
+      "reason": "wrong-era",
+      "note": "Hair and styling from a later release or stage"
+    },
+    {
+      "file": "savage/karina/pinterest/25403185394013213.png",
+      "reason": "wrong-era",
+      "note": "Hair and styling from a later release or stage"
+    },
+    {
+      "file": "savage/karina/pinterest/945333778054076824.png",
+      "reason": "wrong-era",
+      "note": "Hair and styling from a later release or stage"
+    },
+    {
+      "file": "savage/karina/pinterest/1113796551626241537.png",
+      "reason": "edit",
+      "note": "AI-style portrait poster with lettering"
+    },
+    {
+      "file": "savage/karina/pinterest/1048423988282855133.jpg",
+      "reason": "wrong-era",
+      "note": "Caption says Supernova / Armageddon"
+    },
+    {
+      "file": "savage/karina/pinterest/933863672753578820.webp",
+      "reason": "low-quality",
+      "note": "Radio booth video screenshot"
+    },
+    {
+      "file": "savage/karina/pinterest/680043612492682872.jpg",
+      "reason": "off-era-shoot",
+      "note": "White quilted event stage outfit with blue hair ends, not a Savage outfit"
+    },
+    {
+      "file": "savage/karina/pinterest/60446819996349250.jpg",
+      "reason": "low-quality",
+      "note": "Low quality video-frame icon"
+    },
+    {
+      "file": "savage/karina/pinterest/450360031496317225.jpg",
+      "reason": "off-era-shoot",
+      "note": "Selfie in an outfit not used in this release"
+    },
+    {
+      "file": "savage/karina/pinterest/383298618305006183.jpg",
+      "reason": "off-era-shoot",
+      "note": "M Countdown stage in a corset outfit not used for Savage"
+    },
+    {
+      "file": "savage/karina/pinterest/1094585884465322562.jpg",
+      "reason": "fanart",
+      "note": "Illustration"
+    },
+    {
+      "file": "savage/group/pinterest/96194142035710877.jpg",
+      "reason": "fanart",
+      "note": "Illustration"
+    },
+    {
+      "file": "savage/karina/pinterest/39336196737400750.jpg",
+      "reason": "edit",
+      "note": "Black and white wallpaper edit of the chrome concept image"
+    },
+    {
+      "file": "savage/group/pinterest/329959110220873668.jpg",
+      "reason": "edit",
+      "note": "Black and white wallpaper edit of the chrome concept image"
+    },
+    {
+      "file": "savage/group/pinterest/343821752825858043.jpg",
+      "reason": "dupe",
+      "note": "Tall wallpaper crop of the chrome concept image (group no. 14)"
+    },
+    {
+      "file": "savage/group/pinterest/9148005520385321.jpg",
+      "reason": "edit",
+      "note": "Rotated crop of the chrome concept image"
+    },
+    {
+      "file": "savage/karina/pinterest/292382200822473889.jpg",
+      "reason": "watermark",
+      "note": "Extended wallpaper edit with maker's signature"
+    },
+    {
+      "file": "savage/karina/pinterest/617063586486576701.jpg",
+      "reason": "dupe",
+      "note": "Wallpaper crop of the wheel-set teaser"
+    },
+    {
+      "file": "savage/karina/pinterest/413205334571157183.jpg",
+      "reason": "dupe",
+      "note": "Crop or rotation of the horizontal pink-floor teaser (karina no. 39)"
+    },
+    {
+      "file": "savage/karina/pinterest/766737905324395932.jpg",
+      "reason": "dupe",
+      "note": "Crop or rotation of the horizontal pink-floor teaser (karina no. 39)"
+    },
+    {
+      "file": "savage/karina/pinterest/440930619791400647.jpg",
+      "reason": "dupe",
+      "note": "Tighter crop of the kept white studio teaser"
+    },
+    {
+      "file": "savage/karina/pinterest/314759461471930546.jpg",
+      "reason": "dupe",
+      "note": "Soft frame of the SYNK DIVE headpiece clip, small, with rounded screenshot corners"
+    },
+    {
+      "file": "savage/karina/pinterest/58476495157869207.jpg",
+      "reason": "wrong-era",
+      "note": "2022 university festival"
+    },
+    {
+      "file": "savage/karina/pinterest/143693044353606597.jpg",
+      "reason": "watermark",
+      "note": "Newsen press watermark"
+    },
+    {
+      "file": "savage/karina/pinterest/44754590041317327.jpg",
+      "reason": "low-quality",
+      "note": "Fancam frame, hand over face"
+    },
+    {
+      "file": "savage/karina/pinterest/218635756901889910.jpg",
+      "reason": "watermark",
+      "note": "Reposter credit text on image"
+    },
+    {
+      "file": "savage/giselle/pinterest/607634174762808244.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/662099582751252040.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/331014641390410945.png",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/618963542565387719.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/63613413481679209.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/70650287901759987.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/63613413481680805.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/452752568807398421.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/789467009725123896.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/272327108715808565.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/817684876116260796.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/977562662884698783.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/563018700049289.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/308074430785150800.webp",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/1113374339161086997.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or selfies"
+    },
+    {
+      "file": "savage/giselle/pinterest/322851867061252946.jpg",
+      "reason": "wrong-era",
+      "note": "Switchblade MV, 2026"
+    },
+    {
+      "file": "savage/giselle/pinterest/385409680649494068.png",
+      "reason": "wrong-era",
+      "note": "Switchblade MV, 2026"
+    },
+    {
+      "file": "savage/giselle/pinterest/201606520816076326.jpg",
+      "reason": "wrong-era",
+      "note": "Switchblade MV, 2026"
+    },
+    {
+      "file": "savage/giselle/pinterest/792774340687798550.jpg",
+      "reason": "watermark",
+      "note": "Large JELLYSELLE watermark on subject"
+    },
+    {
+      "file": "savage/giselle/pinterest/728457308514296508.jpg",
+      "reason": "watermark",
+      "note": "Large JELLYSELLE watermark on subject"
+    },
+    {
+      "file": "savage/giselle/pinterest/792774340683766326.jpg",
+      "reason": "dupe",
+      "note": "Hazy scan of the kept teaser (giselle no. 12)"
+    },
+    {
+      "file": "savage/giselle/pinterest/121315783704793259.jpg",
+      "reason": "dupe",
+      "note": "Wallpaper crop of the kept teaser"
+    },
+    {
+      "file": "savage/giselle/pinterest/5629568278771524.png",
+      "reason": "edit",
+      "note": "Fan edit with flower and ornate border"
+    },
+    {
+      "file": "savage/giselle/pinterest/616289530268006782.jpg",
+      "reason": "off-era-shoot",
+      "note": "Purple meadow set; matches no Savage teaser set I could verify, source not identified"
+    },
+    {
+      "file": "savage/giselle/pinterest/700450548343637989.jpg",
+      "reason": "off-era-shoot",
+      "note": "Purple meadow set; matches no Savage teaser set I could verify, source not identified"
+    },
+    {
+      "file": "savage/winter/pinterest/440930619791427351.jpg",
+      "reason": "off-era-shoot",
+      "note": "Purple meadow set; matches no Savage teaser set I could verify, source not identified"
+    },
+    {
+      "file": "savage/ningning/pinterest/310466968072832624.jpg",
+      "reason": "off-era-shoot",
+      "note": "Purple meadow set; matches no Savage teaser set I could verify, source not identified"
+    },
+    {
+      "file": "savage/giselle/pinterest/711357703650220920.jpg",
+      "reason": "edit",
+      "note": "Rotated 90 degrees"
+    },
+    {
+      "file": "savage/giselle/pinterest/364439794900232790.png",
+      "reason": "edit",
+      "note": "Collage with slogan text"
+    },
+    {
+      "file": "savage/giselle/pinterest/720998221632237180.jpg",
+      "reason": "edit",
+      "note": "Recoloured duotone treatment"
+    },
+    {
+      "file": "savage/giselle/pinterest/804596289684918419.jpg",
+      "reason": "edit",
+      "note": "Extended wallpaper version of the featured portrait"
+    },
+    {
+      "file": "savage/group/pinterest/592997475944508284.jpg",
+      "reason": "edit",
+      "note": "Extended wallpaper version of the featured portrait"
+    },
+    {
+      "file": "savage/giselle/pinterest/25543922880714317.jpg",
+      "reason": "watermark",
+      "note": "Star News press watermark"
+    },
+    {
+      "file": "savage/giselle/pinterest/696298792426621311.jpg",
+      "reason": "dupe",
+      "note": "Crop of giselle no. 53"
+    },
+    {
+      "file": "savage/giselle/pinterest/114208540547116391.jpg",
+      "reason": "dupe",
+      "note": "Crop of the snake teaser (giselle no. 55)"
+    },
+    {
+      "file": "savage/giselle/pinterest/4222193391329130.jpg",
+      "reason": "dupe",
+      "note": "Crop of the snake teaser (giselle no. 55)"
+    },
+    {
+      "file": "savage/giselle/pinterest/396316835970851366.jpg",
+      "reason": "low-quality",
+      "note": "Fancam video frame"
+    },
+    {
+      "file": "savage/winter/pinterest/83387030597780668.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/272045633735245781.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/38913984277246290.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/663436588901206575.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/362328732543929530.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/587086501451042109.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/609182287136245397.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/869898484276630064.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/433401164165916765.png",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/813673857712682988.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/17029304837736150.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/345862446403387212.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/1090715603500143914.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/452752568809794810.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/31103053671149904.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/340866265571449585.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/578571883427079893.jpg",
+      "reason": "wrong-era",
+      "note": "Hair and styling from later releases or stages"
+    },
+    {
+      "file": "savage/winter/pinterest/1082552830399570243.png",
+      "reason": "edit",
+      "note": "Fan collage with lettering"
+    },
+    {
+      "file": "savage/winter/pinterest/738379301445783597.jpg",
+      "reason": "edit",
+      "note": "Fan collage with lettering"
+    },
+    {
+      "file": "savage/winter/pinterest/634092822575495212.jpg",
+      "reason": "edit",
+      "note": "Composite with ice and feathers, not a verified Savage image"
+    },
+    {
+      "file": "savage/winter/pinterest/617696905150447702.jpg",
+      "reason": "dupe",
+      "note": "Wallpaper crop of the kept light-trail teaser"
+    },
+    {
+      "file": "savage/winter/pinterest/436004807683439792.jpg",
+      "reason": "dupe",
+      "note": "Crop of the kept wheel-set close-up"
+    },
+    {
+      "file": "savage/winter/pinterest/574209021257204291.jpg",
+      "reason": "dupe",
+      "note": "Crop of the kept wheel-set close-up"
+    },
+    {
+      "file": "savage/winter/pinterest/413205334571162155.jpg",
+      "reason": "dupe",
+      "note": "Crop of winter no. 4"
+    },
+    {
+      "file": "savage/winter/pinterest/592575263476871213.jpg",
+      "reason": "dupe",
+      "note": "Dimmed wallpaper crop of winter no. 42"
+    },
+    {
+      "file": "savage/winter/pinterest/20477373296818508.jpg",
+      "reason": "edit",
+      "note": "Remini AI-upscaled frame"
+    },
+    {
+      "file": "savage/winter/pinterest/8162843068853776.jpg",
+      "reason": "watermark",
+      "note": "Fan wallpaper with text mark on subject"
+    },
+    {
+      "file": "savage/winter/pinterest/844495367635913254.jpg",
+      "reason": "watermark",
+      "note": "Fan wallpaper with text mark on subject"
+    },
+    {
+      "file": "savage/winter/pinterest/844495367635913554.jpg",
+      "reason": "watermark",
+      "note": "Fan wallpaper with text mark on subject"
+    },
+    {
+      "file": "savage/ningning/pinterest/290341507242373249.jpg",
+      "reason": "watermark",
+      "note": "Fan wallpaper with text mark on subject"
+    },
+    {
+      "file": "savage/winter/pinterest/688347124303224084.jpg",
+      "reason": "edit",
+      "note": "Rotated sideways"
+    },
+    {
+      "file": "savage/winter/pinterest/193021534023061109.jpg",
+      "reason": "off-era-shoot",
+      "note": "Personal Instagram selfie, December 2021"
+    },
+    {
+      "file": "savage/winter/pinterest/610800768232087135.jpg",
+      "reason": "edit",
+      "note": "Recoloured hair"
+    },
+    {
+      "file": "savage/winter/pinterest/1060738518464271332.jpg",
+      "reason": "edit",
+      "note": "CG ae-Winter avatar render, not a photo"
+    },
+    {
+      "file": "savage/ningning/pinterest/239887117646099726.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/972214638299321087.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/534943262003881268.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/1009087860250180926.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/260645897182074744.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/245798092159669881.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/33214116018746184.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/9922061675202482.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/947163365477378785.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/587790188913538687.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/59743132554673474.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/248894316902094714.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/585749495331921103.png",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/281404676711896362.jpg",
+      "reason": "wrong-era",
+      "note": "Dark hair and styling from later releases"
+    },
+    {
+      "file": "savage/ningning/pinterest/476889048068521438.jpg",
+      "reason": "wrong-era",
+      "note": "Switchblade MV, 2026"
+    },
+    {
+      "file": "savage/ningning/pinterest/559853797446738193.jpg",
+      "reason": "wrong-era",
+      "note": "Girls stage, July 2022"
+    },
+    {
+      "file": "savage/ningning/pinterest/630292910389459578.jpg",
+      "reason": "off-era-shoot",
+      "note": "2021 KBS year-end festival outfits, not Savage"
+    },
+    {
+      "file": "savage/group/pinterest/579205202128038527.jpg",
+      "reason": "off-era-shoot",
+      "note": "2021 KBS year-end festival outfits, not Savage"
+    },
+    {
+      "file": "savage/ningning/pinterest/236720524156349368.jpg",
+      "reason": "merch",
+      "note": "Fan-designed poster with lettering"
+    },
+    {
+      "file": "savage/ningning/pinterest/175499716727271552.jpg",
+      "reason": "merch",
+      "note": "Fan-designed poster with lettering"
+    },
+    {
+      "file": "savage/ningning/pinterest/1093108140802166405.png",
+      "reason": "merch",
+      "note": "Fan-designed poster with lettering"
+    },
+    {
+      "file": "savage/ningning/pinterest/720435271648884986.png",
+      "reason": "wrong-member",
+      "note": "This is Winter (pink knit set), filed under Ningning"
+    },
+    {
+      "file": "savage/ningning/pinterest/358458451611837912.jpg",
+      "reason": "wrong-member",
+      "note": "This is Winter; also recoloured with a wallpaper-account watermark"
+    },
+    {
+      "file": "savage/ningning/pinterest/12384967719780456.jpg",
+      "reason": "edit",
+      "note": "Fan edit adding metal wings"
+    },
+    {
+      "file": "savage/ningning/pinterest/407223991328951952.jpg",
+      "reason": "edit",
+      "note": "Glitch-effect edit"
+    },
+    {
+      "file": "savage/ningning/pinterest/320670435987644740.jpg",
+      "reason": "low-quality",
+      "note": "Blue-tinted capture with scan lines"
+    },
+    {
+      "file": "savage/ningning/pinterest/763571311830664559.jpg",
+      "reason": "low-quality",
+      "note": "Upscaling artefacts on hair and fabric"
+    },
+    {
+      "file": "savage/ningning/pinterest/603271312604300421.jpg",
+      "reason": "edit",
+      "note": "Artificially extended wallpaper version"
+    },
+    {
+      "file": "savage/ningning/pinterest/709035535105349840.jpg",
+      "reason": "dupe",
+      "note": "Crop of ningning no. 62"
+    },
+    {
+      "file": "savage/ningning/pinterest/375346950209722177.jpg",
+      "reason": "dupe",
+      "note": "Crop of ningning no. 47"
+    },
+    {
+      "file": "savage/ningning/pinterest/966022188803077290.jpg",
+      "reason": "dupe",
+      "note": "Crop of ningning no. 47"
+    },
+    {
+      "file": "savage/ningning/pinterest/654499758378012452.jpg",
+      "reason": "dupe",
+      "note": "Rotated copy of ningning no. 22"
+    },
+    {
+      "file": "savage/ningning/pinterest/841469511635119766.jpg",
+      "reason": "dupe",
+      "note": "Over-processed copies of ningning no. 69"
+    },
+    {
+      "file": "savage/ningning/pinterest/332984966218014361.jpg",
+      "reason": "dupe",
+      "note": "Over-processed copies of ningning no. 69"
+    },
+    {
+      "file": "savage/ningning/pinterest/999869554741208837.jpg",
+      "reason": "watermark",
+      "note": "Fan account handle on image"
+    },
+    {
+      "file": "savage/group/pinterest/778278379363169193.jpg",
+      "reason": "edit",
+      "note": "Multi-photo collage"
+    },
+    {
+      "file": "savage/group/pinterest/1900024835330024.jpg",
+      "reason": "edit",
+      "note": "Multi-photo collage"
+    },
+    {
+      "file": "savage/group/pinterest/385620786868854955.jpg",
+      "reason": "edit",
+      "note": "Multi-photo collage"
+    },
+    {
+      "file": "savage/group/pinterest/245235142206076693.jpg",
+      "reason": "edit",
+      "note": "Multi-photo collage"
+    },
+    {
+      "file": "savage/group/pinterest/31314159900458688.jpg",
+      "reason": "edit",
+      "note": "Multi-photo collage"
+    },
+    {
+      "file": "savage/group/pinterest/237564949089851608.jpg",
+      "reason": "dupe",
+      "note": "Cropped copy of the jacket poster"
+    },
+    {
+      "file": "savage/group/pinterest/37436240649593186.jpg",
+      "reason": "edit",
+      "note": "Meme text over a later-era photo"
+    },
+    {
+      "file": "savage/group/pinterest/609956343328698849.jpg",
+      "reason": "wrong-era",
+      "note": "Sunglasses shot from a later release"
+    },
+    {
+      "file": "savage/group/pinterest/355010383152757117.jpg",
+      "reason": "edit",
+      "note": "Group MV still rotated sideways"
+    },
+    {
+      "file": "savage/group/pinterest/68750437132.jpg",
+      "reason": "merch",
+      "note": "Logo or sticker sheet, no photo"
+    },
+    {
+      "file": "savage/group/pinterest/118008452733041262.jpg",
+      "reason": "merch",
+      "note": "Logo or sticker sheet, no photo"
+    },
+    {
+      "file": "savage/group/pinterest/77053843616533565.jpg",
+      "reason": "dupe",
+      "note": "Crop of the featured group teaser"
+    },
+    {
+      "file": "savage/group/pinterest/104779128829818004.jpg",
+      "reason": "low-quality",
+      "note": "Head cropped out of the scan"
+    },
+    {
+      "file": "savage/group/pinterest/669769775879973326.jpg",
+      "reason": "fanart",
+      "note": "AI-generated scene"
+    },
+    {
+      "file": "savage/group/pinterest/83105555618410809.jpg",
+      "reason": "weak-group",
+      "note": "Faces hidden by balaclavas; era not confirmed"
+    },
+    {
+      "file": "savage/group/pinterest/4222193391331019.jpg",
+      "reason": "watermark",
+      "note": "Fan watermark on a wallpaper crop"
+    },
+    {
+      "file": "savage/karina/pinterest/658088564309267782.jpg",
+      "reason": "low-quality",
+      "note": "828x1159 soft, grey frame of the SYNK DIVE headpiece shoot with the headpiece tips cut off; not the released teaser"
+    },
+    {
+      "file": "savage/winter/pinterest/345299496445707459.jpg",
+      "reason": "watermark",
+      "note": "Press photo with the PD Note logo and URL in the top-right corner"
+    },
+    {
+      "file": "savage/ningning/pinterest/746682813228766138.jpg",
+      "reason": "watermark",
+      "note": "M Countdown logo top left, and another member cut off at the left edge"
+    },
+    {
+      "file": "savage/karina/pinterest/632826185180586655.jpg",
+      "reason": "watermark",
+      "note": "Fansite text 'Obvious // FOR KARINA' top left, and heavily smoothed skin. Kept last in the settled audit; removed when the snake teaser was added"
+    },
+    {
+      "file": "savage/group/pinterest/13792342600274924.jpg",
+      "reason": "edit",
+      "note": "Official landscape snake teaser rotated 90 degrees; the upright original is kept as 642748178097861295"
+    }
+  ],
+  "currentSiteProblems": [
+    "Featured Karina (karina no. 9) is a black fur scan that matches no Savage set.",
+    "Featured Winter (winter no. 7) is from a purple meadow set I could not tie to Savage, despite its pin caption.",
+    "Featured Ningning (ningning no. 8) has long dark hair and a later-era look; Ningning was honey blonde for Savage.",
+    "Featured Giselle (giselle no. 4) is a stage photo, so the four featured portraits came from four unrelated shoots.",
+    "53 images in the live gallery data are on the reject list, including the fan-made Karina and Giselle collage posters (karina 18, giselle 24), 11 Eternal Return campaign photos, 3 radio-booth strips, and Switchblade / later-era shots (karina 8, 25; giselle 25, 26; winter 20, 23; ningning 23, 24).",
+    "The current group hero (wheel-set teaser) is genuine but wears different outfits from the portraits; it moves to second in the group gallery."
+  ],
+  "confidence": "High for the featured set, the group hero and the two official batches, all compared with the official teaser files. Medium for the Karina stage photo (no event named) and for rejects judged only from contact sheets. The purple meadow set stays rejected; its true source is still unknown.",
+  "focus": {
+    "karina": "50% 60%",
+    "giselle": "50% 15%",
+    "winter": "50% 0%",
+    "ningning": "50% 45%"
+  },
+  "wanted": [],
+  "resolution": [
+    {
+      "point": "Featured Karina: soft 828x1159 file, wallpaper version of the released teaser, or a different set",
+      "raisedBy": "both",
+      "decision": "Wallpaper file, with focus 50% 62%; removed from reject, kept out of keep. The soft file is now rejected.",
+      "why": "In the 3:4 row the soft file is visibly blurrier, greyer and tighter than the other three. The wallpaper is not stretched: beside the official file the face has the same proportions and detail, with only sky added above. The 62% crop spans y=558 to 1998 of 2340; the added sky ends above it and the signature sits near y=2290."
+    },
+    {
+      "point": "Hazy dark-room stills as the featured four",
+      "raisedBy": "fable",
+      "decision": "Declined.",
+      "why": "They are not one batch. Karina, Winter and Ningning match the official Hallucination Quest 2 gallery; the Giselle file is SYNK DIVE 2 with a light-trail background and lilac outfit. In a row, outfits, backgrounds and light do not match."
+    },
+    {
+      "point": "Official originals reported on dbkpop",
+      "raisedBy": "sonnet",
+      "decision": "All five listed under wanted.",
+      "why": "Opened each at full size and matched it to the pool photo. The site posts them under SYNK DIVE (September 25) and SYNK DIVE 2 (September 27)."
+    },
+    {
+      "point": "Group hero: wheel-set teaser or the navy-backdrop group",
+      "raisedBy": "both",
+      "decision": "Navy-backdrop group now; wheel set second in keep.group.",
+      "why": "The four outfits are the ones in the portraits, so hero and cards read as one set. The hero is at most 34vw wide (about 490 CSS px on a 1440 px screen), so 800 px is enough at normal density and slightly soft on high-density screens. The file is clean and already 3:4."
+    },
+    {
+      "point": "Ningning M Countdown stage photo",
+      "raisedBy": "both",
+      "decision": "Rejected; replaced by the official Hallucination Quest 2 still 440930619791426522.",
+      "why": "Broadcaster logo top left and another member cut off at the edge. The other Ningning stage photos opened carry logos too."
+    },
+    {
+      "point": "Add the blue-light Ningning teaser 652670171044829906",
+      "raisedBy": "sonnet",
+      "decision": "Not added; not rejected either.",
+      "why": "Genuine official teaser, but the face is blurred and solid blue, and SYNK DIVE 2 already has two clearer Ningning photos in keep."
+    },
+    {
+      "point": "Winter stage photo with press logo",
+      "raisedBy": "both",
+      "decision": "Rejected; replaced by the official Hallucination Quest 2 close-up 440930619791427325.",
+      "why": "Logo and URL in the corner, which the card crop would slice through. The audit already rejects other press logos."
+    },
+    {
+      "point": "Small fansite text on Karina stage photo 632826185180586655",
+      "raisedBy": "fable",
+      "decision": "Kept, last in the list.",
+      "why": "One tiny line in the corner, away from her. The cross-halter top and chain match her official red-set Savage photo."
+    },
+    {
+      "point": "Add the purple profile Karina teaser 856106210461334207",
+      "raisedBy": "sonnet",
+      "decision": "Added to keep.karina.",
+      "why": "Same photo as the official SYNK DIVE 2 gallery image, 2333x3500, and Karina had nothing from that batch."
+    }
+  ],
+  "resolved": true,
+  "crossEra": [],
+  "standee": {
+    "karina": "savage/karina/pinterest/603834262586585013.jpg",
+    "giselle": "savage/giselle/pinterest/76772368639791061.jpg",
+    "winter": "savage/winter/pinterest/4222193391368007.jpg",
+    "ningning": "savage/ningning/pinterest/41376890330265301.jpg"
+  },
+  "standeeNote": "Karina: official teaser in the white SAVAGE-print outfit against red smoke, thigh-up and standing with her face and eyes to the camera; it replaces an official photo in which she stands turned to the side. Giselle: Inkigayo stage photo, thigh-up, square to the camera with eyes on the lens and no microphone on her face; it replaces a stage photo with her head tilted away and a headset microphone, and her official photos hold her hands up to the lens, crouch, turn to profile or stop at the chest. Winter: official white-studio photo, waist-up and standing with eyes on the lens and one hand above her forehead; it replaces a crouching photo with her boot pushed at the camera. Ningning: official Hallucination Quest teaser, full-length, standing square to the camera with arms down and eyes on the lens; it replaces a photo of her bent over sideways.",
+  "folded": true,
+  "similarityChecked": true,
+  "similarityNote": "Removed photos that repeated a look already in the same list: 1 from Karina, 1 from Giselle and 2 from Ningning; the Winter and group lists lost none. Each list was reordered so that neighbours differ in outfit and backdrop."
+}

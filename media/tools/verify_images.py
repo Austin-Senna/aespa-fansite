@@ -15,7 +15,7 @@ import sys
 from PIL import Image
 
 MIN_EDGE = 300
-IMAGE_DIRS = ("pinterest", "commons", "official", "yt-thumbs")
+IMAGE_DIRS = ("pinterest", "commons", "official", "press", "yt-thumbs")
 
 
 def file_says_image(path: str) -> bool:

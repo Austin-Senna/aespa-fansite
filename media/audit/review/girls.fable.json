@@ -1,0 +1,67 @@
+{
+  "slug": "girls",
+  "reviewer": "fable",
+  "eraLook": "Girls (8 Jul 2022) has four official looks plus the Life's Too Short pre-release: a KWANGYA set on black volcanic rock under a pale grey sky (black/khaki tactical outfits, glowing headsets and weapons), a Real World set in an arcade and pastel room (Y2K outfits), a green-lit steel server room in white shirts, and a tight-portrait set on a saturated red backdrop with face gems and drawn-on eye make-up. Hair: Karina black with purple, Giselle red-brown with bangs (red on stages, blonde zebra panel in the red set), Winter long ash blonde in teasers and a blonde bob on music shows, Ningning peach-orange updo to long pink-blonde. This agrees with the auditor's signatures.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are real official red-backdrop Girls concept photos, portrait, head-and-shoulders, and read as a set because of the solid red ground. The lighting split is real: Karina and Winter are lit neutrally, Giselle and Ningning sit under red gel light, and Giselle is in profile looking down in a narrower 676x1200 crop. I read all 27 contact sheets looking for a more even set: the pool holds exactly one red-set frame each for Giselle (n14) and Ningning (n10), so no neutral-lit swap exists. The only other complete batch is the black-rock set (Karina group/455004368623087448, Giselle 580542208231758522, Winter 117375134029808727, Ningning 828662400200118617). Its lighting is even and it matches the hero, but framing is worse: Giselle full-body, Winter a bust in the lower half under empty sky, Karina and Ningning three-quarter. The green server-room and arcade sets are incomplete (no Giselle or Winter in the first, no Karina or Giselle in the second). Red set stays the better choice; featuredMatched true is honest given the note already states the lighting difference. Hero 407083253839954910 is the official black-rock group teaser, all four full-body, clean, 1365x2048: correct."
+  },
+  "issues": [
+    {
+      "file": "girls/karina/pinterest/865676359603259599.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "Girls photobook close-up on a red-orange ground, but the file is an upscaled scan: waxy painterly skin, smeared hair strands and nail edges, 1000x1066 near-square crop cut tight at the forehead and chin. It has the same AI-upscale smoothing the auditor used to reject the Karina MV stills (647814727664427290 and siblings). Karina still has six keeps without it.",
+      "replacement": null
+    },
+    {
+      "file": "girls/ningning/pinterest/1063271793250623654.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "Girls MV frame grab on the red dragon-wall set (peach-pink hair, white Courreges tube top): landscape 1240x1080, motion-soft, caught mid-lyric with mouth open and a second member out of focus at the left edge. Era is right but it is the weakest of eight Ningning keeps and the only landscape one.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "girls/giselle/pinterest/482588916332981472.jpg",
+      "slot": "keep.giselle",
+      "why": "Giselle has only four keeps. This is a clean 930x1200 backstage photo pinned 2022-07: red hair with bangs exactly as in the Girls music-show group shots, pink corset and pink leather jacket over a black leather skirt (stage styling, not street clothes), sitting on a stairwell. No watermark or text. It is unlisted in the audit (neither kept nor rejected), while its casual sibling 742038476118856172 (white T-shirt, street wall) was rightly rejected. Caveat: no caption, so the exact stage date is unconfirmed; era is judged from hair and styling."
+    },
+    {
+      "file": "girls/group/pinterest/450360031498086371.jpg",
+      "slot": "keep.group",
+      "why": "Group keeps are all studio teasers. This is a clean 900x1200 portrait of all four, full-body, in black Girls stage outfits against a plain white backstage wall, pinned 2022-07: Winter blonde bob with the black chain-front top seen in the Aug 2022 Inkigayo shots, Giselle red hair with bangs, Karina black-purple, Ningning pink-blonde updo. No watermark. Unlisted in the audit. 622622717279664399 (same idea, pink wall, 878x1200, slightly softer) is a second option."
+    }
+  ],
+  "confirmed": [
+    "girls/karina/pinterest/678988081350052930.jpg",
+    "girls/giselle/pinterest/616289530271920053.jpg",
+    "girls/winter/pinterest/207165651604334559.jpg",
+    "girls/ningning/pinterest/673780794286947584.jpg",
+    "girls/group/pinterest/407083253839954910.jpg",
+    "girls/group/pinterest/455004368623087448.jpg",
+    "girls/karina/pinterest/293648838223818757.jpg",
+    "girls/karina/pinterest/70016969198639349.jpg",
+    "girls/karina/pinterest/610800768245000554.jpg",
+    "girls/karina/pinterest/99853316733191249.jpg",
+    "girls/giselle/pinterest/580542208231758522.jpg",
+    "girls/giselle/pinterest/1152780835845868518.jpg",
+    "girls/giselle/pinterest/728949889709565591.jpg",
+    "girls/winter/pinterest/117375134029808727.jpg",
+    "girls/winter/pinterest/278519558199436173.jpg",
+    "girls/winter/pinterest/646266615296102381.jpg",
+    "girls/winter/pinterest/225109681369658516.jpg",
+    "girls/ningning/pinterest/828662400200118617.jpg",
+    "girls/ningning/pinterest/399835273184163177.jpg",
+    "girls/ningning/pinterest/758786237232948221.jpg",
+    "girls/ningning/pinterest/511299363961124566.jpg",
+    "girls/ningning/pinterest/616289530271918727.jpg",
+    "girls/ningning/pinterest/143974519332450914.jpg",
+    "girls/group/pinterest/344384702771070615.jpg",
+    "girls/group/pinterest/118852877664053631.jpg",
+    "girls/group/pinterest/927811960754874168.jpg"
+  ],
+  "confidence": "high for the featured four, the hero and the teaser keeps (all opened at full size; outfits, sets and hair match the official Girls batches, and stage keeps cross-check: Ningning's M Countdown outfit is visible behind Karina in 610800768245000554). Medium for Giselle 728949889709565591 (M Countdown per pin title, red hair fits July 2022, but it is a narrow 720x1600 lockscreen crop and the date is not in the text) and for the Giselle addition (no caption). Minor notes, not issues: Giselle 1152780835845868518 and group 927811960754874168 carry the official Life's Too Short logo in a corner; Winter 278519558199436173 is a sharp vertical video frame from the graffiti set; Karina 99853316733191249 is a 2160x3840 wallpaper-size copy of the Life's Too Short teaser. No near duplicates inside any keep list. Web search gave the teaser sequence but no outfit detail, so the look was established from the official images in the pool themselves."
+}

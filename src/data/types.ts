@@ -9,8 +9,8 @@ export interface Era {
   slug: string; title: string; shortTitle: string; releaseDate: string; year: string; type: string;
   kicker: string; concept: string; theme: EraTheme; look: EraLook;
   spotify: { album?: string; tracks?: { id: string; title: string }[] };
-  story: { text: string[]; sources: { label: string; url: string }[]; loreStatus: 'season-1' | 'season-2' | 'none' };
+  story: { text: string[]; sources: { label: string; url: string }[]; loreStatus: 'season-1' | 'season-2' | 'chapter-3' | 'none' };
   membersEra: boolean; // false for winter-solo
-  tier: 'era' | 'release'; // 'era' = mini album, album or a single that carried a full promotion cycle; 'release' = everything else
+  tier: 'era' | 'release'; // 'era' = shown on the site; 'release' = data kept, not shown (see SHOWN_ERAS)
 }
 export interface Member { slug: 'karina'|'giselle'|'winter'|'ningning'; name: string; hangul: string; born: string; birthplace: string; position: string; loreRole: string; loreNote: string; intro?: string; theme: EraTheme; look: Pick<EraLook, 'pattern' | 'frame'>; fanSourced: { symbol: string; color: string; animal: string }; solo: { title: string; date: string; note: string; spotifyTrack?: string }[]; moments: string[]; sources: { label: string; url: string }[] }

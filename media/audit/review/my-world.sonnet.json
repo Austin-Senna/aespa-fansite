@@ -1,0 +1,68 @@
+{
+ "slug": "my-world",
+ "reviewer": "sonnet",
+ "eraLook": "Released 8 May 2023 as a high-teen, real-world turn after the KWANGYA storyline. The pool shows three clear looks: white dresses on a sunny rocky coast; flash-lit, warm-graded city streets with adidas x Balenciaga sportswear, camo and football shirts; and a sunlit California campus (lockers, palms, pool) with white navy-striped track jackets, then a darker mansion set. Spicy-teaser hair is long blonde with a pink headband (Karina), short black bob (Winter), long black with pink streaks (Giselle) and black updo or pigtails (Ningning).",
+ "featured": {
+  "verdict": "agree",
+  "matched": true,
+  "note": "All four wear the same white navy-striped track jacket with era styling, are solo portrait teaser-quality frames with no watermark or overlay, and the hero shows the same four outfits on a staircase. featuredMatched=true is fair with one caveat: Winter is an indoor knee-length locker shot while the other three are sunlit outdoor waist/hip shots. I found no outdoor waist-up Winter portrait in the sheets, so keep the file and crop it tighter (about x 250-1900, y 200-2400 of 2000x3000). The auditor's claim of a 6 May publication date and a check against Soompi's images is not something I could verify: Soompi returned 403 for the images."
+ },
+ "issues": [
+  {
+   "file": "my-world/group/pinterest/595460382019655499.jpg",
+   "slot": "keep.group",
+   "problem": "low-quality",
+   "evidence": "Booklet scan: washed, grey-veiled colour with paper grain; landscape with the members small and Karina (third from left) tiny in the background. Minor, but clearly weaker than the other five group keeps.",
+   "replacement": "my-world/group/pinterest/16395986137733073.jpg"
+  }
+ ],
+ "additions": [
+  {
+   "file": "my-world/group/pinterest/16395986137733073.jpg",
+   "slot": "keep.group",
+   "why": "Clean 1365x2048 Spicy courtyard teaser with all four in the track jackets, no overlay. The group keeps have only the staircase from the Spicy campus set."
+  },
+  {
+   "file": "my-world/ningning/pinterest/41728734041773561.jpg",
+   "slot": "keep.ningning",
+   "why": "Sharp 1124x2000 Spicy pool teaser (white striped track jacket, star nails), no watermark. Ningning's keeps have no campus still beyond the featured one (the other campus-outfit frame is an M Countdown stage)."
+  }
+ ],
+ "confirmed": [
+  "my-world/karina/pinterest/293085888283572984.jpg",
+  "my-world/giselle/pinterest/268245721550528418.jpg",
+  "my-world/winter/pinterest/768989705145205583.jpg",
+  "my-world/ningning/pinterest/374432156534177526.jpg",
+  "my-world/group/pinterest/41376890330265396.jpg",
+  "my-world/group/pinterest/971933163312894233.jpg",
+  "my-world/karina/pinterest/599682506676647004.jpg",
+  "my-world/karina/pinterest/715931672049583280.jpg",
+  "my-world/karina/pinterest/440930619791427663.jpg",
+  "my-world/karina/pinterest/1090223022274803366.jpg",
+  "my-world/group/pinterest/621989398559374647.jpg",
+  "my-world/giselle/pinterest/661888476514277055.jpg",
+  "my-world/giselle/pinterest/669136457173814615.jpg",
+  "my-world/giselle/pinterest/842595411575832567.jpg",
+  "my-world/giselle/pinterest/555420566563632679.jpg",
+  "my-world/giselle/pinterest/33917803438681772.jpg",
+  "my-world/giselle/pinterest/918171442798047563.jpg",
+  "my-world/winter/pinterest/608197124722538865.jpg",
+  "my-world/winter/pinterest/743586588519710843.jpg",
+  "my-world/group/pinterest/592153051027797199.jpg",
+  "my-world/group/pinterest/707698529006133058.jpg",
+  "my-world/winter/pinterest/113645590589766430.jpg",
+  "my-world/winter/pinterest/72690981478958154.jpg",
+  "my-world/ningning/pinterest/1084030572882085348.jpg",
+  "my-world/ningning/pinterest/693976623881570493.jpg",
+  "my-world/group/pinterest/457889487137963160.jpg",
+  "my-world/group/pinterest/636977941069059865.jpg",
+  "my-world/ningning/pinterest/673780794286948048.jpg",
+  "my-world/ningning/pinterest/769552655103888086.jpg",
+  "my-world/ningning/pinterest/302656037471440152.jpg",
+  "my-world/group/pinterest/313703930309078190.jpg",
+  "my-world/group/pinterest/421227371411161417.jpg",
+  "my-world/group/pinterest/276971445830153653.jpg",
+  "my-world/group/pinterest/706431891577795579.jpg"
+ ],
+ "confidence": "High for the featured four, the hero and the campus, coast and city teaser frames, which agree on outfits and set across members. Medium on: my-world/karina/pinterest/594193744611503332.jpg (dim hallway, cream puff-sleeve dress; the only era evidence I found is the Pinterest description 'MY WORLD CONCEPT PHOTO', it matches none of the three looks above, and its alt text mentions Armageddon; it is left out of 'confirmed' and is not flagged as wrong either), and on the 'I'm Unhappy' cheer-outfit and 'Salty & Sweet' blue-streak frames, which rest on pin text."
+}
