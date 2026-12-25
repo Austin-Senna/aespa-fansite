@@ -30,7 +30,7 @@ const SYMBOLS: Record<MemberSlug, string> = {
     </svg>
     <div class="es-title" aria-hidden="true" data-title><span class="es-line" style={`font-size:min(30svh,calc(90vw/${Math.max(4, era.title.length)}/.5))`}>{era.title}</span></div>
     <div class="es-figure" data-figure>
-      {photo && <div class={`es-card is-${photo.kind}${photo.cutBottom ? ' is-cut' : ''}`}><img src={photo.src} style={photo.focus && `object-position:${photo.focus}`} alt={`${nameOf(member)}, ${era.title}`} width={photo.width} height={photo.height} referrerpolicy="no-referrer" /><a class="es-credit" href={photo.pageUrl ?? undefined} target="_blank" rel="noopener">{photo.credit}</a></div>}
+      {photo && <div class={`es-card is-${photo.kind}${photo.cutBottom ? ' is-cut' : ''}`}><img src={photo.src} style={photo.stand ?? (photo.focus && `object-position:${photo.focus}`)} alt={`${nameOf(member)}, ${era.title}`} width={photo.width} height={photo.height} referrerpolicy="no-referrer" /><a class="es-credit" href={photo.pageUrl ?? undefined} target="_blank" rel="noopener">{photo.credit}</a></div>}
     </div>
   </div>
   <div class="es-eras" role="listbox" aria-label="Era" data-eras data-lenis-prevent>

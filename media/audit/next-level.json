@@ -1130,12 +1130,42 @@
  },
  "folded": true,
  "standee": {
-  "karina": "next-level/karina/pinterest/595108538265267429.jpg",
-  "giselle": "next-level/giselle/pinterest/41376890330265280.jpg",
-  "winter": "next-level/group/pinterest/866450415827750745.jpg",
-  "ningning": "next-level/ningning/pinterest/612137774398655629.png"
+  "karina": "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
+  "giselle": "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
+  "winter": "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
+  "ningning": "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg"
  },
- "standeeNote": "Karina: M Countdown stage photo in the yellow top, thigh-up, walking straight at the camera with her arms down; it replaces a shot from the same stage with a hand thrown up, and her official teasers are on a motorcycle, crouching or close-ups. Giselle: official first-batch teaser, full-length, standing square to the camera with eyes on the lens; it replaces a side-on stage photo. Winter: official second-batch teaser on the pink backdrop, thigh-up and standing with one hand on her cheek; unchanged. Ningning: dance-studio performance photo, full-length, square to the camera with hands on hips and no microphone; it replaces a stage photo with her arms crossed in front of her chest, and the official pink-backdrop teaser was passed over because the left edge cuts her elbow.",
+ "standeeNote": "All four are the official second member teaser batch (May 12, 2021), one magenta-to-lilac backdrop, replacing three different shoots and an empty Karina; each is the 2000x2999 original file, less compressed than the Pinterest and dbkpop copies. The batch appears to have one frame per member, so framing could not be matched further. Karina: leaning in towards the camera with one hand at her chin, whole face visible and eyes on the lens, cut at the thigh; the closest framing of the four, and the ends of her braids run off the left and right edges. Giselle: waist-up and turned to the side with her whole face visible in three-quarter to profile view; the left edge clips her raised forearm and sleeve. Winter: same photo as before, from the original file; thigh-up, standing, one hand on her cheek, nothing clipped at the sides; shot from further back, so her head is roughly 60% the size of Karina's and Giselle's. Ningning: hip-up, standing with one hand at her temple and one on her hip, eyes on the lens; the left edge clips her gloved elbow slightly.",
+ "wantedStandee": [
+  {
+   "member": "karina",
+   "file": "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
+   "url": "https://static.wikia.nocookie.net/aespa/images/6/69/Next_Level_Teaser_Karina_%284%29.jpg/revision/latest?cb=20210512150029&format=original",
+   "page": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+   "what": "Official second-batch teaser of Karina (May 12, 2021), 2000x2999 original file"
+  },
+  {
+   "member": "giselle",
+   "file": "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
+   "url": "https://static.wikia.nocookie.net/aespa/images/2/26/Next_Level_Teaser_Giselle_%284%29.jpg/revision/latest?cb=20210512150117&format=original",
+   "page": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+   "what": "Official second-batch teaser of Giselle (May 12, 2021), 2000x2999 original file"
+  },
+  {
+   "member": "winter",
+   "file": "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
+   "url": "https://static.wikia.nocookie.net/aespa/images/9/9d/Next_Level_Teaser_Winter_%284%29.jpg/revision/latest?cb=20210512150056&format=original",
+   "page": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+   "what": "Official second-batch teaser of Winter (May 12, 2021), 2000x2999 original file"
+  },
+  {
+   "member": "ningning",
+   "file": "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg",
+   "url": "https://static.wikia.nocookie.net/aespa/images/c/c5/Next_Level_Teaser_Ningning_%284%29.jpg/revision/latest?cb=20210512150137&format=original",
+   "page": "https://aespa.fandom.com/wiki/Next_Level/Gallery",
+   "what": "Official second-batch teaser of Ningning (May 12, 2021), 2000x2999 original file"
+  }
+ ],
  "crossEra": [
   "black-mamba/giselle/pinterest/409475791128817295.jpg",
   "black-mamba/group/pinterest/301670875048819134.jpg",

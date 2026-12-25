@@ -1,12 +1,13 @@
 ---
 import type { Era } from '@/data/types';
 import { peek, skin, titleFont } from '@/data/looks';
-const { era } = Astro.props as { era: Era };
+// `prev` is for the left arrow key (src/scripts/keys.ts); the page itself only links onwards.
+const { era, prev } = Astro.props as { era: Era; prev: Era };
 const base = import.meta.env.BASE_URL;
 const font = titleFont(era.look, era.title);
 ---
 {font && <link rel="stylesheet" href={font} />}
-<section class="next" {...peek(era.theme, era.look)} data-fill={era.look.fill} data-frame={era.look.frame} style={skin(era.theme, era.look)}>
+<section class="next" data-prev-era={`${base}era/${prev.slug}/`} data-next-era={`${base}era/${era.slug}/`} {...peek(era.theme, era.look)} data-fill={era.look.fill} data-frame={era.look.frame} style={skin(era.theme, era.look)}>
   <a href={`${base}era/${era.slug}/`} style={`--chars:${era.title.length}`}><span class="label">Next era</span><span class="title">{era.title}</span></a>
 </section>
 <style>

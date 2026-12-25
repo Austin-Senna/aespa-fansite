@@ -29,7 +29,7 @@ const NIGHT = '#0B0B10';
 /** The surface an era's running text sits on: near white or near black, tinted with the era colour. */
 export const paperOf = (t: EraTheme): string => (isDark(t.ink) ? mix(t.a, '#ffffff', .2) : mix(t.a, NIGHT, .26));
 
-export interface SelectColours { bg: string; surface: string; text: string; muted: string; accent: string; onAccent: string; symbol: string }
+export interface SelectColours { bg: string; surface: string; text: string; muted: string; accent: string; onAccent: string; symbol: string; rim: string }
 // Moves `from` towards `to` only as far as `ok` needs, and says how far that was.
 function shift(from: string, to: string, ok: (c: string) => boolean): { colour: string; by: number } {
   for (let by = 0; by < 1; by += .04) { const colour = by ? mix(to, from, by) : from.toLowerCase(); if (ok(colour)) return { colour, by }; }
@@ -44,9 +44,11 @@ export function selectColours(t: EraTheme): SelectColours {
   const muted = shift(mix(text, bg, .72), text, reads).colour;
   const accent = [t.b, t.glow].map(c => shift(c, pale ? '#000000' : '#ffffff', reads)).find(s => s.by < .45)?.colour ?? text;
   const onAccent = [bg, text, '#ffffff', '#000000'].find(c => contrast(c, accent) >= 4.5)!;
-  return { bg, surface, text, muted, accent, onAccent, symbol };
+  // A black jacket needs a lit edge on a near-black ground; black hair needs an edge of the ground's colour in front of a near-black title.
+  const rim = luminance(bg) < .02 ? accent : luminance(accent) < .02 ? bg : 'transparent';
+  return { bg, surface, text, muted, accent, onAccent, symbol, rim };
 }
 /** The same colours as inline custom properties. The title takes the accent. */
 export function selectVars(p: SelectColours): string {
-  return `--es-bg:${p.bg};--es-surface:${p.surface};--es-text:${p.text};--es-muted:${p.muted};--es-accent:${p.accent};--es-on-accent:${p.onAccent};--es-title:${p.accent};--es-symbol:${p.symbol}`;
+  return `--es-bg:${p.bg};--es-surface:${p.surface};--es-text:${p.text};--es-muted:${p.muted};--es-accent:${p.accent};--es-on-accent:${p.onAccent};--es-rim:${p.rim};--es-title:${p.accent};--es-symbol:${p.symbol}`;
 }

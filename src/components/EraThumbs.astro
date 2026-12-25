@@ -1,0 +1,54 @@
+---
+// Every era in the top bar: a rounded square from its hero photo, in release order. Where they do not all fit the row scrolls, starting at the current one.
+import { getCollection } from 'astro:content';
+import { SHOWN_ERAS } from '@/data/eras';
+import { objectPosition } from '@/lib/photo';
+import { isPin, pinVariant } from '@/lib/pin';
+interface Props { current?: string }
+const { current } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const heroes = new Map((await getCollection('eras')).map(e => [e.data.slug, e.data.featured.hero]));
+const small = (img: any): string => img.kind === 'local' ? base + (img.variants?.w480 ?? img.src) : isPin(img.remote) ? pinVariant(img.remote, 236) : img.remote;
+---
+<nav class="eras" aria-label="Eras">
+  <div class="row">
+    {SHOWN_ERAS.map(e => { const img = heroes.get(e.slug) as any; return (
+      <a href={`${base}era/${e.slug}/`} aria-current={e.slug === current ? 'page' : undefined} aria-label={e.title} style={`--a:${e.theme.a};--b:${e.theme.b}`}>
+        <span class="thumb">{img && <img src={small(img)} style={objectPosition(img)} alt="" decoding="async" referrerpolicy="no-referrer" data-orig={img.kind === 'remote' ? img.remote : undefined} onerror="if(this.dataset.orig&&this.src!==this.dataset.orig){this.src=this.dataset.orig}else{this.remove()}" />}</span>
+      </a>
+    ); })}
+  </div>
+  <span class="tip" aria-hidden="true"></span>
+</nav>
+<style>
+  .eras{position:relative;height:100%;min-width:0;margin-left:auto}
+  .row{height:100%;display:flex;align-items:center;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+  .row::-webkit-scrollbar{display:none}
+  a{flex:none;height:100%;display:flex;align-items:center;padding:0 4px;text-decoration:none}
+  /* Behind the photo lie the era's two colours, which are what is left if it fails to load. */
+  .thumb{display:block;width:27px;height:27px;border-radius:6px;overflow:hidden;background:linear-gradient(90deg,var(--a) 50%,var(--b) 50%);box-shadow:0 0 0 1.5px color-mix(in oklab,var(--ink) 38%,transparent);transition:box-shadow .2s,transform .2s}
+  .thumb img{display:block;width:100%;height:100%;object-fit:cover}
+  a:hover .thumb,a:focus-visible .thumb{box-shadow:0 0 0 1.5px var(--ink);transform:scale(1.12)}
+  a[aria-current] .thumb{width:34px;height:34px;border-radius:7px;box-shadow:0 0 0 1.5px var(--paper),0 0 0 3px var(--ink);transform:none}
+  a:focus-visible{outline-offset:-3px}
+  .tip{position:absolute;top:calc(100% + 1px);left:0;translate:-50% 0;padding:6px 10px;background:var(--paper);color:var(--ink);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;opacity:0;pointer-events:none}
+  .tip.on{opacity:1}
+  @media (prefers-reduced-motion:reduce){.thumb{transition:none}}
+</style>
+<script>
+  // One label, outside the scrolling row so the row cannot clip it.
+  function bind() {
+    const nav = document.querySelector<HTMLElement>('.hud .eras'); if (!nav || nav.dataset.ready) return; nav.dataset.ready = '';
+    const row = nav.querySelector<HTMLElement>('.row')!, tip = nav.querySelector<HTMLElement>('.tip')!, here = row.querySelector<HTMLElement>('[aria-current]');
+    if (here) new ResizeObserver(() => { row.scrollLeft = here.offsetLeft - row.offsetLeft - (row.clientWidth - here.offsetWidth) / 2; }).observe(row); // now, and whenever the room for the row changes
+    const show = (e: Event) => {
+      const a = (e.target as Element).closest('a'); if (!a || (e.type === 'focusin' && !a.matches(':focus-visible'))) return;
+      tip.textContent = a.getAttribute('aria-label'); tip.classList.add('on');
+      const box = nav.getBoundingClientRect(), at = a.getBoundingClientRect(), half = tip.offsetWidth / 2, mid = Math.min(innerWidth - half - 8, Math.max(half + 8, at.left + at.width / 2)); tip.style.left = `${mid - box.left}px`;
+    };
+    const hide = () => tip.classList.remove('on');
+    if (matchMedia('(hover: hover)').matches) row.addEventListener('pointerover', show);
+    row.addEventListener('focusin', show); row.addEventListener('pointerleave', hide); row.addEventListener('focusout', hide); row.addEventListener('scroll', hide, { passive: true });
+  }
+  document.addEventListener('astro:page-load', bind);
+</script>

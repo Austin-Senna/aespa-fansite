@@ -1951,11 +1951,20 @@
   "standee": {
     "karina": "rich-man/karina/press/karina-13.jpeg",
     "giselle": "rich-man/giselle/press/Giselle-5.jpeg",
-    "winter": "rich-man/winter/press/Winter-17.jpeg",
+    "winter": "rich-man/winter/press/Winter-4.jpeg",
     "ningning": "rich-man/ningning/press/ningning-15.jpeg"
   },
-  "standeeNote": "Karina: official ENERGY teaser on flat blue, thigh-up with both hands on her waist. Giselle: official ENERGY teaser on flat red in the dalmatian coat, thigh-up, eyes on the lens. Winter: official ENERGY teaser at the speaker wall in the pink coat, full-length with feet, one arm raised and eyes on the lens, nothing cut by the frame; replaces the small BURST photo in red fur so she matches the other three. Ningning: official ENERGY teaser on flat yellow, thigh-up, eyes on the lens; the hem of her blazer touches the right edge of the photo.",
+  "standeeNote": "Karina: official ENERGY teaser on flat blue, thigh-up with both hands on her waist. Giselle: official ENERGY teaser on flat red in the dalmatian coat, thigh-up, eyes on the lens. Winter: official ENERGY teaser on flat green in the pink coat, thigh-up, face tilted toward her hand with both eyes on the lens; replaces the small full-length figure at the speaker wall so she matches the flat-colour set. A red guitar crosses her hips, and the guitar tip (left), guitar neck, sleeve cuff and coat (right) run off the sides of the photo. Ningning: official ENERGY teaser on flat yellow, thigh-up, eyes on the lens; the hem of her blazer touches the right edge of the photo.",
   "folded": true,
   "similarityChecked": true,
-  "similarityNote": "Removed photos that repeated an outfit and set already shown: 1 from Karina, 2 from Giselle, 1 from Winter, 0 from Ningning, 0 from the group list. The remaining photos were reordered so neighbours differ."
+  "similarityNote": "Removed photos that repeated an outfit and set already shown: 1 from Karina, 2 from Giselle, 1 from Winter, 0 from Ningning, 0 from the group list. The remaining photos were reordered so neighbours differ.",
+  "wantedStandee": [
+    {
+      "member": "winter",
+      "file": "rich-man/winter/press/Winter-8.jpeg",
+      "url": "https://0.soompi.io/wp-content/uploads/2025/08/26082152/Winter-8.jpeg",
+      "page": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+      "what": "Alternate, not picked: official ENERGY teaser on flat green, thigh-up with the guitar behind her shoulders, 2731x4096. Nothing in front of her, but hair covers one eye and she is smaller in the frame."
+    }
+  ]
 }

@@ -2278,10 +2278,19 @@
   "standee": {
     "karina": "girls/karina/press/Karina-4.jpg",
     "giselle": "girls/giselle/press/Giselle-22.jpg",
-    "winter": "girls/winter/pinterest/615867317818057039.jpg",
+    "winter": "girls/winter/standee/group-concept-2-winter.jpg",
     "ningning": "girls/ningning/pinterest/673780794286946390.jpg"
   },
-  "standeeNote": "Karina: official black-rock teaser, thigh-up, standing with her head turned to the side and eyes off the lens; replaces an empty pick, because a turned head is now accepted in a good official photo, and it matches the other three. Giselle: official black-rock teaser, thigh-up with eyes on the lens; kept. Winter: official black-rock teaser, full-length with both feet, square on with eyes on the lens; changed to an official, forward-facing photo. Ningning: official black-rock teaser, thigh-up and square on with arms behind the back; changed because the earlier photo had a hand at the chin and eyes off the lens.",
+  "standeeNote": "Karina: official black-rock teaser, thigh-up, standing with her head turned to the side and eyes off the lens; replaces an empty pick, because a turned head is now accepted in a good official photo, and it matches the other three. Giselle: official black-rock teaser, thigh-up with eyes on the lens; kept. Winter: cropped to her alone from the official black-rock group teaser, waist-up, square on with eyes on the lens; replaces the full-length teaser with the prop gun, which the owner disliked. The crop stops just above the gun she holds in the group photo, and Ningning's gloved arm at the left edge is masked out by hand in the cut-out. Ningning: official black-rock teaser, thigh-up and square on with arms behind the back; changed because the earlier photo had a hand at the chin and eyes off the lens.",
+  "wantedStandee": [
+    {
+      "member": "winter",
+      "file": "girls/winter/press/Aespa-Girls-Concept-Photo-2.jpeg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/0/03/Aespa_Girls_Concept_Photo_2.jpeg/revision/latest?cb=20220630150055&format=original",
+      "page": "https://aespa.fandom.com/wiki/Girls/Gallery",
+      "what": "official black-rock group teaser, 30 June 2022 (3000x2000), source of the Winter crop in winter/standee/"
+    }
+  ],
   "crossEra": [
     "forever/giselle/pinterest/280278776800883403.jpg",
     "black-mamba/winter/pinterest/790733647147731100.jpg"

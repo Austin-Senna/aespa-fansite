@@ -1208,12 +1208,28 @@
  ],
  "resolved": true,
  "standee": {
-  "karina": "lemonade/karina/pinterest/664351382574069276.jpg",
+  "karina": "lemonade/karina/standee/lemonade-is-ready-hands-on-shorts.jpg",
   "giselle": "lemonade/giselle/pinterest/597501075611029690.jpg",
   "winter": "lemonade/winter/pinterest/237142736625773531.jpg",
   "ningning": "lemonade/ningning/pinterest/180777372539485947.jpg"
  },
- "standeeNote": "Karina: official 'LEMONADE Is Ready' concept photo, thigh-up, face and eyes straight to the lens. Giselle: official 'LEMONADE Is Ready' photo by the vending machine, full-length with feet, purple hair, white top and tie, eyes on the lens; replaces the Genie photo in the black and neon-green outfit so all four come from one shoot. Winter: official 'LEMONADE Is Ready' frame in the black vinyl jacket (fan wallpaper copy, handle on the grass and not on her), cut at the knee, eyes on the lens. Ningning: official 'LEMONADE Is Ready' photo with yellow hair, cut at the hip, aiming a garden hose at the camera with the nozzle just in front of her chin; replaces a photobook scan of dark hair on a dark backdrop so all four come from one shoot.",
+ "standeeNote": "Karina: official 'LEMONADE Is Ready' concept photo in the red leather coat, thigh-up, head tilted back and eyes on the lens, both hands resting on her shorts with every finger visible; cropped from the 4096x2730 landscape original, and replaces the frame whose raised hand was washed out by the explosion. Giselle: official 'LEMONADE Is Ready' photo by the vending machine, full-length with feet, purple hair, white top and tie, eyes on the lens; replaces the Genie photo in the black and neon-green outfit so all four come from one shoot. Winter: official 'LEMONADE Is Ready' frame in the black vinyl jacket (fan wallpaper copy, handle on the grass and not on her), cut at the knee, eyes on the lens. Ningning: official 'LEMONADE Is Ready' photo with yellow hair, cut at the hip, aiming a garden hose at the camera with the nozzle just in front of her chin; replaces a photobook scan of dark hair on a dark backdrop so all four come from one shoot.",
+ "wantedStandee": [
+  {
+   "member": "karina",
+   "file": "lemonade/karina/press/lemonade-is-ready-hands-on-shorts-4096.jpg",
+   "url": "https://static.wikia.nocookie.net/aespa/images/4/47/LEMONADE_Teaser_2_Karina_%281%29.jpg/revision/latest?cb=20260605030745&format=original",
+   "page": "https://aespa.fandom.com/wiki/File:LEMONADE_Teaser_2_Karina_(1).jpg",
+   "what": "Official 'LEMONADE Is Ready' teaser, both hands on her shorts under the green portal; picked, cropped to her (4096x2730)"
+  },
+  {
+   "member": "karina",
+   "file": "lemonade/karina/press/lemonade-is-ready-hands-on-shorts-5472.webp",
+   "url": "https://static.wikia.nocookie.net/kpop/images/f/fb/Aespa_Karina_Lemonade_concept_photo_43.webp/revision/latest?cb=20260520020404&format=original",
+   "page": "https://kpop.fandom.com/wiki/File:Aespa_Karina_Lemonade_concept_photo_43.webp",
+   "what": "The same frame at 5472x3648 (webp); no more detail in the face than the 4096 copy, kept as a spare"
+  }
+ ],
  "folded": true,
  "similarityChecked": true,
  "similarityNote": "Two photos left the Karina list, one left the Giselle list and one left the Winter list (second frames of the same teaser look or the same red-backdrop look); none left the Ningning or group lists. The Ningning list was reordered so the same outfit does not sit side by side."

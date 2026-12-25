@@ -2277,13 +2277,43 @@
   "next-level/winter/pinterest/4594093960883019392.jpg"
  ],
  "standee": {
-  "karina": "black-mamba/karina/pinterest/77053843621256359.jpg",
-  "giselle": "black-mamba/giselle/pinterest/373517362867421613.jpg",
-  "winter": "black-mamba/winter/pinterest/597993656770789582.jpg",
-  "ningning": "black-mamba/group/pinterest/33214115990418691.jpg"
+  "karina": "black-mamba/karina/standee/reveal-full-length-thigh-hires.jpg",
+  "giselle": "black-mamba/giselle/standee/reveal-standing-thigh.jpg",
+  "winter": "black-mamba/winter/standee/reveal-group-solo-hip.jpg",
+  "ningning": "black-mamba/ningning/standee/reveal-1-thigh-native.jpg"
  },
- "standeeNote": "Karina: backstage photo in the crown and black-and-gold teaser costume, square to the camera and cut below the belt; it replaces the official full-length garden photo because a lit flower branch in that one hides one boot and shin. Giselle: official lime-studio teaser, thigh-up, square to the camera with eyes on the lens; unchanged. Winter: backstage photo in the black fringe stage outfit against a plain magenta wall, waist-up, shoulders square, eyes on the lens and no microphone; it replaces the fan-taken stage photo the owner disliked, and every official solo of her is leaning, seated, lying or cut at the arm. Ningning: official neon-garden reveal photo, thigh-up, standing and facing the camera with one hand at her chin; unchanged.",
+ "standeeNote": "All four now come from the official neon-garden reveal shoot of October 2020, in the same outfits. Karina: same reveal photo as before, re-cropped at mid-thigh from the 2000x2997 copy, so the figure is about 1,660 px tall instead of about 1,150. Giselle: official reveal photo, standing, thigh-up, square to the camera with hands clasped; it replaces the lime-studio teaser. Winter: cropped from the official standing group reveal photo, because each of her solo garden photos has her arms raised or is a face close-up; she is alone in the crop, facing the camera, cut at the hip just above two glowing feather props, with both hands running off the bottom edge, and the figure is only about 800 px tall. reveal-group-solo-thigh.jpg beside it is the same crop down to the thighs, about 1,000 px, with the props in front of her hem. Ningning: the owner's reference photo, taken from the official 2997x2000 file, because the 2997x3996 Pinterest copy is an enlargement of it with less detail.",
  "folded": true,
  "similarityChecked": true,
- "similarityNote": "One near-duplicate left the Winter list (8 to 7); Karina (8), Giselle (7), Ningning (8) and group (5) lost nothing. Every list was reordered so the same outfit or backdrop does not sit side by side where that can be avoided."
+ "similarityNote": "One near-duplicate left the Winter list (8 to 7); Karina (8), Giselle (7), Ningning (8) and group (5) lost nothing. Every list was reordered so the same outfit or backdrop does not sit side by side where that can be avoided.",
+ "wantedStandee": [
+  {
+   "member": "karina",
+   "file": "black-mamba/karina/press/Karina_Reveal_Photo_full-length_2000x2997.jpg",
+   "url": "https://0.soompi.io/wp-content/uploads/2020/10/27081741/karina-2.jpeg",
+   "page": "https://www.soompi.com/article/1433733wpp/watch-sm",
+   "what": "Official full-length garden reveal photo, 2000x2997; larger copy of Karina_Reveal_Photo__2_.jpg."
+  },
+  {
+   "member": "giselle",
+   "file": "black-mamba/giselle/press/Giselle_Reveal_Photo_standing_2048x1367.jpg",
+   "url": "https://0.soompi.io/wp-content/uploads/2020/10/29081047/Giselle-5.jpg",
+   "page": "https://www.soompi.com/article/1433733wpp/watch-sm",
+   "what": "Official garden reveal photo, standing, thigh-up, landscape 2048x1367; largest copy found."
+  },
+  {
+   "member": "winter",
+   "file": "black-mamba/winter/press/aespa_Group_Reveal_Photo_standing_2997x2000.png",
+   "url": "https://static.wikia.nocookie.net/kpop/images/0/0a/Aespa_group_reveal_photo_%282%29.png/revision/latest?cb=20201030150428&format=original",
+   "page": "https://kpop.fandom.com/wiki/File:Aespa_group_reveal_photo_(2).png",
+   "what": "Official standing group garden reveal photo, 2997x2000 PNG; Winter is second from the left."
+  },
+  {
+   "member": "ningning",
+   "file": "black-mamba/ningning/press/Ningning_Reveal_Photo__1_.jpg",
+   "url": "https://static.wikia.nocookie.net/aespa/images/6/6c/Ningning_Reveal_Photo_%281%29.jpg/revision/latest?cb=20201028150121&format=original",
+   "page": "https://aespa.fandom.com/wiki/File:Ningning_Reveal_Photo_(1).jpg",
+   "what": "Official garden reveal photo, landscape 2997x2000; native original of the owner's reference pin."
+  }
+ ]
 }

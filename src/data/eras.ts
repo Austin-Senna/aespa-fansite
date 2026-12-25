@@ -26,9 +26,9 @@ const BASE_ERAS: Era[] = [
       sources: [src('Wikipedia, aespa discography', 'https://en.wikipedia.org/wiki/Aespa_discography')] },
     membersEra: true },
   { slug: 'next-level', tier: 'era', title: 'Next Level', shortTitle: 'Next Level', releaseDate: '2021-05-17', year: '2021', type: 'digital single',
-    kicker: 'The road into KWANGYA.', concept: 'painted worlds, a chrome motorcycle, a gold ring',
-    theme: { a: '#D9762B', b: '#3B1D6E', glow: '#FFD36B', ink: '#F3EFE6', mode: 0 },
-    look: { face: 'racing', fill: 'silver', pattern: 'dunes', frame: 'cut', hero: 'banner', shelf: true },
+    kicker: 'The road into KWANGYA.', concept: 'painted worlds, a gold ring',
+    theme: { a: '#2A1248', b: '#B8447F', glow: '#E8C15A', ink: '#F3EFE6', mode: 0 },
+    look: { face: 'racing', fill: 'silver', pattern: 'dusk', frame: 'cut', hero: 'banner', shelf: true },
     spotify: { album: '2CzbrboOLzeRoaaH1N5K0N', tracks: [{ id: '2zrhoHlFKxFTRF5aMyxMoQ', title: 'Next Level' }] },
     story: { loreStatus: 'season-1', text: [
       'SM called Next Level a sequel to Black Mamba, set after the connection to the æ was cut off. The members travel into the wilderness of KWANGYA to find the Black Mamba.',
@@ -149,7 +149,7 @@ const BASE_ERAS: Era[] = [
       sources: [src('Bandwagon, ATTITUDE', 'https://www.bandwagon.asia/articles/aespa-exude-attitude-for-kill-blue-anime-theme-song-listen')] },
     membersEra: true },
   { slug: 'lemonade', tier: 'era', title: 'LEMONADE', shortTitle: 'Lemonade', releaseDate: '2026-05-29', year: '2026', type: '2nd full album',
-    kicker: 'Second full album. WDA first, then Lemonade.', concept: 'crashed yellow car, slime, blue sky',
+    kicker: 'Second full album. WDA first, then Lemonade.', concept: 'iced lemonade, slime cans, blue sky',
     theme: { a: '#2B8FE0', b: '#F7E21A', glow: '#7CFF3B', ink: '#1A1A1E', mode: 3 },
     look: { face: 'modak', fill: 'ink', pattern: 'syrup', frame: 'sticker', hero: 'center', shelf: true },
     spotify: { album: '1GjT1mri5wvJAYZ3rnZamk', tracks: [{ id: '6vjt2smGK75oc9r2OGFfgp', title: 'LEMONADE' }, { id: '6QkyFjUMmncXzu6oSWKwHQ', title: 'WDA (Whole Different Animal) feat. G-DRAGON' }] },
@@ -192,3 +192,5 @@ export const ERAS: Era[] = BASE_ERAS.map(e => { const c = copyFor(e.slug); retur
 export const SHOWN_ERAS: Era[] = ERAS.filter(e => e.tier === 'era');
 // Next shown era; one that is not shown points at the next shown one after it.
 export function nextEra(slug: string): Era { const i = ERAS.findIndex(e => e.slug === slug); const after = SHOWN_ERAS.find(e => ERAS.indexOf(e) > i); return after ?? SHOWN_ERAS[0]; }
+// The way back along the same chain, wrapping the same way.
+export function prevEra(slug: string): Era { const i = ERAS.findIndex(e => e.slug === slug); const before = SHOWN_ERAS.findLast(e => ERAS.indexOf(e) < i); return before ?? SHOWN_ERAS[SHOWN_ERAS.length - 1]; }

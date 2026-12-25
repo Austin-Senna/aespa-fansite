@@ -7,9 +7,14 @@
     "width": 645,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3268,
+     "y": 0.1121,
+     "side": 0.3311
+    },
     "from": "black-mamba/karina/standee/reveal-full-length-thigh-hires.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://www.soompi.com/article/1433733wpp/watch-sm"
    },
    "giselle": {
     "src": "cutouts/black-mamba/giselle.webp",
@@ -17,9 +22,14 @@
     "width": 579,
     "height": 1201,
     "cutBottom": true,
+    "head": {
+     "x": 0.3483,
+     "y": 0.1699,
+     "side": 0.3229
+    },
     "from": "black-mamba/giselle/standee/reveal-standing-thigh.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://www.soompi.com/article/1433733wpp/watch-sm"
    },
    "winter": {
     "src": "cutouts/black-mamba/winter.webp",
@@ -27,9 +37,14 @@
     "width": 447,
     "height": 799,
     "cutBottom": true,
+    "head": {
+     "x": 0.3906,
+     "y": 0.0999,
+     "side": 0.3136
+    },
     "from": "black-mamba/winter/standee/reveal-group-solo-hip.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://kpop.fandom.com/wiki/File:Aespa_group_reveal_photo_(2).png"
    },
    "ningning": {
     "src": "cutouts/black-mamba/ningning.webp",
@@ -37,9 +52,14 @@
     "width": 859,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3624,
+     "y": 0.2121,
+     "side": 0.3195
+    },
     "from": "black-mamba/ningning/standee/reveal-1-thigh-native.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/File:Ningning_Reveal_Photo_(1).jpg"
    }
   },
   "next-level": {
@@ -49,9 +69,14 @@
     "width": 1165,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2836,
+     "y": 0.3385,
+     "side": 0.3436
+    },
     "from": "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery"
    },
    "giselle": {
     "src": "cutouts/next-level/giselle.webp",
@@ -59,9 +84,14 @@
     "width": 974,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.282,
+     "y": 0.3197,
+     "side": 0.3261
+    },
     "from": "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery"
    },
    "winter": {
     "src": "cutouts/next-level/winter.webp",
@@ -69,9 +99,14 @@
     "width": 787,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2663,
+     "y": 0.2765,
+     "side": 0.316
+    },
     "from": "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery"
    },
    "ningning": {
     "src": "cutouts/next-level/ningning.webp",
@@ -79,9 +114,14 @@
     "width": 1131,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.32,
+     "y": 0.2296,
+     "side": 0.2902
+    },
     "from": "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Next_Level/Gallery"
    }
   },
   "savage": {
@@ -91,9 +131,14 @@
     "width": 811,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2239,
+     "y": 0.0932,
+     "side": 0.267
+    },
     "from": "savage/karina/press/aespa_savage_teaser_sky_set_karina.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Savage/Gallery"
    },
    "giselle": {
     "src": "cutouts/savage/giselle.webp",
@@ -101,9 +146,14 @@
     "width": 1030,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2723,
+     "y": 0.1698,
+     "side": 0.4242
+    },
     "from": "savage/giselle/press/aespa_savage_teaser_sky_set_giselle.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Savage/Gallery"
    },
    "winter": {
     "src": "cutouts/savage/winter.webp",
@@ -111,9 +161,14 @@
     "width": 851,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2194,
+     "y": 0.2664,
+     "side": 0.4243
+    },
     "from": "savage/winter/press/aespa_savage_teaser_sky_set_winter.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Savage/Gallery"
    },
    "ningning": {
     "src": "cutouts/savage/ningning.webp",
@@ -121,9 +176,14 @@
     "width": 885,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.1155,
+     "y": 0.2859,
+     "side": 0.4042
+    },
     "from": "savage/ningning/press/aespa_savage_teaser_sky_set_ningning.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Savage/Gallery"
    }
   },
   "dreams-come-true": {
@@ -133,6 +193,11 @@
     "width": 522,
     "height": 1348,
     "cutBottom": true,
+    "head": {
+     "x": 0.394,
+     "y": 0.217,
+     "side": 0.3792
+    },
     "from": "dreams-come-true/karina/pinterest/650348002449256669.jpg",
     "credit": "pinterest:lyzee_00",
     "pageUrl": "https://www.pinterest.com/pin/650348002449256669/"
@@ -143,6 +208,11 @@
     "width": 884,
     "height": 1079,
     "cutBottom": true,
+    "head": {
+     "x": 0.2804,
+     "y": 0.1446,
+     "side": 0.2728
+    },
     "from": "dreams-come-true/giselle/pinterest/93942342227061963.jpg",
     "credit": "pinterest:nealain8",
     "pageUrl": "https://www.pinterest.com/pin/93942342227061963/"
@@ -153,6 +223,11 @@
     "width": 780,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2599,
+     "y": 0.2366,
+     "side": 0.3674
+    },
     "from": "dreams-come-true/winter/pinterest/730709108321355784.jpg",
     "credit": "pinterest:lavenderheish",
     "pageUrl": "https://www.pinterest.com/pin/730709108321355784/"
@@ -165,6 +240,11 @@
     "width": 685,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2627,
+     "y": 0.1707,
+     "side": 0.3046
+    },
     "from": "girls/karina/press/Karina-4.jpg",
     "credit": "SM Entertainment, via soompi.com",
     "pageUrl": "https://www.soompi.com/article/1532898wpp/watch-aespas-winter-transforms-into-a-game-character-in-exciting-1st-teasers-for-girls"
@@ -175,6 +255,11 @@
     "width": 660,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2407,
+     "y": 0.1435,
+     "side": 0.2465
+    },
     "from": "girls/giselle/press/Giselle-22.jpg",
     "credit": "SM Entertainment, via soompi.com",
     "pageUrl": "https://www.soompi.com/article/1532898wpp/watch-aespas-winter-transforms-into-a-game-character-in-exciting-1st-teasers-for-girls"
@@ -182,12 +267,17 @@
    "winter": {
     "src": "cutouts/girls/winter.webp",
     "face": "cutouts/girls/winter-face.webp",
-    "width": 694,
-    "height": 1150,
-    "cutBottom": false,
-    "from": "girls/winter/pinterest/615867317818057039.jpg",
-    "credit": "pinterest:imyouralanaaa",
-    "pageUrl": "https://www.pinterest.com/pin/615867317818057039/"
+    "width": 847,
+    "height": 1146,
+    "cutBottom": true,
+    "head": {
+     "x": 0.2735,
+     "y": 0.2139,
+     "side": 0.3604
+    },
+    "from": "girls/winter/standee/group-concept-2-winter.jpg",
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/Girls/Gallery"
    },
    "ningning": {
     "src": "cutouts/girls/ningning.webp",
@@ -195,6 +285,11 @@
     "width": 586,
     "height": 1062,
     "cutBottom": true,
+    "head": {
+     "x": 0.3542,
+     "y": 0.2007,
+     "side": 0.3201
+    },
     "from": "girls/ningning/pinterest/673780794286946390.jpg",
     "credit": "Pinterest",
     "pageUrl": "https://www.pinterest.com/pin/673780794286946390/"
@@ -207,9 +302,14 @@
     "width": 1350,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.336,
+     "y": 0.1214,
+     "side": 0.2311
+    },
     "from": "my-world/karina/press/Karina-1-2.jpeg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1580477wpp/watch-aespa-drops-exciting-1st-comeback-teasers-for-my-world"
    },
    "giselle": {
     "src": "cutouts/my-world/giselle.webp",
@@ -217,9 +317,14 @@
     "width": 1338,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.1651,
+     "y": 0.1728,
+     "side": 0.2846
+    },
     "from": "my-world/giselle/press/Giselle-1-2.jpeg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1580477wpp/watch-aespa-drops-exciting-1st-comeback-teasers-for-my-world"
    },
    "winter": {
     "src": "cutouts/my-world/winter.webp",
@@ -227,9 +332,14 @@
     "width": 1095,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3553,
+     "y": 0.1777,
+     "side": 0.2636
+    },
     "from": "my-world/winter/standee/Winter-3-2-hip.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://www.soompi.com/article/1580477wpp/watch-aespa-drops-exciting-1st-comeback-teasers-for-my-world"
    },
    "ningning": {
     "src": "cutouts/my-world/ningning.webp",
@@ -237,9 +347,14 @@
     "width": 946,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2185,
+     "y": 0.2418,
+     "side": 0.3549
+    },
     "from": "my-world/ningning/press/Ningning-2-4.jpeg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1580477wpp/watch-aespa-drops-exciting-1st-comeback-teasers-for-my-world"
    }
   },
   "better-things": {
@@ -249,6 +364,11 @@
     "width": 861,
     "height": 1213,
     "cutBottom": true,
+    "head": {
+     "x": 0.3824,
+     "y": 0.1415,
+     "side": 0.2253
+    },
     "from": "better-things/karina/pinterest/973340538200892165.jpg",
     "credit": "pinterest:milenaimaeva9",
     "pageUrl": "https://www.pinterest.com/pin/973340538200892165/"
@@ -259,6 +379,11 @@
     "width": 597,
     "height": 1168,
     "cutBottom": true,
+    "head": {
+     "x": 0.3433,
+     "y": 0.2008,
+     "side": 0.3705
+    },
     "from": "better-things/giselle/pinterest/587719820150122659.jpg",
     "credit": "pinterest:KLYST_EW",
     "pageUrl": "https://www.pinterest.com/pin/587719820150122659/"
@@ -269,6 +394,11 @@
     "width": 500,
     "height": 1382,
     "cutBottom": false,
+    "head": {
+     "x": 0.3816,
+     "y": 0.0826,
+     "side": 0.2328
+    },
     "from": "better-things/karina/pinterest/490751690663824791.jpg",
     "credit": "pinterest:SylvyRenee",
     "pageUrl": "https://www.pinterest.com/pin/490751690663824791/"
@@ -279,6 +409,11 @@
     "width": 349,
     "height": 819,
     "cutBottom": false,
+    "head": {
+     "x": 0.3622,
+     "y": 0.1379,
+     "side": 0.2137
+    },
     "from": "better-things/ningning/pinterest/245235142204531025.jpg",
     "credit": "Pinterest",
     "pageUrl": "https://www.pinterest.com/pin/245235142204531025/"
@@ -291,6 +426,11 @@
     "width": 543,
     "height": 1038,
     "cutBottom": true,
+    "head": {
+     "x": 0.3658,
+     "y": 0.21,
+     "side": 0.3063
+    },
     "from": "drama/karina/pinterest/649644315025357562.jpg",
     "credit": "pinterest:mariajoseseguranieto",
     "pageUrl": "https://www.pinterest.com/pin/649644315025357562/"
@@ -301,6 +441,11 @@
     "width": 958,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3734,
+     "y": 0.2608,
+     "side": 0.4024
+    },
     "from": "drama/giselle/press/Giselle_Drama_Concept_Photo_6.jpeg",
     "credit": "SM Entertainment, via aespa.fandom.com",
     "pageUrl": "https://aespa.fandom.com/wiki/File:Giselle_Drama_Concept_Photo_6.jpeg"
@@ -311,6 +456,11 @@
     "width": 739,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3398,
+     "y": 0.2267,
+     "side": 0.3358
+    },
     "from": "drama/group/pinterest/952441021188202956.webp",
     "credit": "pinterest:sp4rkverse_",
     "pageUrl": "https://www.pinterest.com/pin/952441021188202956/"
@@ -321,6 +471,11 @@
     "width": 530,
     "height": 1486,
     "cutBottom": false,
+    "head": {
+     "x": 0.4437,
+     "y": 0.1583,
+     "side": 0.2322
+    },
     "from": "drama/ningning/pinterest/605874956162437441.jpg",
     "credit": "pinterest:OnionyBeomgyu",
     "pageUrl": "https://www.pinterest.com/pin/605874956162437441/"
@@ -333,9 +488,14 @@
     "width": 643,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.106,
+     "y": 0.1505,
+     "side": 0.324
+    },
     "from": "armageddon/karina/press/Armageddon_MY_Power_-_Karina_5.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Karina_5.jpg"
    },
    "giselle": {
     "src": "cutouts/armageddon/giselle.webp",
@@ -343,9 +503,14 @@
     "width": 802,
     "height": 1212,
     "cutBottom": true,
+    "head": {
+     "x": 0.1723,
+     "y": 0.0828,
+     "side": 0.2183
+    },
     "from": "armageddon/giselle/standee/Armageddon_MY_Power_-_Giselle_7_thigh-up.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Giselle_7.jpg"
    },
    "winter": {
     "src": "cutouts/armageddon/winter.webp",
@@ -353,19 +518,29 @@
     "width": 802,
     "height": 1220,
     "cutBottom": true,
+    "head": {
+     "x": 0.4262,
+     "y": 0.1906,
+     "side": 0.2262
+    },
     "from": "armageddon/winter/standee/Armageddon_MY_Power_-_Winter_7_thigh-up.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Winter_7.jpg"
    },
    "ningning": {
     "src": "cutouts/armageddon/ningning.webp",
     "face": "cutouts/armageddon/ningning-face.webp",
-    "width": 522,
+    "width": 880,
     "height": 1600,
-    "cutBottom": false,
-    "from": "armageddon/ningning/standee/Armageddon_MY_Power_-_Group_3_ningning.jpg",
-    "credit": null,
-    "pageUrl": null
+    "cutBottom": true,
+    "head": {
+     "x": 0.396,
+     "y": 0.2014,
+     "side": 0.2719
+    },
+    "from": "armageddon/ningning/standee/Armageddon_MY_Power_-_Group_2_ningning_thigh-up.jpg",
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Group_2.jpg"
    }
   },
   "whiplash": {
@@ -375,9 +550,14 @@
     "width": 1065,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2658,
+     "y": 0.2411,
+     "side": 0.3001
+    },
     "from": "whiplash/karina/standee/concept-photo-6-crop.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://kpop.fandom.com/wiki/File:Aespa_Karina_Whiplash_concept_photo_6.png"
    },
    "giselle": {
     "src": "cutouts/whiplash/giselle.webp",
@@ -385,9 +565,14 @@
     "width": 557,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.366,
+     "y": 0.2408,
+     "side": 0.3375
+    },
     "from": "whiplash/giselle/press/Aespa_Giselle_Whiplash_concept_photo_7.png",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://kpop.fandom.com/wiki/File:Aespa_Giselle_Whiplash_concept_photo_7.png"
    },
    "winter": {
     "src": "cutouts/whiplash/winter.webp",
@@ -395,9 +580,14 @@
     "width": 772,
     "height": 1117,
     "cutBottom": true,
+    "head": {
+     "x": 0.4197,
+     "y": 0.2319,
+     "side": 0.2741
+    },
     "from": "whiplash/winter/standee/concept-photo-15-hip.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://kpop.fandom.com/wiki/File:Aespa_Winter_Whiplash_concept_photo_15.png"
    },
    "ningning": {
     "src": "cutouts/whiplash/ningning.webp",
@@ -405,8 +595,13 @@
     "width": 1256,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2533,
+     "y": 0.2094,
+     "side": 0.2726
+    },
     "from": "whiplash/ningning/standee/concept-photo-7-hip.jpg",
-    "credit": null,
+    "credit": "SM Entertainment",
     "pageUrl": null
    }
   },
@@ -417,6 +612,11 @@
     "width": 867,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2219,
+     "y": 0.2519,
+     "side": 0.3025
+    },
     "from": "dirty-work/karina/pinterest/385198574399904625.jpg",
     "credit": "pinterest:liadadamos",
     "pageUrl": "https://www.pinterest.com/pin/385198574399904625/"
@@ -427,6 +627,11 @@
     "width": 715,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3437,
+     "y": 0.2751,
+     "side": 0.3358
+    },
     "from": "dirty-work/giselle/pinterest/869757746828481821.jpg",
     "credit": "pinterest:ngonzalez0092",
     "pageUrl": "https://www.pinterest.com/pin/869757746828481821/"
@@ -437,6 +642,11 @@
     "width": 961,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3687,
+     "y": 0.1792,
+     "side": 0.2611
+    },
     "from": "dirty-work/group/pinterest/306878162130303113.jpg",
     "credit": "pinterest:viswaambalavana",
     "pageUrl": "https://www.pinterest.com/pin/306878162130303113/"
@@ -447,6 +657,11 @@
     "width": 648,
     "height": 1086,
     "cutBottom": false,
+    "head": {
+     "x": 0.3586,
+     "y": 0.1518,
+     "side": 0.1479
+    },
     "from": "dirty-work/giselle/pinterest/217298750766221928.jpg",
     "credit": "pinterest:emmywxo",
     "pageUrl": "https://www.pinterest.com/pin/217298750766221928/"
@@ -459,9 +674,14 @@
     "width": 935,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.4091,
+     "y": 0.1068,
+     "side": 0.2538
+    },
     "from": "rich-man/karina/press/karina-13.jpeg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man"
    },
    "giselle": {
     "src": "cutouts/rich-man/giselle.webp",
@@ -469,9 +689,14 @@
     "width": 955,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3802,
+     "y": 0.1976,
+     "side": 0.2757
+    },
     "from": "rich-man/giselle/press/Giselle-5.jpeg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man"
    },
    "winter": {
     "src": "cutouts/rich-man/winter.webp",
@@ -479,9 +704,14 @@
     "width": 1077,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.1539,
+     "y": 0.1392,
+     "side": 0.2052
+    },
     "from": "rich-man/winter/press/Winter-4.jpeg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man"
    },
    "ningning": {
     "src": "cutouts/rich-man/ningning.webp",
@@ -489,21 +719,31 @@
     "width": 1029,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3058,
+     "y": 0.2203,
+     "side": 0.2752
+    },
     "from": "rich-man/ningning/press/ningning-15.jpeg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment, via soompi.com",
+    "pageUrl": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man"
    }
   },
   "lemonade": {
    "karina": {
     "src": "cutouts/lemonade/karina.webp",
     "face": "cutouts/lemonade/karina-face.webp",
-    "width": 874,
+    "width": 830,
     "height": 1600,
     "cutBottom": true,
-    "from": "lemonade/karina/pinterest/664351382574069276.jpg",
-    "credit": "Pinterest",
-    "pageUrl": "https://www.pinterest.com/pin/664351382574069276/"
+    "head": {
+     "x": 0.1577,
+     "y": 0.0481,
+     "side": 0.2726
+    },
+    "from": "lemonade/karina/standee/lemonade-is-ready-hands-on-shorts.jpg",
+    "credit": "SM Entertainment",
+    "pageUrl": "https://aespa.fandom.com/wiki/File:LEMONADE_Teaser_2_Karina_(1).jpg"
    },
    "giselle": {
     "src": "cutouts/lemonade/giselle.webp",
@@ -511,8 +751,13 @@
     "width": 404,
     "height": 1367,
     "cutBottom": false,
+    "head": {
+     "x": 0.1822,
+     "y": 0.106,
+     "side": 0.2458
+    },
     "from": "lemonade/giselle/pinterest/597501075611029690.jpg",
-    "credit": "Pinterest",
+    "credit": "pinterest:itzhypeboy",
     "pageUrl": "https://www.pinterest.com/pin/597501075611029690/"
    },
    "winter": {
@@ -521,8 +766,13 @@
     "width": 681,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.4914,
+     "y": 0.6196,
+     "side": 0.2353
+    },
     "from": "lemonade/winter/pinterest/237142736625773531.jpg",
-    "credit": "Pinterest",
+    "credit": "pinterest:mixplit_1974",
     "pageUrl": "https://www.pinterest.com/pin/237142736625773531/"
    },
    "ningning": {
@@ -531,8 +781,13 @@
     "width": 1131,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.116,
+     "y": 0.2242,
+     "side": 0.2174
+    },
     "from": "lemonade/ningning/pinterest/180777372539485947.jpg",
-    "credit": "Pinterest",
+    "credit": "pinterest:chocojaychip",
     "pageUrl": "https://www.pinterest.com/pin/180777372539485947/"
    }
   },
@@ -543,9 +798,14 @@
     "width": 595,
     "height": 1600,
     "cutBottom": false,
+    "head": {
+     "x": 0.3285,
+     "y": 0.1528,
+     "side": 0.2541
+    },
     "from": "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://www.aespaclub.com/41358/"
    },
    "giselle": {
     "src": "cutouts/kiss-n-tell/giselle.webp",
@@ -553,9 +813,14 @@
     "width": 627,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.2965,
+     "y": 0.0933,
+     "side": 0.2238
+    },
     "from": "kiss-n-tell/giselle/press/kiss-n-tell-mv-teaser-image-1-giselle-fireworks-full.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://www.aespaclub.com/41364/"
    },
    "winter": {
     "src": "cutouts/kiss-n-tell/winter.webp",
@@ -563,9 +828,14 @@
     "width": 783,
     "height": 1600,
     "cutBottom": false,
+    "head": {
+     "x": 0.2935,
+     "y": 0.1425,
+     "side": 0.1793
+    },
     "from": "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://www.aespaclub.com/41356/"
    },
    "ningning": {
     "src": "cutouts/kiss-n-tell/ningning.webp",
@@ -573,9 +843,14 @@
     "width": 476,
     "height": 1600,
     "cutBottom": true,
+    "head": {
+     "x": 0.3256,
+     "y": 0.1045,
+     "side": 0.3011
+    },
     "from": "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg",
-    "credit": null,
-    "pageUrl": null
+    "credit": "SM Entertainment",
+    "pageUrl": "https://www.aespaclub.com/41362/"
    }
   }
  },

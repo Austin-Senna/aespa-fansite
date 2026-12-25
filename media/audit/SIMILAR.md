@@ -2,7 +2,7 @@
 
 You are checking the final photo galleries of one release page on an aespa fan site. The site owner looked at a gallery and said the first four photos were "basically duplicates": two frames of the same member in the same black and gold jacket on the same dark stage, then two frames of her in the same white dress on the same blue stage. They were different photographs, taken seconds apart. To a visitor they are the same picture twice. Your job is to make sure no gallery on this page does that.
 
-You are given a release slug, written `<slug>` below. Edit only `/Users/austinsenna/work/winter-fansite/media/audit/<slug>.json`. Put scratch files only in a new folder `/private/tmp/claude-501/s/475899701333/scratchpad/similar/<slug>/`. Photo paths in the file are relative to `/Users/austinsenna/work/winter-fansite/media/raw/`. Python with Pillow is at `/Users/austinsenna/work/winter-fansite/media/tools/.venv/bin/python3`; run it with `-I`.
+You are given a release slug, written `<slug>` below. Edit only `media/audit/<slug>.json`. Put scratch files only in a new folder `<scratch>/similar/<slug>/`. Photo paths in the file are relative to `media/raw/`. Python with Pillow is at `media/tools/.venv/bin/python3`; run it with `-I`.
 
 ## What counts as too similar
 
@@ -20,7 +20,7 @@ The four featured portraits are meant to match each other across members; that i
 4. Do not add photos. A shorter gallery of clearly different photos is the goal; a list of three is fine.
 5. Add a top-level `"similarityChecked": true` and a `"similarityNote"`: one or two plain sentences saying how many photos left each list.
 
-Then run a script that confirms the file still parses, every `keep` and `featured` path exists on disk, no path is in both `keep` and `reject`, and every non-null featured member portrait is still first in that member's list if it was in the list before. Save the final sheets as `/private/tmp/claude-501/s/475899701333/scratchpad/similar/<slug>/final-<list>.jpg`.
+Then run a script that confirms the file still parses, every `keep` and `featured` path exists on disk, no path is in both `keep` and `reject`, and every non-null featured member portrait is still first in that member's list if it was in the list before. Save the final sheets as `<scratch>/similar/<slug>/final-<list>.jpg`.
 
 ## Report
 

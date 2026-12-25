@@ -1632,13 +1632,85 @@
     "next-level/ningning/pinterest/440930619791428234.jpg"
   ],
   "standee": {
-    "karina": "armageddon/karina/pinterest/310818811807205625.jpg",
-    "giselle": "armageddon/giselle/pinterest/578642252155956912.jpg",
-    "winter": "armageddon/winter/pinterest/851180398352780580.jpg",
-    "ningning": "armageddon/ningning/pinterest/23995810509390993.jpg"
+    "karina": "armageddon/karina/press/Armageddon_MY_Power_-_Karina_5.jpg",
+    "giselle": "armageddon/giselle/standee/Armageddon_MY_Power_-_Giselle_7_thigh-up.jpg",
+    "winter": "armageddon/winter/standee/Armageddon_MY_Power_-_Winter_7_thigh-up.jpg",
+    "ningning": "armageddon/ningning/standee/Armageddon_MY_Power_-_Group_2_ningning_thigh-up.jpg"
   },
-  "standeeNote": "Karina: scan of an official MY Power photobook photo, full-length with feet, facing the lens on a plain grey backdrop; replaces a pose with her chin raised and a hand at her chin. Giselle: kept, the official MY Power photo, full-length and facing the lens. Winter: kept, the official Supernova photo, thigh-up, body square to the camera, eyes to the lens. Ningning: official teaser photo, full-length with feet, square to the camera with her hands at her hips; replaces a full-length photo with her chin lifted and body slightly angled.",
+  "standeeNote": "All four are now official MY Power teaser photos (May 2024), from full-size originals. Karina: solo on the grey backdrop, off-the-shoulder jacket and laced shorts, thigh-up, eyes to the lens; replaces a washed-out photobook scan. Giselle: the same photo as before from the 2000x3000 original, cropped at the thigh so the feet that faded into the white platform are gone and the framing matches the others. Winter: the platform photo in the dark hooded jacket and ash hair, body square to the camera, one hand on her hood, cropped at the thigh because she is kneeling; hair falls partly over one eye; replaces the Supernova photo in a different outfit. Ningning: platinum hair in the hood, laced corset and grey skirt, thigh-up, eyes to the lens, one hand on her hip and the other hanging at her side, cropped from the far left of the backlit MY Power group photo no. 2; replaces the crop from group photo no. 4, where neither hand could be seen. The photo is a little soft and grainy because the focus was on Winter. The cut-out has hand repairs (Giselle's sleeve removed at the right edge, white floor removed around the lowered hand, nail tips and hood threads restored) and a light levels lift, so it must not be re-cut by the model alone.",
   "folded": true,
   "similarityChecked": true,
-  "similarityNote": "Two photos left Karina's list and two left Ningning's, each a second frame of an outfit and set already shown; Giselle, Winter and group lost none. Winter and group were reordered so matching outfits and backdrops are not side by side."
+  "similarityNote": "Two photos left Karina's list and two left Ningning's, each a second frame of an outfit and set already shown; Giselle, Winter and group lost none. Winter and group were reordered so matching outfits and backdrops are not side by side.",
+  "wantedStandee": [
+    {
+      "member": "karina",
+      "file": "armageddon/karina/press/Armageddon_MY_Power_-_Karina_5.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/2/2a/Armageddon_MY_Power_-_Karina_5.jpg/revision/latest?cb=20240522183931&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Karina_5.jpg",
+      "what": "Official MY Power teaser, solo, thigh-up on grey; picked (2000x3000)"
+    },
+    {
+      "member": "giselle",
+      "file": "armageddon/giselle/press/Armageddon_MY_Power_-_Giselle_7.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/0/04/Armageddon_MY_Power_-_Giselle_7.jpg/revision/latest?cb=20240522183757&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Giselle_7.jpg",
+      "what": "Official MY Power teaser, solo, full-length on the white platform; original of the earlier pick, cropped at the thigh for the standee (2000x3000)"
+    },
+    {
+      "member": "giselle",
+      "file": "armageddon/giselle/press/Armageddon_MY_Power_-_Giselle_1.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/d/d0/Armageddon_MY_Power_-_Giselle_1.jpg/revision/latest?cb=20240522183717&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Giselle_1.jpg",
+      "what": "Official MY Power teaser, solo, thigh-up with arms behind her head, light ring behind; alternate (3000x2000)"
+    },
+    {
+      "member": "winter",
+      "file": "armageddon/winter/press/Armageddon_MY_Power_-_Winter_7.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/e/e0/Armageddon_MY_Power_-_Winter_7.jpg/revision/latest?cb=20240522184057&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Winter_7.jpg",
+      "what": "Official MY Power teaser, solo, kneeling on the white platform, hand on her hood; cropped at the thigh for the standee (2000x3000)"
+    },
+    {
+      "member": "winter",
+      "file": "armageddon/winter/press/Armageddon_MY_Power_-_Winter_3.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/a/af/Armageddon_MY_Power_-_Winter_3.jpg/revision/latest?cb=20240522184047&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Winter_3.jpg",
+      "what": "Official MY Power teaser, solo, thigh-up leaning forward, light ring passes behind her hair; alternate (2000x3000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/ningning/press/Armageddon_MY_Power_-_Ningning_5.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/8/8f/Armageddon_MY_Power_-_Ningning_5.jpg/revision/latest?cb=20240522184026&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Ningning_5.jpg",
+      "what": "Official MY Power teaser, solo, chest-up in the black hood on grey; alternate, closer than the other three (2000x3000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/group/press/Armageddon_MY_Power_-_Group_4.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/6/61/Armageddon_MY_Power_-_Group_4.jpg/revision/latest?cb=20240522183845&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Group_4.jpg",
+      "what": "Official MY Power teaser, all four on the grey backdrop, Ningning thigh-up at the far left but with neither hand visible; earlier pick, now an alternate (3000x2000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/group/press/Armageddon_MY_Power_-_Group_2.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/c/c9/Armageddon_MY_Power_-_Group_2.jpg/revision/latest?cb=20240522185337&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Group_2.jpg",
+      "what": "Official MY Power teaser, all four backlit on black, Ningning clear of the others at the far left with both hands visible, in slightly soft focus; cropped to her for the standee (3000x2000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/ningning/press/Armageddon_Superbeing_Ningning_2.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/b/b3/Armageddon_Superbeing_Ningning_2.jpg/revision/latest?cb=20240507173921&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_Superbeing_Ningning_2.jpg",
+      "what": "Official Superbeing teaser, solo, dark hair, thigh-up on white with both hands visible; dark-haired alternate (2000x3000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/ningning/press/Armageddon_Launch_Code_-_Ningning_2.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/3/3b/Armageddon_Launch_Code_-_Ningning_2.jpg/revision/latest?cb=20240503181531&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_Launch_Code_-_Ningning_2.jpg",
+      "what": "Official Launch Code teaser, solo, dark braids, thigh-up at night, leaning on a pole, left elbow clipped; considered, not used (2000x3000)"
+    }
+  ]
 }

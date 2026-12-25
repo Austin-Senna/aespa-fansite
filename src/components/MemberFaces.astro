@@ -3,15 +3,15 @@
 import { MEMBERS } from '@/data/members';
 import { faceFor, selectEras } from '@/lib/select-data';
 import { selectUrl } from '@/lib/era-select';
-interface Props { current?: string }
-const { current } = Astro.props;
+interface Props { current?: string; member?: string } // the era page or the member page the bar is on
+const { current, member } = Astro.props;
 const eras = await selectEras();
 const here = eras.find(e => e.slug === current);
 const items = MEMBERS.map(m => ({ slug: m.slug, name: m.name, face: faceFor(eras, m.slug, current), href: selectUrl(import.meta.env.BASE_URL, m.slug, here?.photos[m.slug] ? here.slug : undefined) }));
 ---
 <nav class="faces" aria-label="Members">
   {items.map(m => (
-    <a href={m.href} aria-label={m.name} data-select-member={m.slug}>
+    <a href={m.href} aria-label={m.name} data-select-member={m.slug} aria-current={m.slug === member ? 'true' : undefined}>
       <span class="face">{m.face && <img src={m.face.src} style={m.face.crop} alt="" referrerpolicy="no-referrer" onerror="this.remove()" />}</span>
       <span class="name" aria-hidden="true">{m.name}</span>
     </a>
@@ -22,7 +22,8 @@ const items = MEMBERS.map(m => ({ slug: m.slug, name: m.name, face: faceFor(eras
   .faces a{display:flex;align-items:center;gap:8px;min-width:44px;min-height:44px;justify-content:center;color:inherit;text-decoration:none;border-radius:22px}
   .face{position:relative;flex:none;width:36px;height:36px;border-radius:50%;overflow:hidden;background:color-mix(in oklab,var(--ink) 16%,transparent);box-shadow:0 0 0 1.5px color-mix(in oklab,var(--ink) 45%,transparent);transition:box-shadow .2s}
   .face img{position:absolute;left:0;top:0;height:auto;max-width:none}
-  .name{font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.01em;color:var(--ink)}
+  .name{text-transform:uppercase;letter-spacing:.06em}
+  .faces a:hover,.faces a:focus-visible,.faces a[aria-current]{color:var(--ink)}
   .faces a:hover .face,.faces a:focus-visible .face,.faces a[aria-current] .face{box-shadow:0 0 0 3px var(--ink)}
   @media (max-width:1180px){.name{display:none}}
 </style>

@@ -34,11 +34,10 @@ vec3 field(float pat,vec2 uv,float t){
     vec2 c=floor(vec2(uv.x+slip*.12,uv.y)*vec2(13.,26.)); float n=fbm(c*vec2(.16,.1)+t*.07);
     float q=floor(n*7.)/6.; float k=hash(c+floor(t*.8));
     return vec3(q,0.,.28+1.15*q*q+step(.965,k)*.6); }
-  if(pat<3.5){ // dunes: ridges receding under an open sky
-    vec3 o=vec3(.9,0.,1.25-uv.y*.7);
-    for(int i=0;i<6;i++){ float k=float(i); float y=.3-k*.15+(noise(vec2(uv.x*(1.1+k*.12)+k*7.3+t*.02*(k+1.),k))-.5)*.34;
-      float d=y-uv.y; if(d>0.){ float rip=sin(d*(170.-k*16.)+noise(uv*vec2(5.,2.)+k)*7.); o=vec3(.5-k*.09,0.,(1.35-k*.12)*mix(1.,.45,smoothstep(0.,.2,d))+rip*.05); } }
-    return o; }
+  if(pat<3.5){ // dusk: a low sun going down behind four ridgelines, each darker than the last
+    float h=mix(.78-uv.y*.5,1.,smoothstep(.17,.165,length(uv-vec2(.42,.18))));
+    for(int i=0;i<4;i++){ float k=float(i); float ridge=.04-k*.15+(noise(vec2(uv.x*(1.6+k*.4)+k*7.+t*(.02+k*.012),k))-.5)*.34; h=mix(h,.62-k*.19,smoothstep(ridge+.002,ridge-.002,uv.y)); }
+    return vec3(h,0.,1.); }
   if(pat<4.5){ // beams: searchlights over a low red glow
     vec3 o=vec3(smoothstep(.1,-.6,uv.y)*.62,0.,.5+smoothstep(.2,-.6,uv.y)*.5);
     for(int i=0;i<4;i++){ float k=float(i); vec2 p=uv-vec2(-.9+k*.6,-.65); float a=(k-1.5)*-.18+sin(t*.22+k*2.1)*.38; vec2 q=mat2(cos(a),sin(a),-sin(a),cos(a))*p;

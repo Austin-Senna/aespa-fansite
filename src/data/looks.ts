@@ -35,7 +35,7 @@ export const FACES = {
 export type FaceName = keyof typeof FACES;
 
 // Background fields. The index is the uniform the shader branches on, so order must match `field()` in src/scripts/shader.ts.
-export const PATTERNS = ['liquid', 'stars', 'pixels', 'dunes', 'beams', 'orbits', 'cyc', 'tread', 'stripes', 'bubbles', 'hearts', 'ice', 'haze', 'panes', 'fade', 'sky', 'arena', 'steel', 'syrup', 'waves'] as const;
+export const PATTERNS = ['liquid', 'stars', 'pixels', 'dusk', 'beams', 'orbits', 'cyc', 'tread', 'stripes', 'bubbles', 'hearts', 'ice', 'haze', 'panes', 'fade', 'sky', 'arena', 'steel', 'syrup', 'waves'] as const;
 export type Pattern = typeof PATTERNS[number];
 
 // Each has one rule in src/styles/looks.css.

@@ -4,14 +4,14 @@ An aespa fan site is getting a "character select" view: one member stands in the
 
 **What the owner said:** "use the best pictures for the cutouts (preferrably from the official ones since they are likely better)", "I really like the dirty work cutout but i dont like the black mamba one at all", "pick one that faces the most forward basically so it doesnt look too awkward".
 
-- The one they like, look at it first: `/private/tmp/claude-501/s/475899701333/scratchpad/cutouts/dirty-work/winter.webp`. An official concept photo. Body square to the camera, face to the camera, eyes on the lens, standing, cut at the thigh by the frame, studio light, sharp, every edge clean.
-- The one they dislike, look at it too: `/private/tmp/claude-501/s/475899701333/scratchpad/cutouts/black-mamba/winter.webp`. A fan-taken stage photo. Body twisted sideways mid-dance, one arm thrown up, eyes looking away, headset microphone, stage lighting.
+- The one they like, look at it first: `<scratch>/cutouts/dirty-work/winter.webp`. An official concept photo. Body square to the camera, face to the camera, eyes on the lens, standing, cut at the thigh by the frame, studio light, sharp, every edge clean.
+- The one they dislike, look at it too: `<scratch>/cutouts/black-mamba/winter.webp`. A fan-taken stage photo. Body twisted sideways mid-dance, one arm thrown up, eyes looking away, headset microphone, stage lighting.
 
-You are given a list of release slugs. For each `<slug>`, edit only the `standee` object (and add `standeeNote`) in `/Users/austinsenna/work/winter-fansite/media/audit/<slug>.json`; change no other key and preserve the file's formatting. Scratch files go in `/private/tmp/claude-501/s/475899701333/scratchpad/standee/<slug>/` only (other agents work beside you: write nothing outside your own slug folders). Python with Pillow is `/Users/austinsenna/work/winter-fansite/media/tools/.venv/bin/python3`; run it with `-I`. The machine is very short on memory: downscale images when building sheets, run nothing in parallel, and do NOT run any background-removal model.
+You are given a list of release slugs. For each `<slug>`, edit only the `standee` object (and add `standeeNote`) in `media/audit/<slug>.json`; change no other key and preserve the file's formatting. Scratch files go in `<scratch>/standee/<slug>/` only (other agents work beside you: write nothing outside your own slug folders). Python with Pillow is `media/tools/.venv/bin/python3`; run it with `-I`. The machine is very short on memory: downscale images when building sheets, run nothing in parallel, and do NOT run any background-removal model.
 
 ## Candidates
 
-Search wider than the current pick. For each member, the candidates are every photo of her for this era that is not rejected for being the wrong person, wrong era, fan art or an edit: the `featured` portrait, her `keep` list, `crossEra` paths, and everything on disk under `/Users/austinsenna/work/winter-fansite/media/raw/<slug>/<member>/` and `/Users/austinsenna/work/winter-fansite/media/raw/<slug>/group/` (solo shots of her filed under group). `press/` folders hold files fetched from official sources. `/Users/austinsenna/work/winter-fansite/media/raw/manifest.json` has width, height and source for each file. Check `reject` in the audit file: never pick a photo rejected as `wrong-era`, `wrong-member`, `fan-art`, `edit` or `ai`; a photo rejected only for being similar to another, small or a duplicate may be picked if it is the best standee.
+Search wider than the current pick. For each member, the candidates are every photo of her for this era that is not rejected for being the wrong person, wrong era, fan art or an edit: the `featured` portrait, her `keep` list, `crossEra` paths, and everything on disk under `media/raw/<slug>/<member>/` and `media/raw/<slug>/group/` (solo shots of her filed under group). `press/` folders hold files fetched from official sources. `media/raw/manifest.json` has width, height and source for each file. Check `reject` in the audit file: never pick a photo rejected as `wrong-era`, `wrong-member`, `fan-art`, `edit` or `ai`; a photo rejected only for being similar to another, small or a duplicate may be picked if it is the best standee.
 
 Build contact sheets of the candidates per member (uncropped, whole photo visible, numbered) and look at them.
 
@@ -29,7 +29,7 @@ A bad cut-out is worse than none. When nothing passes rules 2 to 4, set that mem
 
 In the audit file: `"standee": { "karina": "<path relative to raw/>" | null, "giselle": ..., "winter": ..., "ningning": ... }` and `"standeeNote"`: one sentence per member saying what the photo is and, where you changed the pick, why. Then run a script confirming the file parses, every non-null standee path exists on disk, and no key other than `standee` and `standeeNote` differs from before (keep a copy of the original in your scratch folder to compare).
 
-Save one image per era, `/private/tmp/claude-501/s/475899701333/scratchpad/standee/<slug>/picks.jpg`: the four chosen photos side by side, uncropped, labelled with the member name.
+Save one image per era, `<scratch>/standee/<slug>/picks.jpg`: the four chosen photos side by side, uncropped, labelled with the member name.
 
 ## Report
 

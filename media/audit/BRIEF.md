@@ -1,6 +1,6 @@
 # Photo audit brief (one era per agent)
 
-You are auditing the photos for ONE era of an aespa fansite at `/Users/austinsenna/work/winter-fansite`. Your era slug is given in your task. Do not edit any file except your own output file `media/audit/<slug>.json`. Do not run git commands that change state.
+You are auditing the photos for ONE era of an aespa fansite at `<repo>`. Your era slug is given in your task. Do not edit any file except your own output file `media/audit/<slug>.json`. Do not run git commands that change state.
 
 ## Why
 

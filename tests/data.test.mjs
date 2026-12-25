@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { ERAS, nextEra, SHOWN_ERAS } from '../src/data/eras.ts';
+import { ERAS, nextEra, prevEra, SHOWN_ERAS } from '../src/data/eras.ts';
 import { COPY } from '../src/data/copy.ts';
 import { MEMBERS } from '../src/data/members.ts';
 
@@ -31,6 +31,9 @@ test('nextEra follows the shown eras and wraps', () => {
   assert.equal(nextEra('forever').slug, 'next-level');
   assert.equal(nextEra('kiss-n-tell').slug, 'black-mamba');
   assert.equal(nextEra('winter-solo').slug, 'black-mamba');
+});
+test('prevEra is the way back along the same chain', () => {
+  for (const e of SHOWN_ERAS) { assert.equal(prevEra(nextEra(e.slug).slug).slug, e.slug); assert.equal(nextEra(prevEra(e.slug).slug).slug, e.slug); }
 });
 test('the site shows the twelve main eras in release order', () => {
   assert.deepEqual(SHOWN_ERAS.map(e => e.slug), ['black-mamba','next-level','savage','girls','my-world','drama','armageddon','whiplash','dirty-work','rich-man','lemonade','kiss-n-tell']);

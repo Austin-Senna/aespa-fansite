@@ -2,20 +2,20 @@
 import { getCollection } from 'astro:content';
 import { SHOWN_ERAS } from '@/data/eras';
 import cutoutData from '@/data/cutouts.json';
-import { cropStyle, MEMBER_SLUGS, type HeadSquare, type MemberSlug } from '@/lib/era-select';
+import { cropStyle, MEMBER_SLUGS, standStyle, standTogether, type HeadSquare, type MemberSlug } from '@/lib/era-select';
 import { writtenDate } from '@/lib/date';
 import { selectColours, type SelectColours } from '@/lib/era-theme';
 import { isPin, pinVariant } from '@/lib/pin';
 
-export interface SelectPhoto { kind: 'cutout' | 'portrait'; src: string; original?: string; width: number | null; height: number | null; cutBottom: boolean; credit: string; pageUrl: string | null; focus?: string; face: { src: string; crop: string } }
+export interface SelectPhoto { kind: 'cutout' | 'portrait'; src: string; original?: string; width: number | null; height: number | null; cutBottom: boolean; stand?: string; credit: string; pageUrl: string | null; focus?: string; face: { src: string; crop: string } }
 export interface SelectEra { slug: string; title: string; year: string; dateText: string; href: string; colours: SelectColours; photos: Record<MemberSlug, SelectPhoto | null> }
-interface Cutout { src: string; face: string; width: number; height: number; cutBottom: boolean; from: string; credit?: string | null; pageUrl?: string | null }
+interface Cutout { src: string; face: string; width: number; height: number; cutBottom: boolean; head: HeadSquare | null; from: string; credit?: string | null; pageUrl?: string | null }
 
 const base = import.meta.env.BASE_URL;
 const { cutouts, heads } = cutoutData as unknown as { cutouts: Record<string, Partial<Record<MemberSlug, Cutout>>>; heads: Record<string, HeadSquare> };
 
-function cutoutPhoto(c: Cutout): SelectPhoto {
-  return { kind: 'cutout', src: base + c.src, width: c.width, height: c.height, cutBottom: c.cutBottom, credit: c.credit ?? 'source', pageUrl: c.pageUrl ?? null,
+function cutoutPhoto(c: Cutout, stand: string): SelectPhoto {
+  return { kind: 'cutout', src: base + c.src, width: c.width, height: c.height, cutBottom: c.cutBottom, stand, credit: c.credit ?? 'source', pageUrl: c.pageUrl ?? null,
     face: { src: base + c.face, crop: 'width:100%' } };
 }
 function portraitPhoto(img: any): SelectPhoto {
@@ -28,7 +28,8 @@ export async function selectEras(): Promise<SelectEra[]> {
   const entries = await getCollection('eras');
   return SHOWN_ERAS.map(era => {
     const featured = entries.find(e => e.data.slug === era.slug)?.data.featured;
-    const photo = (m: MemberSlug) => { const c = cutouts[era.slug]?.[m]; return c ? cutoutPhoto(c) : featured?.[m] ? portraitPhoto(featured[m]) : null; };
+    const cut = Object.values(cutouts[era.slug] ?? {}), stands = standTogether(cut).map(standStyle);
+    const photo = (m: MemberSlug) => { const c = cutouts[era.slug]?.[m]; return c ? cutoutPhoto(c, stands[cut.indexOf(c)]) : featured?.[m] ? portraitPhoto(featured[m]) : null; };
     return {
       slug: era.slug, title: era.title, year: era.year,
       dateText: writtenDate(era.releaseDate),

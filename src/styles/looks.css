@@ -1,16 +1,16 @@
-/* Title fills, photo frames and section rules. One rule per name in src/data/looks.ts, switched by attributes on <html>. */
-.title{color:var(--ink)}
+/* Title fills, photo frames and section rules. One rule per name in src/data/looks.ts, switched by attributes on <html> and on the next-era block. Fills are inherited variables, so a title takes the nearest one. */
+.title{color:var(--t-color,var(--ink));background:var(--t-bg,none);background-size:200% 200%;-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:var(--t-stroke,0);paint-order:stroke fill;text-shadow:var(--t-shadow,none)}
+[data-fill]{--t-color:var(--ink);--t-bg:none;--t-stroke:0;--t-shadow:none}
 [data-fill=ink]{--title-shadow:drop-shadow(0 0 2px var(--paper)) drop-shadow(0 0 18px var(--paper))}
 [data-fill=chrome],[data-fill=silver],[data-fill=foil]{--title-shadow:drop-shadow(0 0 2px rgba(0,0,0,.95)) drop-shadow(0 0 5px rgba(0,0,0,.7)) drop-shadow(0 6px 22px rgba(0,0,0,.45))} /* a dark rim, so metal lettering holds over white highlights */
 [data-fill=silver][data-frame=bracket]{--title-shadow:drop-shadow(0 0 2px #000) drop-shadow(0 0 3px #000) drop-shadow(0 0 9px #000)} /* Armageddon's title stands in front of a glowing white platform */
 [data-fill=foil]{--chrome-hi:var(--era-glow);--chrome-lo:color-mix(in oklab,var(--era-glow) 58%,#1a0d05)}
 [data-fill=silver]{--chrome-hi:#EDF0F5;--chrome-lo:#A3A9B5}
-[data-fill=chrome] .title,[data-fill=silver] .title,[data-fill=foil] .title{background:linear-gradient(170deg,var(--chrome-hi) 0%,#fff 18%,var(--chrome-lo) 42%,var(--chrome-hi) 60%,var(--chrome-lo) 100%);background-size:200% 200%;-webkit-background-clip:text;background-clip:text;color:transparent}
-[data-fill=ink] .title,[data-fill=pop] .title,[data-fill=split] .title{background:none;color:var(--ink);-webkit-text-stroke:0;text-shadow:none}
-[data-fill=ink] [data-hero=center] .title{-webkit-text-stroke:.09em var(--paper);paint-order:stroke fill}
-@media (max-width:900px){[data-fill=ink] [data-hero=flip] .title{-webkit-text-stroke:.09em var(--paper);paint-order:stroke fill}} /* here the title crosses the photo */
-[data-fill=pop] .title{color:#fff;-webkit-text-stroke:.055em var(--ink);paint-order:stroke fill;text-shadow:.045em .055em 0 var(--ink)}
-[data-fill=split] .title{text-shadow:.03em .012em 0 var(--era-b),-.03em -.012em 0 color-mix(in oklab,var(--era-a) 70%,#fff 10%)}
+[data-fill=chrome],[data-fill=silver],[data-fill=foil]{--t-color:transparent;--t-bg:linear-gradient(170deg,var(--chrome-hi) 0%,#fff 18%,var(--chrome-lo) 42%,var(--chrome-hi) 60%,var(--chrome-lo) 100%)}
+[data-fill=ink] [data-hero=center]{--t-stroke:.09em var(--paper)}
+@media (max-width:900px){[data-fill=ink] [data-hero=flip]{--t-stroke:.09em var(--paper)}} /* here the title crosses the photo */
+[data-fill=pop]{--t-color:#fff;--t-stroke:.055em var(--ink);--t-shadow:.045em .055em 0 var(--ink)}
+[data-fill=split]{--t-shadow:.03em .012em 0 var(--era-b),-.03em -.012em 0 color-mix(in oklab,var(--era-a) 70%,#fff 10%)}
 
 :root{
   --fr-r:6px;--fr-pad:0px;--fr-bg:var(--surface);--fr-clip:none;--fr-edge:inset 0 0 0 1px var(--line);

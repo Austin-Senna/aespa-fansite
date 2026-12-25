@@ -128,7 +128,7 @@ export function mountEraSelect() {
     const copy = img.cloneNode() as HTMLImageElement;
     copy.alt = alt;
     if (photo.width && photo.height) { copy.width = photo.width; copy.height = photo.height; }
-    if (photo.focus) copy.style.objectPosition = photo.focus;
+    if (photo.stand) copy.style.cssText = photo.stand; else if (photo.focus) copy.style.objectPosition = photo.focus;
     const credit = document.createElement('a');
     credit.className = 'es-credit'; credit.textContent = photo.credit; credit.target = '_blank'; credit.rel = 'noopener';
     if (photo.pageUrl) credit.href = photo.pageUrl;
@@ -153,19 +153,21 @@ export function mountEraSelect() {
       const face = era.photos[slug]?.face ?? memberAt(slug).fallbackFace, img = b.querySelector<HTMLImageElement>('[data-face]')!;
       if (face && img.getAttribute('src') !== face.src) { img.hidden = false; img.src = face.src; img.style.cssText = face.crop; }
     }
-    document.querySelectorAll('[data-select-member]').forEach(a => a.getAttribute('data-select-member') === state.member ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    markTopBar();
     $('[data-panel-title]').textContent = era.title;
     $('[data-panel-date]').textContent = era.dateText;
     $<HTMLAnchorElement>('[data-open]').href = era.href;
     $('[data-open]').setAttribute('aria-label', `Open era: ${era.title}`);
   }
 
-  let coversTopBar = false;
+  let coversTopBar = false, inView = false;
   function paint() {
     root!.style.cssText = selectVars(eraAt(state.era).colours);
     root!.dataset.who = state.member;
     paintTopBar();
   }
+  // The top bar rings the member on show, and only while the view is on show itself.
+  function markTopBar() { document.querySelectorAll('[data-select-member]').forEach(a => inView && a.getAttribute('data-select-member') === state.member ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }
   function paintTopBar() {
     const t = eraAt(state.era).colours;
     for (const [k, v] of [['--ink', t.text], ['--ink-dim', t.muted], ['--line', `color-mix(in oklab,${t.text} 30%,transparent)`], ['--paper', t.bg]]) coversTopBar ? topBar?.style.setProperty(k, v) : topBar?.style.removeProperty(k);
@@ -280,6 +282,8 @@ export function mountEraSelect() {
   // The fixed top bar takes this view's colours while the view is behind it.
   const watcher = new IntersectionObserver(([entry]) => { coversTopBar = entry.isIntersecting; paintTopBar(); }, { rootMargin: '0px 0px -94% 0px' });
   watcher.observe(root);
+  const presence = new IntersectionObserver(([entry]) => { inView = entry.intersectionRatio >= .5; markTopBar(); }, { threshold: .5 });
+  presence.observe(root);
 
   // Pointer: the figure leans a little as one card, the title and symbol drift the other way.
   if (!reduced && matchMedia('(pointer: fine)').matches) {
@@ -306,5 +310,5 @@ export function mountEraSelect() {
   // A link that names a member or an era means this view, which is the second screen. Going back keeps the scroll position the router restored.
   if ((asked.member || asked.era) && scrollY === 0) root.scrollIntoView({ behavior: 'instant' });
 
-  document.addEventListener('astro:before-swap', () => { listeners.abort(); watcher.disconnect(); approach.disconnect(); sizes.disconnect(); timeline?.kill(); entrance?.kill(); }, { once: true });
+  document.addEventListener('astro:before-swap', () => { listeners.abort(); watcher.disconnect(); presence.disconnect(); approach.disconnect(); sizes.disconnect(); timeline?.kill(); entrance?.kill(); }, { once: true });
 }

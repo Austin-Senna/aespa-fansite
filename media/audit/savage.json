@@ -1035,12 +1035,77 @@
   "resolved": true,
   "crossEra": [],
   "standee": {
-    "karina": "savage/karina/pinterest/603834262586585013.jpg",
-    "giselle": "savage/giselle/pinterest/76772368639791061.jpg",
-    "winter": "savage/winter/pinterest/4222193391368007.jpg",
-    "ningning": "savage/ningning/pinterest/41376890330265301.jpg"
+    "karina": "savage/karina/press/aespa_savage_teaser_sky_set_karina.jpg",
+    "giselle": "savage/giselle/press/aespa_savage_teaser_sky_set_giselle.jpg",
+    "winter": "savage/winter/press/aespa_savage_teaser_sky_set_winter.jpg",
+    "ningning": "savage/ningning/press/aespa_savage_teaser_sky_set_ningning.jpg"
   },
-  "standeeNote": "Karina: official teaser in the white SAVAGE-print outfit against red smoke, thigh-up and standing with her face and eyes to the camera; it replaces an official photo in which she stands turned to the side. Giselle: Inkigayo stage photo, thigh-up, square to the camera with eyes on the lens and no microphone on her face; it replaces a stage photo with her head tilted away and a headset microphone, and her official photos hold her hands up to the lens, crouch, turn to profile or stop at the chest. Winter: official white-studio photo, waist-up and standing with eyes on the lens and one hand above her forehead; it replaces a crouching photo with her boot pushed at the camera. Ningning: official Hallucination Quest teaser, full-length, standing square to the camera with arms down and eyes on the lens; it replaces a photo of her bent over sideways.",
+  "standeeNote": "Ningning: the full-size original of the photo the owner liked, the official Hallucination Quest 2 CG-world teaser, full-length and standing. Giselle: her teaser from the same series, full-length and standing under a ring of crystal spikes; her toes sit in shallow water. Winter: her teaser from the same series, whole figure and face to the camera, but seated on the ground because the series has no standing photo of her. Karina: not from the same series, because her teaser there shows her hanging upside down with a metal husk across her body; this is the official violet-sky CG landscape teaser from the same album, standing, cut by the frame around the knee, sharp and clear of props.",
+  "wantedStandee": [
+    {
+      "member": "karina",
+      "file": "savage/karina/press/aespa_savage_teaser_sky_set_karina.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/2/25/Savage_Teaser_Karina_%2817%29.jpg/revision/latest?cb=20211003150146",
+      "page": "https://aespa.fandom.com/wiki/Savage/Gallery",
+      "what": "Picked. Official teaser from the violet-sky CG landscape set, standing, cut by the frame around the knee. 2000x3000."
+    },
+    {
+      "member": "giselle",
+      "file": "savage/giselle/press/aespa_savage_teaser_hallucination_quest_2_giselle_1.jpg",
+      "url": "https://dbkpop.com/wp-content/uploads/2021/09/aespa_savage_teaser_hallucination_quest_2_giselle_1.jpg",
+      "page": "https://dbkpop.com/2021/09/28/aespa-savage-teaser-3-hallucination-quest-2-karina-giselle-hd-hq/",
+      "what": "Picked. Official Hallucination Quest 2 CG-world teaser, full-length, standing. 2333x3381."
+    },
+    {
+      "member": "winter",
+      "file": "savage/winter/press/aespa_savage_teaser_hallucination_quest_2_winter_1.jpg",
+      "url": "https://dbkpop.com/wp-content/uploads/2021/09/aespa_savage_teaser_hallucination_quest_2_winter_1.jpg",
+      "page": "https://dbkpop.com/2021/09/29/aespa-savage-teaser-3-hallucination-quest-2-ningning-winter-hd-hq/",
+      "what": "Picked. Official Hallucination Quest 2 CG-world teaser, full-length, seated on the ground. 2334x3500."
+    },
+    {
+      "member": "ningning",
+      "file": "savage/ningning/press/aespa_savage_teaser_hallucination_quest_2_ningning_1.jpg",
+      "url": "https://dbkpop.com/wp-content/uploads/2021/09/aespa_savage_teaser_hallucination_quest_2_ningning_1.jpg",
+      "page": "https://dbkpop.com/2021/09/29/aespa-savage-teaser-3-hallucination-quest-2-ningning-winter-hd-hq/",
+      "what": "Picked. Full-size original of the reference photo (Hallucination Quest 2 CG-world teaser). 2334x3500."
+    },
+    {
+      "member": "karina",
+      "file": "savage/karina/press/aespa_savage_teaser_hallucination_quest_2_karina_1.jpg",
+      "url": "https://dbkpop.com/wp-content/uploads/2021/09/aespa_savage_teaser_hallucination_quest_2_karina_1.jpg",
+      "page": "https://dbkpop.com/2021/09/28/aespa-savage-teaser-3-hallucination-quest-2-karina-giselle-hd-hq/",
+      "what": "Not picked. Her Hallucination Quest 2 CG-world teaser: she hangs upside down in a metal husk that crosses her body. 2333x3381."
+    },
+    {
+      "member": "karina",
+      "file": "savage/karina/press/aespa_savage_teaser_hallucination_quest_2_karina_3.jpg",
+      "url": "https://dbkpop.com/wp-content/uploads/2021/09/aespa_savage_teaser_hallucination_quest_2_karina_3.jpg",
+      "page": "https://dbkpop.com/2021/09/28/aespa-savage-teaser-3-hallucination-quest-2-karina-giselle-hd-hq/",
+      "what": "Alternative. Hallucination Quest 2 dark-blue studio teaser in the outfit of her CG-world teaser, thigh-up, with motion blur over one arm and hip. 2333x3500."
+    },
+    {
+      "member": "giselle",
+      "file": "savage/giselle/press/aespa_savage_teaser_sky_set_giselle.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/2/23/Savage_Teaser_Giselle_%2817%29.jpg/revision/latest?cb=20211003150146",
+      "page": "https://aespa.fandom.com/wiki/Savage/Gallery",
+      "what": "Alternative, violet-sky set. Chest-up, top of the head cut by the frame, CG plants over one arm. 2000x3000."
+    },
+    {
+      "member": "winter",
+      "file": "savage/winter/press/aespa_savage_teaser_sky_set_winter.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/5/54/Savage_Teaser_Winter_%2817%29.jpg/revision/latest?cb=20211003150146",
+      "page": "https://aespa.fandom.com/wiki/Savage/Gallery",
+      "what": "Alternative, violet-sky set. Waist-up, a translucent bubble over one elbow. 2002x3000."
+    },
+    {
+      "member": "ningning",
+      "file": "savage/ningning/press/aespa_savage_teaser_sky_set_ningning.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/3/30/Savage_Teaser_Ningning_%2817%29.jpg/revision/latest?cb=20211003150146",
+      "page": "https://aespa.fandom.com/wiki/Savage/Gallery",
+      "what": "Alternative, violet-sky set. Waist-up, CG plants at the lower edges. 2000x3000."
+    }
+  ],
   "folded": true,
   "similarityChecked": true,
   "similarityNote": "Removed photos that repeated a look already in the same list: 1 from Karina, 1 from Giselle and 2 from Ningning; the Winter and group lists lost none. Each list was reordered so that neighbours differ in outfit and backdrop."

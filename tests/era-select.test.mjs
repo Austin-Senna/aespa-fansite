@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cropStyle, fitTitle, parseSelect, selectUrl } from '../src/lib/era-select.ts';
+import fs from 'node:fs';
+import { AREA_AT_900, cropStyle, fitTitle, MAX_ENLARGE, MEMBER_SLUGS, parseSelect, selectUrl, standTogether } from '../src/lib/era-select.ts';
 import { writtenDate } from '../src/lib/date.ts';
 import { contrast, selectColours, selectVars } from '../src/lib/era-theme.ts';
 import { SHOWN_ERAS } from '../src/data/eras.ts';
@@ -50,4 +51,51 @@ test('the select view takes its colours from the era data', () => {
   const savage = SHOWN_ERAS.find(e => e.slug === 'savage').theme;
   assert.equal(selectColours(savage).bg, savage.a.toLowerCase()); // readable as it is, so left alone
   assert.match(selectVars(selectColours(savage)), /^--es-bg:#28425f;.*--es-title:#bfd6ea;--es-symbol:#[0-9a-f]{6}$/);
+});
+// A figure taken from `side` px of face, its brow `above` faces from the top of the file and its lower edge `below` faces under the brow.
+const shot = (side, above, below, cutBottom) => ({ width: 1000, height: (above + below) * side, cutBottom, head: { x: .3, y: above * side / 1000, side: side / 1000 } });
+const faceOf = (s, stand) => stand.height * s.head.side * s.width / s.height;
+const browOf = (s, stand) => 1 + stand.drop - stand.height * (1 - s.head.y * s.width / s.height);
+
+test('photos taken at different distances stand with one face size, and those cut at the body run off the bottom edge', () => {
+  const shots = [shot(400, .8, 3.2, true), shot(200, .5, 7, true), shot(120, .6, 10, false)], stands = standTogether(shots);
+  const faces = stands.map((s, i) => faceOf(shots[i], s)), brows = stands.map((s, i) => browOf(shots[i], s));
+  for (const f of faces) assert.ok(Math.abs(f - faces[0]) < 1e-9);
+  for (const b of brows) assert.ok(Math.abs(b - brows[0]) < 1e-9);
+  for (const s of stands) assert.ok(s.drop > 0);
+  assert.ok(brows[0] - faces[0] * .8 > -1e-9, 'hair starts inside the area');
+});
+test('full-length figures stand on the same floor line, whatever their height', () => {
+  const stands = standTogether([shot(100, .6, 9.6, false), shot(100, .6, 10, false), shot(100, .6, 10.8, true)]);
+  assert.equal(stands[0].drop, stands[1].drop);
+  assert.ok(stands[0].drop < 0 && stands[0].drop > -.03);
+});
+test('no cut-out is enlarged past its limit, and a photo with no face found is shown whole', () => {
+  const small = standTogether([shot(60, .8, 3.2, true), shot(300, .8, 3.2, true)]);
+  assert.ok(Math.abs(small[0].magnified - MAX_ENLARGE) < 1e-9);
+  assert.deepEqual(standTogether([{ width: 500, height: 1000, cutBottom: false, head: null }]).map(s => [s.height, s.drop]), [[1, 0]]);
+});
+test('in every shown era the four real cut-outs share a face size, reach the floor and stay sharp', () => {
+  const { cutouts } = JSON.parse(fs.readFileSync(new URL('../src/data/cutouts.json', import.meta.url), 'utf8'));
+  for (const slug of slugs) {
+    const shots = MEMBER_SLUGS.map(m => cutouts[slug][m]), stands = standTogether(shots);
+    assert.ok(shots.every(s => s.head), `${slug}: every head located`);
+    stands.forEach((s, i) => {
+      assert.ok(Math.abs(faceOf(shots[i], s) - faceOf(shots[0], stands[0])) < 1e-9, `${slug} ${i} face`);
+      assert.ok(shots[i].cutBottom ? s.drop > 0 : s.drop > -.03, `${slug} ${i} floats`);
+      assert.ok(s.magnified <= MAX_ENLARGE + 1e-9 && Math.abs(s.magnified - s.height * AREA_AT_900 / shots[i].height) < 1e-9, `${slug} ${i} enlarged ${s.magnified}`);
+    });
+  }
+});
+test('every shown cut-out has a credit', () => {
+  const { cutouts } = JSON.parse(fs.readFileSync(new URL('../src/data/cutouts.json', import.meta.url), 'utf8'));
+  for (const slug of slugs) for (const m of MEMBER_SLUGS) assert.ok(cutouts[slug][m].credit, `${slug} ${m}`);
+});
+test('figures get a lit edge only on near-black grounds', () => {
+  const lit = SHOWN_ERAS.filter(e => { const c = selectColours(e.theme); return c.rim === c.accent; }).map(e => e.slug);
+  assert.deepEqual(lit, ['black-mamba', 'next-level', 'girls', 'drama', 'armageddon']);
+});
+test('figures get an edge in the ground colour only in front of a near-black title', () => {
+  const cut = SHOWN_ERAS.filter(e => { const c = selectColours(e.theme); return c.rim === c.bg; }).map(e => e.slug);
+  assert.deepEqual(cut, ['whiplash', 'rich-man', 'lemonade']);
 });

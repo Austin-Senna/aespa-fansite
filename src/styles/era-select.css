@@ -3,6 +3,7 @@
   --es-pad:var(--gutter,24px);
   --es-top:calc(var(--hud) + 20px);                                  /* below the fixed top bar */
   --es-title-h:24svh;
+  --across:calc(100vw - 2*var(--es-pad) - 540px);                     /* between the era list and the member grid */
   --es-framed:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 15'%3E%3Cpath d='M0 0h12v15H0zM1.5 1.5v12h9v-12z' fill-rule='evenodd'/%3E%3Ccircle cx='6' cy='5.8' r='1.9'/%3E%3Cpath d='M2.5 13.5c0-5.8 7-5.8 7 0z'/%3E%3C/svg%3E") center/contain no-repeat;
   position:relative;isolation:isolate;overflow:hidden;box-sizing:border-box;height:100svh;min-height:620px;
   display:grid;grid-template-columns:minmax(210px,250px) minmax(0,1fr) minmax(230px,280px);grid-template-rows:minmax(0,1fr);gap:0 clamp(16px,2.5vw,40px);
@@ -22,10 +23,12 @@
   font-family:var(--es-title-font,var(--display,system-ui));font-weight:900;text-transform:uppercase;letter-spacing:-.015em;line-height:.78;color:var(--es-title);white-space:nowrap}
 .es-line{display:block;perspective:900px}
 .es-char{display:inline-block;white-space:pre;backface-visibility:hidden}
-.es-figure{position:absolute;left:0;right:0;top:calc(var(--es-top) + var(--es-title-h)*.4);bottom:0;transform-style:preserve-3d}
+.es-figure{container-type:size;position:absolute;left:0;right:0;top:calc(var(--es-top) + var(--es-title-h)*.4);bottom:0;transform-style:preserve-3d}
 .es-card{position:absolute;inset:0 0 3svh;display:flex;justify-content:center;align-items:flex-end;transform-style:preserve-3d}
-.es-card.is-cut{bottom:0}
-.es-card img{display:block;position:relative;pointer-events:auto;max-width:calc(100vw - 2*var(--es-pad) - 540px);max-height:100%;width:auto;height:100%;object-fit:contain;object-position:50% 100%}
+.es-card.is-cutout{bottom:0}
+.es-card img{display:block;position:relative;pointer-events:auto;max-width:var(--across);max-height:100%;width:auto;height:100%;object-fit:contain;object-position:50% 100%}
+/* Sizes from standTogether() in src/lib/era-select.ts, in units of this area's height: one face size per era. Where the widest of the four would not fit across, all four shrink. */
+.es-card.is-cutout img{--unit:min(100cqh,var(--across)/var(--widest));flex:none;height:calc(var(--tall)*var(--unit));max-width:none;max-height:none;margin-bottom:calc(var(--drop)*var(--unit)*-1);filter:drop-shadow(0 0 1px var(--es-rim)) drop-shadow(0 0 14px color-mix(in srgb,var(--es-rim) 60%,transparent))}
 .es-card.is-cutout::before{content:"";position:absolute;left:50%;bottom:-1.6svh;width:min(46svh,60vw);height:4.4svh;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgb(0 0 0/.55),transparent)}
 .es-card.is-cut::before{bottom:-5svh;width:min(80svh,96vw);height:12svh}
 .es-card.is-portrait{inset:auto 0 5svh;height:min(64svh,76vw)}
@@ -71,12 +74,12 @@
 
 /* Phones and tablets: photo first, controls in reach of the thumb */
 @media (max-width:1080px){
-  .es{--es-top:calc(var(--hud) + 12px);--es-title-h:20svh;--es-ctl:236px;display:flex;flex-direction:column;justify-content:flex-end;gap:0;padding:0;min-height:600px}
+  .es{--es-top:calc(var(--hud) + 12px);--es-title-h:20svh;--es-ctl:236px;--across:116vw;display:flex;flex-direction:column;justify-content:flex-end;gap:0;padding:0;min-height:600px}
   .es-stage{bottom:var(--es-ctl);overflow:hidden}
   .es-title{left:14px;right:14px}
   .es-symbol{bottom:2svh;--w:min(92vw,50svh);width:var(--w);height:var(--w);margin-left:calc(var(--w)/-2)}
   .es-figure{top:calc(var(--es-top) + var(--es-title-h)*.56)}
-  .es-card{bottom:12px}
+  .es-card:not(.is-cutout){bottom:12px}
   .es-card img{max-width:96vw}
   .es-card.is-portrait{bottom:16px;height:min(100% - 16px - var(--es-title-h)*.38,112vw)}
   .es-side{display:contents}

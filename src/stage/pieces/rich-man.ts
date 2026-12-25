@@ -1,10 +1,11 @@
 // Six strings across four flat colours and one giant pick. Crossing a string with the pointer plucks it.
 import * as THREE from 'three';
 import type { Piece } from '../index';
-import { chrome, fit, glow, gloss, group, lerp, mesh, paint, shape, sun, tube, smoothstep } from '../kit';
+import { chrome, fit, glow, gloss, group, lerp, mesh, paint, shape, shield, sun, tube, smoothstep } from '../kit';
 
 const COLORS = ['#1d4fc4', '#d6261f', '#1f9a4d', '#f0be1b']; // the four teaser backdrops: Karina, Giselle, Winter, Ningning
-const piece: Piece = ({ scene, view, room, lite }) => {
+const piece: Piece = ({ scene, camera, view, room, photo, lite }) => {
+  shield(scene, camera, photo); // the pick passes behind the photo, never over a face
   sun(scene, 3, 7, 9, 3);
   const w = view.w * 1.32 / 4, panels = COLORS.map((c, i) => { const m = mesh(scene, new THREE.PlaneGeometry(w * 1.002, 17), new THREE.MeshBasicMaterial({ color: c, toneMapped: false }), [(i - 1.5) * w, 0, -5]); return m; });
   const steel = chrome('#e6e2d8', .22), n = 6, segs = lite ? 60 : 120, X = view.w * .56;

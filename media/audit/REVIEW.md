@@ -1,6 +1,6 @@
 # Photo audit review brief (one era per reviewer)
 
-A first auditor chose the photos for ONE era of an aespa fansite at `/Users/austinsenna/work/winter-fansite`. You are an independent second check. Your era slug and your output file are given in your task. Write only that file. Do not edit the audit file or anything else, and do not run git commands that change state.
+A first auditor chose the photos for ONE era of an aespa fansite at `<repo>`. You are an independent second check. Your era slug and your output file are given in your task. Write only that file. Do not edit the audit file or anything else, and do not run git commands that change state.
 
 Read `media/audit/BRIEF.md` first: it gives the owner's complaints, the inputs, and the rules for rejecting and choosing. The auditor's result is `media/audit/<slug>.json`. Treat its claims as claims to test, not as facts.
 

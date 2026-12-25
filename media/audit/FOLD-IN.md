@@ -2,7 +2,7 @@
 
 You are finishing the photo audit of one release page on an aespa fan site. The audit for this release is settled, but two batches of new photos have arrived since. Your job is to fold them in and leave one final, checked audit file.
 
-You are given a release slug, written `<slug>` below. Edit only `/Users/austinsenna/work/winter-fansite/media/audit/<slug>.json`. Put scratch files only in a new folder `/private/tmp/claude-501/s/475899701333/scratchpad/fold/<slug>/`.
+You are given a release slug, written `<slug>` below. Edit only `media/audit/<slug>.json`. Put scratch files only in a new folder `<scratch>/fold/<slug>/`.
 
 ## What the owner cares about
 
@@ -10,12 +10,12 @@ The site owner complained that photos were shown under the wrong release, that s
 
 ## What you have
 
-1. `/Users/austinsenna/work/winter-fansite/media/audit/<slug>.json`: the settled audit. Read all of it, especially `featured`, `featuredMatched`, `focus`, `featuredNote`, `keep`, `wanted` and the resolver's notes. `featuredNote` and the `wanted` entries often say exactly what to do once the wanted files exist (for example "swap all four together" or new `focus` values).
-2. The wanted files, now fetched. Every `wanted` entry was downloaded to `/Users/austinsenna/work/winter-fansite/media/raw/<slug>/<member>/press/`, where `<member>` is the last part of the entry's `slot`. They are listed in `/Users/austinsenna/work/winter-fansite/media/raw/manifest.json` with `"source": "press"` and the entry's `url` as `sourceUrl`; match on that to get each file path.
-3. `/private/tmp/claude-501/s/475899701333/scratchpad/second/by-era/<slug>.json`: photos a second pass found in the pool that the first audit never saw, each with the member, the proposed use, what it would replace, a reason and a confidence. Many sit in another release's folder; that is fine, use the path as given. These are proposals from a quicker pass. Check each one yourself before using it.
-4. `/Users/austinsenna/work/winter-fansite/media/audit/RESOLVE.md`: the rules the settled audit was made under (reject reasons, caps, what `focus` means). Read it for the schema; you are not redoing that work.
+1. `media/audit/<slug>.json`: the settled audit. Read all of it, especially `featured`, `featuredMatched`, `focus`, `featuredNote`, `keep`, `wanted` and the resolver's notes. `featuredNote` and the `wanted` entries often say exactly what to do once the wanted files exist (for example "swap all four together" or new `focus` values).
+2. The wanted files, now fetched. Every `wanted` entry was downloaded to `media/raw/<slug>/<member>/press/`, where `<member>` is the last part of the entry's `slot`. They are listed in `media/raw/manifest.json` with `"source": "press"` and the entry's `url` as `sourceUrl`; match on that to get each file path.
+3. `<scratch>/second/by-era/<slug>.json`: photos a second pass found in the pool that the first audit never saw, each with the member, the proposed use, what it would replace, a reason and a confidence. Many sit in another release's folder; that is fine, use the path as given. These are proposals from a quicker pass. Check each one yourself before using it.
+4. `media/audit/RESOLVE.md`: the rules the settled audit was made under (reject reasons, caps, what `focus` means). Read it for the schema; you are not redoing that work.
 
-All photo paths are relative to `/Users/austinsenna/work/winter-fansite/media/raw/`. Python with Pillow is at `/Users/austinsenna/work/winter-fansite/media/tools/.venv/bin/python3`; run it with `-I`.
+All photo paths are relative to `media/raw/`. Python with Pillow is at `media/tools/.venv/bin/python3`; run it with `-I`.
 
 ## What to do
 
@@ -35,7 +35,7 @@ A good standee photo: one member only; from this release; her whole head and all
 
 Write and run a script that confirms: the file parses; every path in `featured` and `keep` exists on disk and is in the manifest; no path is in both `keep` (or `featured`) and `reject`; caps hold; no path appears twice in one `keep` list; every `focus` key has a non-null featured file; `crossEra` is exactly the kept and featured paths outside `<slug>/`; every `standee` path exists and is in the manifest. Fix what it finds.
 
-Save the final featured row (hero plus four cards) as `/private/tmp/claude-501/s/475899701333/scratchpad/fold/<slug>/final.jpg`.
+Save the final featured row (hero plus four cards) as `<scratch>/fold/<slug>/final.jpg`.
 
 ## Report
 

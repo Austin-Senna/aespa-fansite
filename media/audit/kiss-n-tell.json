@@ -1452,13 +1452,43 @@
   "armageddon/group/pinterest/1109081845767455896.jpg"
  ],
  "standee": {
-  "karina": "kiss-n-tell/karina/pinterest/621778292357479401.jpg",
-  "giselle": "kiss-n-tell/giselle/pinterest/455074737371493388.jpg",
-  "winter": "kiss-n-tell/winter/pinterest/1123648175808224824.jpg",
-  "ningning": "forever/ningning/pinterest/532480355969176488.jpg"
+  "karina": "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
+  "giselle": "kiss-n-tell/giselle/press/kiss-n-tell-mv-teaser-image-1-giselle-fireworks-full.jpg",
+  "winter": "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
+  "ningning": "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg"
  },
- "standeeNote": "Karina: official MV teaser photo on the fireworks wall, full-length with feet, eyes on the lens. Giselle: official MV teaser photo on the fireworks wall, full-length with feet, hands on her waist, eyes slightly to one side. Winter: official concept photo on the giant white CD, full-length with feet, one hand on her hip and eyes on the lens; replaces the hazy salon photo in the blue wig, which was cut at the hip with a mannequin head against her hair, while her fireworks frames still cut an arm or the top of her head. Ningning: official MV teaser photo on the fireworks wall, full-length with feet, body at an angle and eyes on the lens.",
+ "standeeNote": "All four are the full-length photos from the official 'KISS N TELL' MV Teaser Image 1 set (22 July 2026), standing on the fireworks wall, each the 2736x3648 file with feet and head whole and nothing clipped. Karina: same photo as before, now the larger-quality original; hand on her hip, eyes on the lens. Giselle: same photo as before, now the full uncropped original; hands on her waist, eyes slightly to one side. Winter: the missing match, replacing the white giant-CD photo; blonde curls, yellow tank and red heels, both arms raised with hands and elbows inside the frame. Ningning: same photo as before, now the full-size original instead of the 1536x2048 pin filed under forever; body at an angle, eyes on the lens.",
  "folded": true,
  "similarityChecked": true,
- "similarityNote": "One photo left the Karina list, two left the Giselle list, two left the Winter list and one left the Ningning list (repeat frames of the same outfit at a similar distance); none left the group list. The Karina and Winter lists were reordered so the same outfit or backdrop does not sit side by side."
+ "similarityNote": "One photo left the Karina list, two left the Giselle list, two left the Winter list and one left the Ningning list (repeat frames of the same outfit at a similar distance); none left the group list. The Karina and Winter lists were reordered so the same outfit or backdrop does not sit side by side.",
+ "wantedStandee": [
+  {
+   "member": "karina",
+   "file": "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
+   "url": "https://i.redd.it/1imhzemcnleh1.jpg",
+   "page": "https://www.aespaclub.com/41358/",
+   "what": "Official MV Teaser Image 1, full-length on the fireworks wall: blue off-shoulder top and white shorts, hand on hip. 2736x3648."
+  },
+  {
+   "member": "giselle",
+   "file": "kiss-n-tell/giselle/press/kiss-n-tell-mv-teaser-image-1-giselle-fireworks-full.jpg",
+   "url": "https://i.redd.it/k7v8w9tqnleh1.jpg",
+   "page": "https://www.aespaclub.com/41364/",
+   "what": "Official MV Teaser Image 1, full-length on the fireworks wall: pink sequin halter and denim shorts, hands on waist. 2736x3648."
+  },
+  {
+   "member": "winter",
+   "file": "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
+   "url": "https://i.redd.it/julzarb8mleh1.jpg",
+   "page": "https://www.aespaclub.com/41356/",
+   "what": "Official MV Teaser Image 1, full-length on the fireworks wall: blonde curls, yellow tank, black denim shorts and red heels, arms raised. 2736x3648."
+  },
+  {
+   "member": "ningning",
+   "file": "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg",
+   "url": "https://i.redd.it/ogppp4jxmleh1.jpg",
+   "page": "https://www.aespaclub.com/41362/",
+   "what": "Official MV Teaser Image 1, full-length on the fireworks wall: white camisole and denim shorts, body at an angle. 2736x3648."
+  }
+ ]
 }

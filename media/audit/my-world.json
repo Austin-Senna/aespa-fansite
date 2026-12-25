@@ -2142,11 +2142,20 @@
   ],
   "standee": {
     "karina": "my-world/karina/press/Karina-1-2.jpeg",
-    "giselle": "my-world/giselle/pinterest/693976623881570437.jpg",
-    "winter": "my-world/winter/pinterest/641833384418763134.jpg",
+    "giselle": "my-world/giselle/press/Giselle-1-2.jpeg",
+    "winter": "my-world/winter/standee/Winter-3-2-hip.jpg",
     "ningning": "my-world/ningning/press/Ningning-2-4.jpeg"
   },
-  "standeeNote": "Karina: official Spicy campus teaser, full-length and facing forward, with Winter crouching behind at lower left and not overlapping; changed to replace a stage photo with an official one. Giselle: official Sydney coast teaser in the white dress, thigh-up and square on with eyes on the lens; changed because the locker-room photo has a foot on the bench and a bent body. Winter: official Spicy campus street teaser, full-length with both feet and facing forward; changed because the locker photo leans and cuts off a foot. Ningning: official Spicy campus teaser, hip-up and square on, hands in pockets, eyes on the lens; kept.",
+  "standeeNote": "All four are from the official Spicy campus teaser batch, in white track jackets, hip-up. Karina: palm trees, hands on hips; kept, one of the two references. Giselle: leaning forward in front of a pink car and a columned building, glasses on, one hand at her face, whole figure inside the side edges; changed to replace the distant coast teaser from another shoot. Winter: standing square on against blue lockers with a key ring in one hand, cropped at the skirt from Winter-3-2.jpeg to match the hip-up framing; changed to replace the distant street teaser. It is indoors: the batch's only close sunlit Winter photo (press/Winter-1-2.jpeg) is seated on a kerb with her legs cut by the left edge. Ningning: garden, hands in pockets; kept, the other reference.",
+  "wantedStandee": [
+    {
+      "member": "winter",
+      "file": "my-world/winter/press/Winter-3-2.jpeg",
+      "url": "https://0.soompi.io/wp-content/uploads/2023/04/05081430/Winter-3-2.jpeg",
+      "page": "https://www.soompi.com/article/1580477wpp/watch-aespa-drops-exciting-1st-comeback-teasers-for-my-world",
+      "what": "Official Spicy campus teaser of Winter, 6 May 2023 (KST), 2000x3000: standing against blue lockers in the white track jacket"
+    }
+  ],
   "folded": true,
   "similarityChecked": true,
   "similarityNote": "One photo left each of the Winter, Ningning and group lists (8 to 7, 8 to 7, 6 to 5) because it repeated another photo's outfit and setting; Karina (8) and Giselle (7) lost none. All five lists were reordered so neighbours differ."

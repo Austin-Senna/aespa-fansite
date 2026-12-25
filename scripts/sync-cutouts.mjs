@@ -26,10 +26,20 @@ const previous = existsSync(DATA) ? JSON.parse(readFileSync(DATA, 'utf8')) : { c
 const RAW = path.join(ROOT, 'media', 'raw', 'manifest.json');
 const manifest = existsSync(RAW) ? new Map(JSON.parse(readFileSync(RAW, 'utf8')).eras.flatMap(e => e.images.map(i => [i.file, i]))) : new Map();
 const recorded = new Map(Object.values(previous.cutouts).flatMap(e => Object.values(e).map(c => [c.from, c])));
+// press/ holds SM's own promotional photos and standee/ crops of them: those are credited to SM, with the page from the audit's `wantedStandee`.
+// A crop is named after its original, so where the audit lists several originals for a member the closest name is the one.
+const shared = (a, b) => { let n = 0; while (n < a.length && a[n] === b[n]) n++; return n; };
+function officialPage(from) {
+  const [slug, member, folder, name] = from.split('/'), file = path.join(ROOT, 'media', 'audit', `${slug}.json`);
+  const listed = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')).wantedStandee ?? [] : [], exact = listed.find(w => w.file === from);
+  if (exact || folder !== 'standee') return exact?.page ?? null;
+  const originals = listed.filter(w => w.member === member), likeness = w => shared(path.basename(w.file), name);
+  return originals.length > 1 ? originals.reduce((best, w) => likeness(w) > likeness(best) ? w : best).page : originals[0]?.page ?? null;
+}
 function creditFor(from) {
-  const { credit, pageUrl } = manifest.get(from) ?? recorded.get(from) ?? {}, pin = from.match(/pinterest\/(\d+)\./)?.[1];
-  if (!credit && !pin) console.warn(`no credit known for ${from}`);
-  return { credit: credit ?? (pin ? 'Pinterest' : null), pageUrl: pageUrl ?? (pin ? `https://www.pinterest.com/pin/${pin}/` : null) };
+  const { credit, pageUrl } = manifest.get(from) ?? recorded.get(from) ?? {}, pin = from.match(/pinterest\/(\d+)\./)?.[1], official = /\/(press|standee)\//.test(from);
+  if (!credit && !pin && !official) console.warn(`no credit known for ${from}`);
+  return { credit: credit ?? (pin ? 'Pinterest' : official ? 'SM Entertainment' : null), pageUrl: pageUrl ?? (pin ? `https://www.pinterest.com/pin/${pin}/` : official ? officialPage(from) : null) };
 }
 const work = mkdtempSync(path.join(os.tmpdir(), 'cutouts-'));
 
@@ -47,6 +57,13 @@ function headSquare(box, width, height) {
   const tall = height / width, [x, y, w, h] = [box[0], box[1] * tall, box[2], box[3] * tall];
   const side = Math.min(Math.max(w, h) * 1.9, 1, tall), clamp = (v, max) => +Math.max(0, Math.min(v, max)).toFixed(4);
   return { x: clamp(x + w / 2 - side / 2, 1 - side), y: clamp(y + h / 2 - side * .54, tall - side), side: +side.toFixed(4) };
+}
+
+// The detected box itself, as a square in fractions of the width: what the select view sizes figures by.
+function faceSquare(box, width, height) {
+  if (!box) return null;
+  const tall = height / width, side = Math.max(box[2], box[3] * tall), n = v => +v.toFixed(4);
+  return { x: n(box[0] + (box[2] - side) / 2), y: n(box[1] * tall), side: n(side) };
 }
 
 // 1. Cut-outs: only complete files for known eras and members.
@@ -72,7 +89,7 @@ for (const [i, f] of found.entries()) {
   const px = n => Math.floor(n * f.width), side = Math.min(px(s.side), f.height - px(s.y));
   await sharp(f.file).extract({ left: px(s.x), top: px(s.y), width: side, height: side }).resize(288, 288).webp({ quality: 82 }).toFile(path.join(ROOT, 'public', face));
   if (!boxes[i]) console.warn(`no face found in ${f.slug}/${f.member}; check ${face}`);
-  (cutouts[f.slug] ??= {})[f.member] = { src, face, width: f.width, height: f.height, cutBottom: !!f.entry.cutBottom, from: f.entry.from, ...creditFor(f.entry.from) };
+  (cutouts[f.slug] ??= {})[f.member] = { src, face, width: f.width, height: f.height, cutBottom: !!f.entry.cutBottom, head: faceSquare(boxes[i], f.width, f.height), from: f.entry.from, ...creditFor(f.entry.from) };
 }
 
 // 2. Heads in the featured portraits, which stand in where there is no cut-out. Known photos are not fetched again.

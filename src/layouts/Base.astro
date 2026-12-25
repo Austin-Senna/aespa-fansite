@@ -6,13 +6,13 @@ import Hud from '@/components/Hud.astro';
 import type { EraLook, EraTheme } from '@/data/types';
 import { MEMBERS } from '@/data/members';
 import { face, houseLook, patternIndex, skin } from '@/data/looks';
-interface Props { title: string; description: string; theme?: EraTheme; look?: EraLook; current?: string }
-const { title, description, theme, look, current } = Astro.props;
+interface Props { title: string; description: string; theme?: EraTheme; look?: EraLook; current?: string; member?: string }
+const { title, description, theme, look, current, member } = Astro.props;
 const t: EraTheme = theme ?? { a: '#0A1E3F', b: '#A9D6FF', glow: '#FFFFFF', ink: '#F3EFE6', mode: 0 };
 const base = import.meta.env.BASE_URL;
 const l: EraLook = look ?? houseLook(t);
 const f = face(l.face);
-const families = ['Saira+Condensed:wght@800;900', 'Cormorant+Garamond:ital,wght@1,400;1,500', 'Inter:wght@400;500;600', ...(f.family ? [f.family] : [])];
+const families = ['Saira+Condensed:wght@800;900', 'Cormorant+Garamond:ital,wght@1,400;1,500', 'Inter:wght@400;500;600', 'JetBrains+Mono:wght@400', ...(f.family ? [f.family] : [])];
 const fonts = `https://fonts.googleapis.com/css2?${families.map(x => `family=${x}`).join('&')}&display=swap`;
 ---
 <!doctype html>
@@ -30,7 +30,7 @@ const fonts = `https://fonts.googleapis.com/css2?${families.map(x => `family=${x
 </head>
 <body>
   <ShaderCanvas />
-  <Hud current={current} />
+  <Hud current={current} member={member} />
   <main id="top"><slot /></main>
   <footer class="sitenav" aria-label="Site">
     <a href={base}>Eras</a>

@@ -6,6 +6,7 @@ import { ScrambleTextPlugin } from 'gsap/ScrambleTextPlugin';
 import Lenis from 'lenis';
 import { bindMembers, enter } from './members';
 import { bindPeek } from './peek';
+import { bindKeys } from './keys';
 import { mountStage, unmountStage } from '@/stage';
 
 gsap.registerPlugin(ScrollTrigger, SplitText, ScrambleTextPlugin);
@@ -22,7 +23,7 @@ export function initMotion() {
     gsap.ticker.add(t => lenis!.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
   }
   if (!(history.state && 'scrollY' in history.state)) lenis?.scrollTo(0, { immediate: true }); // let the router restore scroll on back/forward
-  progress(); hero(reduced); tabs(); tabJumps(); disclosures(); bindMembers(); bindPeek();
+  progress(); hero(reduced); tabs(); tabJumps(); disclosures(); bindMembers(); bindPeek(); bindKeys(scrollToY);
   ScrollTrigger.refresh();
   void mountStage(); document.addEventListener('astro:before-swap', unmountStage, { once: true });
 }
@@ -73,6 +74,9 @@ function tabs() {
   });
 }
 
+// Through Lenis where it runs, so its own smoothing and ours never pull against each other.
+function scrollToY(y: number) { lenis ? lenis.scrollTo(y) : scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+
 function tabJumps() {
   document.querySelectorAll<HTMLElement>('[data-select-tab]').forEach(el => el.addEventListener('click', () => {
     const tab = document.querySelector<HTMLButtonElement>(`[data-tabs=photocards] [role=tab][data-tab="${el.dataset.selectTab}"]`);
@@ -80,7 +84,7 @@ function tabJumps() {
     tab.click();
     const target = document.getElementById('gal-h') ?? tab;
     const y = target.getBoundingClientRect().top + scrollY - (document.querySelector<HTMLElement>('.hud')?.offsetHeight ?? 0) - 24;
-    lenis ? lenis.scrollTo(y) : scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    scrollToY(y);
   }));
 }
 

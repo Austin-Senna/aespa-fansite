@@ -1497,12 +1497,35 @@
   ],
   "resolved": true,
   "standee": {
-    "karina": "whiplash/karina/pinterest/615093261651623175.jpg",
-    "giselle": "whiplash/giselle/pinterest/811210951662162153.jpg",
-    "winter": "drama/winter/pinterest/479914904060428900.jpg",
+    "karina": "whiplash/karina/standee/concept-photo-6-crop.jpg",
+    "giselle": "whiplash/giselle/press/Aespa_Giselle_Whiplash_concept_photo_7.png",
+    "winter": "whiplash/winter/standee/concept-photo-15-hip.jpg",
     "ningning": "whiplash/ningning/standee/concept-photo-7-hip.jpg"
   },
-  "standeeNote": "Karina: kept, the official Unbeatable Beat photo, hip-up, face and eyes to the lens with her body slightly angled. Giselle: kept, the official Unbeatable Beat photo, thigh-up and square to the camera with her arms raised, because the arms-down frame cuts off the top of her head. Winter: kept, the official camouflage photo on yellow, thigh-up and facing the lens. Ningning: official SMini album photo from the same camouflage shoot as Winter's, full-length and facing the lens; replaces a photo with her hand over her cheek and dark hair on a dark backdrop.",
+  "standeeNote": "All four are official Unbeatable Beat teasers from one shoot: black outfits, dark lips, white or pale silver studio. Karina: same photo as before, now cropped from the full-size original, hip-up, eyes to the lens. Giselle: same photo as before, now the full-size original, thigh-up with her arms raised. Winter: replaces the camouflage photo on yellow, which was from a different teaser set; cropped at the hip from a wide shot to remove the DJ deck and silver prop below her, upright and facing the lens, with a thin wire visor across the bridge of her nose; the figure is about 1,115 px tall. Ningning: unchanged, hip-up crop of the full-size original.",
+  "wantedStandee": [
+    {
+      "member": "karina",
+      "file": "whiplash/karina/press/Aespa_Karina_Whiplash_concept_photo_6.png",
+      "url": "https://static.wikia.nocookie.net/kpop/images/c/cf/Aespa_Karina_Whiplash_concept_photo_6.png/revision/latest?cb=20241008020839&format=original",
+      "page": "https://kpop.fandom.com/wiki/File:Aespa_Karina_Whiplash_concept_photo_6.png",
+      "what": "Original of the photo already in use, 4096x2730; the standee is a crop of it."
+    },
+    {
+      "member": "giselle",
+      "file": "whiplash/giselle/press/Aespa_Giselle_Whiplash_concept_photo_7.png",
+      "url": "https://static.wikia.nocookie.net/kpop/images/7/72/Aespa_Giselle_Whiplash_concept_photo_7.png/revision/latest?cb=20241006161311&format=original",
+      "page": "https://kpop.fandom.com/wiki/File:Aespa_Giselle_Whiplash_concept_photo_7.png",
+      "what": "Original of the photo already in use, 2500x3750; used whole."
+    },
+    {
+      "member": "winter",
+      "file": "whiplash/winter/press/Aespa_Winter_Whiplash_concept_photo_15.png",
+      "url": "https://static.wikia.nocookie.net/kpop/images/a/a7/Aespa_Winter_Whiplash_concept_photo_15.png/revision/latest?cb=20241006161321&format=original",
+      "page": "https://kpop.fandom.com/wiki/File:Aespa_Winter_Whiplash_concept_photo_15.png",
+      "what": "Winter kneeling behind the silver DJ prop, facing the lens, 4096x2731; the standee is a hip-up crop of it."
+    }
+  ],
   "crossEra": [
     "armageddon/group/pinterest/598064025550265009.jpg",
     "armageddon/giselle/pinterest/100064422967950870.jpg",

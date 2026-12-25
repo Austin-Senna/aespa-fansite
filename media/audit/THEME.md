@@ -2,12 +2,12 @@
 
 You are working on an aespa fan site. Each release ("era") has its own page. The site owner's complaint: the eras differ only by slightly different colours, and some stated concepts are wrong (the Dreams Come True page says "retro 90s, gold on navy" when the photos are a lavender greenhouse). The photo sets are now final, so each era's theme must come from the pictures actually shown on its page.
 
-You are given a list of release slugs. For each `<slug>`, write one new file `/Users/austinsenna/work/winter-fansite/media/audit/theme/<slug>.json`. Create nothing else in the repo and edit no existing file. Scratch files go in `/private/tmp/claude-501/s/475899701333/scratchpad/theme/<slug>/`. Python with Pillow is `/Users/austinsenna/work/winter-fansite/media/tools/.venv/bin/python3`; run it with `-I`. The machine is heavily loaded: downscale images before analysing them and do not run anything in parallel.
+You are given a list of release slugs. For each `<slug>`, write one new file `media/audit/theme/<slug>.json`. Create nothing else in the repo and edit no existing file. Scratch files go in `<scratch>/theme/<slug>/`. Python with Pillow is `media/tools/.venv/bin/python3`; run it with `-I`. The machine is heavily loaded: downscale images before analysing them and do not run anything in parallel.
 
 ## Inputs
 
-- `/Users/austinsenna/work/winter-fansite/media/audit/<slug>.json`: `featured` (the group hero and four member portraits), `keep` (galleries), `signatures` (what earlier reviewers recorded about the era's styling). Photo paths are relative to `/Users/austinsenna/work/winter-fansite/media/raw/`.
-- `/Users/austinsenna/work/winter-fansite/src/data/eras.ts` (and `copy.ts` beside it, if it has era text): the current colours and concept line for each era. Read these to see what is wrong, not to copy them.
+- `media/audit/<slug>.json`: `featured` (the group hero and four member portraits), `keep` (galleries), `signatures` (what earlier reviewers recorded about the era's styling). Photo paths are relative to `media/raw/`.
+- `src/data/eras.ts` (and `copy.ts` beside it, if it has era text): the current colours and concept line for each era. Read these to see what is wrong, not to copy them.
 
 ## What to do, per era
 

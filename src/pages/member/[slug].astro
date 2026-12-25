@@ -24,7 +24,7 @@ const portrait = featuredAcross.at(-1)?.img ?? null;
 const thumb = (img: any) => img.kind === 'local' ? base + (img.variants?.w960 ?? img.src) : (isPin(img.remote) ? pinVariant(img.remote, 736) : img.remote);
 const emptyImages = { karina: [], giselle: [], winter: [], ningning: [], group: [] } as Record<string, any[]>;
 ---
-<Base title={`${member.name}, aespa`} description={`${member.name} (${member.hangul}), ${member.position}. ${member.loreRole}.`} theme={theme} look={look}>
+<Base title={`${member.name}, aespa`} description={`${member.name} (${member.hangul}), ${member.position}. ${member.loreRole}.`} theme={theme} look={look} member={member.slug}>
   <section class={`hero${portrait ? ' with-feature' : ''}`}>
     {portrait && <div class="photo"><Feature img={portrait} alt={member.name} member={member.slug} eager /></div>}
     <canvas class="stage" data-piece={member.slug} aria-hidden="true"></canvas>

@@ -1,6 +1,6 @@
 # Photo audit resolution brief (one era per resolver)
 
-One auditor chose the photos for ONE era of an aespa fansite at `/Users/austinsenna/work/winter-fansite`, and two reviewers checked that work independently. You make the final call and write the final audit file. Your era slug is given in your task.
+One auditor chose the photos for ONE era of an aespa fansite at `<repo>`, and two reviewers checked that work independently. You make the final call and write the final audit file. Your era slug is given in your task.
 
 Read first: `media/audit/BRIEF.md` (the owner's complaints, the inputs, the rules), then `media/audit/<slug>.json` (the audit), `media/audit/review/<slug>.fable.json` and `media/audit/review/<slug>.sonnet.json` (the reviews).
 

@@ -85,3 +85,5 @@ export function many(parent: THREE.Object3D, geo: THREE.BufferGeometry, mat: THR
   return { mesh: m, each(fn: (o: THREE.Object3D, i: number) => void) { for (let i = 0; i < n; i++) { fn(o, i); o.updateMatrix(); m.setMatrixAt(i, o.matrix); } m.instanceMatrix.needsUpdate = true; } };
 }
 export const fit = (r: { w: number; h: number }, w: number, h: number) => Math.min(r.w / w, r.h / h);
+/** An unseen pane in front of the photo: whatever leans or drifts across the picture, up to 6 units nearer, is hidden there and so never covers a face. */
+export const shield = (scene: THREE.Object3D, camera: THREE.Camera, photo: { x: number; y: number; w: number; h: number }, near = 6) => { const k = (camera.position.z - near) / camera.position.z, pane = mesh(scene, new THREE.PlaneGeometry(photo.w * k, photo.h * k), new THREE.MeshBasicMaterial({ colorWrite: false }), [photo.x * k, photo.y * k, near]); pane.renderOrder = -9; return pane; };

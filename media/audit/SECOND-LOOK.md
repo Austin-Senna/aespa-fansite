@@ -6,10 +6,10 @@ You are given a folder slug, written `<slug>` below.
 
 ## What to read
 
-- `/private/tmp/claude-501/s/475899701333/scratchpad/second/<slug>/sheet-NN.jpg`: numbered contact sheets of the unseen photos, 20 per sheet, largest first.
-- `/private/tmp/claude-501/s/475899701333/scratchpad/second/<slug>/index.json`: for each number, the file path (relative to `/Users/austinsenna/work/winter-fansite/media/raw/`), the member folder it was filed under, the pin title and description, pin date and size.
-- `/Users/austinsenna/work/winter-fansite/media/audit/<era>.json` for any era: the settled audit. It has the featured hero and four member portraits, the kept gallery per member, a `signatures` description of what that release looked like, `featuredNote`, and sometimes `wanted` (official photos the site lacks).
-- `/Users/austinsenna/work/winter-fansite/media/tools/eras.json`: the 17 releases and their dates.
+- `<scratch>/second/<slug>/sheet-NN.jpg`: numbered contact sheets of the unseen photos, 20 per sheet, largest first.
+- `<scratch>/second/<slug>/index.json`: for each number, the file path (relative to `media/raw/`), the member folder it was filed under, the pin title and description, pin date and size.
+- `media/audit/<era>.json` for any era: the settled audit. It has the featured hero and four member portraits, the kept gallery per member, a `signatures` description of what that release looked like, `featuredNote`, and sometimes `wanted` (official photos the site lacks).
+- `media/tools/eras.json`: the 17 releases and their dates.
 
 ## The folder name does not tell you the release
 
@@ -29,7 +29,7 @@ One specific search: the site owner saw a photo of Karina in a black jumpsuit, f
 
 ## Output
 
-Write `/private/tmp/claude-501/s/475899701333/scratchpad/second/<slug>/findings.json`:
+Write `<scratch>/second/<slug>/findings.json`:
 
 ```json
 {
@@ -50,6 +50,6 @@ Write `/private/tmp/claude-501/s/475899701333/scratchpad/second/<slug>/findings.
 }
 ```
 
-Do not edit any file under `/Users/austinsenna/work/winter-fansite/`. Put scratch files only in your own new subfolder of `/private/tmp/claude-501/s/475899701333/scratchpad/second/<slug>/work/`. Python with Pillow is at `/Users/austinsenna/work/winter-fansite/media/tools/.venv/bin/python3`; run it with `-I`.
+Do not edit any file under `<repo>`. Put scratch files only in your own new subfolder of `<scratch>/second/<slug>/work/`. Python with Pillow is at `media/tools/.venv/bin/python3`; run it with `-I`.
 
 Your final message is read by the coordinating agent, not the site owner. Give the number of findings, the two or three most important with their paths, and anything you could not settle.
