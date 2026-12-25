@@ -5,7 +5,7 @@ Single HTML file showing the visual system from the spec: era tokens, liquid chr
 Run from the repo root so the page can read the fetched media manifest:
 
 ```sh
-cd ~/work/winter-fansite
+cd ~/work/aespa-fansite
 python3 -m http.server 4848 --bind 127.0.0.1
 open http://127.0.0.1:4848/demo/
 ```

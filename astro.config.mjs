@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
-const repo = 'winter-fansite';
+const repo = 'aespa-fansite';
 const isPages = process.env.GITHUB_ACTIONS === 'true' && !process.env.CUSTOM_DOMAIN;
 
 export default defineConfig({

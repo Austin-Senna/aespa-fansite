@@ -10,7 +10,7 @@ const slugs = SHOWN_ERAS.map(e => e.slug);
 
 test('a select link reads back to the same state', () => {
   assert.equal(selectUrl('/', 'winter', 'savage'), '/?member=winter&era=savage');
-  assert.equal(selectUrl('/winter-fansite/', 'karina'), '/winter-fansite/?member=karina');
+  assert.equal(selectUrl('/aespa-fansite/', 'karina'), '/aespa-fansite/?member=karina');
   assert.deepEqual(parseSelect('?member=winter&era=savage', slugs), { member: 'winter', era: 'savage' });
 });
 test('unknown members and eras in the URL are ignored', () => {
