@@ -37,7 +37,9 @@ test('running text reads on every surface of every page, whatever the moving bac
 test('metal lettering is only used on dark pages, where it can be seen', () => {
   for (const { slug, theme, look } of ERAS) if (['chrome', 'foil'].includes(look.fill)) assert.ok(!isDark(theme.ink), slug);
 });
-test('colour mixing matches the browser', () => { // values read from Chrome's color-mix(in oklab, ...)
+test('colour mixing matches the browser', () => { // expected values read from Chrome's own color-mix(in oklab, ...)
+  assert.equal(mix('#28425F', '#0B0B10', .26), '#131823');
+  assert.equal(mix('#F6B8D8', '#ffffff', .2), '#fef1f7');
+  assert.equal(mix('#1D4FC4', '#ffffff', .2), '#cfddf6');
   assert.equal(over('#000000', .5, '#ffffff'), '#808080');
-  assert.equal(mix('#ffffff', '#000000', 1), '#ffffff');
 });
