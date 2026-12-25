@@ -6,8 +6,8 @@ const src = (label: string, url: string) => ({ label, url });
 const BASE_ERAS: Era[] = [
   { slug: 'black-mamba', tier: 'era', title: 'Black Mamba', shortTitle: 'Black Mamba', releaseDate: '2020-11-17', year: '2020', type: 'debut single',
     kicker: 'Debut. Four members, four æ, one villain.', concept: 'neon garden under a purple night sky',
-    theme: { a: '#1A0836', b: '#C24BFF', glow: '#D8FF4A', ink: '#F3EFE6', mode: 0 },
-    look: { face: 'michroma', fill: 'chrome', pattern: 'stars', frame: 'cut', hero: 'center' },
+    theme: { a: '#14082E', b: '#7B2FD0', glow: '#7CFFB0', ink: '#F3EFE6', mode: 0 },
+    look: { face: 'orbitron', fill: 'silver', pattern: 'arena', frame: 'metal', hero: 'center' },
     spotify: { album: '3syEYrKIsgxaZMB5t1dVG7', tracks: [{ id: '1t2qYCAjUAoGfeFeoBlK51', title: 'Black Mamba' }] },
     story: { loreStatus: 'season-1', text: [
       'aespa debuted on November 17, 2020. The members meet their æ, digital counterparts generated from their data, through an app called SYNK.',
@@ -28,7 +28,7 @@ const BASE_ERAS: Era[] = [
   { slug: 'next-level', tier: 'era', title: 'Next Level', shortTitle: 'Next Level', releaseDate: '2021-05-17', year: '2021', type: 'digital single',
     kicker: 'The road into KWANGYA.', concept: 'painted worlds, a chrome motorcycle, a gold ring',
     theme: { a: '#D9762B', b: '#3B1D6E', glow: '#FFD36B', ink: '#F3EFE6', mode: 0 },
-    look: { face: 'faster', fill: 'chrome', pattern: 'dunes', frame: 'cut', hero: 'banner', shelf: true },
+    look: { face: 'racing', fill: 'silver', pattern: 'dunes', frame: 'cut', hero: 'banner', shelf: true },
     spotify: { album: '2CzbrboOLzeRoaaH1N5K0N', tracks: [{ id: '2zrhoHlFKxFTRF5aMyxMoQ', title: 'Next Level' }] },
     story: { loreStatus: 'season-1', text: [
       'SM called Next Level a sequel to Black Mamba, set after the connection to the æ was cut off. The members travel into the wilderness of KWANGYA to find the Black Mamba.',
@@ -38,7 +38,7 @@ const BASE_ERAS: Era[] = [
   { slug: 'savage', tier: 'era', title: 'Savage', shortTitle: 'Savage', releaseDate: '2021-10-05', year: '2021', type: '1st mini album',
     kicker: 'First mini album. nævis opens the Port of Soul.', concept: 'chrome headpieces on silver-blue',
     theme: { a: '#28425F', b: '#BFD6EA', glow: '#FFFFFF', ink: '#F3EFE6', mode: 0 },
-    look: { face: 'mania', fill: 'chrome', pattern: 'liquid', frame: 'chrome', hero: 'split', headroom: 17 },
+    look: { face: 'plain', fill: 'silver', pattern: 'liquid', frame: 'chrome', hero: 'split', headroom: 17 },
     spotify: { album: '3vyyDkvYWC36DwgZCYd3Wu', tracks: [{ id: '3dbLT62Cvs46Ju7a8gpr36', title: 'Savage' }] },
     story: { loreStatus: 'season-1', text: [
       'aespa enters KWANGYA with the help of nævis and faces the Black Mamba directly. The physical album versions were named P.O.S, Synk Dive and Hallucination Quest after the lore devices.',
@@ -100,7 +100,7 @@ const BASE_ERAS: Era[] = [
   { slug: 'armageddon', tier: 'era', title: 'Armageddon', shortTitle: 'Armageddon', releaseDate: '2024-05-27', year: '2024', type: '1st full album',
     kicker: 'First full album. Supernova first, then Armageddon.', concept: 'glowing white platform on near-black',
     theme: { a: '#0B0F10', b: '#CFE6DA', glow: '#FFFFFF', ink: '#F3EFE6', mode: 1 },
-    look: { face: 'wallpoet', fill: 'chrome', pattern: 'orbits', frame: 'bracket', hero: 'center' },
+    look: { face: 'wallpoet', fill: 'silver', pattern: 'orbits', frame: 'bracket', hero: 'center' },
     spotify: { album: '4SboBpuYojDm02qS4iFeJC', tracks: [{ id: '5lKnZbdGCBViitE1Ce5TZh', title: 'Supernova' }, { id: '4b2fMv44GAYpsDSK4ihbsI', title: 'Armageddon' }] },
     story: { loreStatus: 'season-2', text: [
       'SM described the album as carrying the second season of the worldview, expanding into a multiverse beyond the real and digital worlds, under the slogan "I define myself".',
@@ -111,7 +111,7 @@ const BASE_ERAS: Era[] = [
   { slug: 'whiplash', tier: 'era', title: 'Whiplash', shortTitle: 'Whiplash', releaseDate: '2024-10-21', year: '2024', type: '5th mini album',
     kicker: 'Fifth mini album. Runway, two sets, one palette.', concept: 'white studio, chrome DJ deck',
     theme: { a: '#F1F2F4', b: '#15161A', glow: '#FFFFFF', ink: '#0B0B10', mode: 3 },
-    look: { face: 'sixcaps', fill: 'ink', pattern: 'cyc', frame: 'bare', hero: 'flip', shelf: true },
+    look: { face: 'archivo', fill: 'ink', pattern: 'cyc', frame: 'bare', hero: 'flip', shelf: true },
     spotify: { album: '7J41hCLBI2kEwL6RVSxfNx', tracks: [{ id: '3coRPMnFg2dJcPu5RMloa9', title: 'Whiplash' }] },
     story: { loreStatus: 'none', text: [
       'An EDM track with fast bass and house beats about moving forward on your own standards. No SMCU references.',
@@ -120,8 +120,8 @@ const BASE_ERAS: Era[] = [
     membersEra: true },
   { slug: 'dirty-work', tier: 'era', title: 'Dirty Work', shortTitle: 'Dirty Work', releaseDate: '2025-06-27', year: '2025', type: '1st single album',
     kicker: 'First single album. Steel mill, mud, white uniforms.', concept: 'burnt orange, fur and leather',
-    theme: { a: '#C9581A', b: '#3A1C0E', glow: '#FFC489', ink: '#F3EFE6', mode: 1 },
-    look: { face: 'dirt', fill: 'ink', pattern: 'tread', frame: 'plate', hero: 'split' },
+    theme: { a: '#B34D17', b: '#2E1A10', glow: '#F0C89A', ink: '#F3EFE6', mode: 1 },
+    look: { face: 'dirt', fill: 'silver', pattern: 'steel', frame: 'film', hero: 'split' },
     spotify: { album: '3L7i2VqeznnAqX5BG6gm3H', tracks: [{ id: '4qtdab2DABnEokwupCl8lG', title: 'Dirty Work' }, { id: '6kBtuFVssWq2rORvq2ssXS', title: 'Dirty Work (feat. Flo Milli)' }] },
     story: { loreStatus: 'none', text: [
       'The MV was shot at a Hyundai Steel mill in Dangjin; the performance video was shot on iPhone 16 Pro with Apple. Teasers melted jewelry into the title logo.',
@@ -130,8 +130,8 @@ const BASE_ERAS: Era[] = [
     membersEra: true },
   { slug: 'rich-man', tier: 'era', title: 'Rich Man', shortTitle: 'Rich Man', releaseDate: '2025-09-05', year: '2025', type: '6th mini album',
     kicker: 'Sixth mini album. A rock band in a cold-storage warehouse.', concept: 'rock band on four flat colours',
-    theme: { a: '#1D4FC4', b: '#F0BE1B', glow: '#D6261F', ink: '#14120F', mode: 3 },
-    look: { face: 'fraktur', fill: 'pop', pattern: 'panes', frame: 'plate', hero: 'flip' },
+    theme: { a: '#1D46C0', b: '#C0232B', glow: '#F2C230', ink: '#F3EFE6', mode: 1 },
+    look: { face: 'fraktur', fill: 'silver', pattern: 'blocks', frame: 'bare', hero: 'flip' },
     spotify: { album: '3rUhGAdzBVzicwTPAVQjXu', tracks: [{ id: '2lzb0dgTFAfrHfzlZA9Hxw', title: 'Rich Man' }] },
     story: { loreStatus: 'none', text: [
       'Karina described Rich Man as a dance song with a rough guitar sound about self-confidence and self-love. "Rich" is framed as inner strength, not money.',
@@ -150,8 +150,8 @@ const BASE_ERAS: Era[] = [
     membersEra: true },
   { slug: 'lemonade', tier: 'era', title: 'LEMONADE', shortTitle: 'Lemonade', releaseDate: '2026-05-29', year: '2026', type: '2nd full album',
     kicker: 'Second full album. WDA first, then Lemonade.', concept: 'crashed yellow car, slime, blue sky',
-    theme: { a: '#2E8BF0', b: '#FFE81C', glow: '#B6FF3B', ink: '#14203C', mode: 3 },
-    look: { face: 'shrikhand', fill: 'pop', pattern: 'sky', frame: 'round', hero: 'center', shelf: true },
+    theme: { a: '#2B8FE0', b: '#F7E21A', glow: '#7CFF3B', ink: '#1A1A1E', mode: 3 },
+    look: { face: 'modak', fill: 'ink', pattern: 'syrup', frame: 'sticker', hero: 'center', shelf: true },
     spotify: { album: '1GjT1mri5wvJAYZ3rnZamk', tracks: [{ id: '6vjt2smGK75oc9r2OGFfgp', title: 'LEMONADE' }, { id: '6QkyFjUMmncXzu6oSWKwHQ', title: 'WDA (Whole Different Animal) feat. G-DRAGON' }] },
     story: { loreStatus: 'season-2', text: [
       'WDA, the pre-release with G-DRAGON, returns to the worldview visually: a world where digital and physical blur, entities resembling aespa yet separate from them create conflict, and the group breaks through a fracture named Complaexity. That name became the 2026-27 tour.',
@@ -160,8 +160,8 @@ const BASE_ERAS: Era[] = [
     membersEra: true },
   { slug: 'kiss-n-tell', tier: 'era', title: 'KISS N TELL', shortTitle: 'Kiss n Tell', releaseDate: '2026-07-24', year: '2026', type: '1st Japanese mini album',
     kicker: 'First Japanese mini album. Pink, sweet, house-rooted.', concept: 'pastel salon, red chair, hair dryer',
-    theme: { a: '#F6B8D8', b: '#D81E3A', glow: '#FFFFFF', ink: '#2B1A26', mode: 3 },
-    look: { face: 'oleo', fill: 'pop', pattern: 'hearts', frame: 'round', hero: 'split', shelf: true },
+    theme: { a: '#F6C9D8', b: '#C4262E', glow: '#FFFFFF', ink: '#1A1A1E', mode: 3 },
+    look: { face: 'script', fill: 'ink', pattern: 'waves', frame: 'arch', hero: 'split', shelf: true },
     spotify: { album: '5pwhf4kv2qX10i6k2uJsFp', tracks: [{ id: '3Fse9qXqMNey4TL5mLy8IF', title: 'KISS N TELL' }] },
     story: { loreStatus: 'none', text: [
       'The first Japanese mini album swaps the futuristic image for pink, sweet styling over a house-rooted dance-pop lead. Number one on Oricon.',

@@ -4,7 +4,7 @@ import { studio } from './kit';
 
 const FOV = 32;
 
-export function run(canvas: HTMLCanvasElement, piece: Piece): () => void {
+export function run(canvas: HTMLCanvasElement, piece: Piece, behind: boolean): () => void {
   const hero = canvas.parentElement!;
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const lite = matchMedia('(pointer: coarse)').matches || innerWidth < 700;
@@ -18,7 +18,7 @@ export function run(canvas: HTMLCanvasElement, piece: Piece): () => void {
   let stage: Stage, update: (f: Frame) => void = () => {}, box = hero.getBoundingClientRect();
   const start = performance.now(); let last = start, raf = 0, visible = true;
   let quality = 1, slow = 0, seenFrames = 0; // resolution steps down while frames run late
-  const pointer = { x: 0, y: 0, tx: 0, ty: 0, speed: 0 };
+  const pointer = { x: 0, y: 0, tx: 0, ty: 0, speed: 0, at: -Infinity, down: false, pressed: false, drag: 0, lastX: 0 };
 
   const pixels = () => Math.min(devicePixelRatio, lite ? 1.25 : 1.5) * quality;
   function pace(dt: number) {
@@ -37,13 +37,13 @@ export function run(canvas: HTMLCanvasElement, piece: Piece): () => void {
     const camera = new THREE.PerspectiveCamera(FOV, box.width / box.height, .5, 90); camera.position.z = depth;
     const frame = hero.querySelector('.photo .frame'), p = frame?.getBoundingClientRect();
     const photo = p ? world(p) : { x: 0, y: 0, w: 0, h: 0 };
-    if (p) { // writes depth but no colour, so objects behind the photo are hidden by it
+    if (p && !behind) { // writes depth but no colour, so objects behind the photo are hidden by it
       const mask = new THREE.Mesh(new THREE.PlaneGeometry(photo.w * .985, photo.h * .985), new THREE.MeshBasicMaterial({ colorWrite: false }));
       mask.position.set(photo.x, photo.y, 0); mask.renderOrder = -10; scene.add(mask);
     }
-    stage = { scene, camera, view: { w, h: HEIGHT }, photo, room: world(freeRoom(p)), colors, lite };
+    stage = { scene, camera, view: { w, h: HEIGHT }, photo, room: world(freeRoom(p)), colors, lite, px: unit, hud: (document.querySelector('.hud')?.getBoundingClientRect().height ?? 0) * unit, renderer };
     update = piece(stage);
-    if (still) for (let i = 0; i < 60; i++) update({ t: 6, dt: .05, scroll: .25, x: 0, y: 0, speed: 0 }); // let eased values settle
+    if (still) for (let i = 0; i < 60; i++) update({ t: 6, dt: .05, scroll: .25, x: 0, y: 0, speed: 0, idle: true, down: false, pressed: false, pressX: 0, drag: 0 }); // let eased values settle
     frameAt(performance.now());
   }
 
@@ -75,21 +75,26 @@ export function run(canvas: HTMLCanvasElement, piece: Piece): () => void {
     pointer.x += dx; pointer.y += dy;
     pointer.speed += (Math.min(1, Math.hypot(dx, dy) / Math.max(dt, .001) / 14) - pointer.speed) * .12;
     const scroll = Math.min(1, Math.max(0, -hero.getBoundingClientRect().top / box.height));
-    update({ t: still ? 6 : (now - start) / 1000, dt, scroll: still ? .25 : scroll, x: pointer.x, y: pointer.y, speed: pointer.speed });
+    update({ t: still ? 6 : (now - start) / 1000, dt, scroll: still ? .25 : scroll, x: pointer.x, y: pointer.y, speed: pointer.speed, idle: still || now - pointer.at > 4000, down: pointer.down, pressed: pointer.pressed, pressX: pointer.tx, drag: pointer.drag });
+    pointer.pressed = false; pointer.drag = 0;
     renderer.render(stage.scene, stage.camera);
   }
   const loop = (now: number) => { frameAt(now); raf = requestAnimationFrame(loop); };
   const wake = () => { cancelAnimationFrame(raf); if (!still && visible && !document.hidden) { last = performance.now(); raf = requestAnimationFrame(loop); } };
-  const move = (e: PointerEvent) => { const top = hero.getBoundingClientRect().top; pointer.tx = (e.clientX / box.width - .5) * stage.view.w; pointer.ty = (.5 - (e.clientY - top) / box.height) * HEIGHT; };
+  const move = (e: PointerEvent) => { if (pointer.down) pointer.drag += e.clientX - pointer.lastX; pointer.lastX = e.clientX; pointer.at = performance.now(); const top = hero.getBoundingClientRect().top; pointer.tx = (e.clientX / box.width - .5) * stage.view.w; pointer.ty = (.5 - (e.clientY - top) / box.height) * HEIGHT; };
+  const press = (e: PointerEvent) => { if (e.button || (e.target as Element).closest('a,button,figure,.facts')) return; pointer.down = pointer.pressed = true; move(e); pointer.drag = 0; };
+  const release = () => { pointer.down = false; };
   const seen = new IntersectionObserver(([e]) => { visible = e.isIntersecting; wake(); });
   let timer = 0; const sized = new ResizeObserver(() => { clearTimeout(timer); timer = window.setTimeout(() => { const r = hero.getBoundingClientRect(); if (Math.abs(r.width - box.width) > 1 || Math.abs(r.height - box.height) > 1) build(); }, 150); });
 
   build(); canvas.classList.add('on');
   seen.observe(hero); sized.observe(hero);
   addEventListener('pointermove', move, { passive: true }); document.addEventListener('visibilitychange', wake);
+  hero.addEventListener('pointerdown', press); addEventListener('pointerup', release); addEventListener('pointercancel', release);
   return () => {
     cancelAnimationFrame(raf); clearTimeout(timer); seen.disconnect(); sized.disconnect();
     removeEventListener('pointermove', move); document.removeEventListener('visibilitychange', wake);
+    hero.removeEventListener('pointerdown', press); removeEventListener('pointerup', release); removeEventListener('pointercancel', release);
     dispose(stage.scene); env.dispose(); renderer.dispose(); renderer.forceContextLoss();
   };
 }

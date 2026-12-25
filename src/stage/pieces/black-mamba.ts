@@ -1,50 +1,43 @@
-// A black snake coiled round the photo in a garden of neon stalks. It watches the pointer; scrolling tightens the coil.
+// A neon garden under stars, and a black snake that patrols the page above the title and coils round the pointer.
 import * as THREE from 'three';
 import type { Piece } from '../index';
-import { TAU, V, glow, halo, horn, lerp, mesh, paint, group, rng, sun, tube, many, smoothstep } from '../kit';
+import { group, mesh, V } from '../kit';
+import { dots, instanced, lit, onPage, place, rnd, wet } from '../page';
 
-const piece: Piece = ({ scene, photo: p, view, lite, colors }) => {
-  sun(scene, -4, 6, 8, 3, '#e9d4ff'); sun(scene, 6, -4, 5, 4, colors.b);
-  const scales = paint(128, 128, c => {
-    c.fillStyle = '#17131f'; c.fillRect(0, 0, 128, 128);
-    for (let y = -1; y < 5; y++) for (let x = -1; x < 5; x++) { const cx = x * 32 + (y % 2 ? 16 : 0) + 16, cy = y * 32 + 16; const g = c.createRadialGradient(cx - 5, cy, 1, cx, cy, 24); g.addColorStop(0, '#fff'); g.addColorStop(.75, '#777'); g.addColorStop(1, '#000'); c.fillStyle = g; c.beginPath(); c.moveTo(cx - 20, cy); c.lineTo(cx, cy - 17); c.lineTo(cx + 20, cy); c.lineTo(cx, cy + 17); c.fill(); }
-  }, [34, 3]);
-  const skin = new THREE.MeshPhysicalMaterial({ color: '#1b1622', metalness: .55, roughness: .32, bumpMap: scales, bumpScale: 5, iridescence: 1, iridescenceIOR: 1.9, iridescenceThicknessMinimum: 180, iridescenceThicknessMaximum: 520, clearcoat: .6 });
-  const body = tube(lite ? 130 : 240, 16); mesh(scene, body.geo, skin).frustumCulled = false;
-  const turns = 1.62, R = Math.min(.4, p.h * .055), thick = R / .4;
-  const path = (phase: number, squeeze: number, t: number) => (u: number, o: THREE.Vector3) => {
-    const a = phase + u * turns * TAU, rx = p.w / 2 + .75 * squeeze, wave = Math.sin(u * 26 - t * 1.6) * .07;
-    o.set(p.x + Math.cos(a) * (rx + wave), p.y - p.h / 2 - .35 + u * (p.h + .15) + wave, Math.sin(a) * 1.5 * squeeze);
-  };
-  const radius = (u: number) => R * smoothstep(u, -.02, .38) * lerp(1, .62, smoothstep(u, .88, 1));
-
-  const head = group(scene), skull = new THREE.SphereGeometry(1, 40, 28), at = skull.attributes.position;
-  for (let i = 0; i < at.count; i++) { const x = at.getX(i), y = at.getY(i), z = at.getZ(i), snout = smoothstep(z, -.2, 1);
-    at.setXYZ(i, x * lerp(.62, .34, snout) * (1 + .18 * Math.exp(-((z + .25) ** 2) * 8)), y * lerp(.36, .22, snout) + (y > 0 ? .05 * Math.exp(-((Math.abs(x) - .5) ** 2) * 14) : 0), z * .95); }
-  skull.computeVertexNormals(); mesh(head, skull, skin);
-  for (const s of [-1, 1]) { mesh(head, new THREE.SphereGeometry(.13, 20, 14), glow(colors.glow, 1.5), [s * .36, .16, .42]); mesh(head, new THREE.SphereGeometry(.07, 10, 8), glow('#000'), [s * .42, .17, .49]).scale.set(.5, 1.7, 1); }
-  const tongue = group(head, [0, -.08, .85]); const red = glow('#ff2f6d', 1.4);
-  mesh(tongue, horn([V(0, 0, 0), V(0, .02, .3), V(-.07, .05, .55)], .025, .008), red); mesh(tongue, horn([V(0, .02, .3), V(.02, .03, .4), V(.08, .05, .55)], .02, .008), red);
-
-  // The garden: stalks with lit bulbs along the lower edge.
-  const r = rng(11), stalks: { g: THREE.Group; k: number }[] = [], tones = [colors.b, '#ff3fb4', '#6d5bff', colors.glow];
-  for (let i = 0; i < (lite ? 12 : 26); i++) {
-    const x = (r() - .5) * view.w * 1.05, z = -3 - r() * 4, h = 2 + r() * 3.4, c = tones[i % 4], g = group(scene, [x * (1 - z * .05), -5.6, z]), bend = (r() - .5) * 2;
-    mesh(g, horn([V(), V(bend * .2, h * .5, 0), V(bend, h, .2), V(bend * 1.5, h * .9, .5)], .07, .03), glow(c, .55)); mesh(g, new THREE.SphereGeometry(.16 + r() * .16, 18, 12), glow(c, 1.6), [bend * 1.5, h * .9, .5]);
-    const s = halo(c, 1.9, .55); s.position.set(bend * 1.5, h * .9, .5); g.add(s); stalks.push({ g, k: r() * 9 });
-  }
-  const motes = many(scene, new THREE.SphereGeometry(.035, 6, 5), glow(colors.glow, 1.5), lite ? 30 : 90), seeds = Array.from({ length: 90 }, () => [r() - .5, r(), r() * 6 - 4, r() * TAU]);
-  head.scale.setScalar(thick);
-  const end = V(), look = V(), aim = V(p.x, p.y, 9);
-
-  return ({ t, scroll, x, y }) => {
-    const squeeze = lerp(1, .72, smoothstep(scroll, 0, .7)), f = path(-1.05 + Math.sin(t * .35) * .1 + scroll * .9, squeeze, t);
-    body.write(f, radius); scales.offset.x = -t * .02;
-    f(1, end); head.position.copy(end); head.position.z += .3;
-    look.set(x, y, 7); aim.lerp(look, .06); head.lookAt(aim); head.rotateZ(Math.sin(t * .9) * .07);
-    const flick = Math.max(0, Math.sin(t * 2.1) * Math.sin(t * 13)); tongue.scale.set(1, 1, .15 + flick * 1.2);
-    for (const s of stalks) s.g.rotation.z = Math.sin(t * .7 + s.k) * .07 + (x - s.g.position.x) * -.004;
-    motes.each((o, i) => { const s = seeds[i]; o.position.set(s[0] * view.w * 1.1 + Math.sin(t * .4 + s[3]) * .5, ((s[1] * 11 + t * .22) % 11) - 5.5, s[2]); o.scale.setScalar(.6 + .6 * Math.sin(t * 2 + s[3])); });
+export const behind = true;
+const piece: Piece = stage => {
+  const { page, w, h, open, at } = onPage(stage), { lite } = stage;
+  const N = lite ? 80 : 140, thick = Math.max(lite ? 13 : 16, Math.min(w, h) * .034), gap = thick * .42;
+  // The snake keeps to the band between the top bar and the title, across the whole page. It starts stretched in an S, so even a still frame reads as a snake.
+  const reach = Math.max(10, open.h / 2 - thick * 2.2), high = (y: number) => THREE.MathUtils.clamp(y, open.y - reach, open.y + reach);
+  const spine = Array.from({ length: N }, (_, i) => V(w * .44 - i * gap * .8, high(open.y + Math.sin(i * .075) * reach), 0));
+  const skin = wet('#1b0f2e', { metalness: .7, iridescence: 1, iridescenceIOR: 1.7, roughness: .18 });
+  const body = instanced(page, new THREE.SphereGeometry(1, 20, 14), skin, N), bands = instanced(page, new THREE.TorusGeometry(1, .09, 6, 28), lit('#c35bff'), Math.floor(N / 6));
+  const head = group(page, [0, 0, 0], thick / .15), skull = group(head); skull.rotation.x = 1; /* seen half from above, so both eyes show */ mesh(skull, new THREE.SphereGeometry(1, 24, 18), skin).scale.set(.3, .17, .2);
+  for (const s of [-1, 1]) mesh(skull, new THREE.SphereGeometry(.045, 10, 8), lit('#b6ff3b'), [.14, .1, s * .12]);
+  const tongue = group(skull); for (const s of [-1, 1]) mesh(tongue, new THREE.BoxGeometry(.22, .022, .022), lit('#ff4fb0'), [.38, -.03, s * .035], [0, s * -.35, 0]);
+  // The garden grows along the foot of the hero: thin stems with lit bulbs.
+  const G = lite ? 30 : 80, stems = instanced(page, new THREE.CylinderGeometry(1, 1.6, 1, 6), wet('#3b1a66'), G), bulbs = instanced(page, new THREE.IcosahedronGeometry(1, 2), lit('#fff'), G), tints = ['#c35bff', '#ff4fb0', '#7cffb0', '#7a6bff'].map(c => new THREE.Color(c));
+  for (let i = 0; i < G; i++) bulbs.setColorAt(i, tints[i % 4]);
+  const stars = dots(page, lite ? 90 : 240, '#e8dcff', 4, true); for (let i = 0; i < stars.n; i++) stars.set(i, (rnd(i) - .5) * w * 1.2, (rnd(i, 1) - .35) * h * 1.1, -200); stars.flush();
+  const aim = V(), d = V();
+  return f => {
+    const { t, dt, scroll } = f, p = at(f);
+    // Left alone it patrols; otherwise the head circles the pointer so the body keeps coiling.
+    if (f.idle) aim.set(Math.sin(t * .55 + 1) * w * .43, high(open.y + Math.sin(t * 1.1) * reach), 0); else aim.set(p.x + Math.cos(t * 2.2) * thick * 3, high(p.y + Math.sin(t * 2.2) * thick * 3), 0);
+    spine[0].addScaledVector(d.copy(aim).sub(spine[0]), Math.min(1, dt * 2.2));
+    for (let i = 1; i < N; i++) { d.copy(spine[i]).sub(spine[i - 1]); const len = d.length() || 1; spine[i].copy(spine[i - 1]).addScaledVector(d, Math.min(gap, len) / len); }
+    for (let i = 0; i < N; i++) {
+      const s = i / N, r = thick * (1 - s) ** .55 * (1 + .06 * Math.sin(i * .9 - t * 6)) + 2, wave = Math.sin(t * 3 - i * .16) * thick * .5 * Math.min(1, s * 4);
+      place(body, i, spine[i].x, spine[i].y + wave, 0, r * 1.15, r, r);
+      if (i % 6 === 3 && i / 6 < bands.count) { const a = spine[i - 1]; place(bands, Math.floor(i / 6), spine[i].x, spine[i].y + wave, 0, r * 1.02, r * .92, r, 0, Math.PI / 2, Math.atan2(a.y - spine[i].y, a.x - spine[i].x)); }
+    }
+    head.position.copy(spine[0]); head.rotation.z = Math.atan2(spine[0].y - spine[5].y, spine[0].x - spine[5].x); tongue.scale.x = Math.max(0, Math.sin(t * 5)) ** 4 + .15;
+    for (let i = 0; i < G; i++) {
+      const x = (i / (G - 1) - .5) * w * 1.05, tall = (40 + rnd(i) * rnd(i, 2) * h * .3) * (1 + scroll * .5), sway = Math.sin(t * .9 + i) * 10, z = -60 - rnd(i, 3) * 200;
+      place(stems, i, x + sway / 2, -h / 2 + tall / 2, z, 2, tall, 2, 0, 0, -sway / tall); place(bulbs, i, x + sway, -h / 2 + tall, z, (3 + rnd(i, 4) * 9) * (1 + .2 * Math.sin(t * 2 + i)));
+    }
+    for (const m of [body, bands, stems, bulbs]) m.instanceMatrix.needsUpdate = true;
   };
 };
 export default piece;

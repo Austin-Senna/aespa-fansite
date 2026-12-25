@@ -1,11 +1,14 @@
 /* Title fills, photo frames and section rules. One rule per name in src/data/looks.ts, switched by attributes on <html>. */
 .title{color:var(--ink)}
 [data-fill=ink]{--title-shadow:drop-shadow(0 0 2px var(--paper)) drop-shadow(0 0 18px var(--paper))}
-[data-fill=chrome],[data-fill=foil]{--title-shadow:drop-shadow(0 2px 0 rgba(0,0,0,.45)) drop-shadow(0 6px 22px rgba(0,0,0,.45))}
+[data-fill=chrome],[data-fill=silver],[data-fill=foil]{--title-shadow:drop-shadow(0 0 2px rgba(0,0,0,.95)) drop-shadow(0 0 5px rgba(0,0,0,.7)) drop-shadow(0 6px 22px rgba(0,0,0,.45))} /* a dark rim, so metal lettering holds over white highlights */
+[data-fill=silver][data-frame=bracket]{--title-shadow:drop-shadow(0 0 2px #000) drop-shadow(0 0 3px #000) drop-shadow(0 0 9px #000)} /* Armageddon's title stands in front of a glowing white platform */
 [data-fill=foil]{--chrome-hi:var(--era-glow);--chrome-lo:color-mix(in oklab,var(--era-glow) 58%,#1a0d05)}
-[data-fill=chrome] .title,[data-fill=foil] .title{background:linear-gradient(170deg,var(--chrome-hi) 0%,#fff 18%,var(--chrome-lo) 42%,var(--chrome-hi) 60%,var(--chrome-lo) 100%);background-size:200% 200%;-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-fill=silver]{--chrome-hi:#EDF0F5;--chrome-lo:#A3A9B5}
+[data-fill=chrome] .title,[data-fill=silver] .title,[data-fill=foil] .title{background:linear-gradient(170deg,var(--chrome-hi) 0%,#fff 18%,var(--chrome-lo) 42%,var(--chrome-hi) 60%,var(--chrome-lo) 100%);background-size:200% 200%;-webkit-background-clip:text;background-clip:text;color:transparent}
 [data-fill=ink] .title,[data-fill=pop] .title,[data-fill=split] .title{background:none;color:var(--ink);-webkit-text-stroke:0;text-shadow:none}
 [data-fill=ink] [data-hero=center] .title{-webkit-text-stroke:.09em var(--paper);paint-order:stroke fill}
+@media (max-width:900px){[data-fill=ink] [data-hero=flip] .title{-webkit-text-stroke:.09em var(--paper);paint-order:stroke fill}} /* here the title crosses the photo */
 [data-fill=pop] .title{color:#fff;-webkit-text-stroke:.055em var(--ink);paint-order:stroke fill;text-shadow:.045em .055em 0 var(--ink)}
 [data-fill=split] .title{text-shadow:.03em .012em 0 var(--era-b),-.03em -.012em 0 color-mix(in oklab,var(--era-a) 70%,#fff 10%)}
 
@@ -27,4 +30,10 @@
 [data-frame=bracket]{--fr-r:0px;--fr-pad:12px;--fr-edge:none;--h:linear-gradient(var(--era-b),var(--era-b)) no-repeat;--fr-bg:var(--h),var(--h),var(--h),var(--h),var(--h),var(--h),var(--h),var(--h);--rule:linear-gradient(90deg,var(--era-b) 0 1px,transparent 1px);--rule-h:9px;--rule-size:12px 9px}
 [data-frame=bracket] .frame{background-size:28px 2px,2px 28px,28px 2px,2px 28px,28px 2px,2px 28px,28px 2px,2px 28px;background-position:0 0,0 0,100% 0,100% 0,0 100%,0 100%,100% 100%,100% 100%}
 [data-frame=round]{--fr-r:30px;--fr-pad:7px;--fr-bg:#fff;--fr-edge:inset 0 0 0 2px var(--ink);--rule:radial-gradient(circle at 50% 0,transparent 8px,var(--ink) 8.5px 10px,transparent 10.5px);--rule-h:11px;--rule-size:20px 11px}
+[data-frame=metal]{--fr-r:3px;--fr-pad:4px;--fr-edge:none;--fr-bg:linear-gradient(135deg,#f4f6fa,#5f6675 34%,#fff 52%,#4c525f 74%,#cfd4de);--rule:linear-gradient(90deg,#5f6675,#fff 30%,#4c525f 60%,#cfd4de);--rule-h:2px}
+[data-frame=sticker]{--fr-r:20px;--fr-pad:5px;--fr-bg:var(--ink);--fr-edge:9px 9px 0 color-mix(in oklab,var(--ink) 50%,transparent);--rule:linear-gradient(var(--ink),var(--ink));--rule-h:5px}
+[data-frame=arch]{--fr-r:50% 50% 8px 8px / 24% 24% 6px 6px;--fr-edge:none;--rule:radial-gradient(circle at 50% 12px,transparent 8px,var(--era-b) 8.5px 11px,transparent 11.5px);--rule-h:12px;--rule-size:24px 12px}
+[data-frame=arch] .wide{--fr-r:50% 50% 8px 8px / 36% 36% 6px 6px}
+[data-frame=arch] .set{border-radius:0;background:none} /* the member row: four arches, not one */
+[data-frame=arch] .set :is(button,.pic){border-radius:50% 50% 8px 8px / 24% 24% 6px 6px}
 [data-frame=bare]{--fr-r:0px;--fr-bg:#000;--fr-edge:none;--rule:linear-gradient(var(--ink),var(--ink));--rule-h:6px}
