@@ -1,0 +1,74 @@
+{
+ "slug": "dreams-come-true",
+ "reviewer": "sonnet",
+ "eraLook": "Released 2021-12-20 as a remake of S.E.S.'s 1998 song, with two official looks. Fairy: crystal-beaded pastel mini dresses, hair jewellery and black lace-up knee boots in a lavender arched greenhouse with ferns and coral, hazy, with iridescent butterfly wings in the MV and single art. Street: 90s-style streetwear against graffiti, a painted black van and a wall of vintage speakers, under violet or warm flash with fisheye lenses.",
+ "featured": {
+  "verdict": "agree",
+  "matched": true,
+  "note": "All four match the official per-member teasers Soompi published on 2021-12-15 (karina.jpeg, giselle-1.jpeg, winter-1.jpeg, ningning.jpeg), compared side by side. Same greenhouse shoot, same dresses, all portrait. Two caveats that do not justify a change: Karina and Giselle are half-body while Winter and Ningning are close-ups, and the grade runs from cool blue (Karina) to warm pink (Winter). The official batch has no close-up for Karina or Giselle and no half-body for Winter, so no tighter set exists in it. The group hero is the official 12-16 teaser: all four, clean, portrait."
+ },
+ "issues": [
+  {
+   "file": "dreams-come-true/giselle/pinterest/97320041939660128.jpg",
+   "slot": "keep.giselle",
+   "problem": "low-quality",
+   "evidence": "Heavily AI-upscaled and smoothed frame: waxy skin, glassy painted-looking irises, green nails smeared into blobs. This is the kind of picture the owner would read as artwork. Six other Giselle keeps remain, so drop it.",
+   "replacement": null
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/511862313920280416.jpg",
+   "slot": "keep.winter",
+   "problem": "low-quality",
+   "evidence": "Upscaled MV wing frame with smoothed, plasticky face, rock and hair; fine detail is gone. A clean 1080x1080 MV frame of the same shot exists (the auditor rejected it as a dupe of this worse copy), with sharp dress beading and an unobscured face.",
+   "replacement": "dreams-come-true/group/pinterest/36239971991316972.jpg"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/255086766387070171.jpg",
+   "slot": "keep.karina",
+   "problem": "low-quality",
+   "evidence": "Phone scan of a printed page: paper texture, washed lifted blacks, soft, 750x1044. Same set and outfit as the featured Karina, so it adds little. Minor; drop it.",
+   "replacement": null
+  }
+ ],
+ "additions": [
+  {
+   "file": "dreams-come-true/group/pinterest/450430400247111843.jpg",
+   "slot": "keep.group",
+   "why": "Clean, sharp 1200x1200 frame of all four on the blue glitter coral set against a dark backdrop, same dresses. The auditor neither kept nor rejected it. It adds a setting no group keep has. keep.group is at six, so it would take the place of the CG single art (4433299627464325) if the cap holds; that is a taste call."
+  }
+ ],
+ "confirmed": [
+  "dreams-come-true/giselle/pinterest/97038566962984765.jpg",
+  "dreams-come-true/group/pinterest/355573333092026700.jpg",
+  "dreams-come-true/karina/pinterest/579205202097404649.jpg",
+  "dreams-come-true/group/pinterest/730709108321355189.jpg",
+  "dreams-come-true/karina/pinterest/876020564989600473.jpg",
+  "dreams-come-true/giselle/pinterest/408279522481332597.jpg",
+  "dreams-come-true/giselle/pinterest/854839573053663151.jpg",
+  "dreams-come-true/giselle/pinterest/296956169191687053.jpg",
+  "dreams-come-true/giselle/pinterest/93942342227061963.jpg",
+  "dreams-come-true/giselle/pinterest/464785624060604160.jpg",
+  "dreams-come-true/giselle/pinterest/730709108321355118.jpg",
+  "dreams-come-true/group/pinterest/334814553568135588.jpg",
+  "dreams-come-true/group/pinterest/610026712064822188.jpg",
+  "dreams-come-true/winter/pinterest/577516352237026697.jpg",
+  "dreams-come-true/winter/pinterest/730709108321355076.jpg",
+  "dreams-come-true/winter/pinterest/768989705132250621.jpg",
+  "dreams-come-true/winter/pinterest/588212401347485388.jpg",
+  "dreams-come-true/ningning/pinterest/1104718983612666427.jpg",
+  "dreams-come-true/group/pinterest/875176140078319102.jpg",
+  "dreams-come-true/ningning/pinterest/600315825377167781.jpg",
+  "dreams-come-true/group/pinterest/97038566962984777.jpg",
+  "dreams-come-true/group/pinterest/730709108321348957.jpg",
+  "dreams-come-true/ningning/pinterest/444589794475179742.jpg",
+  "dreams-come-true/ningning/pinterest/379498706120445825.jpg",
+  "dreams-come-true/group/pinterest/652670171043901289.jpg",
+  "dreams-come-true/group/pinterest/40180621666726548.jpg",
+  "dreams-come-true/group/pinterest/393220611231803165.jpg",
+  "dreams-come-true/group/pinterest/4433299627464325.jpg",
+  "dreams-come-true/group/pinterest/682506518540337373.jpg",
+  "dreams-come-true/group/pinterest/579627414570314039.jpg"
+ ],
+ "confidence": "High for the featured four and the teaser photos: compared against 25 official images downloaded from Soompi, and every featured and keep file opened. Medium on the upscaling calls, which are visual judgments. Stage outfits for Inkigayo 2022-01-09 are consistent with the Inkigayo backdrop group photo and pin text, not checked against broadcast footage. I did not watch the MV.",
+ "copyCheck": "The auditor is right about eras.ts, partly wrong about copy.ts. 'gold on navy' / 'gold against navy' is not supported by any official teaser I saw: the dominant colour is lilac/lavender, with pastel pink and pale blue (fairy half) and violet graffiti plus warm speaker-wall tones (street half). Dark blue appears only in a coral-set scene, with orange coral and no gold theme. 'retro 90s' is fair only for the streetwear half and the S.E.S. fairy homage. copy.ts contains no gold/navy wording (its concept is 'Remastered 1990s music video'). But eras.ts line 171 merges only kicker, story text and sources from copy.ts, not concept, so the live hero still shows eras.ts's 'retro 90s, gold on navy', and the theme colours a #1B1F3B / b #C9A24A are navy and gold too. The 'gold against navy' story sentence in eras.ts is overridden by copy.ts and does not render. Plain description: 'Two looks: pastel fairies in a lavender greenhouse, and 90s streetwear with graffiti and a wall of speakers.' Short concept line: '90s remake: lavender fairies and graffiti streetwear'. The theme colours should move to the lilac/violet family; sources also record 'fairy' as the concept carried over from S.E.S."
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "whiplash",
+  "reviewer": "sonnet",
+  "eraLook": "Whiplash (21 Oct 2024) is mainly black and chrome on a white studio with DJ-deck craft, black lips and wraparound shades: Karina long black hair with wine ends, Giselle long pink, Winter black bob, Ningning slicked ponytail with silver breastplate. Three other teaser looks belong to it too: dark teal studio (Winter red bob, Giselle dark hair), harsh-sun outdoor LA set in 032c black (Winter blonde), and camouflage on yellow, plus an orange-backdrop set and Inkigayo stages.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": true,
+    "note": "Agree with the batch (white-studio Unbeatable Beat) and with featuredMatched=true: same white seamless, black wardrobe, black lips, portrait. Change Winter only. The chosen Winter file is a 1168x1752 video-style frame, soft with a cool cast, visibly weaker than the other three; winter/440930619791428798 is a sharp 2023x2696 still of the same shoot, eyes to camera (crouched pose, the one difference). Ningning 379498706120089360 has a processed glow and a dark right edge, but I found no clearly better eyes-visible Ningning from this shoot (771452611214199995 and 291608144642862379 are clean but have sunglasses), so keep it and crop the edge. Group hero is real, all four, same outfits, but upscaled and waxy; acceptable. The yellow camouflage fallback is also a genuine matched set, but it fits the era's black/white identity less.",
+    "proposed": {
+      "karina": "whiplash/karina/pinterest/372602569190211023.jpg",
+      "giselle": "whiplash/giselle/pinterest/426364289746363019.jpg",
+      "winter": "whiplash/winter/pinterest/440930619791428798.jpg",
+      "ningning": "whiplash/ningning/pinterest/379498706120089360.jpg",
+      "group": "whiplash/group/pinterest/211174978597605.jpg"
+    }
+  },
+  "issues": [
+    {
+      "file": "whiplash/winter/pinterest/150307706314378276.jpg",
+      "slot": "featured.winter, keep.winter",
+      "problem": "low-quality",
+      "evidence": "1168x1752 motion-teaser style frame: soft detail, crushed blacks, blue cast. Beside the 2730-2778px Karina and Giselle stills it looks like a screen grab.",
+      "replacement": "whiplash/winter/pinterest/440930619791428798.jpg"
+    },
+    {
+      "file": "whiplash/karina/pinterest/84442561757336926.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "Pin title 'WISHPLASH M/V'; flat, soft video screen capture on a plain grey backdrop, face small and smeared, compression visible at full size.",
+      "replacement": "whiplash/karina/pinterest/688206386847154189.jpg"
+    },
+    {
+      "file": "whiplash/group/pinterest/23081016836950906.jpg",
+      "slot": "keep.group",
+      "problem": "edit",
+      "evidence": "Pin titled 'Aespa whiplash wallpaper lockscreen': 1080x1920 phone wallpaper with the top third an empty grey field (looks extended to fit a lock screen), heavy contrast processing. The brief rejects wallpapers. 68609594318625140 (four profiles, stored sideways) would be a sharp replacement only if the site rotates it 90 degrees clockwise; it is the colour version of the already kept B&W 44965696275095429, so do not keep both.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "whiplash/winter/pinterest/440930619791428798.jpg",
+      "slot": "keep.winter",
+      "why": "Full-resolution official-looking still of the black-bob white-studio look, sharper than any black-bob wide shot now kept."
+    },
+    {
+      "file": "whiplash/karina/pinterest/688206386847154189.jpg",
+      "slot": "keep.karina",
+      "why": "2731x4096 DJ-deck frame from the white-studio shoot, sharp, the era's key prop; replaces the soft MV grab."
+    }
+  ],
+  "confirmed": [
+    "whiplash/karina/pinterest/372602569190211023.jpg",
+    "whiplash/giselle/pinterest/426364289746363019.jpg",
+    "whiplash/ningning/pinterest/379498706120089360.jpg",
+    "whiplash/group/pinterest/211174978597605.jpg",
+    "whiplash/karina/pinterest/403353710396846911.jpg",
+    "whiplash/karina/pinterest/607493437268794307.jpg",
+    "whiplash/karina/pinterest/842595411578050405.jpg",
+    "whiplash/karina/pinterest/344525440266666664.jpg",
+    "whiplash/karina/pinterest/484348134944926698.jpg",
+    "whiplash/karina/pinterest/598064025550265033.jpg",
+    "whiplash/giselle/pinterest/20125529579236121.jpg",
+    "whiplash/giselle/pinterest/599893612901905199.jpg",
+    "whiplash/giselle/pinterest/589971619974549418.jpg",
+    "whiplash/giselle/pinterest/109986415893430879.jpg",
+    "whiplash/giselle/pinterest/837036280775910924.jpg",
+    "whiplash/giselle/pinterest/245235142206179908.jpg",
+    "whiplash/winter/pinterest/624170829644461332.jpg",
+    "whiplash/winter/pinterest/41376890330265646.jpg",
+    "whiplash/winter/pinterest/626281891977710368.jpg",
+    "whiplash/group/pinterest/34269647161194973.jpg",
+    "whiplash/winter/pinterest/180003317636117399.jpg",
+    "whiplash/winter/pinterest/309059593198403554.jpg",
+    "whiplash/ningning/pinterest/440930619791428862.jpg",
+    "whiplash/ningning/pinterest/385198574398571231.jpg",
+    "whiplash/group/pinterest/42925002694586588.jpg",
+    "whiplash/group/pinterest/62557882319979403.jpg",
+    "whiplash/ningning/pinterest/645281452898021227.jpg",
+    "whiplash/group/pinterest/44965696275095429.jpg",
+    "whiplash/group/pinterest/210332245094299644.jpg",
+    "whiplash/winter/pinterest/440930619791428798.jpg",
+    "whiplash/karina/pinterest/688206386847154189.jpg"
+  ],
+  "confidence": "medium-high. Every featured and keep file was opened and all contact sheets read. Teaser set names rest on pin titles and descriptions; web search confirmed the release and teaser schedule but not image-by-image styling. The dark-haired Giselle in the teal set (599893612901905199) looked wrong at first but is consistent across many Giselle-tagged frames; no web source confirmed the dark hair."
+}

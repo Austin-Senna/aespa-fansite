@@ -1,0 +1,61 @@
+{
+  "slug": "next-level",
+  "reviewer": "sonnet",
+  "eraLook": "Two official teaser batches for the 2021-05-17 single (checked against dbkpop's HD copies). Batch 1 (May 7-10) is painted CG worlds per member: Karina purple nebula and chrome motorcycle, Winter orange flower garden in a white off-shoulder top, Giselle fire and ice with red/black puffer, Ningning red rose hall in black. Batch 2 (May 12) is studio portraits on a magenta-to-lilac backdrop in acid-wash denim and leather: Karina twin braids, Giselle half-up bun and lace-up denim jacket, Winter high ponytail with blonde lengths, Ningning red hair in a studded one-sleeve top.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": true,
+    "note": "The audit's four do share a studio look (pale grey backdrop, batch-1 outfits), but they are retouched behind-the-scenes frames: unrelated poses (Karina throws a peace sign), heavy smoothing, a watermark on Karina, and a purple cast on Karina that the others lack. The audit missed official teaser batch 2, which is already in the pool and already in its own keep lists. Giselle, Winter and Ningning in the proposal are exact copies of the official batch-2 teasers (Ningning is a square crop). Karina is NOT the official batch-2 image: it is a twin-braid close-up with the same styling and jewellery on a pink ground, 651x1054 and upscaled. So the proposal is 3 exact plus 1 styling match. For a true 4/4, fetch the official Karina file into the pool: https://dbkpop.com/wp-content/uploads/2021/05/aespa_next_level_teaser_2_karina.jpg (2000x2999). The same pattern (aespa_next_level_teaser_2_<member>.jpg) gives a full 2:3 Ningning to replace the square crop.",
+    "proposed": {
+      "karina": "next-level/karina/pinterest/896075657078160707.jpg",
+      "giselle": "next-level/giselle/pinterest/192036371606676057.jpg",
+      "winter": "next-level/group/pinterest/866450415827750745.jpg",
+      "ningning": "next-level/ningning/pinterest/661466264051445090.jpg",
+      "group": "next-level/group/pinterest/1097893215408901918.jpg"
+    }
+  },
+  "issues": [
+    {"file": "next-level/karina/pinterest/559853797445862102.jpg", "slot": "featured.karina", "problem": "not-matched", "evidence": "Behind-the-scenes frame with peace sign and a foreground object at lower left, faint 'aespa.karinaa' watermark on the left sleeve, strongly smoothed skin, purple/pink cast against the neutral grey of the other three.", "replacement": "next-level/karina/pinterest/896075657078160707.jpg"},
+    {"file": "next-level/giselle/pinterest/171629435796044430.jpg", "slot": "featured.giselle", "problem": "not-matched", "evidence": "Grey-backdrop behind-the-scenes frame; official batch-2 portrait of Giselle is in the pool and in keep.", "replacement": "next-level/giselle/pinterest/192036371606676057.jpg"},
+    {"file": "next-level/winter/pinterest/373517362867422554.jpg", "slot": "featured.winter", "problem": "not-matched", "evidence": "Grey-backdrop behind-the-scenes frame with over-smoothed skin; official batch-2 portrait of Winter (2000x2999) is in the pool.", "replacement": "next-level/group/pinterest/866450415827750745.jpg"},
+    {"file": "next-level/ningning/pinterest/679551031287774762.jpg", "slot": "featured.ningning", "problem": "not-matched", "evidence": "Grey-backdrop behind-the-scenes frame; official batch-2 portrait of Ningning is in the pool.", "replacement": "next-level/ningning/pinterest/661466264051445090.jpg"},
+    {"file": "next-level/karina/pinterest/737042295293236259.jpg", "slot": "keep.karina", "problem": "dupe", "evidence": "Same behind-the-scenes moment and outfit as 559853797445862102 (chrome top, spider ear cuffs, white-lilac wall); looks like an upscaled 9:16 video frame. Keeping one is enough, and dropping it also trims the card count.", "replacement": null}
+  ],
+  "additions": [
+    {"file": "next-level/group/pinterest/408772103694624811.jpg", "slot": "keep.group", "why": "Clean square shot of all four in the white iridescent stage outfits on a plain crimson wall, faces large, no watermark. Adds a look the group keeps lack. If the list must stay at 6, swap it for 280278776799619755 (a second black/gold sequin frame with an SBS watermark)."}
+  ],
+  "confirmed": [
+    "next-level/karina/pinterest/769693392606859245.jpg",
+    "next-level/group/pinterest/339177415709520220.jpg",
+    "next-level/karina/pinterest/896075657078160707.jpg",
+    "next-level/karina/pinterest/711076228679182694.jpg",
+    "next-level/karina/pinterest/517984394663675920.jpg",
+    "next-level/karina/pinterest/754353006338627347.jpg",
+    "next-level/giselle/pinterest/192036371606676057.jpg",
+    "next-level/group/pinterest/769411917633065280.jpg",
+    "next-level/giselle/pinterest/41376890330265280.jpg",
+    "next-level/giselle/pinterest/254734922663703220.jpg",
+    "next-level/giselle/pinterest/28569778877408675.jpg",
+    "next-level/giselle/pinterest/538039486751274113.jpg",
+    "next-level/winter/pinterest/373517362867422542.jpg",
+    "next-level/group/pinterest/866450415827750745.jpg",
+    "next-level/group/pinterest/409475791128817110.jpg",
+    "next-level/winter/pinterest/540361655315656396.jpg",
+    "next-level/group/pinterest/1084663891474327005.jpg",
+    "next-level/winter/pinterest/219972763041280668.jpg",
+    "next-level/winter/pinterest/665125438759708729.jpg",
+    "next-level/ningning/pinterest/661466264051445090.jpg",
+    "next-level/ningning/pinterest/817192294900201404.jpg",
+    "next-level/ningning/pinterest/644225921700135521.jpg",
+    "next-level/ningning/pinterest/676877019003914841.jpg",
+    "next-level/ningning/pinterest/862298659925095288.jpg",
+    "next-level/ningning/pinterest/106538347427868378.jpg",
+    "next-level/group/pinterest/1097893215408901918.jpg",
+    "next-level/group/pinterest/440930619791400610.jpg",
+    "next-level/group/pinterest/577445983511720327.jpg",
+    "next-level/group/pinterest/409475791128817621.jpg",
+    "next-level/group/pinterest/182114378680491095.jpg",
+    "next-level/group/pinterest/280278776799619755.jpg"
+  ],
+  "confidence": "High on the featured finding: the batch-2 images were compared side by side with downloaded official copies. Medium on MV frames, judged from styling consistency, not from the video. One kept file is left unverified and is not in confirmed: next-level/giselle/pinterest/644225921700093677.jpg (red turtleneck close-up) has no fringe and no pink/red underlayer, unlike all Giselle teasers; its pin text says MV teaser and some MV group shots also show Giselle without fringe, so it is not flagged, but it is the riskiest keep."
+}

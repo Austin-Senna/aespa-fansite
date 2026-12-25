@@ -15,8 +15,8 @@ import json
 import os
 from datetime import datetime, timezone
 
-SOURCE_ORDER = {"official": 0, "commons": 1, "pinterest": 2, "other": 3}
-MAX_IMAGES_PER_MEMBER = 120
+SOURCE_ORDER = {"official": 0, "press": 1, "commons": 2, "pinterest": 3, "other": 4}
+MAX_IMAGES_PER_MEMBER = 1000  # effectively uncapped: the audit decides what shows, so it must see the whole pool
 MEMBER_ORDER = ["karina", "giselle", "winter", "ningning", "group"]
 
 
@@ -102,7 +102,7 @@ def images_for(entries: list,
                                                            "dupeOf": None},
         }
         for k in ("license", "licenseUrl", "credit", "title", "description", "board", "altText",
-                  "originLink", "capturedDate", "pinnedAt"):
+                  "originLink", "capturedDate", "pinnedAt", "cropped"):
             if e.get(k):
                 entry[k] = e[k]
         images.append(entry)

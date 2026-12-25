@@ -1,0 +1,91 @@
+{
+  "slug": "dreams-come-true",
+  "reviewer": "fable",
+  "eraLook": "Two official looks, both confirmed in the pool. Look 1 (teasers from about 15-16 Dec 2021): a fairy concept in a lavender greenhouse set with arched windows, hanging plants and coral-like flora; jewelled pastel mini dresses, head chains and pearls, black lace-up boots, soft haze and lens flare; the MV adds glowing butterfly wings. Look 2 (17-19 Dec): streetwear at night against a graffiti van, a wall of speakers and purple-lit graffiti, shot with flash and fisheye. Hair: Karina long blue-black, Giselle long black, Winter black with full bangs, Ningning honey blonde (updo with tiara in look 1, two long braids in look 2). Wikipedia describes the MV the same way: a purple-tinted room filled with alien-like flora that shifts to a street-styled space, with holographic butterflies and wings kept from the S.E.S. original. The auditor's signatures match this.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are official solo teasers from the greenhouse shoot: same lavender set, same jewelled pastel dresses, same haze and sparkle retouching, all portrait about 2:3, no watermarks. Member assignment is right for each (Karina: blue-black hair, silver head chain, blue-beaded dress; Giselle: pearl hair strands and pearl choker by the lilac pillar; Winter: black bangs, pink tulle; Ningning: blonde updo, crystal tiara, cross necklace), and it agrees with the group teaser where all four wear the same pieces. Caveat the auditor already states: framing is 2 half-body (Karina, Giselle) and 2 tight close-ups (Winter, Ningning). That is how the official batch was shot, so featuredMatched=true is honest, but a stranger will notice the scale jump. Quality caveats: Karina's file is the weakest (960x1440, visible JPEG softness); Ningning's 2666x4096 file looks upscaled and smoothed but holds up at card size. If uniform framing matters more than the fairy look, the streetwear batch is a fully matched alternative already in keep, all confirmed at full size: Karina group/pinterest/355573333092026700.jpg (4:5), Giselle giselle/pinterest/854839573053663151.jpg, Winter group/pinterest/610026712064822188.jpg, Ningning group/pinterest/875176140078319102.jpg (all 2:3, half to three-quarter body). I would keep the greenhouse set: it is the look the hero and cover share. Group hero is the official low-angle greenhouse teaser, 2500x3750, all four faces clear, clean: correct choice."
+  },
+  "issues": [
+    {
+      "file": "dreams-come-true/group/pinterest/255086766387070171.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "A phone photo of a printed booklet page, not a digital original: 750x1044, paper sheen and uneven lighting across the page, soft detail, slight page tilt. Era is right (seated greenhouse pose, blue-beaded dress, head chain) but the auditor rejected equivalent print scans for other members. Third in Karina's display order.",
+      "replacement": "dreams-come-true/group/pinterest/730709108321332606.jpg"
+    },
+    {
+      "file": "dreams-come-true/giselle/pinterest/97320041939660128.jpg",
+      "slot": "keep.giselle",
+      "problem": "low-quality",
+      "evidence": "AI-upscaled MV close-up (green hair cords, graffiti backdrop): waxy skin, painted-looking lashes, nails and fingers smeared into green blobs, plastic hair texture. Era-correct but the upscaling artefacts the brief rejects. No clean copy of this frame in the pool; the other Giselle MV portrait (giselle/pinterest/800514902524171471.jpg) is upscaled the same way, so drop without replacing. Six good keeps remain.",
+      "replacement": null
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/511862313920280416.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "AI-upscaled copy of the MV butterfly-wing frame: face smoothed to wax, dress detail turned to mush, wing lines posterised. The same frame exists un-upscaled in the pool at 1080x1080 with natural video grain and was rejected as its dupe. Swap them.",
+      "replacement": "dreams-come-true/group/pinterest/36239971991316972.jpg"
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/97038566962984777.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "Correct era and member (2021 MBC Gayo Daejejeon, blonde updo, tiara, pale blue dress) and clean, but only 665x1000, the smallest file in any keep list. Acceptable as a small card, soft if shown large. Minor; keep only if the layout does not enlarge it.",
+      "replacement": null
+    },
+    {
+      "file": "dreams-come-true/winter/pinterest/588212401347485388.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "MV screenshot from the speaker-wall scene, 1058x1191: mid-word open mouth, motion-blurred arm, video compression softness. Era-correct, but the weakest Winter keep and the speaker-wall look is already covered by the fisheye teaser (winter/pinterest/768989705132250621.jpg). Minor; safe to drop.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "dreams-come-true/group/pinterest/730709108321332606.jpg",
+      "slot": "keep.karina",
+      "why": "211231 MBC Gayo Daejejeon stage, 1364x2048, sharp three-quarter shot of Karina in the blue-beaded greenhouse outfit with the silver head chain. Only a small MBC broadcaster logo in the bottom corner, nothing on the subject. Gives Karina the pastel-dress stage that Ningning's list has, and is far better than the print photo it would replace."
+    },
+    {
+      "file": "dreams-come-true/group/pinterest/36239971991316972.jpg",
+      "slot": "keep.winter",
+      "why": "Clean native copy of the MV butterfly-wing frame (1080x1080); replaces the upscaled copy now kept. Square, so it needs a slot that tolerates 1:1."
+    }
+  ],
+  "confirmed": [
+    "dreams-come-true/giselle/pinterest/97038566962984765.jpg",
+    "dreams-come-true/giselle/pinterest/408279522481332597.jpg",
+    "dreams-come-true/group/pinterest/334814553568135588.jpg",
+    "dreams-come-true/ningning/pinterest/1104718983612666427.jpg",
+    "dreams-come-true/group/pinterest/652670171043901289.jpg",
+    "dreams-come-true/group/pinterest/355573333092026700.jpg",
+    "dreams-come-true/karina/pinterest/579205202097404649.jpg",
+    "dreams-come-true/group/pinterest/730709108321355189.jpg",
+    "dreams-come-true/karina/pinterest/876020564989600473.jpg",
+    "dreams-come-true/giselle/pinterest/854839573053663151.jpg",
+    "dreams-come-true/giselle/pinterest/296956169191687053.jpg",
+    "dreams-come-true/giselle/pinterest/93942342227061963.jpg",
+    "dreams-come-true/giselle/pinterest/464785624060604160.jpg",
+    "dreams-come-true/giselle/pinterest/730709108321355118.jpg",
+    "dreams-come-true/group/pinterest/610026712064822188.jpg",
+    "dreams-come-true/winter/pinterest/577516352237026697.jpg",
+    "dreams-come-true/winter/pinterest/730709108321355076.jpg",
+    "dreams-come-true/winter/pinterest/768989705132250621.jpg",
+    "dreams-come-true/group/pinterest/875176140078319102.jpg",
+    "dreams-come-true/ningning/pinterest/600315825377167781.jpg",
+    "dreams-come-true/group/pinterest/730709108321348957.jpg",
+    "dreams-come-true/ningning/pinterest/444589794475179742.jpg",
+    "dreams-come-true/ningning/pinterest/379498706120445825.jpg",
+    "dreams-come-true/group/pinterest/40180621666726548.jpg",
+    "dreams-come-true/group/pinterest/393220611231803165.jpg",
+    "dreams-come-true/group/pinterest/4433299627464325.jpg",
+    "dreams-come-true/group/pinterest/682506518540337373.jpg",
+    "dreams-come-true/group/pinterest/579627414570314039.jpg"
+  ],
+  "copyCheck": "The auditor is right. Nothing in the official images or the MV is gold on navy, and nothing reads as a 1990s period piece. Every official teaser and the MV show two looks: (1) a lavender greenhouse set with arched windows and hanging plants, the members in jewelled pastel mini dresses with head chains, pearls and black lace-up boots, with glowing butterfly wings added in the MV; (2) streetwear at night with a graffiti-covered van, a wall of speakers and purple-lit graffiti. Wikipedia's account of the MV agrees: 'a grand, purple-tinted room filled with alien-like flora' that shifts to a street-styled contemporary space, combining the dreamy look of the S.E.S. original with aespa's futuristic style, and keeping the original's holographic butterflies and wings. So in src/data/eras.ts the concept 'retro 90s, gold on navy' and the story line 'The video plays the 1990s SM look straight: retro sets, soft focus, gold against navy' are both wrong ('soft focus' is the only part that holds: the greenhouse teasers are hazy with lens flare). The theme colours there (#1B1F3B navy, #C9A24A gold) carry the same mistake; the release's real palette is lavender and lilac with pastel pink and ice blue, plus a dark purple and neon graffiti accent. The copy.ts concept 'Remastered 1990s music video' is accurate about the project but says nothing about the look. Plain factual wording: concept 'fairy greenhouse in lavender, and graffiti streetwear'; story line 'The video has two sets: a lavender greenhouse where the members wear jewelled pastel dresses and butterfly wings, a nod to the wings in the S.E.S. original, and a street set with graffiti, a van and a wall of speakers.' The only 90s element is the song and the wing motif, not the styling.",
+  "confidence": "high. I read all 19 contact sheets and opened every featured and keep file at full size, plus the candidates I propose. Era and member identification rest on outfits and hair that repeat across the group teasers, the solo teasers and the dated stage captions (211231 MBC Gayo, 220109 Inkigayo). Not independently verified: I could not load Soompi's teaser gallery, so 'official teaser' for the solo images rests on their matching the official group teaser and cover, and on recall of the rollout. The upscaling calls are judgment from visible artefacts. One note on the reject list, outcome unchanged: group/pinterest/42080577761229292.jpg is labelled a crop of the kept Karina van teaser, but it is the fuller 2:3 frame with a 'KARINA Yaromi' fan watermark and a recolour (the kept 1080x1350 file is the crop); rejecting it is still right."
+}

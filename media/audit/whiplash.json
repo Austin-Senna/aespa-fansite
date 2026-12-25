@@ -1,0 +1,1539 @@
+{
+  "slug": "whiplash",
+  "signatures": "Four teaser sets. 'Unbeatable Beat': white and silver studio with a chrome DJ-deck craft, black outfits, black lipstick, visor sunglasses; Karina long black hair with burgundy ends, Giselle long pink, Winter black bob, Ningning slicked ponytail and a silver breastplate top. The others are 'Unstoppable Speed' (dark teal studio, glossy outfits, Winter in a red bob), 'Unforgettable' (hard sun and deep blue sky outdoors, black outfits) and a camouflage set on yellow. The MV adds a white studio with camera rigs and an orange backdrop.",
+  "featured": {
+    "karina": "whiplash/karina/pinterest/372602569190211023.jpg",
+    "giselle": "whiplash/giselle/pinterest/426364289746363019.jpg",
+    "winter": "whiplash/winter/pinterest/440930619791428798.jpg",
+    "ningning": "whiplash/ningning/press/Aespa_Ningning_Whiplash_concept_photo_7.png",
+    "group": "whiplash/group/press/Aespa_Whiplash_Concept_Photo_4.jpg"
+  },
+  "featuredMatched": true,
+  "featuredNote": "All four portraits and the group hero come from the official 'Unbeatable Beat' teaser shoot: pale studio, black outfits, near-black lips. The faces sit at about the same height with the default card crop, so no focus values are needed. The one difference is the pose: Winter crouches while the other three stand.",
+  "keep": {
+    "karina": [
+      "whiplash/karina/pinterest/372602569190211023.jpg",
+      "whiplash/karina/pinterest/403353710396846911.jpg",
+      "whiplash/ningning/pinterest/618189486385979015.jpg",
+      "whiplash/karina/pinterest/688206386847154189.jpg",
+      "whiplash/karina/pinterest/484348134944926698.jpg",
+      "whiplash/karina/pinterest/842595411578050405.jpg",
+      "armageddon/group/pinterest/598064025550265009.jpg"
+    ],
+    "giselle": [
+      "whiplash/giselle/pinterest/426364289746363019.jpg",
+      "whiplash/giselle/pinterest/20125529579236121.jpg",
+      "whiplash/giselle/pinterest/599893612901905199.jpg",
+      "armageddon/giselle/pinterest/100064422967950870.jpg",
+      "whiplash/giselle/pinterest/109986415893430879.jpg",
+      "whiplash/giselle/pinterest/837036280775910924.jpg",
+      "whiplash/giselle/pinterest/245235142206179908.jpg"
+    ],
+    "winter": [
+      "whiplash/winter/pinterest/440930619791428798.jpg",
+      "whiplash/winter/pinterest/624170829644461332.jpg",
+      "whiplash/winter/pinterest/41376890330265646.jpg",
+      "my-world/winter/pinterest/203365739422552413.jpg",
+      "drama/winter/pinterest/479914904060428900.jpg",
+      "whiplash/winter/pinterest/180003317636117399.jpg"
+    ],
+    "ningning": [
+      "whiplash/ningning/press/Aespa_Ningning_Whiplash_concept_photo_7.png",
+      "whiplash/ningning/pinterest/440930619791428862.jpg",
+      "whiplash/ningning/press/Ningning_Whiplash_Unstoppable_Speed_Concept_Photo_4.jpg",
+      "whiplash/group/pinterest/42925002694586588.jpg",
+      "girls/ningning/pinterest/890164682621715254.jpg",
+      "whiplash/ningning/pinterest/645281452898021227.jpg"
+    ],
+    "group": [
+      "whiplash/group/press/Aespa_Whiplash_Concept_Photo_4.jpg",
+      "whiplash/group/press/Aespa_Whiplash_group_concept_photo_7.png",
+      "whiplash/group/press/Aespa_Whiplash_group_concept_photo_8.png",
+      "whiplash/group/press/Aespa_Whiplash_Concept_Photo_2.jpg"
+    ]
+  },
+  "reject": [
+    {
+      "file": "whiplash/karina/commons/163607558.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage in January 2025 or the SMTOWN outfit, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/karina/commons/163607560.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage in January 2025 or the SMTOWN outfit, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/karina/commons/163607559.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage in January 2025 or the SMTOWN outfit, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/karina/pinterest/628463323039114054.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage in January 2025 or the SMTOWN outfit, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/karina/pinterest/255790453831276976.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage in January 2025 or the SMTOWN outfit, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/karina/pinterest/10133167906813825.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage in January 2025 or the SMTOWN outfit, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/karina/pinterest/86483255339336330.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage in January 2025 or the SMTOWN outfit, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/karina/pinterest/769552655112497977.jpg",
+      "reason": "wrong-era",
+      "note": "Later stage in January 2025 or the SMTOWN outfit, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/karina/commons/156323091.jpg",
+      "reason": "wrong-era",
+      "note": "2024 Melon Music Awards red carpet"
+    },
+    {
+      "file": "whiplash/karina/commons/175105775.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, 2025-01-28"
+    },
+    {
+      "file": "whiplash/karina/commons/160989114.jpg",
+      "reason": "off-era-shoot",
+      "note": "Airport, 2025-02-26"
+    },
+    {
+      "file": "whiplash/karina/pinterest/754353006381145827.jpg",
+      "reason": "wrong-era",
+      "note": "Year-end Gayo Daejeon stage per pin text"
+    },
+    {
+      "file": "whiplash/karina/pinterest/769552655112248897.jpg",
+      "reason": "wrong-era",
+      "note": "Year-end Gayo Daejeon stage per pin text"
+    },
+    {
+      "file": "whiplash/karina/pinterest/706994841543859038.jpg",
+      "reason": "wrong-era",
+      "note": "MAMA 2024 per pin text"
+    },
+    {
+      "file": "whiplash/karina/pinterest/665336544991394850.jpg",
+      "reason": "wrong-era",
+      "note": "Pin text dates it 2024-05-27, Armageddon"
+    },
+    {
+      "file": "whiplash/karina/pinterest/8444318045711563.jpg",
+      "reason": "wrong-era",
+      "note": "Saved 2024-07, before the teasers; Armageddon styling"
+    },
+    {
+      "file": "whiplash/karina/pinterest/354447433199602366.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/karina/pinterest/81627811991703431.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/karina/pinterest/414683078213405965.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/karina/pinterest/431360470577529734.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/karina/pinterest/450922981463732682.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/karina/pinterest/909867930968553321.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/karina/pinterest/408279522494027783.jpg",
+      "reason": "wrong-era",
+      "note": "INGALIVE UNI-CON, 2025-04-13"
+    },
+    {
+      "file": "whiplash/karina/pinterest/521643569361751433.jpg",
+      "reason": "wrong-era",
+      "note": "aeXIS LINE Tokyo, 2025-10-12"
+    },
+    {
+      "file": "whiplash/karina/pinterest/1088463803727348671.jpg",
+      "reason": "watermark",
+      "note": "Selfie with name watermark, not a release image"
+    },
+    {
+      "file": "whiplash/karina/pinterest/1088463803727348730.jpg",
+      "reason": "watermark",
+      "note": "Selfie with name watermark, not a release image"
+    },
+    {
+      "file": "whiplash/karina/pinterest/1023794927789478763.jpg",
+      "reason": "wrong-member",
+      "note": "This is Winter in the camo set"
+    },
+    {
+      "file": "whiplash/karina/pinterest/168603579799950224.jpg",
+      "reason": "wrong-member",
+      "note": "Silver-haired figure does not match Karina in this era"
+    },
+    {
+      "file": "whiplash/karina/pinterest/700520917075643987.jpg",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or cut-out"
+    },
+    {
+      "file": "whiplash/karina/pinterest/54324739250759170.jpg",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or cut-out"
+    },
+    {
+      "file": "whiplash/karina/pinterest/644718502951936073.jpg",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or cut-out"
+    },
+    {
+      "file": "whiplash/karina/pinterest/925208317387918836.png",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or cut-out"
+    },
+    {
+      "file": "whiplash/karina/pinterest/1079034391977621334.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/karina/pinterest/186547609560598741.png",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/karina/pinterest/216665432067247457.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/karina/pinterest/596093700713421383.png",
+      "reason": "edit",
+      "note": "Fan poster with lettering"
+    },
+    {
+      "file": "whiplash/karina/pinterest/648025833928611834.png",
+      "reason": "edit",
+      "note": "Fan poster with lettering"
+    },
+    {
+      "file": "whiplash/karina/pinterest/789678115944938340.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/1005287948075956848.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/176907091609609524.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/446278644350708097.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/737675614005876259.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/830069775107512476.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/928234173202976724.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/978407087798362230.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/39899146694211749.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/876935358756270960.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/353391902028606956.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/23995810509732358.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/karina/pinterest/462393086800943860.jpg",
+      "reason": "dupe",
+      "note": "Smaller copy of the teal-set shot"
+    },
+    {
+      "file": "whiplash/giselle/commons/164862754.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/giselle/commons/163901180.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/giselle/commons/175105796.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/814377545155834101.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/giselle/commons/163607495.jpg",
+      "reason": "wrong-era",
+      "note": "2025-01-11 stage"
+    },
+    {
+      "file": "whiplash/giselle/commons/163607496.jpg",
+      "reason": "wrong-era",
+      "note": "2025-01-11 stage"
+    },
+    {
+      "file": "whiplash/giselle/commons/163889546.jpg",
+      "reason": "wrong-era",
+      "note": "2025-01-11 stage"
+    },
+    {
+      "file": "whiplash/giselle/commons/157249206.png",
+      "reason": "wrong-era",
+      "note": "2024 Melon Music Awards red carpet"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/704602304226854311.jpg",
+      "reason": "wrong-era",
+      "note": "Pin text says Drama"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/755478906272802092.jpg",
+      "reason": "wrong-era",
+      "note": "Armageddon-era teaser, saved 2024-06"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/582794008075768541.jpg",
+      "reason": "off-era-shoot",
+      "note": "Scorpion set is not from this release"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/180003317636844909.jpg",
+      "reason": "wrong-era",
+      "note": "Stage styling does not match any Whiplash set"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/345440233937807639.jpg",
+      "reason": "wrong-era",
+      "note": "Stage styling does not match any Whiplash set"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/294774738127385606.jpg",
+      "reason": "wrong-era",
+      "note": "Stage styling does not match any Whiplash set"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/8444318046661901.jpg",
+      "reason": "wrong-era",
+      "note": "Stage styling does not match any Whiplash set"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/1477812374448481.jpg",
+      "reason": "wrong-era",
+      "note": "Stage styling does not match any Whiplash set"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/894386807253763097.jpg",
+      "reason": "wrong-era",
+      "note": "Music Bank Global Festival in Japan"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/1057290450040763168.png",
+      "reason": "edit",
+      "note": "Fan poster with lettering"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/440930619789690067.jpg",
+      "reason": "edit",
+      "note": "Fan poster with lettering"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/618541330107217740.jpg",
+      "reason": "edit",
+      "note": "Fan poster with lettering"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/773985886010829741.jpg",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or wallpaper"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/605734218677045666.jpg",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or wallpaper"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/1140747780647412751.png",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or wallpaper"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/462885667970507000.jpg",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or wallpaper"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/329536897753589231.jpg",
+      "reason": "edit",
+      "note": "Fan recolour, grain edit or wallpaper"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/941956078333523833.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/590112357468476205.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/792774340691529735.jpg",
+      "reason": "watermark",
+      "note": "Scanner handle on the image"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/807762883212793352.jpg",
+      "reason": "watermark",
+      "note": "Scanner handle on the image"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/580190364526949830.jpg",
+      "reason": "watermark",
+      "note": "Scanner handle on the image"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/18577417208306068.png",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/23995810509788355.png",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/23995810509975786.png",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/23995810510024308.png",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/789467009726718553.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/16677461115750288.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/37506609391987807.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/40884309113264991.jpg",
+      "reason": "low-quality",
+      "note": "Upscaled, smeared screen capture"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/567242515585830420.jpg",
+      "reason": "low-quality",
+      "note": "Official shot but the file is stored sideways"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/567242515585830410.png",
+      "reason": "low-quality",
+      "note": "Official shot but the file is stored sideways"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/512284526383859432.jpg",
+      "reason": "dupe",
+      "note": "Same shot as the featured portrait"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/322851867059230519.jpg",
+      "reason": "dupe",
+      "note": "Same MV frame as giselle 50"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/690035974189173323.jpg",
+      "reason": "dupe",
+      "note": "Same MV frame as giselle 50"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/93801604734561304.jpg",
+      "reason": "dupe",
+      "note": "Same MV frame as giselle 50"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/1829656093885529.jpg",
+      "reason": "dupe",
+      "note": "Padded copy of another teaser"
+    },
+    {
+      "file": "whiplash/giselle/pinterest/314407617756532230.jpg",
+      "reason": "dupe",
+      "note": "Padded copy of another teaser"
+    },
+    {
+      "file": "whiplash/winter/commons/163607624.jpg",
+      "reason": "wrong-era",
+      "note": "2025-01-11 stage"
+    },
+    {
+      "file": "whiplash/winter/commons/163607622.jpg",
+      "reason": "wrong-era",
+      "note": "2025-01-11 stage"
+    },
+    {
+      "file": "whiplash/winter/commons/163607621.jpg",
+      "reason": "wrong-era",
+      "note": "2025-01-11 stage"
+    },
+    {
+      "file": "whiplash/winter/commons/162907800.jpg",
+      "reason": "off-era-shoot",
+      "note": "Polo Ralph Lauren event, 2025-03-26"
+    },
+    {
+      "file": "whiplash/winter/commons/162907806.jpg",
+      "reason": "off-era-shoot",
+      "note": "Polo Ralph Lauren event, 2025-03-26"
+    },
+    {
+      "file": "whiplash/winter/commons/162907815.jpg",
+      "reason": "off-era-shoot",
+      "note": "Polo Ralph Lauren event, 2025-03-26"
+    },
+    {
+      "file": "whiplash/winter/commons/162907803.jpg",
+      "reason": "off-era-shoot",
+      "note": "Polo Ralph Lauren event, 2025-03-26"
+    },
+    {
+      "file": "whiplash/winter/commons/162907797.jpg",
+      "reason": "off-era-shoot",
+      "note": "Polo Ralph Lauren event, 2025-03-26"
+    },
+    {
+      "file": "whiplash/winter/commons/162907799.jpg",
+      "reason": "off-era-shoot",
+      "note": "Polo Ralph Lauren event, 2025-03-26"
+    },
+    {
+      "file": "whiplash/winter/commons/157249272.png",
+      "reason": "wrong-era",
+      "note": "2024 Melon Music Awards red carpet"
+    },
+    {
+      "file": "whiplash/winter/commons/175105818.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, 2025-01-28"
+    },
+    {
+      "file": "whiplash/winter/pinterest/237142736625637012.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/winter/pinterest/2674081026479191.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/winter/pinterest/17170042326246770.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/winter/pinterest/392165080074356810.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/winter/pinterest/23855073022021898.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/winter/pinterest/64598575902470009.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/winter/pinterest/596304806953097736.jpg",
+      "reason": "wrong-era",
+      "note": "INGALIVE UNI-CON, 2025-04-13"
+    },
+    {
+      "file": "whiplash/winter/pinterest/649081365091206253.png",
+      "reason": "wrong-era",
+      "note": "WDA stage, 2026-05-14"
+    },
+    {
+      "file": "whiplash/winter/pinterest/294915475616323519.jpg",
+      "reason": "wrong-era",
+      "note": "Saved 2024-01, before this release; different set"
+    },
+    {
+      "file": "whiplash/winter/pinterest/840132505522593397.jpg",
+      "reason": "low-quality",
+      "note": "Upscaled MAMA broadcast capture"
+    },
+    {
+      "file": "whiplash/winter/pinterest/840132505522593411.jpg",
+      "reason": "low-quality",
+      "note": "Upscaled MAMA broadcast capture"
+    },
+    {
+      "file": "whiplash/winter/pinterest/840132505522593424.jpg",
+      "reason": "low-quality",
+      "note": "Upscaled MAMA broadcast capture"
+    },
+    {
+      "file": "whiplash/winter/pinterest/940619072195360980.jpg",
+      "reason": "edit",
+      "note": "Fan poster with lettering or ornament"
+    },
+    {
+      "file": "whiplash/winter/pinterest/494410865364789435.jpg",
+      "reason": "edit",
+      "note": "Fan poster with lettering or ornament"
+    },
+    {
+      "file": "whiplash/winter/pinterest/333618284921479051.png",
+      "reason": "edit",
+      "note": "Fan poster with lettering or ornament"
+    },
+    {
+      "file": "whiplash/winter/pinterest/111886371987379501.jpg",
+      "reason": "edit",
+      "note": "Fan recolour or grain edit"
+    },
+    {
+      "file": "whiplash/winter/pinterest/741897738661283754.jpg",
+      "reason": "edit",
+      "note": "Fan recolour or grain edit"
+    },
+    {
+      "file": "whiplash/winter/pinterest/664632857548724069.jpg",
+      "reason": "edit",
+      "note": "Fan recolour or grain edit"
+    },
+    {
+      "file": "whiplash/winter/pinterest/161988917840930835.jpg",
+      "reason": "edit",
+      "note": "Fan recolour or grain edit"
+    },
+    {
+      "file": "whiplash/winter/pinterest/1079034391977621480.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/winter/pinterest/537476536797895862.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/winter/pinterest/38773246787038033.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/winter/pinterest/681380618655169766.jpg",
+      "reason": "edit",
+      "note": "Lyric caption over the photo"
+    },
+    {
+      "file": "whiplash/winter/pinterest/25403185394013172.jpg",
+      "reason": "edit",
+      "note": "Rotated sideways as a phone wallpaper"
+    },
+    {
+      "file": "whiplash/winter/pinterest/257620041182164652.jpg",
+      "reason": "edit",
+      "note": "Rotated sideways as a phone wallpaper"
+    },
+    {
+      "file": "whiplash/winter/pinterest/74309462597480028.jpg",
+      "reason": "edit",
+      "note": "Rotated sideways as a phone wallpaper"
+    },
+    {
+      "file": "whiplash/winter/pinterest/203365739422552420.png",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/winter/pinterest/23995810509788375.png",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/winter/pinterest/286471226294089722.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/winter/pinterest/191614159140756585.png",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/winter/pinterest/23855073022021894.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/winter/pinterest/23995810509698217.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/winter/pinterest/16677461115750205.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/winter/pinterest/22306960650347188.jpg",
+      "reason": "dupe",
+      "note": "Same shot as winter 17"
+    },
+    {
+      "file": "whiplash/winter/pinterest/909445718523789776.jpg",
+      "reason": "dupe",
+      "note": "Darkened copy of winter 86"
+    },
+    {
+      "file": "whiplash/winter/pinterest/537476536797929423.jpg",
+      "reason": "dupe",
+      "note": "Padded copy of winter 39"
+    },
+    {
+      "file": "whiplash/winter/pinterest/752312312790293783.jpg",
+      "reason": "dupe",
+      "note": "Padded copy of winter 16"
+    },
+    {
+      "file": "whiplash/ningning/commons/164857595.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/164857639.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/164857667.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/164857686.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/164857711.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/164863163.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/164857614.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/164863162.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/175105916.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/573857177581429684.jpg",
+      "reason": "wrong-era",
+      "note": "2025 tour concert"
+    },
+    {
+      "file": "whiplash/ningning/commons/163607620.jpg",
+      "reason": "wrong-era",
+      "note": "2025-01-11 stage"
+    },
+    {
+      "file": "whiplash/ningning/commons/163916181.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/ningning/commons/163901081.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/97038566967528864.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/722968546477245755.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/6333255724025415.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/985725437226093113.jpg",
+      "reason": "wrong-era",
+      "note": "Stage outfit does not belong to any Whiplash set"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/28429041393344326.jpg",
+      "reason": "wrong-era",
+      "note": "Billboard Women in Music, 2025-03-29"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/200973202117655652.jpg",
+      "reason": "wrong-era",
+      "note": "WDA stage, May 2026"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/23995810511754715.png",
+      "reason": "wrong-era",
+      "note": "WDA stage, May 2026"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/8444318045510089.jpg",
+      "reason": "wrong-era",
+      "note": "2023 SBS Gayo Daejeon"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/322288917106092117.jpg",
+      "reason": "off-era-shoot",
+      "note": "Airport, 2025-10-02"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/1060034831062675981.jpg",
+      "reason": "fanart",
+      "note": "Cyborg image that looks AI-made, or a collage of it"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/387168899241602361.jpg",
+      "reason": "fanart",
+      "note": "Cyborg image that looks AI-made, or a collage of it"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/918804761515126601.png",
+      "reason": "fanart",
+      "note": "Cyborg image that looks AI-made, or a collage of it"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/904238431434977336.jpg",
+      "reason": "fanart",
+      "note": "Digital painting"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/904238431434977321.jpg",
+      "reason": "fanart",
+      "note": "Digital painting"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/845621267579159011.jpg",
+      "reason": "fanart",
+      "note": "Digital painting"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/922252829945054710.jpg",
+      "reason": "wrong-member",
+      "note": "Titled Ningning but shows Giselle (pink hair)"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/34128909672847341.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/117797346500632029.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/892627588676799687.png",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/750975306649106113.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/1075656692273738530.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/88383211433155235.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/494692340339992415.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/636274253658508749.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/636063147415808259.png",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/120682465013764116.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/44895327535182119.jpg",
+      "reason": "edit",
+      "note": "Fan poster or text over the photo"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/884253708085038335.jpg",
+      "reason": "edit",
+      "note": "Fan recolour or composite"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/968766570070798946.jpg",
+      "reason": "edit",
+      "note": "Fan recolour or composite"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/601863937746457186.jpg",
+      "reason": "edit",
+      "note": "Fan recolour or composite"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/1079034391977621270.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/194780752629726746.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/900016306782252063.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/198510296072133928.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/580471839504993197.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/1055109018953334575.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/1102819027515344223.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/610167449550572924.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/948078159084859325.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/23995810509712570.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/23995810510297203.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/289426713576056626.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/290834088454708410.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/789467009726771177.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/142074563240633534.png",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/23995810510910717.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/5348093304646446.jpg",
+      "reason": "watermark",
+      "note": "Broadcaster or outlet logo on a fancam frame"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/883127808175558323.jpg",
+      "reason": "dupe",
+      "note": "Bordered scan of ningning 60"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/674625219220329072.jpg",
+      "reason": "dupe",
+      "note": "Smaller copy of ningning 14"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/859272803937131682.jpg",
+      "reason": "dupe",
+      "note": "Smaller copy of ningning 92"
+    },
+    {
+      "file": "whiplash/group/commons/158796513.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158796490.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158796555.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774057.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774063.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774052.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158796459.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774051.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774060.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158796502.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158796530.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158796535.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774046.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774061.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774055.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158796497.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158796456.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/184150648.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774050.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774047.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/184150649.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/184150650.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/158774054.jpg",
+      "reason": "wrong-era",
+      "note": "Tour concert, not Whiplash promotions"
+    },
+    {
+      "file": "whiplash/group/commons/155948915.jpg",
+      "reason": "wrong-member",
+      "note": "One member, 2024-11-17 event, not a group photo"
+    },
+    {
+      "file": "whiplash/group/commons/155948916.jpg",
+      "reason": "wrong-member",
+      "note": "One member, 2024-11-17 event, not a group photo"
+    },
+    {
+      "file": "whiplash/group/commons/155948917.jpg",
+      "reason": "wrong-member",
+      "note": "One member, 2024-11-17 event, not a group photo"
+    },
+    {
+      "file": "whiplash/group/commons/160642228.png",
+      "reason": "off-era-shoot",
+      "note": "Karina at the airport, 2025-02-26"
+    },
+    {
+      "file": "whiplash/group/commons/160642229.png",
+      "reason": "off-era-shoot",
+      "note": "Karina at the airport, 2025-02-26"
+    },
+    {
+      "file": "whiplash/group/commons/160642230.png",
+      "reason": "off-era-shoot",
+      "note": "Karina at the airport, 2025-02-26"
+    },
+    {
+      "file": "whiplash/group/commons/160642233.png",
+      "reason": "off-era-shoot",
+      "note": "Karina at the airport, 2025-02-26"
+    },
+    {
+      "file": "whiplash/group/commons/160642242.png",
+      "reason": "off-era-shoot",
+      "note": "Karina at the airport, 2025-02-26"
+    },
+    {
+      "file": "whiplash/group/commons/155257245.jpg",
+      "reason": "off-era-shoot",
+      "note": "Awards red carpet"
+    },
+    {
+      "file": "whiplash/group/commons/156036706.jpg",
+      "reason": "off-era-shoot",
+      "note": "Awards red carpet"
+    },
+    {
+      "file": "whiplash/group/commons/156036705.jpg",
+      "reason": "off-era-shoot",
+      "note": "Awards red carpet"
+    },
+    {
+      "file": "whiplash/group/pinterest/125397170870831919.jpg",
+      "reason": "wrong-member",
+      "note": "Karina alone"
+    },
+    {
+      "file": "whiplash/group/pinterest/2533343538330413.jpg",
+      "reason": "wrong-member",
+      "note": "Karina alone"
+    },
+    {
+      "file": "whiplash/group/pinterest/42925002694586585.jpg",
+      "reason": "wrong-member",
+      "note": "Karina alone"
+    },
+    {
+      "file": "whiplash/group/pinterest/123989795986193220.jpg",
+      "reason": "wrong-member",
+      "note": "Winter alone"
+    },
+    {
+      "file": "whiplash/group/pinterest/35465915812053876.jpg",
+      "reason": "wrong-member",
+      "note": "Winter alone"
+    },
+    {
+      "file": "whiplash/group/pinterest/46443439903418755.jpg",
+      "reason": "wrong-member",
+      "note": "ae-Karina CG alone"
+    },
+    {
+      "file": "whiplash/group/pinterest/1139621880760113224.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/5559199538409293.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/81627811991752227.png",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/8866530511653476.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/120682465014726300.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/15833036183873388.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/874613190155155954.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/129760033008456208.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/9077636743535277.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/953848396119846628.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/559150110008992255.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/1017883953302918474.jpg",
+      "reason": "edit",
+      "note": "Fan poster, wallpaper, collage or recolour"
+    },
+    {
+      "file": "whiplash/group/pinterest/649010996334478508.jpg",
+      "reason": "fanart",
+      "note": "Line-art illustration"
+    },
+    {
+      "file": "whiplash/group/pinterest/141581982032640095.png",
+      "reason": "merch",
+      "note": "Album sticker illustration"
+    },
+    {
+      "file": "whiplash/group/pinterest/62557882319979400.png",
+      "reason": "merch",
+      "note": "Album sticker illustration"
+    },
+    {
+      "file": "whiplash/group/pinterest/29414203813450002.jpg",
+      "reason": "weak-group",
+      "note": "Album back cover with text and barcode"
+    },
+    {
+      "file": "whiplash/group/pinterest/303359724918351942.jpg",
+      "reason": "weak-group",
+      "note": "Logo only"
+    },
+    {
+      "file": "whiplash/group/pinterest/6685099441097910.jpg",
+      "reason": "low-quality",
+      "note": "Heavily upscaled; Winter hides her face"
+    },
+    {
+      "file": "whiplash/karina/pinterest/84442561757336926.jpg",
+      "reason": "low-quality",
+      "note": "Upscaled MV frame, soft face, mostly empty grey"
+    },
+    {
+      "file": "whiplash/winter/pinterest/309059593198403554.jpg",
+      "reason": "low-quality",
+      "note": "Behind-the-scenes snap, upscaled and smeared; fourth image of the same outfit"
+    },
+    {
+      "file": "whiplash/ningning/pinterest/385198574398571231.jpg",
+      "reason": "low-quality",
+      "note": "720x1280 crop of an official close-up; hair and glasses hide the face"
+    },
+    {
+      "file": "whiplash/group/pinterest/23081016836950906.jpg",
+      "reason": "edit",
+      "note": "Phone wallpaper: top 40% is empty extended backdrop"
+    },
+    {
+      "file": "whiplash/group/pinterest/210332245094299644.jpg",
+      "reason": "low-quality",
+      "note": "1200x675 hazy copy of official group teaser 1; faces about 25 px wide"
+    }
+  ],
+  "currentSiteProblems": [
+    "Featured row mixes shoots: Karina, Winter and Ningning are yellow camouflage portraits, Giselle is a back-turned visor shot from the white studio.",
+    "Every member gallery opens with Wikimedia photos from later events: tour concerts, the 2024 Melon Music Awards, a Polo Ralph Lauren event (Winter), the airport (Karina).",
+    "Group gallery is almost all 2025 tour concert shots, five Karina airport frames and three single-member stage frames.",
+    "Ningning gallery has two digital paintings (whiplash/ningning/pinterest/904238431434977336.jpg, whiplash/ningning/pinterest/904238431434977321.jpg), one fan art (whiplash/ningning/pinterest/845621267579159011.jpg), a fan poster (whiplash/ningning/pinterest/892627588676799687.png) and a photo of Giselle (whiplash/ningning/pinterest/922252829945054710.jpg).",
+    "Giselle gallery has a Drama teaser (whiplash/giselle/pinterest/704602304226854311.jpg), an Armageddon-era teaser (whiplash/giselle/pinterest/755478906272802092.jpg) and a scorpion shoot from outside this release (whiplash/giselle/pinterest/582794008075768541.jpg).",
+    "Karina gallery has a fan poster with 'KARINA' lettering (whiplash/karina/pinterest/648025833928611834.png) and two watermarked selfies.",
+    "Winter gallery has a fan poster (whiplash/winter/pinterest/494410865364789435.jpg), a 2025 UNI-CON stage photo (whiplash/winter/pinterest/596304806953097736.jpg) and a sideways wallpaper (whiplash/winter/pinterest/25403185394013172.jpg)."
+  ],
+  "confidence": "High for the featured four and teaser-set picks; Karina, Giselle, Winter and Ningning each match a frame in the official teaser batch as filed on the fan wikis. Medium for the pool group hero: styling is right but I found no official source for that exact frame. Medium for undated stage photos, judged on outfit.",
+  "wanted": [],
+  "resolution": [
+    {
+      "point": "Featured Winter: standing 150307706314378276 or crouching 440930619791428798",
+      "raisedBy": "both",
+      "decision": "Swapped to 440930619791428798; the standing file stays last in keep.winter",
+      "why": "Built the row both ways at 3:4. Standing matches the pose better, but the face is smoothed, blacks go blue, a wire visor crosses the eyes, and it is not among the 12 official Winter teasers in this batch that I found. Crouching matches the others in grade, sharpness, head size and direct gaze, and is a crop of official Winter teaser 6. Also tried the close-up group/34269647161194973: too tight beside the others."
+    },
+    {
+      "point": "Featured Ningning is a processed copy",
+      "raisedBy": "both",
+      "decision": "Kept in the pool set; clean official original listed in wanted",
+      "why": "Side by side the pool file has a glow, harsh sharpening and a dark right edge; the original has none."
+    },
+    {
+      "point": "Group hero is an AI upscale",
+      "raisedBy": "both",
+      "decision": "Kept as the best in the pool; official replacement listed in wanted",
+      "why": "At 1:1 the faces are smooth and square patches show in the backdrop. The official DJ-deck teaser has real detail, all four faces uncovered and the same outfits."
+    },
+    {
+      "point": "Group wallpaper 23081016836950906",
+      "raisedBy": "both",
+      "decision": "Rejected as edit",
+      "why": "Phone wallpaper with the top 40% empty backdrop."
+    },
+    {
+      "point": "Group line-up 210332245094299644 too small and soft",
+      "raisedBy": "fable",
+      "decision": "Rejected as low-quality",
+      "why": "1200x675 with haze and faces about 25 px wide. Sonnet had passed it."
+    },
+    {
+      "point": "Sideways colour profiles 68609594318625140 as a group addition",
+      "raisedBy": "sonnet",
+      "decision": "Not added; official upright version listed in wanted",
+      "why": "It needs rotating, and the wanted file is the same frame, upright and uncropped."
+    },
+    {
+      "point": "Karina MV frame 84442561757336926",
+      "raisedBy": "both",
+      "decision": "Rejected as low-quality",
+      "why": "Soft upscaled face, two thirds empty grey."
+    },
+    {
+      "point": "Add Karina DJ-deck frame 688206386847154189",
+      "raisedBy": "sonnet",
+      "decision": "Added to keep.karina",
+      "why": "2731x4096, sharp, shows the era prop, no other deck frame in the Karina list."
+    },
+    {
+      "point": "Karina 403353710396846911 called AI-upscaled and waxy",
+      "raisedBy": "fable",
+      "decision": "Kept",
+      "why": "Compared the face with the official 2731x4096 teaser: same features and texture, only slightly flatter."
+    },
+    {
+      "point": "Winter behind-the-scenes snap 309059593198403554",
+      "raisedBy": "fable",
+      "decision": "Rejected as low-quality",
+      "why": "Smeared face at 1:1, studio lights in frame, and the outfit is already in the list three times."
+    },
+    {
+      "point": "Ningning close-up 385198574398571231",
+      "raisedBy": "fable",
+      "decision": "Rejected as low-quality; 336433034684413640 takes its place",
+      "why": "720x1280, a tight cut of an official close-up with the face mostly covered."
+    },
+    {
+      "point": "Ningning scan 336433034684413640 rejected for a scanner handle",
+      "raisedBy": "fable",
+      "decision": "Moved from reject to keep.ningning",
+      "why": "The handle is small, in the far left corner, and falls outside a centred 3:4 crop, but it shows in a full view. A clean official alternative is in wanted."
+    },
+    {
+      "point": "Add Ningning full-body 449585975323756344",
+      "raisedBy": "fable",
+      "decision": "Added to keep.ningning",
+      "why": "Clean copy of official Unstoppable Speed teaser 1; adds a full-body shot."
+    }
+  ],
+  "resolved": true,
+  "standee": {
+    "karina": "whiplash/karina/standee/concept-photo-6-crop.jpg",
+    "giselle": "whiplash/giselle/press/Aespa_Giselle_Whiplash_concept_photo_7.png",
+    "winter": "whiplash/winter/standee/concept-photo-15-hip.jpg",
+    "ningning": "whiplash/ningning/standee/concept-photo-7-hip.jpg"
+  },
+  "standeeNote": "All four are official Unbeatable Beat teasers from one shoot: black outfits, dark lips, white or pale silver studio. Karina: same photo as before, now cropped from the full-size original, hip-up, eyes to the lens. Giselle: same photo as before, now the full-size original, thigh-up with her arms raised. Winter: replaces the camouflage photo on yellow, which was from a different teaser set; cropped at the hip from a wide shot to remove the DJ deck and silver prop below her, upright and facing the lens, with a thin wire visor across the bridge of her nose; the figure is about 1,115 px tall. Ningning: unchanged, hip-up crop of the full-size original.",
+  "wantedStandee": [
+    {
+      "member": "karina",
+      "file": "whiplash/karina/press/Aespa_Karina_Whiplash_concept_photo_6.png",
+      "url": "https://static.wikia.nocookie.net/kpop/images/c/cf/Aespa_Karina_Whiplash_concept_photo_6.png/revision/latest?cb=20241008020839&format=original",
+      "page": "https://kpop.fandom.com/wiki/File:Aespa_Karina_Whiplash_concept_photo_6.png",
+      "what": "Original of the photo already in use, 4096x2730; the standee is a crop of it."
+    },
+    {
+      "member": "giselle",
+      "file": "whiplash/giselle/press/Aespa_Giselle_Whiplash_concept_photo_7.png",
+      "url": "https://static.wikia.nocookie.net/kpop/images/7/72/Aespa_Giselle_Whiplash_concept_photo_7.png/revision/latest?cb=20241006161311&format=original",
+      "page": "https://kpop.fandom.com/wiki/File:Aespa_Giselle_Whiplash_concept_photo_7.png",
+      "what": "Original of the photo already in use, 2500x3750; used whole."
+    },
+    {
+      "member": "winter",
+      "file": "whiplash/winter/press/Aespa_Winter_Whiplash_concept_photo_15.png",
+      "url": "https://static.wikia.nocookie.net/kpop/images/a/a7/Aespa_Winter_Whiplash_concept_photo_15.png/revision/latest?cb=20241006161321&format=original",
+      "page": "https://kpop.fandom.com/wiki/File:Aespa_Winter_Whiplash_concept_photo_15.png",
+      "what": "Winter kneeling behind the silver DJ prop, facing the lens, 4096x2731; the standee is a hip-up crop of it."
+    }
+  ],
+  "crossEra": [
+    "armageddon/group/pinterest/598064025550265009.jpg",
+    "armageddon/giselle/pinterest/100064422967950870.jpg",
+    "my-world/winter/pinterest/203365739422552413.jpg",
+    "drama/winter/pinterest/479914904060428900.jpg",
+    "girls/ningning/pinterest/890164682621715254.jpg"
+  ],
+  "folded": true,
+  "similarityChecked": true,
+  "similarityNote": "One near-duplicate left each of Karina (8 to 7), Winter (7 to 6), Ningning (7 to 6) and the group list (5 to 4); Giselle keeps all 7. Karina's list was reordered so her two headband photos are not side by side."
+}

@@ -2,28 +2,36 @@
 import Base from '@/layouts/Base.astro';
 import EraHero from '@/components/EraHero.astro';
 import NextEra from '@/components/NextEra.astro';
-import WatchRail from '@/components/WatchRail.astro';
+import Watch from '@/components/Watch.astro';
 import Photocards from '@/components/Photocards.astro';
 import Listen from '@/components/Listen.astro';
 import Story from '@/components/Story.astro';
 import MemberStrip from '@/components/MemberStrip.astro';
-import { ERAS, nextEra } from '@/data/eras';
+import { SHOWN_ERAS, nextEra, prevEra } from '@/data/eras';
+import { withFocus } from '@/lib/photo';
+import { writtenDate } from '@/lib/date';
 import { getEntry } from 'astro:content';
-export function getStaticPaths() { return ERAS.map(e => ({ params: { slug: e.slug }, props: { era: e } })); }
+export function getStaticPaths() { return SHOWN_ERAS.map(e => ({ params: { slug: e.slug }, props: { era: e } })); }
 const { era } = Astro.props;
 const content = await getEntry('eras', era.slug);
-const featured = content?.data.featured ?? { karina: null, giselle: null, winter: null, ningning: null, group: null, hero: null };
-const hero = featured.hero ?? null;
+const featured = content?.data.featured ?? { karina: null, giselle: null, winter: null, ningning: null, group: null, hero: null, matched: false };
+const images = withFocus(content?.data.images ?? {}, featured);
 ---
-<Base title={`${era.title}, aespa`} description={`${era.title}, ${era.type}, ${era.releaseDate}. ${era.concept}.`} theme={era.theme} current={era.slug}>
-  <EraHero era={era} feature={hero} />
-  {era.membersEra && <MemberStrip featured={featured} />}
-  <WatchRail videos={content?.data.videos ?? []} />
-  <Photocards images={content?.data.images ?? { karina: [], giselle: [], winter: [], ningning: [], group: [] }} eraSlug={era.slug} />
-  <Listen era={era} />
-  <Story era={era} />
-  <NextEra era={nextEra(era.slug)} />
+<Base title={`${era.title}, aespa`} description={`${era.title}, ${era.type}, ${writtenDate(era.releaseDate)}. ${era.kicker}`} theme={era.theme} look={era.look} current={era.slug}>
+  <EraHero era={era} feature={featured.hero} />
+  <div class="sheet">
+    <MemberStrip featured={featured} images={images} eraSlug={era.slug} />
+    <Photocards images={images} era={era} />
+    <Watch videos={content?.data.videos ?? []} />
+    <div class="pair"><Listen era={era} /><Story era={era} /></div>
+  </div>
+  <NextEra era={nextEra(era.slug)} prev={prevEra(era.slug)} />
 </Base>
+<style>
+  .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .pair > :global(:last-child){padding-left:0}
+  @media (max-width:900px){.pair{display:block}.pair > :global(:last-child){padding-left:var(--gutter)}}
+</style>
 <script>
   import { initMotion } from '@/scripts/motion';
   document.addEventListener('astro:page-load', initMotion);

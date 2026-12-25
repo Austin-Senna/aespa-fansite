@@ -1,0 +1,113 @@
+{
+  "slug": "lemonade",
+  "reviewer": "sonnet",
+  "eraLook": "Glossy, saturated candy-world styling: the official LEMONADE Is Ready set (crashed yellow car, slime, blue sky; Karina hot pink, Giselle purple, Winter platinum bob, Ningning bright yellow), Make It LEMONADE (black with neon green, liquid green light), the darker WDA creature set, a 60s retro diner MV look and black/white uniforms. The pre-release trailer (late April 2026) adds a black-haired Karina in a cream bodysuit on a VFX set.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": true,
+    "note": "All four are genuine, correct members, and from the same crashed-car shoot, so featuredMatched is honest. Mild disagreement: Karina has a clearly better frame, and Ningning's kneeling full-body shot breaks the framing match. Separately, the group hero looks upscaled; its replacement is from the Make It LEMONADE set, so it trades set continuity with the four for image quality.",
+    "proposed": {
+      "karina": "lemonade/karina/pinterest/664351382574069276.jpg",
+      "giselle": "lemonade/giselle/pinterest/600878775329868781.jpg",
+      "winter": "lemonade/winter/pinterest/561542647313919542.jpg",
+      "ningning": "lemonade/group/pinterest/272890058673360198.jpg",
+      "group": "lemonade/group/pinterest/185492078403262177.jpg"
+    }
+  },
+  "issues": [
+    {
+      "file": "lemonade/winter/pinterest/1095641415625075313.png",
+      "slot": "keep.winter",
+      "problem": "edit",
+      "evidence": "Same uploader set (pinterest:mohammadhedaya54, title ''Lemonade' Photo', .png at 1085x1449 or 1537x1023, sizes typical of AI generator/enhancer output). Waxy regenerated skin and a face that does not match genuine Winter photos from the same diner set. Looks AI-remade.",
+      "replacement": "lemonade/winter/pinterest/310818811808199982.jpg"
+    },
+    {
+      "file": "lemonade/ningning/pinterest/1095641415625072304.png",
+      "slot": "keep.ningning",
+      "problem": "edit",
+      "evidence": "Same uploader set (pinterest:mohammadhedaya54, title ''Lemonade' Photo', .png at 1085x1449 or 1537x1023, sizes typical of AI generator/enhancer output). Synthetic skin; the face does not look like Ningning. Compare the genuine shot in the same blue suit.",
+      "replacement": "lemonade/ningning/pinterest/107101297385342248.jpg"
+    },
+    {
+      "file": "lemonade/group/pinterest/1095641415625075363.png",
+      "slot": "keep.group",
+      "problem": "edit",
+      "evidence": "Same uploader set (pinterest:mohammadhedaya54, title ''Lemonade' Photo', .png at 1085x1449 or 1537x1023, sizes typical of AI generator/enhancer output). Diner group with regenerated faces. A genuine official diner line-up exists.",
+      "replacement": "lemonade/group/pinterest/12314598978780972.jpg"
+    },
+    {
+      "file": "lemonade/group/pinterest/189362359327544745.jpg",
+      "slot": "keep.group",
+      "problem": "edit",
+      "evidence": "Fan composite: four cut-out members pasted on one background with inconsistent lighting, plus an 'icurina' watermark on Giselle's sleeve.",
+      "replacement": "lemonade/group/pinterest/437060338862475146.jpg"
+    },
+    {
+      "file": "lemonade/group/pinterest/739786676335519666.jpg",
+      "slot": "featured.group",
+      "problem": "low-quality",
+      "evidence": "Visibly upscaled and smoothed at full size: waxy faces, plasticky textures. The official Make It LEMONADE group photo #3 (2730x4096, portrait, all four) is far cleaner.",
+      "replacement": "lemonade/group/pinterest/185492078403262177.jpg"
+    },
+    {
+      "file": "lemonade/group/pinterest/581034789471110462.jpg",
+      "slot": "featured.karina",
+      "problem": "low-quality",
+      "evidence": "1179x1602, head tilted, eyes half-lidded. The other red-coat frame is 2043x2724 with a direct gaze and framing closer to Giselle's.",
+      "replacement": "lemonade/karina/pinterest/664351382574069276.jpg"
+    },
+    {
+      "file": "lemonade/group/pinterest/405183297749129065.jpg",
+      "slot": "featured.ningning",
+      "problem": "not-matched",
+      "evidence": "Full-body kneeling with a hose; the other three are upright thigh-up or half-body. Same shoot, different framing.",
+      "replacement": "lemonade/group/pinterest/272890058673360198.jpg"
+    }
+  ],
+  "additions": [
+    {
+      "file": "lemonade/karina/pinterest/593630794680421874.jpg",
+      "slot": "keep.karina",
+      "why": "Optional, only as a swap because Karina is already at 8. This is auditor n71: it is in era, a behind-the-scenes shot from the LEMONADE 'Complaexity' trailer (April 2026; web reports describe the cream bodysuit, and pool file karina/361836151334939623 titled 'LEMONADE TRAILER' shows the same look). A hand intrudes at the left edge."
+    }
+  ],
+  "confirmed": [
+    "lemonade/giselle/pinterest/600878775329868781.jpg",
+    "lemonade/winter/pinterest/561542647313919542.jpg",
+    "lemonade/group/pinterest/152207662402519864.jpg",
+    "lemonade/karina/pinterest/664351382574069276.jpg",
+    "lemonade/karina/pinterest/782007922840799287.jpg",
+    "lemonade/karina/pinterest/905434700102199252.jpg",
+    "lemonade/karina/pinterest/704672672990408321.jpg",
+    "lemonade/karina/pinterest/729653577172613318.jpg",
+    "lemonade/karina/pinterest/548524429637000625.jpg",
+    "lemonade/giselle/pinterest/85357355435431566.jpg",
+    "lemonade/giselle/pinterest/847661961161575493.jpg",
+    "lemonade/giselle/pinterest/588071663892435569.jpg",
+    "lemonade/giselle/pinterest/27162403998269822.jpg",
+    "lemonade/giselle/pinterest/764204630567192543.jpg",
+    "lemonade/giselle/pinterest/602637993939128970.jpg",
+    "lemonade/giselle/pinterest/649785052532820675.jpg",
+    "lemonade/group/pinterest/930767448264270349.webp",
+    "lemonade/group/pinterest/478718635416875758.jpg",
+    "lemonade/winter/pinterest/1087056428838909161.jpg",
+    "lemonade/winter/pinterest/8655424282661524.jpg",
+    "lemonade/winter/pinterest/646618459044157306.jpg",
+    "lemonade/winter/pinterest/1019995015646321092.jpg",
+    "lemonade/group/pinterest/272890058673360198.jpg",
+    "lemonade/ningning/pinterest/894316438527017735.png",
+    "lemonade/ningning/pinterest/126874914497954967.jpg",
+    "lemonade/ningning/pinterest/627196685649997457.jpg",
+    "lemonade/ningning/pinterest/90635011247413007.jpg",
+    "lemonade/ningning/pinterest/624100460906873743.jpg",
+    "lemonade/group/pinterest/185492078403262177.jpg",
+    "lemonade/group/pinterest/1083186147900804891.jpg",
+    "lemonade/group/pinterest/301600506318809673.jpg",
+    "lemonade/group/pinterest/12314598978780972.jpg",
+    "lemonade/group/pinterest/437060338862475146.jpg",
+    "lemonade/winter/pinterest/310818811808199982.jpg",
+    "lemonade/ningning/pinterest/107101297385342248.jpg"
+  ],
+  "confidence": "High on the featured photos and official concept images. Medium on the AI-regeneration calls (visual judgment plus uploader and size pattern, no forensic tool) and on the group hero being upscaled. n41 (orange top, airport-security X-ray set) stays unplaced: my unverified guess is the 2024 Hot Mess airport-gate teasers, so keep it out. No Switchblade black-jumpsuit/white-fringe-glove photo found in the lemonade pool and none is titled Switchblade, so no Switchblade slot."
+}

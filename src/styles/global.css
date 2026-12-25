@@ -1,13 +1,39 @@
 @import './tokens.css';
+@import './looks.css';
+@import './wipes.css';
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font-family:var(--sans);font-size:16px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-::selection{background:var(--era-b);color:var(--bg)}
-:focus-visible{outline:2px solid var(--ice);outline-offset:4px}
+::selection{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 main{position:relative;z-index:1}
-.sec{padding:clamp(56px,10vh,120px) var(--gutter) 0}
-.sec h2{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(28px,4vw,56px);line-height:1;margin:0 0 .35em}
+.sec{padding:0 var(--gutter);margin-top:var(--gap)}
+main > .sec:last-of-type{padding-bottom:var(--gap)}
+.sec h2{font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);font-size:calc(clamp(30px,3.6vw,52px)*clamp(.72,.52/var(--adv),1.7));line-height:1.1;margin:0 0 .5em;scroll-margin-top:calc(var(--hud) + 24px)}
+.rule{margin-bottom:clamp(18px,2.4vw,30px)}
 .sec .lede{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,28px);margin:0;max-width:40ch;color:var(--ink-dim)}
-.chrome{background:linear-gradient(170deg,var(--chrome-hi) 0%,#fff 18%,var(--chrome-lo) 42%,var(--chrome-hi) 60%,var(--chrome-lo) 100%);background-size:200% 200%;-webkit-background-clip:text;background-clip:text;color:transparent}
+/* Reading surface: the background pattern stays visible at a tenth of its strength, so text and photos never compete with it. */
+.sheet{background:color-mix(in oklab,var(--paper) 91%,transparent);padding-bottom:var(--gap)}
+.sheet::before{content:"";display:block;height:var(--rule-h);background:var(--rule) 0 0/var(--rule-size)}
+.label{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:14px}
+/* A photo's credit lies over its lower edge, shown while the photo is pointed at or holds keyboard focus. The lightbox always shows it. */
+.photo-card{position:relative}
+.credit{position:absolute;z-index:3;left:50%;bottom:10px;translate:-50% 0;max-width:calc(100% - 20px);box-sizing:border-box;padding:4px 10px;border-radius:4px;background:rgb(0 0 0/.78);color:#fff;font-size:13px;line-height:1.4;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;opacity:0;pointer-events:none;transition:opacity .2s}
+.credit a{text-underline-offset:2px}
+.photo-card:has(:focus-visible) .credit{opacity:1}
+@media (hover:hover){.photo-card:hover .credit{opacity:1;pointer-events:auto}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* 3D layer of a hero: over the photo, under the lettering. */
+.stage{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:0;transition:opacity .5s}
+.stage.on{opacity:1}
+.stage.behind{z-index:-1} /* under the photo too: `behind` in a piece's file */
+/* Member motion: photo pieces and the marks they throw off (src/scripts/members.ts). */
+.piece{position:absolute;object-fit:cover;object-position:center 20%;pointer-events:none}
+img.wait{opacity:0}
+.mote{position:absolute;z-index:3;pointer-events:none;line-height:1}
+.ring{width:110px;height:110px;border-radius:50%;border:5px solid #4da3ff;box-shadow:0 0 0 2px #fff,inset 0 0 0 2px #fff}
+.moon{width:170%;aspect-ratio:1;border-radius:50%;background:#050506;box-shadow:0 0 34px 4px #fff}
+.edge{width:100%;height:100%;translate:0 -50%;box-shadow:inset 0 0 0 3px #dff1ff,inset 0 0 40px #a9d6ff}
+.fly{width:38px;height:32px;background:linear-gradient(120deg,#ff8be9,#a45bff 50%,#62e6ff);clip-path:polygon(50% 45%,62% 10%,92% 0,100% 26%,82% 52%,88% 82%,68% 100%,50% 60%,32% 100%,12% 82%,18% 52%,0 26%,8% 0,38% 10%);animation:fly-flap .16s infinite alternate}
+@keyframes fly-flap{to{scale:.35 1}}

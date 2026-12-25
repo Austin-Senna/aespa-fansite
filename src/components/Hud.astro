@@ -1,40 +1,24 @@
 ---
-import { MAIN_ERAS } from '@/data/eras';
-interface Props { current?: string }
-const { current } = Astro.props;
+// Home mark, four member faces into the select view, era thumbnails. While the select view is behind the bar, src/scripts/era-select.ts sets this element's --ink, --ink-dim, --line and --paper.
+import MemberFaces from './MemberFaces.astro';
+import EraThumbs from './EraThumbs.astro';
+interface Props { current?: string; member?: string }
+const { current, member } = Astro.props;
 const base = import.meta.env.BASE_URL;
 ---
-<div class="hud">
+<header class="hud">
   <a class="mark" href={base} aria-label="aespa, home"><span class="ae">æ</span><span class="who">aespa</span></a>
-  <nav class="members" aria-label="Members">{['karina','giselle','winter','ningning'].map(m => <a href={`${base}member/${m}/`}>{m}</a>)}</nav>
-  <nav class="eras" aria-label="Eras">
-    {MAIN_ERAS().map(e => (
-      <a href={`${base}era/${e.slug}/`} aria-current={e.slug === current ? 'page' : undefined} aria-label={`${e.title}, ${e.year}`} style={`--a:${e.theme.a};--b:${e.theme.b}`}>
-        <span class="sw"></span><span class="yr">{e.year}</span>
-      </a>
-    ))}
-  </nav>
-  <div class="synk" aria-hidden="true"><div class="bar"><i id="synkbar"></i></div><span class="pct" id="synkpct">synk 000</span></div>
-</div>
+  <MemberFaces current={current} member={member} />
+  <EraThumbs current={current} />
+  <i class="bar" id="synkbar" aria-hidden="true"></i>
+</header>
 <style>
-  .hud{position:fixed;inset:0;z-index:5;pointer-events:none;font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--ink-dim)}
-  .hud > *{pointer-events:auto}
-  .mark{position:absolute;top:18px;left:var(--gutter);display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink)}
-  .mark .ae{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1}
-  .mark .who{font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.18em;text-transform:uppercase}
-  .members{position:absolute;top:56px;left:var(--gutter);display:flex;gap:12px}
-  .members a{text-decoration:none;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.1em;font-size:10px}
-  .members a:hover{color:var(--ink)}
-  @media (max-width:720px){.members{display:none}}
-  .eras{position:absolute;top:20px;right:var(--gutter);display:flex;gap:6px;align-items:center;max-width:60vw;flex-wrap:wrap;justify-content:flex-end}
-  .eras a{display:grid;gap:5px;justify-items:center;text-decoration:none;color:inherit}
-  .eras .sw{width:26px;height:9px;border-radius:2px;background:linear-gradient(90deg,var(--a),var(--b));box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);transition:transform .25s}
-  .eras a:hover .sw,.eras a[aria-current] .sw{transform:scaleY(1.9)}
-  .eras .yr{opacity:0;transition:opacity .2s}
-  .eras a[aria-current] .yr,.eras a:hover .yr{opacity:1}
-  .synk{position:absolute;right:calc(var(--gutter) - 6px);top:50%;transform:translateY(-50%);display:grid;gap:8px;justify-items:center}
-  .synk .bar{width:2px;height:160px;background:var(--line);position:relative;overflow:hidden}
-  .synk .bar i{position:absolute;inset:0;background:var(--ice);transform-origin:top;transform:scaleY(var(--p,0))}
-  .synk .pct{writing-mode:vertical-rl}
-  @media (max-width:720px){.eras{display:none}.synk{display:none}}
+  /* An opaque bar: photos and headings pass under it, never through it. */
+  .hud{position:fixed;inset:0 0 auto;z-index:5;height:var(--hud);padding:0 var(--gutter);display:flex;align-items:center;gap:clamp(12px,2.4vw,36px);background:var(--paper);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;color:var(--ink-dim)}
+  .mark{height:100%;display:flex;align-items:center;gap:9px;flex:none;text-decoration:none;color:var(--ink)}
+  .hud a:focus-visible{outline-offset:-3px}
+  .ae{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1;margin-top:-6px}
+  .who{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.16em;text-transform:uppercase}
+  .bar{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ink);transform-origin:left;transform:scaleX(var(--p,0))}
+  @media (max-width:560px){.who{display:none}}
 </style>

@@ -1,0 +1,69 @@
+{
+ "slug": "forever",
+ "reviewer": "sonnet",
+ "eraLook": "Forever (5 February 2021) has two official teaser looks: dreamy studio portraits on saturated gradient or bokeh backdrops (school-style blazer and plaid for Karina, crescent-print denim and hair clips for Giselle, beret and long honey-blonde hair for Winter, lilac ribbed cardigan for Ningning) plus prism close-ups, and a high-key white and ice-blue winter look in sequins, fur and MIKYAK KAYKIM couture trim. The MV uses the snow-globe set (ice heart, crescent, gifts) and a cosy bedroom with cake; Ningning and Giselle are dark-haired.",
+ "featured": {
+  "verdict": "agree",
+  "matched": true,
+  "note": "All four are official gradient-backdrop teasers, checked side by side against a separately downloaded set of the 16 official member teasers: name top left, ae mark top right, seated, about 2:3, same soft flare lighting. Giselle's blue-violet backdrop is how SM shot it, so featuredMatched is honest. Optional alternative: the white teaser set shares one identical backdrop and fits the 'soft white and blue' concept better, but Karina's white teaser was not found in the pool (it exists at dbkpop.com/wp-content/uploads/2021/02/aespa_forever_teaser_karina_4.jpg). Group hero is good (four large faces, portrait, SM 2021 print scan); it carries a very small scanner credit bottom right, and the official landscape teaser is the clean fallback."
+ },
+ "issues": [
+  {
+   "file": "forever/group/pinterest/327848047888352630.jpg",
+   "slot": "keep.winter",
+   "problem": "dupe",
+   "evidence": "Print scan of the same lying, chin-in-hands pose on the pink floor, beret and white tee, as keep.winter forever/group/pinterest/589408669991814799.jpg, which is the clean 2000x2997 teaser. Only the gaze differs. It also has SM copyright text and a scanner credit.",
+   "replacement": null
+  },
+  {
+   "file": "forever/group/pinterest/731975745688315003.jpg",
+   "slot": "keep.group",
+   "problem": "dupe",
+   "evidence": "Wide shot of the same MV bedroom sofa, cake and outfits as keep.group forever/group/pinterest/49398927154203221.jpg, with smaller faces. Low priority: framing differs.",
+   "replacement": null
+  }
+ ],
+ "additions": [
+  {
+   "file": "forever/karina/pinterest/782007922813738741.jpg",
+   "slot": "keep.karina",
+   "why": "Karina's keep list has nothing from the white/blue snow-globe look, the era's main image. This 1200x1200 MV still shows the navy sequin dress with fur trim on the ice set, sharp and unwatermarked. Winter is partly visible at the right edge. The auditor did not reject it."
+  }
+ ],
+ "confirmed": [
+  "forever/karina/pinterest/927811960734867056.jpg",
+  "forever/giselle/pinterest/589408669991814784.jpg",
+  "forever/group/pinterest/589408669991814803.jpg",
+  "forever/ningning/pinterest/722827808980507962.jpg",
+  "forever/group/pinterest/594264113331889235.jpg",
+  "forever/karina/pinterest/756886281126169658.jpg",
+  "forever/karina/pinterest/11822017762663874.jpg",
+  "forever/group/pinterest/409475791127725240.jpg",
+  "forever/karina/pinterest/6122149483345451.jpg",
+  "forever/karina/pinterest/373517362867421881.jpg",
+  "forever/karina/pinterest/58828338873091423.jpg",
+  "forever/group/pinterest/626774473203901462.jpg",
+  "forever/giselle/pinterest/373517362867421665.jpg",
+  "forever/giselle/pinterest/409475791127729739.jpg",
+  "forever/giselle/pinterest/373517362867421661.jpg",
+  "forever/giselle/pinterest/373517362867421681.jpg",
+  "forever/giselle/pinterest/373517362867421685.jpg",
+  "forever/group/pinterest/589408669991814799.jpg",
+  "forever/group/pinterest/373517362867421577.jpg",
+  "forever/winter/pinterest/409475791127727369.jpg",
+  "forever/winter/pinterest/75998312459074316.jpg",
+  "forever/winter/pinterest/257268197452962699.jpg",
+  "forever/winter/pinterest/350014202300919417.jpg",
+  "forever/group/pinterest/160440805469519336.jpg",
+  "forever/group/pinterest/706994841549683718.jpg",
+  "forever/ningning/pinterest/409475791127726203.jpg",
+  "forever/ningning/pinterest/754564112567050287.jpg",
+  "forever/ningning/pinterest/604960162476066457.jpg",
+  "forever/ningning/pinterest/731975745688314789.jpg",
+  "forever/group/pinterest/589408669991814777.jpg",
+  "forever/group/pinterest/644225921696749558.jpg",
+  "forever/group/pinterest/49398927154203221.jpg",
+  "forever/group/pinterest/606437906081680425.jpg"
+ ],
+ "confidence": "High for the featured four and the teaser keeps (compared with the official teaser set). Medium for MV and stage stills: identified by outfit and set, several look upscaled or smoothed, and no frame was compared with the MV itself."
+}

@@ -1,0 +1,1970 @@
+{
+  "slug": "rich-man",
+  "signatures": "ENERGY set: hard-flash rock-band studio shots, each member on one flat colour (Karina blue, Giselle red, Winter green, Ningning yellow), plus a speaker-wall and drum-kit set. Karina has choppy micro-bangs, black leather jacket and lace; Giselle a dalmatian fur coat and beads; Winter black-and-blonde hair and a pink metallic coat; Ningning a burgundy corduroy blazer with pins. BURST set: sunlit bikers, graffiti and ruined buildings, with fur vests, dreaded hair and Winter in red fur; the MV adds a hay farm, garage and stadium.",
+  "featured": {
+    "karina": "rich-man/karina/press/karina-13.jpeg",
+    "giselle": "rich-man/giselle/press/Giselle-5.jpeg",
+    "winter": "rich-man/winter/press/Winter-4.jpeg",
+    "ningning": "rich-man/ningning/press/ningning-15.jpeg",
+    "group": "rich-man/group/press/aespa-4.jpeg"
+  },
+  "featuredMatched": true,
+  "featuredNote": "The four portraits are the official half-body ENERGY teasers, released 26 and 27 August 2025 KST: one flat colour per member, the same hard flash and the same outfits, all 2731x4096. The group hero is the official purple-backdrop ENERGY teaser with all four members in those same outfits. The rest of the group gallery is official ENERGY and BURST teasers, and the later live-show photo has been dropped.",
+  "keep": {
+    "karina": [
+      "rich-man/karina/press/karina-13.jpeg",
+      "rich-man/karina/pinterest/610378555812977464.jpg",
+      "rich-man/karina/pinterest/414260865746485070.jpg",
+      "rich-man/karina/pinterest/149463281379055997.jpg",
+      "rich-man/karina/pinterest/651614639874493903.jpg",
+      "rich-man/karina/pinterest/584623595418209447.jpg"
+    ],
+    "giselle": [
+      "rich-man/giselle/press/Giselle-5.jpeg",
+      "rich-man/giselle/pinterest/171629435796769029.jpg",
+      "rich-man/giselle/pinterest/559431584985002307.jpg",
+      "rich-man/giselle/press/giselle-9-1.jpeg",
+      "rich-man/giselle/press/Giselle-15.jpeg",
+      "rich-man/giselle/pinterest/626281891972927447.jpg"
+    ],
+    "winter": [
+      "rich-man/winter/press/Winter-4.jpeg",
+      "rich-man/winter/pinterest/961870432941098795.jpg",
+      "rich-man/winter/pinterest/159314905563099366.jpg",
+      "rich-man/winter/pinterest/150307706315877414.jpg",
+      "rich-man/winter/press/Winter-17.jpeg",
+      "rich-man/winter/pinterest/636837203636855856.jpg",
+      "rich-man/winter/pinterest/776026579583670370.jpg"
+    ],
+    "ningning": [
+      "rich-man/ningning/press/ningning-15.jpeg",
+      "rich-man/ningning/pinterest/590112357471908811.jpg",
+      "rich-man/ningning/pinterest/8444318047413914.jpg",
+      "rich-man/ningning/pinterest/411797959700743512.jpg",
+      "rich-man/ningning/pinterest/102738435244520125.jpg",
+      "rich-man/ningning/pinterest/604186106308819487.jpg",
+      "rich-man/ningning/pinterest/650840583698287578.png",
+      "rich-man/ningning/pinterest/626492998205146846.jpg"
+    ],
+    "group": [
+      "rich-man/group/press/aespa-4.jpeg",
+      "rich-man/group/press/aespa-2-1.jpeg",
+      "rich-man/group/press/aespa-3.jpeg",
+      "rich-man/group/press/aespa-7.jpeg",
+      "rich-man/group/press/aespa-2.jpeg"
+    ]
+  },
+  "reject": [
+    {
+      "file": "rich-man/karina/commons/184579087.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene brand event, 2026-02-19"
+    },
+    {
+      "file": "rich-man/karina/commons/184579091.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene brand event, 2026-02-19"
+    },
+    {
+      "file": "rich-man/karina/pinterest/772859986098462017.jpg",
+      "reason": "off-era-shoot",
+      "note": "street/fansite photos, white top and jeans, 250903"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1070449405220672244.jpg",
+      "reason": "off-era-shoot",
+      "note": "street/fansite photos, white top and jeans, 250903"
+    },
+    {
+      "file": "rich-man/karina/pinterest/248894316901365399.jpg",
+      "reason": "off-era-shoot",
+      "note": "street/fansite photos, white top and jeans, 250903"
+    },
+    {
+      "file": "rich-man/karina/pinterest/445786063140601495.jpg",
+      "reason": "wrong-era",
+      "note": "fangs and silver claw nails on red; pin alt text cites Whiplash; no Rich Man set looks like this"
+    },
+    {
+      "file": "rich-man/karina/pinterest/604889793741978057.jpg",
+      "reason": "wrong-era",
+      "note": "short-hair Dirty Work styling (fur, camo, gothic letters), not Rich Man"
+    },
+    {
+      "file": "rich-man/karina/pinterest/59743132553814257.jpg",
+      "reason": "wrong-era",
+      "note": "short-hair Dirty Work styling (fur, camo, gothic letters), not Rich Man"
+    },
+    {
+      "file": "rich-man/karina/pinterest/186547609561062065.jpg",
+      "reason": "wrong-era",
+      "note": "short-hair Dirty Work styling (fur, camo, gothic letters), not Rich Man"
+    },
+    {
+      "file": "rich-man/karina/pinterest/347269821291399061.jpg",
+      "reason": "wrong-era",
+      "note": "2025 Melon Music Awards per pin text"
+    },
+    {
+      "file": "rich-man/karina/pinterest/180003317661180405.jpg",
+      "reason": "wrong-era",
+      "note": "gold-braid award-show jacket, matches the later awards outfit in 13"
+    },
+    {
+      "file": "rich-man/karina/pinterest/583356958067213420.jpg",
+      "reason": "wrong-era",
+      "note": "black leather coat stage; 108 is dated 260904 (2026 tour)"
+    },
+    {
+      "file": "rich-man/karina/pinterest/392165080075180433.jpg",
+      "reason": "wrong-era",
+      "note": "black leather coat stage; 108 is dated 260904 (2026 tour)"
+    },
+    {
+      "file": "rich-man/karina/pinterest/124623114683629930.jpg",
+      "reason": "wrong-era",
+      "note": "2026 tour, 260807"
+    },
+    {
+      "file": "rich-man/karina/pinterest/450922981463620953.jpg",
+      "reason": "wrong-era",
+      "note": "festival stage (44 dated 250921), not Rich Man music-show promotion"
+    },
+    {
+      "file": "rich-man/karina/pinterest/378654281195537284.jpg",
+      "reason": "wrong-era",
+      "note": "festival stage (44 dated 250921), not Rich Man music-show promotion"
+    },
+    {
+      "file": "rich-man/karina/pinterest/622552348537084391.jpg",
+      "reason": "wrong-era",
+      "note": "KBS Gayo Daechukje 251219"
+    },
+    {
+      "file": "rich-man/karina/pinterest/237142736625968661.png",
+      "reason": "wrong-era",
+      "note": "pin text dates it 250316"
+    },
+    {
+      "file": "rich-man/karina/pinterest/114138171801885579.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2025-05, before the teasers"
+    },
+    {
+      "file": "rich-man/karina/pinterest/135319163800385792.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2025-05, before the teasers"
+    },
+    {
+      "file": "rich-man/karina/pinterest/132574782778612751.jpg",
+      "reason": "wrong-era",
+      "note": "undated stage outfit that matches none of the Rich Man stages"
+    },
+    {
+      "file": "rich-man/karina/pinterest/132574782777937087.jpg",
+      "reason": "wrong-era",
+      "note": "undated stage outfit that matches none of the Rich Man stages"
+    },
+    {
+      "file": "rich-man/karina/pinterest/155866837099690902.jpg",
+      "reason": "wrong-era",
+      "note": "undated stage outfit that matches none of the Rich Man stages"
+    },
+    {
+      "file": "rich-man/karina/pinterest/500462577366764785.jpg",
+      "reason": "wrong-era",
+      "note": "undated stage outfit that matches none of the Rich Man stages"
+    },
+    {
+      "file": "rich-man/karina/pinterest/450922981463389991.jpg",
+      "reason": "wrong-era",
+      "note": "undated stage outfit that matches none of the Rich Man stages"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1007258272928639138.jpg",
+      "reason": "off-era-shoot",
+      "note": "unrelated editorial/brand style portrait"
+    },
+    {
+      "file": "rich-man/karina/pinterest/916693699171375363.jpg",
+      "reason": "off-era-shoot",
+      "note": "unrelated editorial/brand style portrait"
+    },
+    {
+      "file": "rich-man/karina/pinterest/880242690216022393.jpg",
+      "reason": "off-era-shoot",
+      "note": "Met Gala after party"
+    },
+    {
+      "file": "rich-man/karina/pinterest/441071357282697727.jpg",
+      "reason": "merch",
+      "note": "poster with large lettering"
+    },
+    {
+      "file": "rich-man/karina/pinterest/3096293491255654.jpg",
+      "reason": "fanart",
+      "note": "fan-made poster collage (\"edited by me\")"
+    },
+    {
+      "file": "rich-man/karina/pinterest/531706299780904263.png",
+      "reason": "edit",
+      "note": "meme text edit"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1134344224952679367.jpg",
+      "reason": "edit",
+      "note": "multi-frame collage or wallpaper"
+    },
+    {
+      "file": "rich-man/karina/pinterest/38632509301951567.jpg",
+      "reason": "edit",
+      "note": "multi-frame collage or wallpaper"
+    },
+    {
+      "file": "rich-man/karina/pinterest/607986018487285175.jpg",
+      "reason": "edit",
+      "note": "multi-frame collage or wallpaper"
+    },
+    {
+      "file": "rich-man/karina/pinterest/970173944746804285.jpg",
+      "reason": "edit",
+      "note": "multi-frame collage or wallpaper"
+    },
+    {
+      "file": "rich-man/karina/pinterest/372461831704250191.jpg",
+      "reason": "edit",
+      "note": "multi-frame collage or wallpaper"
+    },
+    {
+      "file": "rich-man/karina/pinterest/6685099442332863.jpg",
+      "reason": "edit",
+      "note": "guitar graphic, no person"
+    },
+    {
+      "file": "rich-man/karina/pinterest/292030357111177072.jpg",
+      "reason": "edit",
+      "note": "monochrome version of a colour concept photo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/580964420729136027.jpg",
+      "reason": "edit",
+      "note": "monochrome version of a colour concept photo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/580964420729136028.jpg",
+      "reason": "edit",
+      "note": "monochrome version of a colour concept photo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/321655598413482681.jpg",
+      "reason": "edit",
+      "note": "blue-tinted icon crop"
+    },
+    {
+      "file": "rich-man/karina/pinterest/54324739251026566.jpg",
+      "reason": "edit",
+      "note": "rotated 90 degrees; upright copy is 11"
+    },
+    {
+      "file": "rich-man/karina/pinterest/737816351510585718.jpg",
+      "reason": "dupe",
+      "note": "same frame as 10"
+    },
+    {
+      "file": "rich-man/karina/pinterest/728879520991438187.jpg",
+      "reason": "dupe",
+      "note": "same frame as 10"
+    },
+    {
+      "file": "rich-man/karina/pinterest/301389400085718117.jpg",
+      "reason": "dupe",
+      "note": "same frame as 9"
+    },
+    {
+      "file": "rich-man/karina/pinterest/99853316733173349.jpg",
+      "reason": "dupe",
+      "note": "same frame as 9"
+    },
+    {
+      "file": "rich-man/karina/pinterest/246994360808469379.jpg",
+      "reason": "dupe",
+      "note": "wider copy of 12"
+    },
+    {
+      "file": "rich-man/karina/pinterest/603271312643077402.jpg",
+      "reason": "dupe",
+      "note": "crop of 7"
+    },
+    {
+      "file": "rich-man/karina/pinterest/41376890330284474.jpg",
+      "reason": "dupe",
+      "note": "crop of 31"
+    },
+    {
+      "file": "rich-man/karina/pinterest/384143043238863769.jpg",
+      "reason": "low-quality",
+      "note": "heavily cropped MV icon"
+    },
+    {
+      "file": "rich-man/karina/pinterest/383298618306529143.jpg",
+      "reason": "low-quality",
+      "note": "heavily cropped MV icon"
+    },
+    {
+      "file": "rich-man/karina/pinterest/993325261584507868.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1124140757054981154.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1124140757054876593.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1124140757055576646.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1124140757055552152.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1124140757054919831.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/karina/pinterest/1122874119631673565.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/karina/pinterest/615867317836845539.jpg",
+      "reason": "watermark",
+      "note": "text watermark, harsh crop"
+    },
+    {
+      "file": "rich-man/karina/pinterest/218987600627565805.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/3588874698036449.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/360991726401522775.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/626844841928989656.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/991636411717589800.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/600034350397280666.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/336292297200042531.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/48976714692559171.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/830562356323585599.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/706431891602345814.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout with broadcaster logo"
+    },
+    {
+      "file": "rich-man/karina/pinterest/702702348155936757.jpg",
+      "reason": "wrong-member",
+      "note": "Winter in the ENERGY set (blonde streaks, pink coat, red guitar)"
+    },
+    {
+      "file": "rich-man/giselle/commons/200022451.jpg",
+      "reason": "wrong-era",
+      "note": "SYNK: Parallel Line encore, 2025-03-15"
+    },
+    {
+      "file": "rich-man/giselle/commons/200022463.jpg",
+      "reason": "wrong-era",
+      "note": "SYNK: Parallel Line encore, 2025-03-15"
+    },
+    {
+      "file": "rich-man/giselle/commons/200022464.jpg",
+      "reason": "wrong-era",
+      "note": "SYNK: Parallel Line encore, 2025-03-15"
+    },
+    {
+      "file": "rich-man/giselle/commons/200022450.jpg",
+      "reason": "wrong-era",
+      "note": "SYNK: Parallel Line encore, 2025-03-15"
+    },
+    {
+      "file": "rich-man/giselle/commons/200025359.png",
+      "reason": "wrong-era",
+      "note": "SYNK: Parallel Line encore, 2025-03-15"
+    },
+    {
+      "file": "rich-man/giselle/commons/200022452.jpg",
+      "reason": "wrong-era",
+      "note": "TikTok Awards 2024"
+    },
+    {
+      "file": "rich-man/giselle/commons/200022442.jpg",
+      "reason": "wrong-era",
+      "note": "TikTok Awards 2024"
+    },
+    {
+      "file": "rich-man/giselle/commons/178759753.png",
+      "reason": "off-era-shoot",
+      "note": "brand event 2025-11-20"
+    },
+    {
+      "file": "rich-man/giselle/commons/185883581.jpg",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport, March 2026"
+    },
+    {
+      "file": "rich-man/giselle/commons/185883582.jpg",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport, March 2026"
+    },
+    {
+      "file": "rich-man/giselle/commons/185883583.jpg",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport, March 2026"
+    },
+    {
+      "file": "rich-man/giselle/commons/185883584.jpg",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport, March 2026"
+    },
+    {
+      "file": "rich-man/giselle/commons/200740676.jpg",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport, March 2026"
+    },
+    {
+      "file": "rich-man/giselle/commons/184579078.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/giselle/commons/184579084.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/913456736943181849.jpg",
+      "reason": "wrong-era",
+      "note": "Drama fan poster"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/894527544784338401.png",
+      "reason": "merch",
+      "note": "poster with large lettering"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/236087205461523389.jpg",
+      "reason": "fanart",
+      "note": "fan-made poster"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/716424253264498151.jpg",
+      "reason": "fanart",
+      "note": "fan-made poster"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1070097561497344841.png",
+      "reason": "fanart",
+      "note": "fan-made poster"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/590112357470238320.jpg",
+      "reason": "wrong-member",
+      "note": "Karina"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/22658804371278041.jpg",
+      "reason": "wrong-member",
+      "note": "Karina"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/41376890330269508.jpg",
+      "reason": "wrong-member",
+      "note": "Ningning"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/286471226293979094.jpg",
+      "reason": "wrong-member",
+      "note": "Ningning"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/3588874698458201.png",
+      "reason": "wrong-member",
+      "note": "Winter, with meme text"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/369858188167083106.jpg",
+      "reason": "wrong-era",
+      "note": "Dirty Work, red hair"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1037939045383639717.jpg",
+      "reason": "wrong-era",
+      "note": "Dirty Work, red hair"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/292382200832434758.jpg",
+      "reason": "wrong-era",
+      "note": "Dirty Work, red hair"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/198439927327604691.jpg",
+      "reason": "wrong-era",
+      "note": "orange hair; she is dark-haired throughout Rich Man"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/167196204913994109.jpg",
+      "reason": "wrong-era",
+      "note": "orange hair; she is dark-haired throughout Rich Man"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/648588783883247987.jpg",
+      "reason": "wrong-era",
+      "note": "2026 tour, 260808"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/22518066882773830.jpg",
+      "reason": "wrong-era",
+      "note": "concert screen, no portrait"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/171629435797158643.jpg",
+      "reason": "wrong-era",
+      "note": "fansite stage shot, outfit matches no Rich Man stage"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/312507661668650395.jpg",
+      "reason": "off-era-shoot",
+      "note": "glasses and chain choker portrait, not a Rich Man set"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/420242208998681273.jpg",
+      "reason": "wrong-era",
+      "note": "pinned 2024-12"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/840906561692487118.jpg",
+      "reason": "wrong-era",
+      "note": "dated 22.07.24"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/605734218671455592.jpg",
+      "reason": "edit",
+      "note": "filtered or over-processed copy of a BURST photo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757055734479.jpg",
+      "reason": "edit",
+      "note": "filtered or over-processed copy of a BURST photo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/935552522607318938.png",
+      "reason": "edit",
+      "note": "filtered or over-processed copy of a BURST photo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/665547651224843821.jpg",
+      "reason": "edit",
+      "note": "monochrome copy of 18"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/813322013997958633.jpg",
+      "reason": "edit",
+      "note": "monochrome copy of 33"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/310255861852150889.jpg",
+      "reason": "edit",
+      "note": "two-frame collage"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/868983690616982048.jpg",
+      "reason": "dupe",
+      "note": "crop of 18"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/791648440790823804.jpg",
+      "reason": "dupe",
+      "note": "same frame as 20"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/893401644886465492.jpg",
+      "reason": "dupe",
+      "note": "crop of 31"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/373517362866698991.jpg",
+      "reason": "dupe",
+      "note": "same stage moment as 94"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/294563631903845233.jpg",
+      "reason": "dupe",
+      "note": "same stage moment as 94"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/476889048068760989.jpg",
+      "reason": "dupe",
+      "note": "same stage moment as 94"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/61080138757843486.jpg",
+      "reason": "dupe",
+      "note": "crop of 67"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/601652831509304211.jpg",
+      "reason": "low-quality",
+      "note": "head cut off"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/579557045845251667.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757054671208.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757054631720.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757054900961.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1044131494879063360.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1044131494879063356.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757055576432.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/288230444925075709.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757054707126.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757055084788.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757055166641.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/591660469841143923.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1107181889674868584.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/8444318047359662.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/159455643066120061.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/1124140757054630140.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/893753488607354996.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/289778557296500385.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/37506609392124323.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/23995810510881283.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/23995810510881287.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/23995810510883371.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/251357222948868227.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/37506609392124317.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/410531322306191937.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/49469295904489030.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/986992074602784046.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/392165080073965761.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/392165080073966393.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/370632244358409263.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/578642252169940010.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/392165080073965918.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/191614159140515099.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/giselle/pinterest/578642252169940011.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout, mostly with broadcaster logo"
+    },
+    {
+      "file": "rich-man/winter/commons/184581568.png",
+      "reason": "off-era-shoot",
+      "note": "Paris brand event photo wall"
+    },
+    {
+      "file": "rich-man/winter/commons/184581569.png",
+      "reason": "off-era-shoot",
+      "note": "Paris brand event photo wall"
+    },
+    {
+      "file": "rich-man/winter/commons/184581563.png",
+      "reason": "off-era-shoot",
+      "note": "Paris brand event photo wall"
+    },
+    {
+      "file": "rich-man/winter/commons/184581562.png",
+      "reason": "off-era-shoot",
+      "note": "Paris brand event photo wall"
+    },
+    {
+      "file": "rich-man/winter/commons/184581564.png",
+      "reason": "off-era-shoot",
+      "note": "Paris brand event photo wall"
+    },
+    {
+      "file": "rich-man/winter/commons/185883135.png",
+      "reason": "off-era-shoot",
+      "note": "Paris brand event photo wall"
+    },
+    {
+      "file": "rich-man/winter/commons/184579104.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/winter/commons/184579102.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/winter/commons/184579111.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/winter/pinterest/61080138757707718.jpg",
+      "reason": "wrong-era",
+      "note": "floral sofa and leopard, same set as Dirty Work photos"
+    },
+    {
+      "file": "rich-man/winter/pinterest/161848180356571190.jpg",
+      "reason": "wrong-era",
+      "note": "fansite stage shot with watermark, undated"
+    },
+    {
+      "file": "rich-man/winter/pinterest/163748136448345715.jpg",
+      "reason": "wrong-era",
+      "note": "fansite watermark and display overlay, unrelated stage"
+    },
+    {
+      "file": "rich-man/winter/pinterest/102597697757242713.jpg",
+      "reason": "off-era-shoot",
+      "note": "tuxedo portrait, not a Rich Man set"
+    },
+    {
+      "file": "rich-man/winter/pinterest/212584044906152688.jpg",
+      "reason": "edit",
+      "note": "recoloured purple background and eyes; the official set is green"
+    },
+    {
+      "file": "rich-man/winter/pinterest/593208582206984559.jpg",
+      "reason": "edit",
+      "note": "monochrome version of a concept photo"
+    },
+    {
+      "file": "rich-man/winter/pinterest/968273988644988796.jpg",
+      "reason": "edit",
+      "note": "monochrome version of a concept photo"
+    },
+    {
+      "file": "rich-man/winter/pinterest/590112357468475656.jpg",
+      "reason": "edit",
+      "note": "monochrome version of a concept photo"
+    },
+    {
+      "file": "rich-man/winter/pinterest/296393219259924329.jpg",
+      "reason": "edit",
+      "note": "phone wallpaper of 14"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1123577807044942955.jpg",
+      "reason": "merch",
+      "note": "poster with large lettering"
+    },
+    {
+      "file": "rich-man/winter/pinterest/237142736625649514.jpg",
+      "reason": "low-quality",
+      "note": "phone photo of an album page"
+    },
+    {
+      "file": "rich-man/winter/pinterest/611856299420418240.jpg",
+      "reason": "edit",
+      "note": "selfie with stickers"
+    },
+    {
+      "file": "rich-man/winter/pinterest/372461831705885578.png",
+      "reason": "edit",
+      "note": "two-frame collage"
+    },
+    {
+      "file": "rich-man/winter/pinterest/142426406961170942.jpg",
+      "reason": "edit",
+      "note": "rotated 90 degrees"
+    },
+    {
+      "file": "rich-man/winter/pinterest/885661082986239424.jpg",
+      "reason": "edit",
+      "note": "rotated 90 degrees"
+    },
+    {
+      "file": "rich-man/winter/pinterest/717127940717694901.jpg",
+      "reason": "dupe",
+      "note": "crop of 10"
+    },
+    {
+      "file": "rich-man/winter/pinterest/612841461840147569.jpg",
+      "reason": "dupe",
+      "note": "crop of 49"
+    },
+    {
+      "file": "rich-man/winter/pinterest/663436588896190809.jpg",
+      "reason": "dupe",
+      "note": "crop of 42"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1088252697468314022.jpg",
+      "reason": "dupe",
+      "note": "crop of 59"
+    },
+    {
+      "file": "rich-man/winter/pinterest/699535754666920075.jpg",
+      "reason": "dupe",
+      "note": "crop of 47"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531380855.png",
+      "reason": "edit",
+      "note": "film light-leak and date-stamp edit"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531539301.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/205617539241911926.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531366586.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/580823683235820897.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531526896.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531366527.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531366657.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531366603.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531366566.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/23221754324972752.png",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/301952350038835873.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/434667801559608695.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531468701.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531366641.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531366633.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/599541769192600247.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/383580093284795468.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531585424.png",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/476889048065730908.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531585373.jpg",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531526780.png",
+      "reason": "low-quality",
+      "note": "retouched fancam screen capture"
+    },
+    {
+      "file": "rich-man/winter/pinterest/691724824060648429.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/840132505531526745.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/992410467899440618.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/158822324357303932.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/417497827976721258.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/392165080073966057.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/191614159140413349.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/392165080073966511.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/43136108927983815.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/winter/pinterest/434667801560880790.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/322218548363530121.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1124140757054976816.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1105422671073454380.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1124140757054900016.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1124140757054981133.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1124140757054902907.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1124140757055552134.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1124140757055550228.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1124140757055734429.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/1124140757054919783.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/161707442867428340.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/597430706862831566.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/883831495645895729.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/winter/pinterest/511862313920201153.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie"
+    },
+    {
+      "file": "rich-man/ningning/commons/185310884.png",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport 2026-02-25"
+    },
+    {
+      "file": "rich-man/ningning/commons/185310886.png",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport 2026-02-25"
+    },
+    {
+      "file": "rich-man/ningning/commons/185310901.png",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport 2026-02-25"
+    },
+    {
+      "file": "rich-man/ningning/commons/185310885.png",
+      "reason": "off-era-shoot",
+      "note": "Incheon Airport 2026-02-25"
+    },
+    {
+      "file": "rich-man/ningning/commons/184579099.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/ningning/commons/184579093.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/ningning/commons/184579094.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1089167491140056489.jpg",
+      "reason": "merch",
+      "note": "poster with large lettering"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/649785052532125285.jpg",
+      "reason": "merch",
+      "note": "poster with added lettering"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/353673377012218744.jpg",
+      "reason": "wrong-era",
+      "note": "floral sofa and leopard, same set as Dirty Work photos"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1014646991095202291.jpg",
+      "reason": "off-era-shoot",
+      "note": "jewellery / dinner event"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1078752917002168440.jpg",
+      "reason": "off-era-shoot",
+      "note": "jewellery / dinner event"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/597923288075633346.jpg",
+      "reason": "wrong-era",
+      "note": "blue sequin stage outfit, not a Rich Man stage"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/106538347431680692.jpg",
+      "reason": "wrong-era",
+      "note": "blue sequin stage outfit, not a Rich Man stage"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/871024384198436497.jpg",
+      "reason": "wrong-era",
+      "note": "stage outfit matches no Rich Man stage"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1060034831059638824.jpg",
+      "reason": "wrong-era",
+      "note": "stage outfit matches no Rich Man stage"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/205617539242228602.jpg",
+      "reason": "wrong-era",
+      "note": "2025 Melon Music Awards, 251220"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/673499319318837293.jpg",
+      "reason": "edit",
+      "note": "AI-upscaled, painted-looking copy of 55"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/657314508156007209.jpg",
+      "reason": "edit",
+      "note": "phone wallpaper"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/605734218671455689.jpg",
+      "reason": "edit",
+      "note": "phone wallpaper"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/676032594105270950.jpg",
+      "reason": "edit",
+      "note": "phone wallpaper"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/593138213468880619.jpg",
+      "reason": "edit",
+      "note": "rotated 90 degrees"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/61080138757765558.jpg",
+      "reason": "dupe",
+      "note": "crop of 9"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/608408230952347506.jpg",
+      "reason": "dupe",
+      "note": "crop of 32"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/580823683242245922.jpg",
+      "reason": "dupe",
+      "note": "crop of 32"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/717479784431952360.jpg",
+      "reason": "dupe",
+      "note": "crop of 32"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/453737731231966486.jpg",
+      "reason": "dupe",
+      "note": "crop of 25"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/874050240198414786.jpg",
+      "reason": "dupe",
+      "note": "crop of 37"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/511862313920312297.jpg",
+      "reason": "dupe",
+      "note": "same frame as 13"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/385198574400739569.jpg",
+      "reason": "dupe",
+      "note": "crop of 16"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/579697783326343769.jpg",
+      "reason": "low-quality",
+      "note": "heavily cropped MV icon"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757055239561.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054649100.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054671188.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054900948.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054631780.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054718608.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054927004.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054900037.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054905189.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054907476.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054904481.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054902949.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054876601.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054906925.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757055576695.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054906222.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054707568.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/588916088819534941.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/70437491439966.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/70437491628581.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054980473.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054707108.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757055550258.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757055900845.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757054926204.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757055685830.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/1124140757055550478.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/12525705208941829.jpg",
+      "reason": "low-quality",
+      "note": "photocard scan of a selfie or polaroid"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/425168021094850721.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/37506609391987869.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/23995810510883382.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/23995810510931898.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/37506609391987876.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/425168021094850869.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/588282770120014799.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/739786676331078702.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/79446380924732275.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/844424998934916079.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/644155552998361998.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/606226799885980687.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/370632244358409298.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/578642252169940001.jpg",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/578642252169940004.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/370632244358409300.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/ningning/pinterest/735142339222672385.png",
+      "reason": "low-quality",
+      "note": "fancam capture or cutout"
+    },
+    {
+      "file": "rich-man/group/commons/184579057.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/group/commons/184579058.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/group/commons/184579059.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/group/commons/184579063.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/group/commons/184579067.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/group/commons/184579076.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/group/commons/184579079.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/group/commons/184579066.png",
+      "reason": "off-era-shoot",
+      "note": "Mise-en-Scene event 2026-02-19"
+    },
+    {
+      "file": "rich-man/group/commons/176872263.jpg",
+      "reason": "off-era-shoot",
+      "note": "W Korea Love Your W event"
+    },
+    {
+      "file": "rich-man/group/commons/180506690.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506692.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506659.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506682.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506686.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506722.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506730.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506732.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506735.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506743.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506751.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506680.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506684.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506748.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506665.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506672.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506699.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506705.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506711.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506717.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506725.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506740.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506683.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506738.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506691.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506700.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506667.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506668.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506671.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506676.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506703.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506707.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506721.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506670.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506673.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506675.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506689.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506697.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506710.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506728.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506729.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506733.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506736.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180506715.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: later event, not release promotion; many are also partial or dancer-crowded"
+    },
+    {
+      "file": "rich-man/group/commons/180430881.jpg",
+      "reason": "wrong-era",
+      "note": "Amazon Music Live, 2025-11-13: stage prompter reads \"M2. Armageddon\", so it is not even a Rich Man performance; all four look down or away"
+    },
+    {
+      "file": "rich-man/group/commons/180506702.jpg",
+      "reason": "weak-group",
+      "note": "Amazon Music Live, 2025-11-13: dancer directly behind the group, bright crowd and crew in the background, eyes down"
+    },
+    {
+      "file": "rich-man/group/commons/180506708.jpg",
+      "reason": "weak-group",
+      "note": "Amazon Music Live, 2025-11-13: Karina and Giselle have faces turned down and in shadow"
+    }
+  ],
+  "currentSiteProblems": [
+    "Featured Karina is a fangs-and-claw-nails portrait from another release (likely Whiplash).",
+    "Featured Winter is a recolour with a purple background and bright blue eyes; the official set is green.",
+    "The four featured portraits come from different looks and do not match.",
+    "Hero/featured group and nearly all group images are the Amazon Music Live show of 2025-11-13, or the red-wall Mise-en-Scene brand event of 2026-02-19.",
+    "Giselle gallery opens with March 2025 and 2024 concert photos (red/pink hair), then 2026 airport shots; it also holds a Drama poster, a Dirty Work photo and a frame of Karina.",
+    "Winter gallery opens with a Paris brand event and the Mise-en-Scene event; Ningning gallery opens with airport and Mise-en-Scene photos.",
+    "Karina gallery includes Dirty Work, a 2026 tour photo, the 2025 Melon Music Awards and a meme text edit."
+  ],
+  "confidence": "High on era, member and match for the featured four: each was matched frame for frame to the official ENERGY files. High that the pool has no official group photo. The wanted files were all opened and checked, from a Soompi article that dates each batch. Medium on some of the original rejects, which were made from contact sheets on styling alone and not re-opened here.",
+  "focus": {
+    "karina": "50% 0%",
+    "giselle": "50% 0%",
+    "winter": "50% 0%",
+    "ningning": "50% 0%"
+  },
+  "wanted": [],
+  "resolved": true,
+  "resolution": [
+    {
+      "point": "Featured portraits: tight close-ups (auditor) or half-body frames (reviewers)",
+      "raisedBy": "both",
+      "decision": "Adopted the half-body set: Karina 31, Giselle 31, Winter 14, Ningning 32. The close-ups stay second in each keep list.",
+      "why": "Built both rows at 3:4. Both match. In the close-ups two members have tongues out, Karina snarls and Ningning hides half her face, and the 3:4 crop cuts into foreheads and Ningning's cap, so they are hard to recognise. In the half-body row all four faces read and the coat, guitar and leather identify the release. The resolution cost disappears with the official files in wanted."
+    },
+    {
+      "point": "Winter is 3:4 while the other three are 2:3; low resolution of the half-body set",
+      "raisedBy": "both",
+      "decision": "Accepted from the pool; larger official copies of all four listed under wanted.",
+      "why": "Cards are 3:4, so the mix is invisible once cropped. The official files are the same frames, all 2731x4096. Ningning's pool copy also has a paler yellow than the official one."
+    },
+    {
+      "point": "Card crop",
+      "raisedBy": "resolver",
+      "decision": "Set focus to 50% 0% for all four.",
+      "why": "The default 22% trims the top of the hair on Karina, Giselle and Ningning. At 0% all four heads sit at the top of the card with hair intact and at a similar height."
+    },
+    {
+      "point": "Guitar-pick artwork as featured.group",
+      "raisedBy": "both",
+      "decision": "featured.group set to null and the artwork removed from keep.group; not rejected, so it can still serve as release cover art.",
+      "why": "It shows no members. RESOLVE.md rules out artwork as the hero, and it is not a group photo."
+    },
+    {
+      "point": "Official group teaser exists outside the pool",
+      "raisedBy": "sonnet",
+      "decision": "Verified and listed under wanted for featured.group, with four more official group teasers for keep.group.",
+      "why": "Opened at 4096x2731: all four, clean, same outfits as the featured portraits. The article's 28 August update is the group teaser release, which matches."
+    },
+    {
+      "point": "Use Amazon Music Live 180430881 as hero and in keep.group",
+      "raisedBy": "fable",
+      "decision": "Not used; rejected.",
+      "why": "Later event, prompter reads \"M2. Armageddon\", and all four look down or away. Not a good enough photograph to excuse the date."
+    },
+    {
+      "point": "Add Amazon Music Live 180506674 to keep.group",
+      "raisedBy": "fable",
+      "decision": "Added as the only group photo, to be captioned as a later live show and dropped once the official teasers are added.",
+      "why": "Sharp 3200x3200, all four close together with large readable faces, clean dark background. The best photograph of the four in the pool."
+    },
+    {
+      "point": "180506702 and 180506708, left undecided by the auditor",
+      "raisedBy": "fable",
+      "decision": "Rejected both.",
+      "why": "702 has a dancer behind the group and a busy crowd. 708 has Karina and Giselle looking down in shadow."
+    },
+    {
+      "point": "Giselle 786441153727897322 has a person visible in the background",
+      "raisedBy": "fable",
+      "decision": "Kept in the gallery.",
+      "why": "The same person is in the official BURST teaser, so it is part of the photo. Her face is sharp and unobstructed."
+    },
+    {
+      "point": "Ningning 650840583698287578 could not be tied to an official post",
+      "raisedBy": "fable",
+      "decision": "Kept.",
+      "why": "It is the same frame as ningning-7 in the official ENERGY batch published 26 August."
+    },
+    {
+      "point": "Karina 41376890330284474, larger file of the featured half-body frame",
+      "raisedBy": "fable",
+      "decision": "Stays rejected.",
+      "why": "Reported as an upscaled crop; the true 2731x4096 official file is in wanted, so there is no need for it."
+    }
+  ],
+  "crossEra": [],
+  "standee": {
+    "karina": "rich-man/karina/press/karina-13.jpeg",
+    "giselle": "rich-man/giselle/press/Giselle-5.jpeg",
+    "winter": "rich-man/winter/press/Winter-4.jpeg",
+    "ningning": "rich-man/ningning/press/ningning-15.jpeg"
+  },
+  "standeeNote": "Karina: official ENERGY teaser on flat blue, thigh-up with both hands on her waist. Giselle: official ENERGY teaser on flat red in the dalmatian coat, thigh-up, eyes on the lens. Winter: official ENERGY teaser on flat green in the pink coat, thigh-up, face tilted toward her hand with both eyes on the lens; replaces the small full-length figure at the speaker wall so she matches the flat-colour set. A red guitar crosses her hips, and the guitar tip (left), guitar neck, sleeve cuff and coat (right) run off the sides of the photo. Ningning: official ENERGY teaser on flat yellow, thigh-up, eyes on the lens; the hem of her blazer touches the right edge of the photo.",
+  "folded": true,
+  "similarityChecked": true,
+  "similarityNote": "Removed photos that repeated an outfit and set already shown: 1 from Karina, 2 from Giselle, 1 from Winter, 0 from Ningning, 0 from the group list. The remaining photos were reordered so neighbours differ.",
+  "wantedStandee": [
+    {
+      "member": "winter",
+      "file": "rich-man/winter/press/Winter-8.jpeg",
+      "url": "https://0.soompi.io/wp-content/uploads/2025/08/26082152/Winter-8.jpeg",
+      "page": "https://www.soompi.com/article/1764205wpp/watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+      "what": "Alternate, not picked: official ENERGY teaser on flat green, thigh-up with the guitar behind her shoulders, 2731x4096. Nothing in front of her, but hair covers one eye and she is smaller in the frame."
+    }
+  ]
+}

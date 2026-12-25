@@ -1,15 +1,20 @@
 ---
 import type { Era } from '@/data/types';
-const { era } = Astro.props as { era: Era };
+import { peek, skin, titleFont } from '@/data/looks';
+// `prev` is for the left arrow key (src/scripts/keys.ts); the page itself only links onwards.
+const { era, prev } = Astro.props as { era: Era; prev: Era };
 const base = import.meta.env.BASE_URL;
+const font = titleFont(era.look, era.title);
 ---
-<section class="next">
-  <span class="lbl">Next era</span>
-  <a class="chrome" href={`${base}era/${era.slug}/`}>{era.title}</a>
+{font && <link rel="stylesheet" href={font} />}
+<section class="next" data-prev-era={`${base}era/${prev.slug}/`} data-next-era={`${base}era/${era.slug}/`} {...peek(era.theme, era.look)} data-fill={era.look.fill} data-frame={era.look.frame} style={skin(era.theme, era.look)}>
+  <a href={`${base}era/${era.slug}/`} style={`--chars:${era.title.length}`}><span class="label">Next era</span><span class="title">{era.title}</span></a>
 </section>
 <style>
-  .next{padding:clamp(80px,16vh,200px) var(--gutter) clamp(40px,8vh,96px);display:grid;gap:8px}
-  .lbl{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,28px);color:var(--ink-dim)}
-  a{font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(56px,12vw,200px);line-height:.9;text-decoration:none;display:inline-block;transition:letter-spacing .4s}
-  a:hover{letter-spacing:.01em}
+  .next{display:grid;align-content:center;padding:clamp(40px,8vh,88px) var(--gutter);container-type:inline-size;color:var(--ink)}
+  a{display:grid;justify-items:start;gap:14px;text-decoration:none}
+  .label{background:var(--paper);color:var(--ink);padding:6px 12px}
+  .title{display:block;font-family:var(--face),var(--display);font-weight:var(--face-weight);font-style:var(--face-style);text-transform:var(--face-case);letter-spacing:var(--face-track);font-size:min(94cqw/(var(--chars)*var(--adv)),30svh);line-height:1.05;white-space:nowrap;filter:var(--title-shadow,none);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  a:hover .title{transform:perspective(900px) rotateY(-9deg) translateX(.1em)}
+  @media (prefers-reduced-motion:reduce){.title{transition:none}a:hover .title{transform:none}}
 </style>

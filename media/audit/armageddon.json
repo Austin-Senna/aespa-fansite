@@ -1,0 +1,1716 @@
+{
+  "slug": "armageddon",
+  "signatures": "Several official sets. The first teasers show crystal and metal face pieces, long nails and draped dresses on pale green-grey; MY Power has pale blonde or silver hair, hoodies and face gems on a white platform against near-black; Unknown is black leather, braids and piercings in concrete interiors; Find The Authentic is black clothes with silver chains in teal-blue light; Superbeing (tied to Supernova) is pink and silver metallics with glass-like jewellery. June 2024 stages reuse the leather and chain outfits.",
+  "featured": {
+    "karina": "armageddon/karina/press/Armageddon_MY_Power_-_Karina_2.jpg",
+    "giselle": "armageddon/giselle/pinterest/242912973647555199.jpg",
+    "winter": "armageddon/winter/pinterest/142215300729136823.jpg",
+    "ningning": "armageddon/group/pinterest/593208582206008600.jpg",
+    "group": "armageddon/group/press/Armageddon_MY_Power_-_Group_3.jpg"
+  },
+  "featuredMatched": true,
+  "featuredNote": "All four portraits are frames from one official MY Power teaser batch: each member reclining or leaning on the glowing white platform against a dark backdrop, with similar face size and light. Karina's file is the full 3000x2000 landscape original, so her card needs the focus value 100% 22%; the default centred crop cuts through her face. The group hero is the full 2000x3000 official MY Power group teaser with the ring light, showing all four members in the same outfits.",
+  "keep": {
+    "karina": [
+      "armageddon/karina/press/Armageddon_MY_Power_-_Karina_2.jpg",
+      "armageddon/group/pinterest/1829656094446564.jpg",
+      "armageddon/karina/pinterest/51580358229424409.jpg",
+      "next-level/karina/pinterest/626774473203903238.jpg",
+      "armageddon/karina/pinterest/281543725155134.jpg",
+      "armageddon/group/pinterest/744993963389092419.jpg"
+    ],
+    "giselle": [
+      "armageddon/giselle/pinterest/242912973647555199.jpg",
+      "drama/giselle/pinterest/509258670384931074.jpg",
+      "drama/giselle/pinterest/641833384427129973.jpg",
+      "armageddon/giselle/pinterest/20477373300625685.jpg",
+      "my-world/giselle/pinterest/233061349462128549.jpg",
+      "armageddon/giselle/press/Armageddon_MY_Power_-_Giselle_1.jpg",
+      "armageddon/giselle/pinterest/440930619791428765.jpg",
+      "armageddon/giselle/pinterest/42925002693954823.jpg"
+    ],
+    "winter": [
+      "armageddon/winter/pinterest/142215300729136823.jpg",
+      "armageddon/group/pinterest/42925002693954839.jpg",
+      "armageddon/winter/pinterest/118641771430669062.jpg",
+      "armageddon/winter/press/Armageddon_MY_Power_-_Winter_3.jpg",
+      "armageddon/winter/pinterest/156570524540609361.jpg",
+      "armageddon/winter/pinterest/851180398352780580.jpg",
+      "armageddon/group/pinterest/440930619791428690.jpg",
+      "armageddon/winter/pinterest/272256739969583449.jpg"
+    ],
+    "ningning": [
+      "armageddon/group/pinterest/593208582206008600.jpg",
+      "next-level/ningning/pinterest/310607705565242295.jpg",
+      "armageddon/ningning/pinterest/239535273930098308.jpg",
+      "armageddon/ningning/pinterest/440930619791428672.jpg",
+      "armageddon/ningning/pinterest/440930619791428747.jpg",
+      "armageddon/ningning/press/Armageddon_MY_Power_-_Ningning_5.jpg"
+    ],
+    "group": [
+      "armageddon/group/press/Armageddon_MY_Power_-_Group_3.jpg",
+      "armageddon/group/pinterest/41376890330289828.jpg",
+      "armageddon/group/pinterest/548735535868623278.jpg",
+      "armageddon/group/pinterest/440930619791428655.jpg",
+      "armageddon/group/pinterest/218987600627607960.jpg",
+      "armageddon/group/pinterest/23995810509570564.jpg"
+    ]
+  },
+  "reject": [
+    {
+      "file": "armageddon/karina/commons/149611398.png",
+      "reason": "off-era-shoot",
+      "note": "18 June 2024 press event in a plain black dress, not album material"
+    },
+    {
+      "file": "armageddon/karina/commons/149611399.png",
+      "reason": "off-era-shoot",
+      "note": "18 June 2024 press event in a plain black dress, not album material"
+    },
+    {
+      "file": "armageddon/karina/commons/149611404.png",
+      "reason": "off-era-shoot",
+      "note": "18 June 2024 press event in a plain black dress, not album material"
+    },
+    {
+      "file": "armageddon/karina/commons/149611402.png",
+      "reason": "off-era-shoot",
+      "note": "18 June 2024 press event in a plain black dress, not album material"
+    },
+    {
+      "file": "armageddon/karina/commons/149611394.png",
+      "reason": "off-era-shoot",
+      "note": "18 June 2024 press event in a plain black dress, not album material"
+    },
+    {
+      "file": "armageddon/karina/commons/149611397.png",
+      "reason": "off-era-shoot",
+      "note": "18 June 2024 press event in a plain black dress, not album material"
+    },
+    {
+      "file": "armageddon/karina/commons/149611403.png",
+      "reason": "off-era-shoot",
+      "note": "18 June 2024 press event in a plain black dress, not album material"
+    },
+    {
+      "file": "armageddon/karina/commons/149611395.png",
+      "reason": "off-era-shoot",
+      "note": "18 June 2024 press event in a plain black dress, not album material"
+    },
+    {
+      "file": "armageddon/karina/pinterest/730568370848031450.jpg",
+      "reason": "wrong-era",
+      "note": "pin text says WDA concept photo (2026)"
+    },
+    {
+      "file": "armageddon/karina/pinterest/414683078212538657.jpg",
+      "reason": "wrong-era",
+      "note": "pin text says WDA stage (2026)"
+    },
+    {
+      "file": "armageddon/karina/pinterest/228205906115007192.png",
+      "reason": "wrong-era",
+      "note": "pin text says WDA stage (2026)"
+    },
+    {
+      "file": "armageddon/karina/pinterest/71283606602957916.png",
+      "reason": "wrong-era",
+      "note": "pin text says WDA stage (2026)"
+    },
+    {
+      "file": "armageddon/karina/pinterest/39758409206273899.jpg",
+      "reason": "wrong-era",
+      "note": "Melon Music Awards 2025"
+    },
+    {
+      "file": "armageddon/karina/pinterest/889109151458404108.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/586382814028015740.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/320248223525985517.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/8444318048172364.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/70931762877706771.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/743445851033616623.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/593701163422910987.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/581879214402871228.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/581879214402871223.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/589267932540668704.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/392165080075279208.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/250935010484881511.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/298082069109198192.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/36943659440570649.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/428967933287444026.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/616148792817706439.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/643029653084813398.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/10836855346957043.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/1050183206880484384.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/463448617933530652.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/766526799125660249.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/71213237853894295.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/766526799125733075.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/766526799125743387.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/766526799125695584.jpg",
+      "reason": "wrong-era",
+      "note": "later Instagram/Bubble or personal photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/317433473759503963.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/223843043973218289.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/372884044187972945.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/1022035709225390462.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/6755468186173526.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/186688347051856493.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/685743480805211516.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/271764158760438019.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/383580093287566470.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/751960469080931790.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/1095359940654125658.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/29203097581655256.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/888475832770949659.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/759278818464620250.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/322218548360256558.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/132574782777888281.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/713046553537759785.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/769552655112213706.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/970736894700280783.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/1150529036085708597.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/322711129570901436.jpg",
+      "reason": "wrong-era",
+      "note": "styling matches no Armageddon set or stage; tour, later event or later release"
+    },
+    {
+      "file": "armageddon/karina/pinterest/15903404928491603.jpg",
+      "reason": "wrong-era",
+      "note": "pinned March 2024, before the teasers"
+    },
+    {
+      "file": "armageddon/karina/pinterest/635711303682374466.jpg",
+      "reason": "wrong-era",
+      "note": "could not be matched to any set of this album"
+    },
+    {
+      "file": "armageddon/karina/pinterest/8444318045619277.jpg",
+      "reason": "fanart",
+      "note": "AI or fan-made image"
+    },
+    {
+      "file": "armageddon/karina/pinterest/1122874119631261891.jpg",
+      "reason": "fanart",
+      "note": "AI or fan-made image"
+    },
+    {
+      "file": "armageddon/karina/pinterest/1266706140018820.jpg",
+      "reason": "fanart",
+      "note": "AI or fan-made image"
+    },
+    {
+      "file": "armageddon/karina/pinterest/125186064638389114.jpg",
+      "reason": "edit",
+      "note": "collage or graphic overlay"
+    },
+    {
+      "file": "armageddon/karina/pinterest/146085581657974840.webp",
+      "reason": "edit",
+      "note": "collage or graphic overlay"
+    },
+    {
+      "file": "armageddon/karina/pinterest/12314598976462424.jpg",
+      "reason": "edit",
+      "note": "collage or graphic overlay"
+    },
+    {
+      "file": "armageddon/karina/pinterest/59743132553007620.png",
+      "reason": "edit",
+      "note": "collage or graphic overlay"
+    },
+    {
+      "file": "armageddon/karina/pinterest/16044142417320472.jpg",
+      "reason": "edit",
+      "note": "concept photo turned sideways"
+    },
+    {
+      "file": "armageddon/karina/pinterest/1036813145457547625.jpg",
+      "reason": "dupe",
+      "note": "crop of the Unknown group photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/98657048083005166.jpg",
+      "reason": "dupe",
+      "note": "crop of the Unknown group photo"
+    },
+    {
+      "file": "armageddon/karina/pinterest/305330049757414580.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a better file"
+    },
+    {
+      "file": "armageddon/karina/pinterest/898045981937466062.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a better file"
+    },
+    {
+      "file": "armageddon/karina/pinterest/199213983511257150.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a better file"
+    },
+    {
+      "file": "armageddon/karina/pinterest/241153755044918104.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a better file"
+    },
+    {
+      "file": "armageddon/karina/pinterest/228628118579543589.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a better file"
+    },
+    {
+      "file": "armageddon/karina/pinterest/63331938503880667.jpg",
+      "reason": "dupe",
+      "note": "same MY Power close-up as others"
+    },
+    {
+      "file": "armageddon/karina/pinterest/59743132552529854.jpg",
+      "reason": "dupe",
+      "note": "same MY Power close-up as others"
+    },
+    {
+      "file": "armageddon/karina/pinterest/869898484266154004.jpg",
+      "reason": "low-quality",
+      "note": "cropped head, glare or soft icon"
+    },
+    {
+      "file": "armageddon/karina/pinterest/228276274858800933.jpg",
+      "reason": "low-quality",
+      "note": "cropped head, glare or soft icon"
+    },
+    {
+      "file": "armageddon/karina/pinterest/121597258684992304.jpg",
+      "reason": "low-quality",
+      "note": "cropped head, glare or soft icon"
+    },
+    {
+      "file": "armageddon/karina/pinterest/630574385387301511.jpg",
+      "reason": "low-quality",
+      "note": "cropped head, glare or soft icon"
+    },
+    {
+      "file": "armageddon/giselle/commons/153722981.jpg",
+      "reason": "wrong-era",
+      "note": "October/November 2024 event"
+    },
+    {
+      "file": "armageddon/giselle/commons/154055572.jpg",
+      "reason": "wrong-era",
+      "note": "October/November 2024 event"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/502995852152168782.jpg",
+      "reason": "wrong-era",
+      "note": "October/November 2024 event"
+    },
+    {
+      "file": "armageddon/giselle/commons/150784185.png",
+      "reason": "off-era-shoot",
+      "note": "25 July 2024 press event"
+    },
+    {
+      "file": "armageddon/giselle/commons/150784183.png",
+      "reason": "off-era-shoot",
+      "note": "25 July 2024 press event"
+    },
+    {
+      "file": "armageddon/giselle/commons/150784184.png",
+      "reason": "off-era-shoot",
+      "note": "25 July 2024 press event"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/1092263715867753303.jpg",
+      "reason": "fanart",
+      "note": "description says AI wallpaper"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/612208143140294805.jpg",
+      "reason": "edit",
+      "note": "fan poster"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/61080138758699203.jpg",
+      "reason": "off-era-shoot",
+      "note": "magazine-style shoot with wings, not an album set"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/280208408061668812.jpg",
+      "reason": "wrong-era",
+      "note": "title says 2025 SMTOWN"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/494410865364246229.png",
+      "reason": "wrong-era",
+      "note": "title says WDA (2026)"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/31666003624625933.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/1618549863918206.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/12877548933542447.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/74168725109556328.png",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/111253053294850702.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/607915649748891061.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/408279522498033293.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/343892121569350048.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/299419075251438847.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/843017624045127312.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/835277062192292732.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/943433821954346759.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/1047227719616348336.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/263671753181386397.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/33706697208142011.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/22518066882856771.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/426364289746224964.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/301178293852952062.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/584693964170880853.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/585538389098503413.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/708120741454279826.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/124130533476676462.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/587086501474538938.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/288230444924995775.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/475270566949507153.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/299419075250804982.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/214765475987156713.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/428334614583689860.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/588423507614248735.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or Bubble photo, not this release"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/627126316897106753.jpg",
+      "reason": "off-era-shoot",
+      "note": "festival selfie"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/597289969368379446.jpg",
+      "reason": "wrong-era",
+      "note": "later stage"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/106538347431862276.jpg",
+      "reason": "wrong-era",
+      "note": "later stage"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/124341639709293132.jpg",
+      "reason": "wrong-era",
+      "note": "later stage"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/597923288065083219.jpg",
+      "reason": "wrong-era",
+      "note": "later stage"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/425449496068802408.jpg",
+      "reason": "wrong-era",
+      "note": "later stage"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/1008524910295973278.jpg",
+      "reason": "watermark",
+      "note": "text or credit mark on image"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/2392606046939531.jpg",
+      "reason": "watermark",
+      "note": "text or credit mark on image"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/37576978136888620.jpg",
+      "reason": "watermark",
+      "note": "text or credit mark on image"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/2462974791214740.jpg",
+      "reason": "dupe",
+      "note": "weaker copy"
+    },
+    {
+      "file": "armageddon/giselle/pinterest/711076228699496696.jpg",
+      "reason": "dupe",
+      "note": "weaker copy"
+    },
+    {
+      "file": "armageddon/winter/commons/153722917.jpg",
+      "reason": "wrong-era",
+      "note": "October 2024 event"
+    },
+    {
+      "file": "armageddon/winter/commons/154056148.jpg",
+      "reason": "wrong-era",
+      "note": "October 2024 event"
+    },
+    {
+      "file": "armageddon/winter/pinterest/393150242493290330.jpg",
+      "reason": "edit",
+      "note": "collage, poster or fan graphic"
+    },
+    {
+      "file": "armageddon/winter/pinterest/414331234488847289.jpg",
+      "reason": "edit",
+      "note": "collage, poster or fan graphic"
+    },
+    {
+      "file": "armageddon/winter/pinterest/1110629958116799900.png",
+      "reason": "edit",
+      "note": "collage, poster or fan graphic"
+    },
+    {
+      "file": "armageddon/winter/pinterest/978758931540147434.png",
+      "reason": "edit",
+      "note": "collage, poster or fan graphic"
+    },
+    {
+      "file": "armageddon/winter/pinterest/624381935870052696.jpg",
+      "reason": "edit",
+      "note": "collage, poster or fan graphic"
+    },
+    {
+      "file": "armageddon/winter/pinterest/661888476515720099.jpg",
+      "reason": "edit",
+      "note": "collage, poster or fan graphic"
+    },
+    {
+      "file": "armageddon/winter/pinterest/846113848772775960.jpg",
+      "reason": "edit",
+      "note": "collage, poster or fan graphic"
+    },
+    {
+      "file": "armageddon/winter/pinterest/857795060310888078.webp",
+      "reason": "edit",
+      "note": "collage, poster or fan graphic"
+    },
+    {
+      "file": "armageddon/winter/pinterest/1266706140018842.jpg",
+      "reason": "edit",
+      "note": "description says edited teaser"
+    },
+    {
+      "file": "armageddon/winter/pinterest/361695413838272163.jpg",
+      "reason": "wrong-era",
+      "note": "title says Drama concept photo"
+    },
+    {
+      "file": "armageddon/winter/pinterest/329185054036739943.jpg",
+      "reason": "wrong-era",
+      "note": "title says WDA (2026)"
+    },
+    {
+      "file": "armageddon/winter/pinterest/82050024458419056.png",
+      "reason": "wrong-era",
+      "note": "title says WDA (2026)"
+    },
+    {
+      "file": "armageddon/winter/pinterest/158963061844648421.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/184084703513906236.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/8725793023927243.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/649081365092658755.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/794252084332369911.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/471681760996472493.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/72690981482748170.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/471681760996472794.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/182606959888060433.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/84442561758836858.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/408279522497912775.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/471681760996473089.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/933793304011037489.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/263671753181386377.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/685743480805844276.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/912753049470613563.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/37928821859423993.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/3025924743594205.jpg",
+      "reason": "wrong-era",
+      "note": "selfie or Instagram photo, not this release"
+    },
+    {
+      "file": "armageddon/winter/pinterest/344455071524617323.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/1134133118691809817.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/3518505955896492.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/780107966736155612.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/2744449769278342.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/744993963389907762.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/918171442805277870.png",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/918171442805277871.png",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/918171442805608972.png",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/476889048063991505.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/679621400066244056.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/364299057378843039.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/259871840994682604.jpg",
+      "reason": "wrong-era",
+      "note": "tour or later stage"
+    },
+    {
+      "file": "armageddon/winter/pinterest/629237379233173505.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a kept or better frame"
+    },
+    {
+      "file": "armageddon/winter/pinterest/280208408060250633.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a kept or better frame"
+    },
+    {
+      "file": "armageddon/winter/pinterest/1128362881629702458.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a kept or better frame"
+    },
+    {
+      "file": "armageddon/winter/pinterest/392024342580665649.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a kept or better frame"
+    },
+    {
+      "file": "armageddon/winter/pinterest/376754325095878550.jpg",
+      "reason": "dupe",
+      "note": "weaker copy of a kept or better frame"
+    },
+    {
+      "file": "armageddon/winter/pinterest/567242515584568709.jpg",
+      "reason": "low-quality",
+      "note": "concept photo turned sideways"
+    },
+    {
+      "file": "armageddon/ningning/commons/154056469.jpg",
+      "reason": "wrong-era",
+      "note": "later event or stage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/175921929192464448.jpg",
+      "reason": "wrong-era",
+      "note": "later event or stage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/320107486037779772.jpg",
+      "reason": "wrong-era",
+      "note": "later event or stage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/132715520263695296.jpg",
+      "reason": "wrong-era",
+      "note": "later event or stage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/663858801372122123.jpg",
+      "reason": "wrong-era",
+      "note": "later event or stage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/39969515439166029.jpg",
+      "reason": "wrong-era",
+      "note": "later event or stage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/23995810510212513.jpg",
+      "reason": "wrong-era",
+      "note": "later event or stage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/982840318682117753.jpg",
+      "reason": "wrong-era",
+      "note": "title says Drama stage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/35958497020502274.png",
+      "reason": "wrong-era",
+      "note": "title says WDA (2026)"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/84372193014211959.png",
+      "reason": "merch",
+      "note": "fan-made WDA poster"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/639722322103385136.jpg",
+      "reason": "merch",
+      "note": "fan-made poster with lettering"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/38210296833246641.jpg",
+      "reason": "merch",
+      "note": "fan-made poster with lettering"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/2814818511737117.jpg",
+      "reason": "merch",
+      "note": "fan-made poster with lettering"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/22658804371117495.jpg",
+      "reason": "edit",
+      "note": "filter, cut-out or collage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/67202219434329461.jpg",
+      "reason": "edit",
+      "note": "filter, cut-out or collage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/245235142205664917.jpg",
+      "reason": "edit",
+      "note": "filter, cut-out or collage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/1135821968514048149.jpg",
+      "reason": "edit",
+      "note": "filter, cut-out or collage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/874753927644535845.jpg",
+      "reason": "edit",
+      "note": "filter, cut-out or collage"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/20125529581632942.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/310255861852396110.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/953918764897525165.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/70437490742565.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/310255861852600376.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/337136722130933894.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/512284526395714134.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/515662226107560244.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/30469734973249138.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/213780313557245229.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/1016617315931491590.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/70437491458204.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/937945059915296853.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/70437490942077.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/583427326757166653.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/744993963405842005.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/70437491458215.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/67413325667449350.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/9922061675663204.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/744993963405860950.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/789185534747087840.png",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/12525705209864728.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/4503668373582545.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/293578469483555228.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/130182245479510723.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/45036065018763431.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, Instagram or event photo, not this release"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/333547916174591257.jpg",
+      "reason": "wrong-era",
+      "note": "could not be matched to any set or stage of this album"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/528258231310113025.jpg",
+      "reason": "wrong-era",
+      "note": "could not be matched to any set or stage of this album"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/63613413481679232.jpg",
+      "reason": "wrong-era",
+      "note": "could not be matched to any set or stage of this album"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/11399805457364569.jpg",
+      "reason": "wrong-era",
+      "note": "could not be matched to any set or stage of this album"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/381609768450562651.jpg",
+      "reason": "watermark",
+      "note": "fan-club badge and copyright line, or broadcaster logo"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/23995810509712550.jpg",
+      "reason": "watermark",
+      "note": "fan-club badge and copyright line, or broadcaster logo"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/167548048632235003.jpg",
+      "reason": "dupe",
+      "note": "crop of the Unknown group photo"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/838514024410442498.jpg",
+      "reason": "dupe",
+      "note": "tighter copy"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/286471226294089622.jpg",
+      "reason": "dupe",
+      "note": "tighter copy"
+    },
+    {
+      "file": "armageddon/group/pinterest/393150242493241784.jpg",
+      "reason": "wrong-era",
+      "note": "pin text says Winter, WDA photo concept (2026); it is the current hero"
+    },
+    {
+      "file": "armageddon/group/pinterest/547468898476947153.jpg",
+      "reason": "wrong-era",
+      "note": "pin board says WDA"
+    },
+    {
+      "file": "armageddon/group/commons/153722818.jpg",
+      "reason": "wrong-era",
+      "note": "October 2024 festival"
+    },
+    {
+      "file": "armageddon/group/commons/153723018.jpg",
+      "reason": "wrong-era",
+      "note": "October 2024 festival"
+    },
+    {
+      "file": "armageddon/group/commons/163337873.jpg",
+      "reason": "wrong-era",
+      "note": "October 2024 festival"
+    },
+    {
+      "file": "armageddon/group/pinterest/605241637455698513.jpg",
+      "reason": "wrong-era",
+      "note": "August 2024 award-show stage"
+    },
+    {
+      "file": "armageddon/group/pinterest/20477373299720510.jpg",
+      "reason": "wrong-era",
+      "note": "Hot Mess styling, a separate release"
+    },
+    {
+      "file": "armageddon/group/pinterest/28288303906074773.jpg",
+      "reason": "wrong-era",
+      "note": "Hot Mess styling, a separate release"
+    },
+    {
+      "file": "armageddon/group/pinterest/422281212243396.jpg",
+      "reason": "wrong-era",
+      "note": "Hot Mess styling, a separate release"
+    },
+    {
+      "file": "armageddon/group/pinterest/178032991517241675.jpg",
+      "reason": "wrong-era",
+      "note": "pin text says Dirty Work"
+    },
+    {
+      "file": "armageddon/group/pinterest/593982638388625194.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/742953269817242512.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/21392166974873135.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/649081365092156467.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/12033124000004424.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/597008494397642239.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/362891682498776123.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/600949144077097997.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/4644405860933180.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/1086774953819697771.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/1548181181453448.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/171629435796133203.png",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/332281278782581636.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/20477373300137861.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/140596819611262200.jpg",
+      "reason": "wrong-era",
+      "note": "selfie, event or later shoot"
+    },
+    {
+      "file": "armageddon/group/pinterest/642396334393439105.png",
+      "reason": "fanart",
+      "note": "board says AI"
+    },
+    {
+      "file": "armageddon/group/pinterest/960955639261235945.jpg",
+      "reason": "merch",
+      "note": "poster or graphic with lettering"
+    },
+    {
+      "file": "armageddon/group/pinterest/1140607043147891782.png",
+      "reason": "merch",
+      "note": "poster or graphic with lettering"
+    },
+    {
+      "file": "armageddon/group/pinterest/42925002694001691.jpg",
+      "reason": "merch",
+      "note": "poster or graphic with lettering"
+    },
+    {
+      "file": "armageddon/group/pinterest/12033123999980188.jpg",
+      "reason": "merch",
+      "note": "poster or graphic with lettering"
+    },
+    {
+      "file": "armageddon/group/pinterest/23855073023247211.png",
+      "reason": "merch",
+      "note": "poster or graphic with lettering"
+    },
+    {
+      "file": "armageddon/group/pinterest/494410865364332762.png",
+      "reason": "merch",
+      "note": "poster or graphic with lettering"
+    },
+    {
+      "file": "armageddon/group/pinterest/260645897182117348.jpg",
+      "reason": "edit",
+      "note": "altered image or collage"
+    },
+    {
+      "file": "armageddon/group/pinterest/14355292555639805.jpg",
+      "reason": "edit",
+      "note": "altered image or collage"
+    },
+    {
+      "file": "armageddon/group/pinterest/1135821968514047749.jpg",
+      "reason": "edit",
+      "note": "altered image or collage"
+    },
+    {
+      "file": "armageddon/group/pinterest/47498971066762809.jpg",
+      "reason": "edit",
+      "note": "altered image or collage"
+    },
+    {
+      "file": "armageddon/group/pinterest/1266706140145281.jpg",
+      "reason": "edit",
+      "note": "altered image or collage"
+    },
+    {
+      "file": "armageddon/group/pinterest/22940279346598250.jpg",
+      "reason": "edit",
+      "note": "altered image or collage"
+    },
+    {
+      "file": "armageddon/group/pinterest/14003448836110547.jpg",
+      "reason": "edit",
+      "note": "altered image or collage"
+    },
+    {
+      "file": "armageddon/group/pinterest/1477812375675457.jpg",
+      "reason": "edit",
+      "note": "group photo turned sideways"
+    },
+    {
+      "file": "armageddon/group/pinterest/893190538749232380.jpg",
+      "reason": "edit",
+      "note": "group photo turned sideways"
+    },
+    {
+      "file": "armageddon/group/pinterest/144678206774159115.jpg",
+      "reason": "weak-group",
+      "note": "logo or prop, no group in frame"
+    },
+    {
+      "file": "armageddon/group/pinterest/4011087177902868.jpg",
+      "reason": "weak-group",
+      "note": "logo or prop, no group in frame"
+    },
+    {
+      "file": "armageddon/group/pinterest/43487952649717740.jpg",
+      "reason": "weak-group",
+      "note": "logo or prop, no group in frame"
+    },
+    {
+      "file": "armageddon/group/pinterest/157626055706914818.jpg",
+      "reason": "weak-group",
+      "note": "logo or prop, no group in frame"
+    },
+    {
+      "file": "armageddon/group/pinterest/362328732544430381.jpg",
+      "reason": "weak-group",
+      "note": "logo or prop, no group in frame"
+    },
+    {
+      "file": "armageddon/group/pinterest/15833036183971085.jpg",
+      "reason": "weak-group",
+      "note": "logo or prop, no group in frame"
+    },
+    {
+      "file": "armageddon/group/pinterest/130956301659369306.png",
+      "reason": "weak-group",
+      "note": "logo or prop, no group in frame"
+    },
+    {
+      "file": "armageddon/group/pinterest/5559199538248850.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/1086774953820875872.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/302163456267288190.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/158048268169168692.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/158048268169168698.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/18225573486734894.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/583356958016112992.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/93801604734541928.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/59743132552519721.jpg",
+      "reason": "weak-group",
+      "note": "partial, tiny, obscured or casual line-up"
+    },
+    {
+      "file": "armageddon/group/pinterest/918030705287757081.jpg",
+      "reason": "dupe",
+      "note": "harsh scan of the Unknown group shot"
+    },
+    {
+      "file": "armageddon/group/pinterest/887772145321078111.jpg",
+      "reason": "low-quality",
+      "note": "smeared or logo-marked stage image"
+    },
+    {
+      "file": "armageddon/group/pinterest/340866265567368883.jpg",
+      "reason": "low-quality",
+      "note": "smeared or logo-marked stage image"
+    },
+    {
+      "file": "armageddon/winter/pinterest/918171442805277728.png",
+      "reason": "low-quality",
+      "note": "stage close-up with AI-style smoothing: plastic skin and painted hair at full size"
+    },
+    {
+      "file": "armageddon/ningning/pinterest/769552655107498484.jpg",
+      "reason": "low-quality",
+      "note": "screenshot crop: black rounded corners at the left edge, waxy upscaled skin"
+    }
+  ],
+  "currentSiteProblems": [
+    "Hero and featured group image is Winter's 2026 WDA concept photo, not a group and not this era.",
+    "Featured four are mismatched: Karina and Ningning in Find The Authentic (different grades), Giselle an extreme MY Power close-up, Winter a fan-edited Supernova teaser.",
+    "Karina's first eight gallery images are one June 2024 press event in a black dress.",
+    "Karina gallery also has WDA (2026) images and later selfies.",
+    "Ningning gallery has a fan-made WDA wings poster, a fan Armageddon poster and many 2026 Instagram photos.",
+    "Group gallery has October 2024 festival shots, WDA, Hot Mess, fan posters and event selfies."
+  ],
+  "confidence": "high for the featured set, hero and disputed files: opened at full size, and the MY Power files were compared with the official teaser batch on the aespa fan wiki. The wanted files are fan wiki copies, not taken from an SM page. Points on which the auditor and reviewers agreed were accepted without re-checking; some of the original rejects were judged from contact sheets and pin text.",
+  "wanted": [],
+  "resolved": true,
+  "resolution": [
+    {
+      "point": "Which matched MY Power set to feature: platform or ring light",
+      "raisedBy": "both",
+      "decision": "Kept the platform set.",
+      "why": "In 3:4 composites the platform row reads as one shoot at once: same white floor, same pose family, faces lit alike and close in size. In the ring row Karina and Giselle are cut at the thigh, Winter is small and low in the frame, Ningning is a dim head-and-shoulders shot looking away, and the ring is cropped differently in each."
+    },
+    {
+      "point": "Karina featured image is a photobook scan with a small mark",
+      "raisedBy": "both",
+      "decision": "Kept it for now and listed the official digital platform teaser in wanted.",
+      "why": "The scan is the right set and still matches at card size, but it is visibly warmer and softer. Her official 3000x2000 platform teaser is not in the pool. Image matching showed the other three featured files are crops of the same landscape batch, so a crop of hers is the true fourth."
+    },
+    {
+      "point": "Add the ring-light Karina (744993963389092419)",
+      "raisedBy": "both",
+      "decision": "Added to keep.karina.",
+      "why": "2000x3000, sharp, unmarked, and identical to the official teaser file."
+    },
+    {
+      "point": "Add the ring-light Winter (730709108324680544) and drop her stage close-up (918171442805277728)",
+      "raisedBy": "both",
+      "decision": "Did both; the stage close-up moved to reject as low-quality.",
+      "why": "The stage photo has plastic skin and painted hair at full size. The ring portrait matches the official teaser and is clean. Fable raised the close-up as an issue; sonnet proposed the swap."
+    },
+    {
+      "point": "Add the ring-light Giselle (580542208257567608)",
+      "raisedBy": "sonnet",
+      "decision": "Added to keep.giselle.",
+      "why": "Clean 1214x1708 crop of the official landscape teaser, and a different pose from her featured frame."
+    },
+    {
+      "point": "Ningning teal close-up (769552655107498484)",
+      "raisedBy": "both",
+      "decision": "Moved to reject as low-quality.",
+      "why": "Black rounded screenshot corners at the left edge and waxy upscaled skin."
+    },
+    {
+      "point": "What replaces it: sonnet proposed 975029388141789900",
+      "raisedBy": "sonnet",
+      "decision": "Used the hooded MY Power portrait 62768988551209940 (in the group folder) instead.",
+      "why": "The proposed frame is genuine but very dark, and repeats the Find The Authentic outfit already kept in 440930619791428672. The MY Power portrait matches her official teaser and is a clear view of her face."
+    },
+    {
+      "point": "Winter Unknown portrait (302726406224712443) is only 736x1104",
+      "raisedBy": "fable",
+      "decision": "Kept.",
+      "why": "Clean and sharp enough for a gallery card, and a seated close-up, not a duplicate of the leaning three-quarter shot in 118641771430669062."
+    },
+    {
+      "point": "Karina Unknown close-up (51580358229424409) is a scan with a faint mark",
+      "raisedBy": "fable",
+      "decision": "Kept.",
+      "why": "The mark is small and away from the face, and it is her only Unknown frame in keep."
+    }
+  ],
+  "focus": {
+    "karina": "100% 22%"
+  },
+  "crossEra": [
+    "next-level/karina/pinterest/626774473203903238.jpg",
+    "drama/giselle/pinterest/509258670384931074.jpg",
+    "drama/giselle/pinterest/641833384427129973.jpg",
+    "my-world/giselle/pinterest/233061349462128549.jpg",
+    "next-level/ningning/pinterest/310607705565242295.jpg",
+    "next-level/ningning/pinterest/440930619791428234.jpg"
+  ],
+  "standee": {
+    "karina": "armageddon/karina/press/Armageddon_MY_Power_-_Karina_5.jpg",
+    "giselle": "armageddon/giselle/standee/Armageddon_MY_Power_-_Giselle_7_thigh-up.jpg",
+    "winter": "armageddon/winter/standee/Armageddon_MY_Power_-_Winter_7_thigh-up.jpg",
+    "ningning": "armageddon/ningning/standee/Armageddon_MY_Power_-_Group_2_ningning_thigh-up.jpg"
+  },
+  "standeeNote": "All four are now official MY Power teaser photos (May 2024), from full-size originals. Karina: solo on the grey backdrop, off-the-shoulder jacket and laced shorts, thigh-up, eyes to the lens; replaces a washed-out photobook scan. Giselle: the same photo as before from the 2000x3000 original, cropped at the thigh so the feet that faded into the white platform are gone and the framing matches the others. Winter: the platform photo in the dark hooded jacket and ash hair, body square to the camera, one hand on her hood, cropped at the thigh because she is kneeling; hair falls partly over one eye; replaces the Supernova photo in a different outfit. Ningning: platinum hair in the hood, laced corset and grey skirt, thigh-up, eyes to the lens, one hand on her hip and the other hanging at her side, cropped from the far left of the backlit MY Power group photo no. 2; replaces the crop from group photo no. 4, where neither hand could be seen. The photo is a little soft and grainy because the focus was on Winter. The cut-out has hand repairs (Giselle's sleeve removed at the right edge, white floor removed around the lowered hand, nail tips and hood threads restored) and a light levels lift, so it must not be re-cut by the model alone.",
+  "folded": true,
+  "similarityChecked": true,
+  "similarityNote": "Two photos left Karina's list and two left Ningning's, each a second frame of an outfit and set already shown; Giselle, Winter and group lost none. Winter and group were reordered so matching outfits and backdrops are not side by side.",
+  "wantedStandee": [
+    {
+      "member": "karina",
+      "file": "armageddon/karina/press/Armageddon_MY_Power_-_Karina_5.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/2/2a/Armageddon_MY_Power_-_Karina_5.jpg/revision/latest?cb=20240522183931&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Karina_5.jpg",
+      "what": "Official MY Power teaser, solo, thigh-up on grey; picked (2000x3000)"
+    },
+    {
+      "member": "giselle",
+      "file": "armageddon/giselle/press/Armageddon_MY_Power_-_Giselle_7.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/0/04/Armageddon_MY_Power_-_Giselle_7.jpg/revision/latest?cb=20240522183757&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Giselle_7.jpg",
+      "what": "Official MY Power teaser, solo, full-length on the white platform; original of the earlier pick, cropped at the thigh for the standee (2000x3000)"
+    },
+    {
+      "member": "giselle",
+      "file": "armageddon/giselle/press/Armageddon_MY_Power_-_Giselle_1.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/d/d0/Armageddon_MY_Power_-_Giselle_1.jpg/revision/latest?cb=20240522183717&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Giselle_1.jpg",
+      "what": "Official MY Power teaser, solo, thigh-up with arms behind her head, light ring behind; alternate (3000x2000)"
+    },
+    {
+      "member": "winter",
+      "file": "armageddon/winter/press/Armageddon_MY_Power_-_Winter_7.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/e/e0/Armageddon_MY_Power_-_Winter_7.jpg/revision/latest?cb=20240522184057&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Winter_7.jpg",
+      "what": "Official MY Power teaser, solo, kneeling on the white platform, hand on her hood; cropped at the thigh for the standee (2000x3000)"
+    },
+    {
+      "member": "winter",
+      "file": "armageddon/winter/press/Armageddon_MY_Power_-_Winter_3.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/a/af/Armageddon_MY_Power_-_Winter_3.jpg/revision/latest?cb=20240522184047&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Winter_3.jpg",
+      "what": "Official MY Power teaser, solo, thigh-up leaning forward, light ring passes behind her hair; alternate (2000x3000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/ningning/press/Armageddon_MY_Power_-_Ningning_5.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/8/8f/Armageddon_MY_Power_-_Ningning_5.jpg/revision/latest?cb=20240522184026&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Ningning_5.jpg",
+      "what": "Official MY Power teaser, solo, chest-up in the black hood on grey; alternate, closer than the other three (2000x3000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/group/press/Armageddon_MY_Power_-_Group_4.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/6/61/Armageddon_MY_Power_-_Group_4.jpg/revision/latest?cb=20240522183845&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Group_4.jpg",
+      "what": "Official MY Power teaser, all four on the grey backdrop, Ningning thigh-up at the far left but with neither hand visible; earlier pick, now an alternate (3000x2000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/group/press/Armageddon_MY_Power_-_Group_2.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/c/c9/Armageddon_MY_Power_-_Group_2.jpg/revision/latest?cb=20240522185337&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_MY_Power_-_Group_2.jpg",
+      "what": "Official MY Power teaser, all four backlit on black, Ningning clear of the others at the far left with both hands visible, in slightly soft focus; cropped to her for the standee (3000x2000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/ningning/press/Armageddon_Superbeing_Ningning_2.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/b/b3/Armageddon_Superbeing_Ningning_2.jpg/revision/latest?cb=20240507173921&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_Superbeing_Ningning_2.jpg",
+      "what": "Official Superbeing teaser, solo, dark hair, thigh-up on white with both hands visible; dark-haired alternate (2000x3000)"
+    },
+    {
+      "member": "ningning",
+      "file": "armageddon/ningning/press/Armageddon_Launch_Code_-_Ningning_2.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/3/3b/Armageddon_Launch_Code_-_Ningning_2.jpg/revision/latest?cb=20240503181531&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Armageddon_Launch_Code_-_Ningning_2.jpg",
+      "what": "Official Launch Code teaser, solo, dark braids, thigh-up at night, leaning on a pole, left elbow clipped; considered, not used (2000x3000)"
+    }
+  ]
+}

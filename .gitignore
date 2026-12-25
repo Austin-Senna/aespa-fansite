@@ -10,3 +10,6 @@ dist/
 .DS_Store
 .superpowers/
 .astro/
+arena-shots/opus-site/
+arena-shots/final/
+__pycache__/

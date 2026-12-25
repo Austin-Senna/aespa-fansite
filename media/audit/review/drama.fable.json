@@ -1,0 +1,98 @@
+{
+  "slug": "drama",
+  "reviewer": "fable",
+  "eraLook": "Drama (10 Nov 2023) has three official photo worlds. The Giant: light-blue studio backdrop and night-city composites with the members as giants, black leather and corsets over blue denim, Karina in a short black bob, Winter with long dark-red hair and a lip piece, Giselle and Ningning with long black hair. The Scene: a warehouse yard with wrecked cars, swings and a floral sofa, in brown, teal, cream and beige layers, Winter in red braids. A third set shows New York streets by day and vintage cars at night (fur coats). On music shows the look is denim corsets and leather, with Winter in bright red hair with a blunt fringe and Giselle in orange hair with a fringe.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are The Giant studio portraits: same blue-white backdrop, same cold flash, and the exact outfits each member wears in the featured group image (Karina cropped leather jacket and laced corset with dark jeans, Giselle black tank and patent shorts, Winter black bodysuit with two-tone jeans and lip piece, Ningning cut-out top with puffer). All 2:3 portrait. The one weakness is framing: Giselle is the tightest (chest to hip, 800x1200) and Winter the widest (to the knee, 2000x3000); a stranger would still read them as a set. featuredMatched=true is honest. The group hero is the same shoot and all four are clean and full length, but it is only 800x1200."
+  },
+  "issues": [
+    {
+      "file": "drama/giselle/pinterest/578994095872889342.jpg",
+      "slot": "keep.giselle",
+      "problem": "low-quality",
+      "evidence": "3000x4000 file of The Scene broken-wall portrait, but it is an upscale: skin is waxy and the film grain is gone, and it is cropped to 3:4 from the 2:3 original. The other frame of this set in the pool keeps real grain at 1168x1752.",
+      "replacement": "drama/giselle/pinterest/440930619791428100.jpg"
+    },
+    {
+      "file": "drama/ningning/pinterest/20477373298950813.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "231112 stage shot in the denim corset: right era, but skin and hair are heavily smoothed and sharpened (plastic look) and it is a tight 1298x1598 crop, not the original press frame.",
+      "replacement": null
+    },
+    {
+      "file": "drama/ningning/pinterest/160229699236525945.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "The Giant airport composite with the plane: correct era and member, but soft and smeared like a capture from the moving poster (face and puffer have no fine detail at 1189x1745). A sharp official Giant storm-sky frame is in the pool.",
+      "replacement": "drama/ningning/pinterest/533676624613645583.jpg"
+    },
+    {
+      "file": "drama/winter/pinterest/509540145363464005.jpg",
+      "slot": "keep.winter",
+      "problem": "edit",
+      "evidence": "The Scene red-car photo, but re-cropped to 4:5 (1280x1600) and pushed with strong clarity/HDR sharpening; skin and fabric look crunchy next to the other official files. The Scene is already covered by the cigarette frame 618189486390717280.jpg.",
+      "replacement": null
+    },
+    {
+      "file": "drama/group/pinterest/324470348175192247.jpg",
+      "slot": "keep.group",
+      "problem": "low-quality",
+      "evidence": "The Scene rain photo with the covered cars: all four present and era-correct, but 736x1104 and visibly over-sharpened (halos on faces, grain turned to noise). Weakest of the group keeps.",
+      "replacement": "drama/group/pinterest/90635011246311350.jpg"
+    }
+  ],
+  "additions": [
+    {
+      "file": "drama/group/pinterest/90635011246311350.jpg",
+      "slot": "keep.group",
+      "why": "Clean 2048x1366 backstage line-up of all four in the Drama stage outfits (denim corsets, leather, Winter red fringe, Giselle orange fringe), no watermark or caption. The group keeps are all concept photos; this is the only good group shot of the promotion itself and it is sharper than the rain photo."
+    },
+    {
+      "file": "drama/giselle/pinterest/440930619791428100.jpg",
+      "slot": "keep.giselle",
+      "why": "Native-quality frame of The Scene broken-wall set (1168x1752, real grain). It was rejected as a dupe of the upscaled keep; it should be the one kept."
+    },
+    {
+      "file": "drama/ningning/pinterest/533676624613645583.jpg",
+      "slot": "keep.ningning",
+      "why": "Sharp official Giant storm-sky portrait (960x1440), half-body with planes and lightning; better than the soft airport frame, and a different pose from the full-length city frame already kept."
+    }
+  ],
+  "confirmed": [
+    "drama/karina/pinterest/663225482663478839.jpg",
+    "drama/giselle/pinterest/178032991517267084.jpg",
+    "drama/group/pinterest/952441021188202956.webp",
+    "drama/ningning/pinterest/762937993150628075.jpg",
+    "drama/group/pinterest/1030972539705905202.jpg",
+    "drama/group/pinterest/641833384422766421.jpg",
+    "drama/karina/pinterest/43699058879435541.jpg",
+    "drama/group/pinterest/435652963977798565.jpg",
+    "drama/karina/pinterest/90283167527463882.jpg",
+    "drama/group/pinterest/440930619791428141.jpg",
+    "drama/karina/pinterest/122371314867898615.jpg",
+    "drama/group/pinterest/398568635791187229.jpg",
+    "drama/giselle/pinterest/613615518030793917.jpg",
+    "drama/giselle/pinterest/345299496455411859.jpg",
+    "drama/giselle/pinterest/457889487133532352.jpg",
+    "drama/giselle/pinterest/595390013267025288.jpg",
+    "drama/giselle/pinterest/578290408429351185.jpg",
+    "drama/giselle/pinterest/734368283013140403.jpg",
+    "drama/winter/pinterest/172614598212122492.jpg",
+    "drama/winter/pinterest/618189486390717280.jpg",
+    "drama/winter/pinterest/64598575902526794.jpg",
+    "drama/winter/pinterest/440086194857845201.jpg",
+    "drama/winter/pinterest/452752568810508073.jpg",
+    "drama/ningning/pinterest/74168725107922657.jpg",
+    "drama/ningning/pinterest/946318940448494908.jpg",
+    "drama/ningning/pinterest/484699978668250790.jpg",
+    "drama/ningning/pinterest/94434923432006891.jpg",
+    "drama/group/pinterest/121456521193397694.jpg",
+    "drama/group/pinterest/173247916913860046.jpg",
+    "drama/group/pinterest/515099276158428324.jpg",
+    "drama/group/pinterest/610026712049742483.jpg"
+  ],
+  "confidence": "High for the featured set and hero: all five opened at full size and the outfits match one to one between the solo portraits and the group image. High that no keep is wrong-era, fan art or the wrong member: every keep opened at full size; Giselle's orange-fringe stage photo was cross-checked against the backstage group line-up. Medium on two identifications that rest on captions rather than anything I could verify independently: the strawberry-blonde extreme close-up of Winter (64598575902526794.jpg, titled as Drama, hair unlike her red Drama looks) and Karina's long-hair New York street frames. The five issues are quality calls, not era errors. My web search returned the teaser schedule but no outfit descriptions, so the era look is from prior knowledge plus captioned files in the pool. All 28 contact sheets were read."
+}

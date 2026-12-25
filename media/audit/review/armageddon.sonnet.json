@@ -1,0 +1,76 @@
+{
+  "slug": "armageddon",
+  "reviewer": "sonnet",
+  "eraLook": "Armageddon (2024-05-27, with Supernova as pre-release from May 13) is several distinct sets: MY Power (bleached blonde or pale mint hair, hoodies and bombers, face gems, white light platform and a ring light on black), Unknown (black leather, braids, piercings, concrete interiors), Find The Authentic (black with silver chains, teal-blue light), a pale green-grey set with crystal or metal face pieces and draped looks, and the pink and silver metallic Supernova/Superbeing styling. Music-show stages from late May and June reuse the leather and chain outfits.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "Checked all four at full size. Same white platform on a dark backdrop, same hoodie/bomber styling, pale hair and face gems, all seated or leaning, all portrait; a stranger would read them as one set, and the four outfits line up with the MY Power group hero (Karina grey-green, Giselle brown, Winter navy, Ningning black lace-up). The hero shows all four cleanly in 4:5. Minor weakness: Karina's is an album scan with a small scanner-credit character at lower right, a flatter grade and a low leg-forward angle. A second MY Power ring-light series exists for all four, but its Ningning frame is a dim close-up, so it is not a clear improvement as a featured set."
+  },
+  "issues": [
+    {
+      "file": "armageddon/ningning/pinterest/769552655107498484.jpg",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "It is a video screengrab, not a photo file: a rounded black frame corner is visible at top left, and at full size skin and lips are soft and smeared from upscaling.",
+      "replacement": "armageddon/ningning/pinterest/975029388141789900.jpg"
+    }
+  ],
+  "additions": [
+    {
+      "file": "armageddon/group/pinterest/744993963389092419.jpg",
+      "slot": "keep.karina",
+      "why": "Opened at full size: 2000x3000 clean MY Power ring-light portrait of Karina (blonde, face gems, mole, grey zip jacket), no scanner mark or watermark. It is neither kept nor rejected, and Karina's only MY Power frame otherwise is the featured album scan. Better technical quality than most of the keep list; sits in the group folder."
+    },
+    {
+      "file": "armageddon/winter/pinterest/730709108324680544.jpg",
+      "slot": "keep.winter",
+      "why": "Official-looking MY Power ring-light portrait, 1168x1752, clean. Winter's keep list has no MY Power frame besides the featured one. Keep list is already at 8, so it can take the place of armageddon/winter/pinterest/918171442805277728.png, a heavily smoothed stage close-up."
+    },
+    {
+      "file": "armageddon/giselle/pinterest/580542208257567608.jpg",
+      "slot": "keep.giselle",
+      "why": "Clean 1214x1708 MY Power ring-light portrait (brown hoodie, corset, cargo skirt, pale long hair). Matches the group hero's ring motif; not kept and not rejected."
+    }
+  ],
+  "confirmed": [
+    "armageddon/karina/pinterest/178314466489292562.jpg",
+    "armageddon/giselle/pinterest/242912973647555199.jpg",
+    "armageddon/winter/pinterest/142215300729136823.jpg",
+    "armageddon/group/pinterest/593208582206008600.jpg",
+    "armageddon/group/pinterest/688980443030774694.jpg",
+    "armageddon/group/pinterest/1829656094446564.jpg",
+    "armageddon/karina/pinterest/51580358229424409.jpg",
+    "armageddon/karina/pinterest/975029388141789961.jpg",
+    "armageddon/karina/pinterest/281543725155134.jpg",
+    "armageddon/karina/pinterest/749145719311823631.jpg",
+    "armageddon/karina/pinterest/758645499759671177.jpg",
+    "armageddon/group/pinterest/88805423896521221.jpg",
+    "armageddon/giselle/pinterest/440930619791428765.jpg",
+    "armageddon/giselle/pinterest/20477373300625685.jpg",
+    "armageddon/giselle/pinterest/42925002693954823.jpg",
+    "armageddon/giselle/pinterest/408279522490813732.jpg",
+    "armageddon/group/pinterest/42925002693954839.jpg",
+    "armageddon/group/pinterest/302726406224712443.jpg",
+    "armageddon/winter/pinterest/118641771430669062.jpg",
+    "armageddon/group/pinterest/440930619791428690.jpg",
+    "armageddon/winter/pinterest/156570524540609361.jpg",
+    "armageddon/winter/pinterest/918171442805277728.png",
+    "armageddon/winter/pinterest/452752568808355974.jpg",
+    "armageddon/ningning/pinterest/239535273930098308.jpg",
+    "armageddon/group/pinterest/41376890330265564.jpg",
+    "armageddon/ningning/pinterest/440930619791428747.jpg",
+    "armageddon/ningning/pinterest/440930619791428672.jpg",
+    "armageddon/ningning/pinterest/963911126494607100.jpg",
+    "armageddon/ningning/pinterest/547468898471581639.webp",
+    "armageddon/group/pinterest/218987600627607960.jpg",
+    "armageddon/group/pinterest/41376890330289828.jpg",
+    "armageddon/group/pinterest/440930619791428655.jpg",
+    "armageddon/group/pinterest/548735535868623278.jpg",
+    "armageddon/group/pinterest/744993963389092419.jpg",
+    "armageddon/winter/pinterest/730709108324680544.jpg",
+    "armageddon/giselle/pinterest/580542208257567608.jpg",
+    "armageddon/ningning/pinterest/975029388141789900.jpg"
+  ],
+  "confidence": "Medium-high. Every featured and kept file was opened at full size and all contact sheets were read. The era's look comes from web search text and from captions in the pool; I did not view an official SM teaser gallery directly. Member identification rests on pin text plus matching styling. The Winter stage close-up 918171442805277728.png looks retouched or AI-upscaled (very smooth skin), but I could not establish that, so it is not listed as an issue. The two Unknown group shots in keep.group share one setup (different framing), which I did not treat as a duplicate."
+}

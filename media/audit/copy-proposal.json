@@ -1,0 +1,927 @@
+{
+  "eras": {
+    "black-mamba": {
+      "tagline": {
+        "before": "aespa's debut single, released 2020-11-17.",
+        "after": "aespa's debut single."
+      },
+      "date": "17 November 2020",
+      "other": [
+        {
+          "where": "src/data/copy.ts:8 (eras.black-mamba.story[0])",
+          "before": "Black Mamba is aespa's debut single. SM Entertainment released it on 2020-11-17. Yoo Young-jin wrote and composed it with several co-composers. The MV reached 21.4 million views in 24 hours, the highest for a K-pop group debut video at the time.",
+          "after": "Yoo Young-jin wrote and composed Black Mamba with several co-composers. The MV reached 21.4 million views in 24 hours, the highest for a K-pop group debut video at the time.",
+          "why": "first two sentences: restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:9 (eras.black-mamba.story[1])",
+          "before": "This is the first beat of the SM Culture Universe (SMCU) story. The members meet their æ, digital counterparts, through an app called SYNK. The Black Mamba is a being that interferes with that connection and threatens their world. In the MV, it corrupts æ-Karina and cuts the SYNK.",
+          "after": "The SM Culture Universe (SMCU) story starts here. The members meet their æ, digital counterparts, through an app called SYNK. The Black Mamba interferes with that connection and threatens their world. In the MV, it corrupts æ-Karina and cuts the SYNK.",
+          "why": "fewer words, same facts"
+        }
+      ]
+    },
+    "forever": {
+      "tagline": {
+        "before": "A remake of a 2000 SM winter song, released 2021-02-05.",
+        "after": "A remake of a 2000 SM winter song."
+      },
+      "date": "5 February 2021",
+      "other": [
+        {
+          "where": "src/data/copy.ts:31 (eras.forever.story[0])",
+          "before": "Forever (Korean title Yaksok, meaning Promise) is aespa's second digital single. SM Entertainment released it on 2021-02-05.",
+          "after": "Forever (Korean title Yaksok, meaning Promise) is aespa's second digital single.",
+          "why": "date is in the hero"
+        },
+        {
+          "where": "src/data/copy.ts:32 (eras.forever.story[1])",
+          "before": "It remakes the song of the same name by Yoo Young-jin from SM's 2000 holiday album Winter Vacation in SMTown.com. It is a mid-tempo R&B ballad with acoustic guitar. The sources list no SMCU lore beat for this release.",
+          "after": "It remakes the song of the same name by Yoo Young-jin from SM's 2000 holiday album Winter Vacation in SMTown.com. It is a mid-tempo R&B ballad with acoustic guitar.",
+          "why": "duplicates the Season / no lore status line above it"
+        }
+      ]
+    },
+    "next-level": {
+      "tagline": {
+        "before": "Second lore single. The members go looking for the Black Mamba.",
+        "after": "The members go looking for the Black Mamba."
+      },
+      "date": "17 May 2021",
+      "other": [
+        {
+          "where": "src/data/copy.ts:46 (eras.next-level.story[0])",
+          "before": "Next Level is a digital single released on 2021-05-17. It remakes A$ton Wyld's song of the same name. Yoo Young-jin, Adam McInnis, Mario Marchetti and Sophie Curtis composed it.",
+          "after": "Next Level is a digital single that remakes A$ton Wyld's song of the same name. Yoo Young-jin, Adam McInnis, Mario Marchetti and Sophie Curtis composed it.",
+          "why": "date is in the hero; format stays here because the hero row goes"
+        },
+        {
+          "where": "src/data/copy.ts:47 (eras.next-level.story[1])",
+          "before": "SM called it a sequel to Black Mamba, set while the connection to the æ is cut off. The MV shows the members going out into the wilderness of KWANGYA to find the Black Mamba. This is Season 1 of the SMCU.",
+          "after": "SM called it a sequel to Black Mamba, set while the connection to the æ is cut off. The MV shows the members going out into the wilderness of KWANGYA to find the Black Mamba.",
+          "why": "duplicates the Season / no lore status line above it"
+        }
+      ]
+    },
+    "savage": {
+      "tagline": {
+        "before": "First mini album, released 2021-10-05. nævis joins the story.",
+        "after": "First mini album. nævis joins the story."
+      },
+      "date": "5 October 2021",
+      "other": [
+        {
+          "where": "src/data/copy.ts:65 (eras.savage.story[0])",
+          "before": "Savage is aespa's first EP. SM Entertainment released it on 2021-10-05 in three versions named P.O.S, Synk Dive and Hallucination Quest. Lee Soo-man was executive producer.",
+          "after": "Savage came in three versions named P.O.S, Synk Dive and Hallucination Quest. Lee Soo-man was executive producer.",
+          "why": "restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:66 (eras.savage.story[1])",
+          "before": "Per SM, aespa goes to KWANGYA with the help of nævis and continues to defy the Black Mamba. Press coverage describes hallucinations caused by the Black Mamba and sacrifices by nævis. This is Season 1 of the SMCU.",
+          "after": "Per SM, aespa goes to KWANGYA with the help of nævis and continues to defy the Black Mamba. Press coverage describes hallucinations caused by the Black Mamba and sacrifices by nævis.",
+          "why": "duplicates the Season / no lore status line above it"
+        }
+      ]
+    },
+    "dreams-come-true": {
+      "tagline": {
+        "before": "A remake of S.E.S.'s 1998 song, released 2021-12-20.",
+        "after": "A remake of S.E.S.'s 1998 song."
+      },
+      "date": "20 December 2021",
+      "other": [
+        {
+          "where": "src/data/copy.ts:88 (eras.dreams-come-true.story[0])",
+          "before": "Dreams Come True is aespa's remake of the 1998 S.E.S. song. SM Entertainment released it on 2021-12-20 as part of its Remastering Project. It was the lead single of 2021 Winter SM Town: SMCU Express.",
+          "after": "The remake is part of SM's Remastering Project, in which younger groups present new versions of older SM music videos. It was the lead single of 2021 Winter SM Town: SMCU Express.",
+          "why": "restates title, format and date above; takes in the one fact from the next paragraph"
+        },
+        {
+          "where": "src/data/copy.ts:89 (eras.dreams-come-true.story[1])",
+          "before": "The Remastering Project has younger groups present new versions of older SM music videos. The sources list no lore beat for this release.",
+          "after": "",
+          "why": "project explanation moved up one paragraph; the rest duplicates the Season / no lore status line above it"
+        }
+      ]
+    },
+    "girls": {
+      "tagline": {
+        "before": "Second mini album, released 2022-07-08. Season 1 ends here.",
+        "after": "Second mini album. Season 1 ends here."
+      },
+      "date": "8 July 2022",
+      "other": [
+        {
+          "where": "src/data/copy.ts:103 (eras.girls.story[0])",
+          "before": "Girls is aespa's second EP. SM Entertainment and Warner Records released it on 2022-07-08. It has six tracks and was preceded by the promotional single Illusion. The digital version adds Black Mamba, Forever and Dreams Come True.",
+          "after": "SM Entertainment and Warner Records released Girls with six tracks, after the promotional single Illusion. The digital version adds Black Mamba, Forever and Dreams Come True.",
+          "why": "restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:104 (eras.girls.story[1])",
+          "before": "SM presents Girls as the end of Season 1 of the SMCU. The title track lyrics follow aespa and ae-aespa continuing their journey with nævis. The MV stages the battle against the Black Mamba. Illusion and the English single Life's Too Short are not lore tracks.",
+          "after": "The title track lyrics follow aespa and æ-aespa continuing their journey with nævis. The MV stages the battle against the Black Mamba. Illusion and the English single Life's Too Short are not lore tracks.",
+          "why": "Season 1 ending is the tagline; ae-aespa spelled æ-aespa as elsewhere"
+        }
+      ]
+    },
+    "my-world": {
+      "tagline": {
+        "before": "Third mini album, released 2023-05-08. The lore goes quiet.",
+        "after": "Third mini album. The lore goes quiet."
+      },
+      "date": "8 May 2023",
+      "other": [
+        {
+          "where": "src/data/copy.ts:122 (eras.my-world.story[0])",
+          "before": "MY WORLD is aespa's third EP. SM Entertainment released it on 2023-05-08 with six tracks. The lead single is Spicy, which reached the top three on the Circle Digital Chart.",
+          "after": "MY WORLD has six tracks. The lead single, Spicy, reached the top three on the Circle Digital Chart.",
+          "why": "restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:123 (eras.my-world.story[1])",
+          "before": "SM framed it as Season 2, with the members traveling from KWANGYA to the real world. Karina said they were warriors in the virtual world but look like their peers in the real one. The pre-release Welcome To MY World, featuring nævis, is the only track that carries story. After this release, the music stops shipping explicit lore.",
+          "after": "In SM's framing, the members travel from KWANGYA to the real world. Karina said they were warriors in the virtual world but look like their peers in the real one. The pre-release Welcome To MY World, featuring nævis, is the only track that carries story.",
+          "why": "Season 2 is the status line; the last sentence repeats the tagline"
+        }
+      ]
+    },
+    "better-things": {
+      "tagline": {
+        "before": "aespa's first original English single, released 2023-08-18.",
+        "after": "aespa's first original English single."
+      },
+      "date": "18 August 2023",
+      "other": [
+        {
+          "where": "src/data/copy.ts:141 (eras.better-things.story[0])",
+          "before": "Better Things is aespa's first original English-language single. SM Entertainment and Warner Records released it on 2023-08-18, three months after MY WORLD.",
+          "after": "SM Entertainment and Warner Records released Better Things three months after MY WORLD.",
+          "why": "restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:142 (eras.better-things.story[1])",
+          "before": "The sources list no lore beat for this release. It was promoted with a three-episode sitcom web series of the same name. The first episode went up on 2023-08-07.",
+          "after": "It was promoted with a three-episode sitcom web series of the same name, which began on 7 August 2023.",
+          "why": "duplicates the Season / no lore status line above it; date format"
+        },
+        {
+          "where": "src/data/copy.ts:143 (eras.better-things.story[2])",
+          "before": "The single was later added to the digital edition of Drama. Critics praised its lyrics and melody.",
+          "after": "The single was later added to the digital edition of Drama.",
+          "why": "unsourced general praise cut"
+        }
+      ]
+    },
+    "drama": {
+      "tagline": {
+        "before": "Fourth mini album, released 2023-11-10.",
+        "after": "Fourth mini album."
+      },
+      "date": "10 November 2023",
+      "other": [
+        {
+          "where": "src/data/copy.ts:156 (eras.drama.story[0])",
+          "before": "Drama is aespa's fourth EP. SM Entertainment released it on 2023-11-10 with six tracks, led by the title track Drama.",
+          "after": "Drama has six tracks, led by the title track of the same name.",
+          "why": "restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:157 (eras.drama.story[1])",
+          "before": "The lore is nominal. SM's teaser text says the members are breaking out of the trauma of Season 1's SYNK OUT and Hallucination Quest, and of the unknown anomalies of Season 2, to write stories in their own way. No named lore entity carries the music. The title track is a hip-hop dance song built on the line that every story begins with you.",
+          "after": "SM's teaser text says the members are breaking out of the trauma of Season 1's SYNK OUT and Hallucination Quest, and of the unknown anomalies of Season 2, to write stories in their own way. No named lore entity carries the music. The title track is a hip-hop dance song built on the line that every story begins with you.",
+          "why": "\"The lore is nominal\" says the same as the sentence kept"
+        }
+      ]
+    },
+    "armageddon": {
+      "tagline": {
+        "before": "First full album, released 2024-05-27. Supernova came first on 2024-05-13.",
+        "after": "First full album. Supernova came first, on 13 May 2024."
+      },
+      "date": "27 May 2024",
+      "other": [
+        {
+          "where": "src/data/copy.ts:175 (eras.armageddon.story[0])",
+          "before": "Armageddon is aespa's first studio album. SM Entertainment released it on 2024-05-27 with ten tracks and two singles, Supernova and Armageddon. Supernova was released on 2024-05-13 as the pre-release.",
+          "after": "Armageddon has ten tracks and two singles, Supernova and Armageddon.",
+          "why": "restates title, format and date above; the Supernova date is in the tagline"
+        },
+        {
+          "where": "src/data/copy.ts:176 (eras.armageddon.story[1])",
+          "before": "SM describes the album as the second season of the worldview, expanding into a multiverse beyond the real and digital worlds. The slogan is I define myself. No named lore entity appears in the singles.",
+          "after": "SM describes the album as expanding the worldview into a multiverse beyond the real and digital worlds. The slogan is \"I define myself\". No named lore entity appears in the singles.",
+          "why": "Season 2 is the status line; slogan in quotes so it reads as one"
+        }
+      ]
+    },
+    "whiplash": {
+      "tagline": {
+        "before": "Fifth mini album, released 2024-10-21.",
+        "after": "Fifth mini album."
+      },
+      "date": "21 October 2024",
+      "other": [
+        {
+          "where": "src/data/copy.ts:198 (eras.whiplash.story[0])",
+          "before": "Whiplash is aespa's fifth EP. SM Entertainment released it on 2024-10-21 with six tracks. The four members' solo tracks on SYNK : PARALLEL LINE came out on 2024-10-09, twelve days earlier.",
+          "after": "Whiplash has six tracks. The four members' solo tracks on SYNK : PARALLEL LINE came out twelve days earlier, on 9 October 2024.",
+          "why": "restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:199 (eras.whiplash.story[1])",
+          "before": "The title track is an EDM song with fast bass and house beats. SM describes the lyrics as moving forward without hesitation, by your own standards. The Wikipedia article records no SMCU references for this release. The lore stays quiet.",
+          "after": "The title track is an EDM song with fast bass and house beats. SM describes the lyrics as moving forward without hesitation, by your own standards.",
+          "why": "last two sentences duplicate the no lore status line"
+        }
+      ]
+    },
+    "dirty-work": {
+      "tagline": {
+        "before": "First single album, released 2025-06-27.",
+        "after": "First single album."
+      },
+      "date": "27 June 2025",
+      "other": [
+        {
+          "where": "src/data/copy.ts:217 (eras.dirty-work.story[0])",
+          "before": "Dirty Work is aespa's first single album. SM Entertainment released it on 2025-06-27. It holds four versions of the title track: the original, one featuring Flo Milli, an English version and an instrumental.",
+          "after": "Dirty Work holds four versions of the title track: the original, one featuring Flo Milli, an English version and an instrumental.",
+          "why": "restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:218 (eras.dirty-work.story[1])",
+          "before": "The sources list no lore beat for this release. The MV was made in collaboration with Hyundai Steel. The performance video was made with Apple and filmed entirely on an iPhone 16 Pro.",
+          "after": "The MV was made with Hyundai Steel. The performance video was made with Apple and filmed entirely on an iPhone 16 Pro.",
+          "why": "duplicates the Season / no lore status line above it"
+        }
+      ]
+    },
+    "rich-man": {
+      "tagline": {
+        "before": "Sixth mini album, released 2025-09-05.",
+        "after": "Sixth mini album."
+      },
+      "date": "5 September 2025",
+      "other": [
+        {
+          "where": "src/data/copy.ts:236 (eras.rich-man.story[0])",
+          "before": "Rich Man is aespa's sixth EP. SM Entertainment released it on 2025-09-05 with six tracks. The last track is To the Girls, a message of encouragement to believe in yourself.",
+          "after": "Rich Man has six tracks. The last, To the Girls, is a message of encouragement to believe in yourself.",
+          "why": "restates title, format and date above"
+        },
+        {
+          "where": "src/data/copy.ts:237 (eras.rich-man.story[1])",
+          "before": "The sources list no lore beat for this release. Karina described the title track as a dance song with a rough guitar sound that conveys self-confidence and self-love.",
+          "after": "Karina described the title track as a dance song with a rough guitar sound that conveys self-confidence and self-love.",
+          "why": "duplicates the Season / no lore status line above it"
+        },
+        {
+          "where": "src/data/copy.ts:238 (eras.rich-man.story[2])",
+          "before": "The trailer I am a Rich Man was released on 2025-08-25. Lee Ok-seop directed it, with actor Koo Kyo-hwan.",
+          "after": "The trailer, I am a Rich Man, came out on 25 August 2025. Lee Ok-seop directed it, with actor Koo Kyo-hwan.",
+          "why": "date format"
+        }
+      ]
+    },
+    "attitude": {
+      "tagline": {
+        "before": "Japanese digital single, released 2026-03-06, for the anime Kill Blue.",
+        "after": "Theme song of the anime Kill Blue."
+      },
+      "date": "6 March 2026",
+      "other": [
+        {
+          "where": "src/data/copy.ts:255 (eras.attitude.story[0])",
+          "before": "ATTITUDE is a Japanese digital single released on 2026-03-06. It is the theme song of the anime Kill Blue.",
+          "after": "ATTITUDE is a Japanese digital single.",
+          "why": "date is in the hero, anime is the tagline; format stays here because the hero row goes"
+        },
+        {
+          "where": "src/data/copy.ts:256 (eras.attitude.story[1])",
+          "before": "The song is about letting nothing stop you from being yourself. The sources list no lore beat for this release. The sources checked give no chart figures for it.",
+          "after": "The song is about letting nothing stop you from being yourself.",
+          "why": "duplicates the no lore status line; a note that no chart figures were found tells the reader nothing"
+        }
+      ]
+    },
+    "lemonade": {
+      "tagline": {
+        "before": "Second full album, released 2026-05-29. WDA came first on 2026-05-11.",
+        "after": "Second full album. WDA came first, on 11 May 2026."
+      },
+      "date": "29 May 2026",
+      "other": [
+        {
+          "where": "src/data/copy.ts:269 (eras.lemonade.story[0])",
+          "before": "LEMONADE is aespa's second studio album. SM Entertainment released it on 2026-05-29 with ten tracks and two singles, WDA (Whole Different Animal) and Lemonade. WDA features G-DRAGON and was released on 2026-05-11 as the lead single.",
+          "after": "LEMONADE has ten tracks and two singles, WDA (Whole Different Animal) and Lemonade. WDA features G-DRAGON.",
+          "why": "restates title, format and date above; the WDA date is in the tagline"
+        },
+        {
+          "where": "src/data/copy.ts:270 (eras.lemonade.story[1])",
+          "before": "This is a partial return to the worldview, in the WDA MV only. SM says WDA shows the growth of aespa. The MV depicts a world where digital and physical boundaries blur. Entities that resemble aespa but are separate from it create conflict. The group breaks through a fracture named Complaexity. The 2026-27 tour, SYNK : COMPLæXITY, carries that name.",
+          "after": "The worldview returns in the WDA MV only. The MV depicts a world where digital and physical boundaries blur. Entities that resemble aespa but are separate from it create conflict. The group breaks through a fracture named Complaexity. The 2026-27 tour, SYNK : COMPLæXITY, carries that name.",
+          "why": "\"SM says WDA shows the growth of aespa\" is promotional and says nothing"
+        },
+        {
+          "where": "src/data/copy.ts:271 (eras.lemonade.story[2])",
+          "before": "LEMONADE itself is an EDM track built on the phrase about turning lemons into opportunity. The album reached number one on the Circle Chart and number two on the Oricon chart. WDA reached number 12 on the Circle Chart.",
+          "after": "The title track is an EDM track built on the phrase about turning lemons into opportunity. The album reached number one on the Circle Chart and number two on the Oricon chart. WDA reached number 12 on the Circle Chart.",
+          "why": "separates the track from the album of the same name"
+        }
+      ]
+    },
+    "kiss-n-tell": {
+      "tagline": {
+        "before": "First Japanese mini album, released 2026-07-24.",
+        "after": "First Japanese mini album."
+      },
+      "date": "24 July 2026",
+      "other": [
+        {
+          "where": "src/data/copy.ts:292 (eras.kiss-n-tell.story[0])",
+          "before": "KISS N TELL is aespa's first Japanese mini album. It was released on 2026-07-24.",
+          "after": "",
+          "why": "restates title, format and date above, nothing left"
+        },
+        {
+          "where": "src/data/copy.ts:293 (eras.kiss-n-tell.story[1])",
+          "before": "Complex describes the release as swapping the futuristic image for pink, sweet styling over a house-rooted dance-pop lead. The sources list no lore beat for this release.",
+          "after": "Complex describes KISS N TELL as swapping the futuristic image for pink, sweet styling over a house-rooted dance-pop lead.",
+          "why": "duplicates the Season / no lore status line above it"
+        }
+      ]
+    },
+    "winter-solo": {
+      "tagline": {
+        "before": "Winter's solo, OST and collaboration releases from 2022 to 2026.",
+        "after": "Solo, OST and collaboration releases, 2022 to 2026."
+      },
+      "date": "22 May 2022",
+      "other": [
+        {
+          "where": "src/data/copy.ts:311 (eras.winter-solo.story[0])",
+          "before": "Winter's solo catalog begins with Once Again, a duet with Ningning on the Our Blues OST in 2022. She released Spark on SYNK : PARALLEL LINE on 2024-10-09 and took part in its lyrics and composition. BLUE followed on SYNK : aeXIS LINE on 2025-11-17, a pop-rock song with co-written lyrics.",
+          "after": "Winter's solo catalog begins with Once Again, a duet with Ningning on the Our Blues OST in 2022. She released Spark on SYNK : PARALLEL LINE on 9 October 2024 and took part in its lyrics and composition. BLUE, a pop-rock song with co-written lyrics, followed on SYNK : aeXIS LINE on 17 November 2025.",
+          "why": "date format"
+        },
+        {
+          "where": "src/data/copy.ts:312 (eras.winter-solo.story[1])",
+          "before": "Speed of Summer is an alternative punk rock single released on 2026-08-27 through the Dingo project. Geoff Pesche mastered it at Abbey Road. Saddle Up came out on SYNK : COMPLæXITY on 2026-09-14. She also released Serenade with Karina on 2026-08-09.",
+          "after": "Speed of Summer is an alternative punk rock single released on 27 August 2026 through the Dingo project. Geoff Pesche mastered it at Abbey Road. Saddle Up came out on SYNK : COMPLæXITY on 14 September 2026. She also released Serenade with Karina on 9 August 2026.",
+          "why": "date format"
+        },
+        {
+          "where": "src/data/copy.ts:313 (eras.winter-solo.story[2])",
+          "before": "Her Got the Beat fancam for Step Back became the fastest female idol fancam to reach 10 million views, in 25 days. As of 2026-10-06 the sources list no full solo album.",
+          "after": "Her Got the Beat fancam for Step Back became the fastest female idol fancam to reach 10 million views, in 25 days. No full solo album as of 6 October 2026.",
+          "why": "says it without \"the sources list\""
+        },
+        {
+          "where": "src/components/EraHero.astro:12",
+          "before": "released 2022.05.22",
+          "after": "",
+          "why": "22 May 2022 is only the first track in a five year collection; the tagline has the range"
+        },
+        {
+          "where": "src/components/EraHero.astro:7 (alt)",
+          "before": "aespa, Winter",
+          "after": "Winter, solo releases",
+          "why": "alt text fix, not a cut: the photo is Winter alone"
+        }
+      ]
+    }
+  },
+  "site": [
+    {
+      "where": "src/components/EraHero.astro:12",
+      "before": "released",
+      "after": "",
+      "why": "a date needs no label; show it as \"17 May 2021\""
+    },
+    {
+      "where": "src/components/EraHero.astro:13",
+      "before": "format {era.type}",
+      "after": "",
+      "why": "repeats the tagline or the first story line; cut label and value"
+    },
+    {
+      "where": "src/components/EraHero.astro:14",
+      "before": "concept {era.concept}",
+      "after": "",
+      "why": "describes what the photos already show; cut label and value"
+    },
+    {
+      "where": "src/pages/index.astro:14",
+      "before": "Pick an era to read its release, its story and its sources.",
+      "after": "",
+      "why": "instruction for the row of era cards directly below"
+    },
+    {
+      "where": "src/components/WatchRail.astro:12",
+      "before": "Watch",
+      "after": "Watch",
+      "why": "keep for screen readers, visually hidden: play buttons already say it"
+    },
+    {
+      "where": "src/components/WatchRail.astro:13",
+      "before": "The MV first, then stages and fancams by views.",
+      "after": "",
+      "why": "explains the sort order, which the view counts show"
+    },
+    {
+      "where": "src/components/Photocards.astro:9",
+      "before": "Photocards",
+      "after": "Photocards",
+      "why": "keep for screen readers and as the scroll target of the member buttons (#gal-h), visually hidden: the tabs label the grid"
+    },
+    {
+      "where": "src/components/Photocards.astro:13",
+      "before": "{label} {image count}",
+      "after": "{label}",
+      "why": "the count restates the grid below"
+    },
+    {
+      "where": "src/components/Photocards.astro:19",
+      "before": "No {member} photos yet for this era.",
+      "after": "",
+      "why": "leave out tabs that have no photos (four of five on the Winter solo page)"
+    },
+    {
+      "where": "src/components/Photocard.astro:23",
+      "before": "001, 002, ...",
+      "after": "",
+      "why": "position counter, no information"
+    },
+    {
+      "where": "src/components/Photocard.astro:24",
+      "before": "{credit}, or 'source'",
+      "after": "{credit}, or 'source'",
+      "why": "keep the link, shown on hover and on keyboard focus only, per the owner; needs a touch route such as the full size view"
+    },
+    {
+      "where": "src/components/Photocard.astro:8",
+      "before": "karina, next-level",
+      "after": "Karina, Next Level",
+      "why": "alt text fix, not a cut: it prints the member key and the page slug; use the name and era title"
+    },
+    {
+      "where": "src/components/Feature.astro:15",
+      "before": "{credit}, or 'source'",
+      "after": "{credit}, or 'source'",
+      "why": "same rule as the gallery: on hover and keyboard focus only"
+    },
+    {
+      "where": "src/components/Listen.astro:7",
+      "before": "Listen",
+      "after": "Listen",
+      "why": "keep for screen readers, visually hidden: the Spotify player labels itself"
+    },
+    {
+      "where": "src/components/Listen.astro:8",
+      "before": "The full release on Spotify.",
+      "after": "",
+      "why": "the player shows it"
+    },
+    {
+      "where": "src/components/Listen.astro:8",
+      "before": "The tracks on Spotify.",
+      "after": "",
+      "why": "the player shows it"
+    },
+    {
+      "where": "src/components/Story.astro:4",
+      "before": "Season 2 label. Explicit lore is sparse from here on.",
+      "after": "SM Culture Universe, Season 2.",
+      "why": "matches the Season 1 line; the story text covers how much lore there is"
+    },
+    {
+      "where": "src/components/Story.astro:4",
+      "before": "No SMCU lore in this release.",
+      "after": "No SM Culture Universe lore.",
+      "why": "shorter; SMCU is only spelled out on the Black Mamba page"
+    },
+    {
+      "where": "src/components/Hud.astro:17",
+      "before": "synk 000",
+      "after": "",
+      "why": "prints the scroll position the bar beside it already shows; remove the #synkpct guard in motion.ts:28 too or the bar stops moving"
+    },
+    {
+      "where": "src/pages/era/[slug].astro:18",
+      "before": "{title}, {type}, {2021-05-17}. {concept}.",
+      "after": "{title}, {type}, {17 May 2021}. {tagline}",
+      "why": "meta description, seen in search results: concept line is going, date format"
+    },
+    {
+      "where": "src/pages/member/[slug].astro:32",
+      "before": "born {2000.04.11}, {birthplace}",
+      "after": "Born {11 April 2000}, {birthplace}",
+      "why": "one phrase instead of label plus value"
+    },
+    {
+      "where": "src/data/members.ts:5 (karina.birthplace)",
+      "before": "Suwon",
+      "after": "Suwon, South Korea",
+      "why": "keeps the country, which leaves the intro sentence"
+    },
+    {
+      "where": "src/data/members.ts:17 (winter.birthplace)",
+      "before": "Busan",
+      "after": "Busan, South Korea",
+      "why": "keeps the country, which leaves the intro sentence"
+    },
+    {
+      "where": "src/data/members.ts:23 (ningning.birthplace)",
+      "before": "Harbin",
+      "after": "Harbin, China",
+      "why": "keeps the country, which leaves the intro sentence"
+    },
+    {
+      "where": "src/pages/member/[slug].astro:39",
+      "before": "Across eras",
+      "after": "Across eras",
+      "why": "keep for screen readers, visually hidden: every card carries its era title and year"
+    },
+    {
+      "where": "src/pages/member/[slug].astro:53",
+      "before": "Latest photos: {era title}.",
+      "after": "Latest photos: {era title}",
+      "why": "make this the section heading in place of the lede line"
+    },
+    {
+      "where": "src/pages/member/[slug].astro:53",
+      "before": "Photocards",
+      "after": "",
+      "why": "second heading right under \"Latest photos\"; pass the line above as the heading, or hide it"
+    },
+    {
+      "where": "src/data/copy.ts:333 (members.karina.intro)",
+      "before": "Karina (Yu Ji-min) is the leader of aespa, a dancer, rapper and vocalist. She was born on 2000-04-11 in Suwon, South Korea.",
+      "after": "Yu Ji-min. Leader, dancer, rapper and vocalist.",
+      "why": "birth line repeats the row below; name is the page title"
+    },
+    {
+      "where": "src/data/copy.ts:343 (members.giselle.intro)",
+      "before": "Giselle (Uchinaga Aeri) is a rapper and vocalist in aespa. She was born on 2000-10-30 in Seoul and raised in Tokyo.",
+      "after": "Uchinaga Aeri. Rapper and vocalist.",
+      "why": "birth line repeats the row below; name is the page title"
+    },
+    {
+      "where": "src/data/copy.ts:353 (members.winter.intro)",
+      "before": "Winter (Kim Min-jeong) is a vocalist and dancer in aespa. She was born on 2001-01-01 in Busan, South Korea, and was the first member revealed.",
+      "after": "Kim Min-jeong. Vocalist and dancer. The first member revealed.",
+      "why": "birth line repeats the row below; name is the page title"
+    },
+    {
+      "where": "src/data/copy.ts:363 (members.ningning.intro)",
+      "before": "Ningning (Ning Yizhuo) is a vocalist and dancer, and the youngest member of aespa. She was born on 2002-10-23 in Harbin, China.",
+      "after": "Ning Yizhuo. Vocalist, dancer and youngest member.",
+      "why": "birth line repeats the row below; name is the page title"
+    },
+    {
+      "where": "src/data/copy.ts:334 (members.karina.loreNote)",
+      "before": "Her SMCU role title is Rocket Puncher. Fan-sourced: superhuman strength and speed from a robotic arm, and an eye that glows red when active. In the Black Mamba MV, æ-Karina is the avatar the Black Mamba corrupts.",
+      "after": "Fan-sourced: superhuman strength and speed from a robotic arm, and an eye that glows red when active. In the Black Mamba MV, æ-Karina is the avatar the Black Mamba corrupts.",
+      "why": "the role title is in the row at the top of the page"
+    },
+    {
+      "where": "src/data/copy.ts:344 (members.giselle.loreNote)",
+      "before": "Her SMCU role title is Xenoglossy, the ability to understand languages you have not learned. She is the first member shown in the film ep1. Black Mamba. Fan-sourced: she detects Black Mamba energy and can use sound and force fields.",
+      "after": "Xenoglossy is the ability to understand languages you have not learned. She is the first member shown in the film ep1. Black Mamba. Fan-sourced: she detects Black Mamba energy and can use sound and force fields.",
+      "why": "the role title is in the row at the top of the page"
+    },
+    {
+      "where": "src/data/copy.ts:354 (members.winter.loreNote)",
+      "before": "Her SMCU role title is Armamenter, someone highly skilled in weaponry. Fan-sourced: weapon creation and ice manipulation.",
+      "after": "An armamenter is someone highly skilled in weaponry. Fan-sourced: weapon creation and ice manipulation.",
+      "why": "the role title is in the row at the top of the page"
+    },
+    {
+      "where": "src/data/copy.ts:364 (members.ningning.loreNote)",
+      "before": "Her SMCU role title is e.D Hacker. Sources describe her powers in different ways, so only the role title is stated here.",
+      "after": "",
+      "why": "the role title is in the row at the top of the page; the rest explains why there is nothing to say. Leave out the Role heading when this is empty"
+    },
+    {
+      "where": "src/data/copy.ts:337 (members.karina.moments.1)",
+      "before": "Up, her solo on SYNK : PARALLEL LINE, was her first solo top ten on Circle Digital.",
+      "after": "",
+      "why": "already in the Solo list above it"
+    },
+    {
+      "where": "src/data/copy.ts:346 (members.giselle.moments.0)",
+      "before": "Trained for only eleven months before debut.",
+      "after": "Trained for eleven months before debut.",
+      "why": "\"only\" is commentary"
+    },
+    {
+      "where": "src/data/copy.ts:349 (members.giselle.moments.3)",
+      "before": "Dopamine, her solo on SYNK : PARALLEL LINE, is an introspective R&B song.",
+      "after": "",
+      "why": "already in the Solo list above it"
+    },
+    {
+      "where": "src/data/copy.ts:357 (members.winter.moments.1)",
+      "before": "Played an electric guitar solo during the opening number Girls at SYNK: Hyper Line in 2023.",
+      "after": "Played an electric guitar solo during the opening number, Girls, at SYNK : Hyper Line in 2023.",
+      "why": "punctuation, tour name spaced like the others"
+    },
+    {
+      "where": "src/data/copy.ts:358 (members.winter.moments.2)",
+      "before": "Co-wrote and composed Spark, her solo on SYNK : PARALLEL LINE.",
+      "after": "",
+      "why": "already in the Solo list above it (\"co-written\")"
+    },
+    {
+      "where": "src/data/copy.ts:359 (members.winter.moments.3)",
+      "before": "In March 2026 she donated 100 million won each to the UNICEF Korea Committee and Samsung Medical Center, and joined the UNICEF Honors Club.",
+      "after": "Donated 100 million won each to the UNICEF Korea Committee and Samsung Medical Center in March 2026, and joined the UNICEF Honors Club.",
+      "why": "same shape as the other lines"
+    },
+    {
+      "where": "src/data/copy.ts:366 (members.ningning.moments.0)",
+      "before": "Revealed as the third member on 2020-10-28.",
+      "after": "Revealed as the third member on 28 October 2020.",
+      "why": "date format"
+    },
+    {
+      "where": "src/data/copy.ts:369 (members.ningning.moments.3)",
+      "before": "Bored!, her solo on SYNK : PARALLEL LINE, is an R&B dance song.",
+      "after": "",
+      "why": "already in the Solo list above it"
+    },
+    {
+      "where": "src/data/copy.ts:377 (about.intro)",
+      "before": "This is an unofficial fansite about aespa, with a focus on Winter. It is not affiliated with SM Entertainment or aespa.",
+      "after": "An unofficial aespa fan site with a focus on Winter, not affiliated with SM Entertainment or aespa.",
+      "why": "fewer words"
+    },
+    {
+      "where": "src/data/copy.ts:378 (about.media)",
+      "before": "Official artwork is used as published by SM Entertainment and aespa channels. Photos of members come from Wikimedia Commons under Creative Commons licenses, with the license and author shown. Some images are hotlinked from Pinterest, and each one is credited to its source. Music videos and tracks are embedded from YouTube and Spotify, so they play on those services and not on this site.",
+      "after": "Official artwork comes from SM Entertainment and aespa channels. Photos of members come from Wikimedia Commons under Creative Commons licenses, credited below. Some images are hotlinked from Pinterest, each credited to its source. Videos and tracks play through YouTube and Spotify embeds.",
+      "why": "fewer words; drops two statements the site does not match (see flags)"
+    },
+    {
+      "where": "src/data/copy.ts:379 (about.takedown)",
+      "before": "To request removal of an image or text, open an issue on this site's GitHub repository with the page URL and what you want removed. Rights holders can use the same route.",
+      "after": "To have an image or text removed, open an issue with the page URL and what you want removed.",
+      "why": "make \"open an issue\" the link; the rights holder sentence repeats the first"
+    },
+    {
+      "where": "src/pages/about.astro:15",
+      "before": "Open an issue.",
+      "after": "",
+      "why": "link moves into the sentence before it"
+    },
+    {
+      "where": "src/data/copy.ts:380 (about.facts)",
+      "before": "Facts come from Wikipedia, press coverage and SM Entertainment statements, and each era page lists its sources. Colors, symbols, animals, nicknames and powers beyond the role title come from fan wikis. They are labeled fan-sourced wherever they appear.",
+      "after": "Facts come from Wikipedia, press coverage and SM Entertainment statements. Each era page lists its sources. Colors, symbols, animals and powers beyond the role title come from fan wikis and are labeled fan-sourced.",
+      "why": "fewer words; no nicknames appear on the site"
+    }
+  ],
+  "dateFormatting": [
+    {
+      "where": "src/components/EraHero.astro:12",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "src/components/Timeline.astro:14",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "src/pages/index.astro:19",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "src/pages/member/[slug].astro:32",
+      "current": "born.replaceAll('-', '.') gives 2000.04.11"
+    },
+    {
+      "where": "src/pages/member/[slug].astro:47",
+      "current": "raw ISO string, 2024-10-09"
+    },
+    {
+      "where": "src/pages/era/[slug].astro:18",
+      "current": "raw ISO string in the meta description, 2021-05-17"
+    },
+    {
+      "where": "src/data/copy.ts:5",
+      "current": "ISO typed into the sentence: 2020-11-17 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:8",
+      "current": "ISO typed into the sentence: 2020-11-17 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:28",
+      "current": "ISO typed into the sentence: 2021-02-05 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:31",
+      "current": "ISO typed into the sentence: 2021-02-05 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:46",
+      "current": "ISO typed into the sentence: 2021-05-17 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:62",
+      "current": "ISO typed into the sentence: 2021-10-05 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:65",
+      "current": "ISO typed into the sentence: 2021-10-05 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:85",
+      "current": "ISO typed into the sentence: 2021-12-20 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:88",
+      "current": "ISO typed into the sentence: 2021-12-20 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:100",
+      "current": "ISO typed into the sentence: 2022-07-08 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:103",
+      "current": "ISO typed into the sentence: 2022-07-08 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:119",
+      "current": "ISO typed into the sentence: 2023-05-08 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:122",
+      "current": "ISO typed into the sentence: 2023-05-08 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:138",
+      "current": "ISO typed into the sentence: 2023-08-18 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:141",
+      "current": "ISO typed into the sentence: 2023-08-18 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:142",
+      "current": "ISO typed into the sentence: 2023-08-07 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:153",
+      "current": "ISO typed into the sentence: 2023-11-10 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:156",
+      "current": "ISO typed into the sentence: 2023-11-10 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:172",
+      "current": "ISO typed into the sentence: 2024-05-27, 2024-05-13 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:175",
+      "current": "ISO typed into the sentence: 2024-05-27, 2024-05-13 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:195",
+      "current": "ISO typed into the sentence: 2024-10-21 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:198",
+      "current": "ISO typed into the sentence: 2024-10-21, 2024-10-09 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:214",
+      "current": "ISO typed into the sentence: 2025-06-27 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:217",
+      "current": "ISO typed into the sentence: 2025-06-27 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:233",
+      "current": "ISO typed into the sentence: 2025-09-05 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:236",
+      "current": "ISO typed into the sentence: 2025-09-05 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:238",
+      "current": "ISO typed into the sentence: 2025-08-25 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:252",
+      "current": "ISO typed into the sentence: 2026-03-06 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:255",
+      "current": "ISO typed into the sentence: 2026-03-06 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:266",
+      "current": "ISO typed into the sentence: 2026-05-29, 2026-05-11 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:269",
+      "current": "ISO typed into the sentence: 2026-05-29, 2026-05-11 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:289",
+      "current": "ISO typed into the sentence: 2026-07-24 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:292",
+      "current": "ISO typed into the sentence: 2026-07-24 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:311",
+      "current": "ISO typed into the sentence: 2024-10-09, 2025-11-17 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:312",
+      "current": "ISO typed into the sentence: 2026-08-27, 2026-09-14, 2026-08-09 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:313",
+      "current": "ISO typed into the sentence: 2026-10-06 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:333",
+      "current": "ISO typed into the sentence: 2000-04-11 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:343",
+      "current": "ISO typed into the sentence: 2000-10-30 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:353",
+      "current": "ISO typed into the sentence: 2001-01-01 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:363",
+      "current": "ISO typed into the sentence: 2002-10-23 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "src/data/copy.ts:366",
+      "current": "ISO typed into the sentence: 2020-10-28 (rewritten in this proposal; a formatter cannot reach it)"
+    },
+    {
+      "where": "candidate c1: src/components/EraHero.astro:14",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "candidate c1: src/components/Timeline.astro:20",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "candidate c2: src/components/EraHero.astro:17",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "candidate c2: src/components/Timeline.astro:16",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "candidate c2: src/components/Photocards.astro:34",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "candidate c3: src/components/EraHero.astro:13",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    },
+    {
+      "where": "candidate c3: src/components/Timeline.astro:14",
+      "current": "releaseDate.replaceAll('-', '.') gives 2021.05.17"
+    }
+  ],
+  "flags": [
+    "Possible error: Ningning is called the third member revealed, on 28 October 2020 (copy.ts, and docs/research/members-storyline-spotify.md citing Wikipedia). From memory the members were revealed one a day from 27 October with Karina on the 28th, which would put the third on the 29th. Not checked online; check before publishing.",
+    "Possible error: the Drama line \"every story begins with you\". From memory the lyric is that every story begins with me. The research notes also say \"you\". Not checked online; if it is \"me\", fix eras.drama.story[1].",
+    "Inconsistent: Better Things is called aespa's first original English single, while the Girls page mentions an earlier English single, Life's Too Short (2022). Both may hold if the earlier one does not count as original, but a reader sees a contradiction.",
+    "Inconsistent: ATTITUDE is the theme song of Kill Blue in copy.ts and the opening theme in eras.ts. Only copy.ts renders. The tagline keeps \"theme song\".",
+    "Inconsistent: Winter \"co-wrote and composed\" Spark (member page moments) against \"took part in its lyrics and composition\" (Winter solo page) and \"co-written\" (solo list). The proposal cuts the strongest version.",
+    "Inconsistent: the Rich Man trailer director is Lee Ok-seop in copy.ts and Yi Ok-seop in eras.ts, probably two spellings of one name. Only Lee renders.",
+    "False statement on the About page today: it says Commons photos are shown with license and author. Photocard.astro:24 and Feature.astro:15 print the license only when there is no page link, and Commons photos have one, so only the author appears. The proposed text points to the credit list on the About page instead.",
+    "The About page says embedded videos and tracks play on YouTube and Spotify and not on this site. They play in embedded players on this site. The proposed text says that.",
+    "Creative Commons credit: if credits become hover only, touch users never see them. The credit and license should stay reachable, for example in the full size view. The About list names authors and licenses but does not link to each photo.",
+    "The Commons credit list on the About page prints two raw YouTube channel URLs as author names. They need the channel names, which are not in the repo.",
+    "Fan-sourced row on member pages reads \"heart, blue, whale\" without saying these are a symbol, a color and an animal. Not filler, but unclear. Left alone because fixing it adds words.",
+    "Winter solo: the page has one releaseDate (22 May 2022, the first OST) for releases up to 2026. The date field is given for completeness; the proposal hides it in the hero.",
+    "Winter solo: \"No full solo album as of 6 October 2026\" will go out of date. Drop it if nobody will maintain it.",
+    "Terms differ by page part: hero and cards say mini album or full album, story text says EP or studio album. The proposal removes most of the EP and studio album uses.",
+    "Dirty Work, Rich Man, Whiplash, Drama and KISS N TELL have taglines that are only the format, because the current text has nothing else. They still say something once the format row is gone. A story line for each would need a decision on wording.",
+    "Dreams Come True loses its format (SM STATION single) on its own page; it still shows on the home page.",
+    "Strings that never render, so not in this proposal: every concept value in copy.ts; kicker, story and sources in eras.ts (copy.ts overrides all 17); loreNote and moments in members.ts (copy.ts overrides all four); shortTitle; the member.intro fallback. If the concept row is cut and the meta description changed, era.concept in eras.ts is unused too, unless the theme work uses it.",
+    "copy.ts says it is generated from docs/copy/site-copy.json, but no script in the repo does it. Both files must be changed together. They match today.",
+    "tests/data.test.mjs needs two story paragraphs per era and a non-empty tagline under 80 characters. The proposal meets both, with no test change.",
+    "YouTube video titles, channel names and source link labels are other people's text or names and are left as they are."
+  ]
+}

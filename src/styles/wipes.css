@@ -1,0 +1,12 @@
+/* Page changes: the arriving page opens with a wipe that belongs to its frame. */
+:root{--wipe:wipe-iris}
+[data-frame=film]{--wipe:wipe-shutter} [data-frame=cut],[data-frame=bracket]{--wipe:wipe-slash} [data-frame=plate],[data-frame=chrome],[data-frame=metal]{--wipe:wipe-doors} [data-frame=pixel]{--wipe:wipe-pixel} [data-frame=bare]{--wipe:wipe-crack}
+::view-transition-old(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:var(--wipe) .75s cubic-bezier(.7,0,.2,1) both;mix-blend-mode:normal}
+@keyframes wipe-iris{from{clip-path:circle(0 at var(--from-x,50%) var(--from-y,50%))}to{clip-path:circle(150vmax at var(--from-x,50%) var(--from-y,50%))}}
+@keyframes wipe-shutter{0%{clip-path:inset(50% 0)}45%{clip-path:inset(38% 0)}100%{clip-path:inset(0)}}
+@keyframes wipe-slash{from{clip-path:polygon(0 0,0 0,-60% 100%,-60% 100%)}to{clip-path:polygon(0 0,160% 0,100% 100%,-60% 100%)}}
+@keyframes wipe-doors{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
+@keyframes wipe-pixel{0%{clip-path:polygon(0 0,0 0,0 0,0 25%,0 25%,0 50%,0 50%,0 75%,0 75%,0 100%,0 100%)}50%{clip-path:polygon(0 0,70% 0,70% 25%,30% 25%,30% 50%,85% 50%,85% 75%,45% 75%,45% 100%,45% 100%,0 100%)}100%{clip-path:polygon(0 0,100% 0,100% 25%,100% 25%,100% 50%,100% 50%,100% 75%,100% 75%,100% 100%,100% 100%,0 100%)}}
+@keyframes wipe-crack{0%{clip-path:polygon(50% 50%,50% 50%,50% 50%,50% 50%,50% 50%,50% 50%)}40%{clip-path:polygon(42% 30%,60% 14%,72% 52%,58% 88%,36% 76%,24% 48%)}100%{clip-path:polygon(-40% -40%,60% -60%,150% -10%,150% 140%,20% 160%,-60% 90%)}}
+@media (prefers-reduced-motion:reduce){::view-transition-new(root){animation:none}}

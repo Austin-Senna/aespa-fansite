@@ -1,0 +1,59 @@
+{
+  "slug": "winter-solo",
+  "reviewer": "fable",
+  "eraLook": "Not one shoot: the page spans Winter's tour solos. Spark (SYNK : PARALLEL LINE, from June 2024) is a pale pink tulle halter top with a white lace hem, white trousers with pearl chains, a white organza handkerchief, and blonde to platinum hair (side braid, loose waves with a big white bow, or an updo depending on the tour stop). Saddle Up (SYNK : COMPLaeXITY, Gocheok Sky Dome 7 and 8 August 2026, released 14 September 2026) is a cowgirl look: long pale blonde hair, black cowboy hat, studded black leather fringe bib over an oversized white shirt, black shorts and black lace-up boots; press confirms she also posted black and white backstage photos in the cowboy outfit on 8 August. BLUE (2025) is long black hair with an oversized dark blazer over a striped shirt; I found no official teaser or photo set for Speed of Summer, only a dingo clip.",
+  "featured": {
+    "verdict": "agree",
+    "matched": false,
+    "note": "Single Winter portrait, so a matched four does not apply and featuredMatched=false is honest. 392165080075058018.jpg is the Saddle Up stage: studded fringe bib, white shirt, long pale blonde hair, pink stage wash, dancers behind; pin title '08/07/26' matches the first Gocheok night. Portrait 2:3, no watermark, face clear and centred. It is only 1081x1620 and slightly soft at the face, so do not blow it up past roughly that size. No group image is correct for this page."
+  },
+  "issues": [
+    {
+      "file": "winter-solo/winter/pinterest/564990715772016539.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "Era is right (Spark: pink tulle halter, lace hem, white trousers, braid, seated floor pose, 'Jiunan for Winter' mark). But at full size the face is plastic-smooth with haloed, painted-looking hair edges and a glow around the arm: an upscaled, denoised fansite edit. It is the weakest keep technically.",
+      "replacement": "winter-solo/winter/pinterest/382383824636676502.jpg"
+    },
+    {
+      "file": "winter-solo/winter/pinterest/33706697208142076.jpg",
+      "slot": "keep.winter",
+      "problem": "low-quality",
+      "evidence": "This is a portrait crop of the rejected 1003176885769746043.jpg, enlarged: the source is a 2560x1440 16:9 frame, the kept crop is 1483x1977, so it is taller than the frame it was cut from (about 1.4x upscale, visibly soft). The face is fully in shadow under the hat, so the member cannot be confirmed from the image; identity and release rest on pin text ('WINTER AESPA SADDLE UP') and on pins of the same frame appearing only in August to September 2026. The 16:9 shape suggests a video or VCR still, not a concept photo, and I found no official source for it. Keep it if a moody frame is wanted, but use the native landscape file where the layout allows and do not put it near the top of the order.",
+      "replacement": "winter-solo/winter/pinterest/1003176885769746043.jpg"
+    },
+    {
+      "file": "winter-solo/winter/pinterest/392165080075119056.jpg",
+      "slot": "keep.winter",
+      "problem": "dupe",
+      "evidence": "Third frame of the same Saddle Up stage in the same fringe outfit (after the featured portrait and 757449231124257448.jpg), and the weakest: face in three-quarter profile looking down, a dancer's head covering her lap, heavy orange cast, 'Pchdraw' mark. Not wrong, but it adds nothing the other two do not show. Swap for the hat shot, which is the only stage frame showing the cowboy hat.",
+      "replacement": "winter-solo/winter/pinterest/97038566967971302.jpg"
+    },
+    {
+      "file": "winter-solo/winter/pinterest/1097471002994979113.jpg",
+      "slot": "unlisted (neither keep nor reject)",
+      "problem": "wrong-era",
+      "evidence": "Pin title says 'Winter Saddle Up performance' but she wears a cream lace cropped jacket with green buttons, a sequin fringe skirt and a red choker: a group segment of the tour, not the Saddle Up outfit. Its sibling 1097471002994979125.png (gold draped dress, headscarf, piano) has the same misleading title. Both are absent from the reject list, so the title could pull them back onto the page; add them to reject.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "winter-solo/winter/pinterest/97038566967971302.jpg",
+      "slot": "keep.winter",
+      "why": "Saddle Up stage, full body, 1366x2048, sharp, small 'Virgin Snow' corner mark only. The only clean stage photo in the pool that shows the black cowboy hat with the fringe bib, white shirt, shorts and lace-up boots, which is the whole point of the Saddle Up look. Clearly better than the kept 392165080075119056.jpg. The mic covers her mouth, so it should not be the lead image."
+    },
+    {
+      "file": "winter-solo/winter/pinterest/382383824636676502.jpg",
+      "slot": "keep.winter",
+      "why": "Spark stage (pink tulle halter with lace hem, headset mic), blonde updo with a crystal headband, 1304x2048, a real unsmoothed photograph with a small 'Hanayu.' mark. Gives a third Spark hair look and is technically better than the over-processed 564990715772016539.jpg. Caveat: a dancer's hands are on her waist at the bottom edge, so crop above them."
+    }
+  ],
+  "confirmed": [
+    "winter-solo/winter/pinterest/392165080075058018.jpg",
+    "winter-solo/winter/pinterest/45880489948811603.jpg",
+    "winter-solo/winter/pinterest/318559373660485522.jpg",
+    "winter-solo/winter/pinterest/757449231124257448.jpg"
+  ],
+  "confidence": "Medium to high. All seven keeps, the featured portrait and five alternatives were opened at full size, and all six contact sheets were read; no fan art, wrong-member or wrong-release image is in featured or keep. The Saddle Up identification is solid (press confirms the cowgirl stage at Gocheok on 7 and 8 August 2026 and the 14 September release). Weaker points: I could not find an official source for the black and white studio frame, and web search returned no description of the Spark outfit, so Spark rests on pin text ('spark new solo stage', 'Winter Spark') plus consistent styling across many pins from 2024. I agree with the auditor that the pool has no usable BLUE photo (840132505531343394.jpg really does have a signature drawn across the sleeve and is 781x1083 with a blue tint) and no Speed of Summer photo, so the page shows two of the four releases it names; that is a gap in the source pool, not an audit error. The auditor's signature for Speed of Summer ('red convertible and seaside band set') is something I could not verify."
+}

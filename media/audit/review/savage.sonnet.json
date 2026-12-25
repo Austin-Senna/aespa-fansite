@@ -1,0 +1,97 @@
+{
+  "slug": "savage",
+  "reviewer": "sonnet",
+  "eraLook": "Savage (Oct 5, 2021) has distinct official sets: SYNK DIVE 1 silver-blue chrome/floral headpiece portraits (one per member); SYNK DIVE 2 light-trail and gel shots in the same white/lilac outfits plus a navy group; Hallucination Quest 1 white studio with giant snakes; Hallucination Quest 2 dark-blue studio and CG landscapes; teaser set of Oct 3 (cable-and-wheel set); and the ae-aespa set. Stages/MV add pink camo; Karina dark wine-black, Giselle long with light streaks, Winter black bob/top knot, Ningning honey blonde.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": true,
+    "note": "Giselle, Winter and Ningning are the released SYNK DIVE 1 teasers (near-identical to the dbkpop gallery copies). Karina 658088564309267782 is the same shoot (same headpiece, halter, necklaces, hairpins, backdrop) but NOT the released teaser: it is an alternate take with a 3/4 tilted head, greyer, 828x1159, headpiece tips cropped. The released Karina teaser is in the pool as 1014928466002465451 (1080x2340 wallpaper extension, rejected for a signature). Crop it at x=0,y=390,w=1080,h=1890: signature gone (checked), framing and grade match the other three. Best of all: take the four SD1 originals (1280x1920) from https://dbkpop.com/wp-content/uploads/2021/09/aespa_savage_teaser_synk_dive_{karina,giselle,winter,ningning}.jpg . Group: no headpiece group image appears in any official gallery I checked; the closest match is the SYNK DIVE 2 group (same four outfits as the portraits, navy backdrop instead of silver-blue), in the pool as 41376890330265310 at only 800x1067; 2625x3500 original: https://dbkpop.com/wp-content/uploads/2021/09/aespa_savage_teaser_SYNK_DIVE_all_group_1.jpg",
+    "proposed": {
+      "karina": "savage/karina/pinterest/1014928466002465451.jpg",
+      "giselle": "savage/giselle/pinterest/239113061460297488.jpg",
+      "winter": "savage/winter/pinterest/884324076829408915.jpg",
+      "ningning": "savage/group/pinterest/511862313920196803.jpg",
+      "group": "savage/group/pinterest/41376890330265310.jpg"
+    }
+  },
+  "issues": [
+    {
+      "file": "savage/karina/pinterest/658088564309267782.jpg",
+      "slot": "featured.karina",
+      "problem": "not-matched",
+      "evidence": "Side by side with the official SD1 Karina: different pose (head tilted, turned 3/4), greyer grade, small (828x1159), tighter crop. Same shoot, not the same teaser series frame as the other three.",
+      "replacement": "savage/karina/pinterest/1014928466002465451.jpg"
+    },
+    {
+      "file": "savage/group/pinterest/422282902584759279.jpg",
+      "slot": "featured.group",
+      "problem": "not-matched",
+      "evidence": "Oct 3 cable-and-wheel teaser: black/blue streetwear, none of the white/lilac headpiece-shoot outfits shown in the four portraits below it.",
+      "replacement": "savage/group/pinterest/41376890330265310.jpg"
+    },
+    {
+      "file": "savage/winter/pinterest/345299496445707459.jpg",
+      "slot": "keep.winter",
+      "problem": "watermark",
+      "evidence": "SBS PD-note logo and URL in the top right corner (auditor rejected other press watermarks). Minor: crop the top, or drop.",
+      "replacement": null
+    },
+    {
+      "file": "savage/ningning/pinterest/746682813228766138.jpg",
+      "slot": "keep.ningning",
+      "problem": "watermark",
+      "evidence": "M Countdown logo top left, plus another member's arm and torso cut off at the left edge.",
+      "replacement": "savage/group/pinterest/652670171044829906.jpg"
+    }
+  ],
+  "additions": [
+    {
+      "file": "savage/group/pinterest/652670171044829906.jpg",
+      "slot": "keep.ningning",
+      "why": "Official SYNK DIVE 2 blue-light Ningning teaser at 2333x3500, sitting unused in the group folder; replaces the logo-marked M Countdown frame."
+    },
+    {
+      "file": "savage/karina/pinterest/856106210461334207.jpg",
+      "slot": "keep.karina",
+      "why": "Official SYNK DIVE 2 purple sparkle profile at 2333x3500; Karina's keep list has no SYNK DIVE 2 image at all."
+    }
+  ],
+  "confirmed": [
+    "savage/giselle/pinterest/239113061460297488.jpg",
+    "savage/winter/pinterest/884324076829408915.jpg",
+    "savage/group/pinterest/511862313920196803.jpg",
+    "savage/karina/pinterest/693976623881566915.jpg",
+    "savage/karina/pinterest/693976623881566882.jpg",
+    "savage/karina/pinterest/199213983510317204.jpg",
+    "savage/karina/pinterest/130885932910904796.jpg",
+    "savage/group/pinterest/422071796336792698.jpg",
+    "savage/karina/pinterest/632826185180586655.jpg",
+    "savage/giselle/pinterest/621989398543802966.jpg",
+    "savage/giselle/pinterest/954763189746180010.jpg",
+    "savage/giselle/pinterest/108579041006796042.jpg",
+    "savage/giselle/pinterest/362328732530209296.jpg",
+    "savage/giselle/pinterest/549157748327860649.jpg",
+    "savage/giselle/pinterest/563018694565295.jpg",
+    "savage/winter/pinterest/665266176248017676.jpg",
+    "savage/winter/pinterest/589479038742873429.jpg",
+    "savage/group/pinterest/25755029109777886.jpg",
+    "savage/winter/pinterest/627548529371085209.jpg",
+    "savage/group/pinterest/720435271648885188.png",
+    "savage/ningning/pinterest/577938564715872345.jpg",
+    "savage/ningning/pinterest/678988081365053307.jpg",
+    "savage/ningning/pinterest/489696159507565077.jpg",
+    "savage/ningning/pinterest/20195898322882493.jpg",
+    "savage/ningning/pinterest/1018024690786561816.jpg",
+    "savage/group/pinterest/422282902584759279.jpg",
+    "savage/group/pinterest/91620173664269808.jpg",
+    "savage/group/pinterest/41376890330265310.jpg",
+    "savage/group/pinterest/763500943093159589.jpg",
+    "savage/group/pinterest/8444318042311351.jpg",
+    "savage/group/pinterest/1030972539705885674.jpg"
+  ],
+  "purpleMeadow": "Not an official Savage teaser set as far as the galleries show: none of giselle 21/32, winter 7, ningning 14 appears in Hallucination Quest 1 or 2, SYNK DIVE 1 or 2, the Oct 3 set or ae-aespa. The two pins saying 'Savage' were saved in 2022 and 2025 and are only user captions. Its real source is unidentified (I did not check album photobook/photocard or AR-clip scans, so it could still be Savage-period material). It has no Karina in the pool, so it cannot be the featured set. Keep it rejected, as 'source unverified'.",
+  "rejectListCorrections": [
+    "Remove savage/karina/pinterest/1014928466002465451.jpg from the reject list if it is used (cropped) as featured Karina; otherwise the site will block it."
+  ],
+  "confidence": "high on the featured set, group and teaser attribution (compared against dbkpop gallery copies of each official set); medium on stage shots, especially Karina 632826185180586655 (styling fits Savage stages but no event text; small fansite mark top left); purple set source unknown."
+}

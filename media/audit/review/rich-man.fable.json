@@ -1,0 +1,92 @@
+{
+  "slug": "rich-man",
+  "reviewer": "fable",
+  "eraLook": "Released 2025-09-05 with a rock-band concept in two official photo sets. ENERGY (individual teasers 26-27 Aug 2025) is hard-flash studio work with one flat colour per member (Karina blue with micro-bangs, leather jacket and lace; Giselle red with braids and a dalmatian fur coat; Winter green with black-and-blonde hair, pink metallic coat and a red V guitar; Ningning yellow with a burgundy blazer covered in pin badges), plus a speaker-wall and drum-kit stage set. BURST (1-2 Sep) is sunlit street and biker imagery with fur vests, motorbikes and graffiti; the MV adds a hay farm, a garage and a stadium. Press reports group teaser images on 28 Aug 2025, but none are in the pool. This matches the auditor's signatures.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": true,
+    "note": "The auditor's four close-ups are a real matched set and featuredMatched=true is honest: same ENERGY batch, one flat colour each, same flash, same face-filling crop, all 2:3, no watermarks. I still prefer the half-body alternative (Karina 31, Giselle 31, Winter 14, Ningning 32) for a row of four member cards. It is the same batch on the same four colours, so it is equally matched, and it works better as a row for three reasons. (1) Faces are readable: in the close-ups Karina is mid-snarl, Giselle and Winter have tongues out and Ningning's hand and cap hide half her face, so four in a row read as one repeated gag and Ningning is hard to recognise. (2) The half-body frames show what defines each member in this era (leather and lace, dalmatian coat, pink coat and V guitar, burgundy blazer and studded belt), which the close-ups crop away. (3) With the figure smaller, the colour blocks read as a blue/red/green/yellow band line-up. Costs: three of the four are lower resolution (Karina 1057x1597, Giselle 853x1280, Ningning 1062x1596; fine for cards up to roughly 500 CSS px wide at 2x, soft if shown larger), and Winter 14 is 3:4 (2730x3641) while the others are 2:3, so its card needs a cover crop that trims the guitar tips. Ningning's frame is cut at the hip while the others reach mid-thigh, a small difference. If cards are ever shown large, the close-ups win on sharpness. Keep the close-ups first in each member's gallery. Karina 45 (41376890330284474.jpg) is a bigger file of the same half-body frame but is visibly smoothed and upscaled; do not swap it in.",
+    "proposed": {
+      "karina": "rich-man/karina/pinterest/685743480800704671.jpg",
+      "giselle": "rich-man/giselle/pinterest/791648440790823817.jpg",
+      "winter": "rich-man/winter/pinterest/592223419796289548.jpg",
+      "ningning": "rich-man/ningning/pinterest/685743480800704548.jpg",
+      "group": "rich-man/group/commons/180430881.jpg"
+    }
+  },
+  "issues": [
+    {
+      "file": "rich-man/group/official/richman.webp",
+      "slot": "featured.group",
+      "problem": "weak-group",
+      "evidence": "Blue guitar-pick graphic with yellow 'aespa THE 6TH MINI ALBUM RICH MAN' lettering on black; no members. I re-read all three group sheets (58 images) and all 24 member sheets: the group pool is this artwork, 46 Amazon Music Live frames (East End Studios, 2025-11-13), 9 Mise-en-Scene red-wall frames (2026-02-19) and one W Korea event frame. No official group teaser, jacket or MV group still exists anywhere in the pool, and no member folder hides one. Best honest fallback is 180430881.jpg (3200x1800): all four in a clean line, full body, no dancers, no watermark, in the dark leather-and-fur stage outfits. It is a live show ten weeks after release and inside this era (next release is March 2026), not release promotion, and a stage prompter in the top left reads 'M2. Armageddon', so caption it 'Amazon Music Live, Nov 2025' and crop the prompter; do not present it as a teaser or a Rich Man stage. All four are looking down, so it is serviceable, not great. Keep the artwork as the release cover. The real fix is to source the official group teaser of 2025-08-28 from outside the pool.",
+      "replacement": "rich-man/group/commons/180430881.jpg"
+    },
+    {
+      "file": "rich-man/karina/pinterest/414260865746485070.jpg",
+      "slot": "featured.karina",
+      "problem": "not-matched",
+      "evidence": "Not a matching failure: the four close-ups do match. Raised because, as a row of four cards, snarl + two tongues + a half-covered face is weaker than the half-body frames from the same colour set. See featured.note.",
+      "replacement": "rich-man/karina/pinterest/685743480800704671.jpg"
+    },
+    {
+      "file": "rich-man/winter/pinterest/592223419796289548.jpg",
+      "slot": "keep.winter",
+      "problem": "not-matched",
+      "evidence": "Only if the half-body set is adopted: this frame is 3:4 (2730x3641) and the other three are 2:3. No 2:3 copy of this frame is in the pool (Winter 43 is a 1901x4096 wallpaper edit, 30 is a full-body frame at 1067x1600, 36 is a square icon). Crop to 2:3 in the card.",
+      "replacement": null
+    },
+    {
+      "file": "rich-man/giselle/pinterest/786441153727897322.jpg",
+      "slot": "keep.giselle",
+      "problem": "low-quality",
+      "evidence": "Minor. BURST outdoor portrait is sharp and correct for the era, but a seated person in black (crew or extra) is visible in the lower-left background behind her. Fine in a gallery; do not promote it to a featured slot.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "rich-man/group/commons/180430881.jpg",
+      "slot": "keep.group",
+      "why": "keep.group currently holds only a graphic. This is the cleanest all-four frame in the pool; label it as Amazon Music Live, Nov 2025."
+    },
+    {
+      "file": "rich-man/group/commons/180506674.jpg",
+      "slot": "keep.group",
+      "why": "Second in-era live frame (3200x3200): all four close together and expressive, faces large, no dancers in front. More life than 180430881, but Giselle's head is tipped back and it crops at the thigh. Same caption rule. 180506702 also shows all four but has a dancer and crowd behind; 180506751 shows only three members and 180506708 hides Giselle's face behind an arm, so skip those."
+    }
+  ],
+  "confirmed": [
+    "rich-man/karina/pinterest/414260865746485070.jpg",
+    "rich-man/karina/pinterest/685743480800704671.jpg",
+    "rich-man/karina/pinterest/651614639874493903.jpg",
+    "rich-man/karina/pinterest/610378555812977464.jpg",
+    "rich-man/karina/pinterest/41376890330269510.jpg",
+    "rich-man/karina/pinterest/149463281379055997.jpg",
+    "rich-man/karina/pinterest/584623595418209447.jpg",
+    "rich-man/giselle/pinterest/559431584985002307.jpg",
+    "rich-man/giselle/pinterest/791648440790823817.jpg",
+    "rich-man/giselle/pinterest/791648440790823902.jpg",
+    "rich-man/giselle/pinterest/171629435796769029.jpg",
+    "rich-man/giselle/pinterest/786441153727897322.jpg",
+    "rich-man/giselle/pinterest/927249010802250962.jpg",
+    "rich-man/giselle/pinterest/626281891972927447.jpg",
+    "rich-man/winter/pinterest/159314905563099366.jpg",
+    "rich-man/winter/pinterest/592223419796289548.jpg",
+    "rich-man/winter/pinterest/212584044906152696.jpg",
+    "rich-man/winter/pinterest/576531189841349810.jpg",
+    "rich-man/winter/pinterest/636837203636855856.jpg",
+    "rich-man/winter/pinterest/150307706315877414.jpg",
+    "rich-man/winter/pinterest/776026579583670370.jpg",
+    "rich-man/ningning/pinterest/102738435244520125.jpg",
+    "rich-man/ningning/pinterest/685743480800704548.jpg",
+    "rich-man/ningning/pinterest/8444318047413914.jpg",
+    "rich-man/ningning/pinterest/650840583698287578.png",
+    "rich-man/ningning/pinterest/590112357471908811.jpg",
+    "rich-man/ningning/pinterest/604186106308819487.jpg",
+    "rich-man/ningning/pinterest/411797959700743512.jpg",
+    "rich-man/ningning/pinterest/626492998205146846.jpg",
+    "rich-man/group/official/richman.webp"
+  ],
+  "confidence": "High on era and member for every featured and keep file: each was opened at full size, styling matches the official ENERGY/BURST looks, and pin text confirms most (ENERGY captions dated 250825, Inkigayo 250907 for Karina's stage shot, Music Core for Winter's, 'rich man stage' for Giselle's). No wrong-era, fan art, wrong-member or duplicate found in keep; each keep list spans ENERGY colour, speaker-wall, BURST, MV and one stage shot. High that the pool has no official group photo. Medium on the featured recommendation: it is a judgement about how four cards read, both sets are honest, and the half-body set costs resolution. Ningning 650840583698287578.png (black background, star-shaped light on the cheek, 'Guitar Wolf' badge) is captioned as official ENERGY and matches the star-light frames of Winter and Giselle, but I could not check it against the official post, so medium there. I did not re-verify the auditor's roughly 400 rejects one by one; nothing on the sheets looked wrongly rejected."
+}

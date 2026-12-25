@@ -1,0 +1,100 @@
+{
+  "slug": "kiss-n-tell",
+  "reviewer": "fable",
+  "eraLook": "Released 2026-07-24; teasers from 2 July. Press describes a retro-futuristic salon set with colourful Y2K outfits (jacket and artist photos), a second version on a giant CD in pink-based outfits, and two MV teaser image batches on 22 and 23 July; the MV ends at a night amusement park with fireworks. In the pool this shows as four looks: soft-focus salon (blue wig, pink hair, pink beanie, striped tank under hair dryers), white or starry giant-CD set in pink satin with black hair, flash portraits on a red fireworks wall, and a night carousel in white tanks, sequin minis and tinsel hair. The auditor's signatures match what I found.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are the MV Teaser Image 1 fireworks shoot: same LED fireworks wall, same hard flash, same Y2K tee-and-shorts styling, 3:4 portrait. A stranger would read them as a set. Two small unevennesses, neither enough to change the pick: Ningning is 925x1238 against 1536x2048 for the other three and is framed tighter (bust-up, hair filling the frame), and Winter's wall is pink and green where the others are red. Member labels rest on text for Giselle and Ningning; Karina and Winter files are untitled but the same outfits appear in titled files (karina/621778292357479401, winter/51439620740689360). The only other Ningning from this shoot at waist-up framing, ningning/138274651055873433 (1023x1569), is cut from the group photo with another member's arm at the left edge, so it is not a better choice. Hero: the official jacket is correct and clean, but the lettering covers the lower third; if the page lays its own title over the hero, use the text-free salon group photo group/366339750965798502 instead."
+  },
+  "issues": [
+    {
+      "file": "kiss-n-tell/ningning/pinterest/287667494945209521.jpg",
+      "slot": "keep.ningning",
+      "problem": "edit",
+      "evidence": "1622x1622 square; the pin description calls it a 'concept photo icon'. It is a fan crop of a wider salon concept photo: a second hand and pink hair are sliced at the bottom-left corner and the comb is cut by the bottom edge. Also the third pink-hair salon image is not needed when 367395282123964726 already covers that look.",
+      "replacement": null
+    },
+    {
+      "file": "kiss-n-tell/group/pinterest/1111615120557124870.jpg",
+      "slot": "keep.group",
+      "problem": "low-quality",
+      "evidence": "1057x1061, soft and washed with print-like grain, faces about 80px wide; looks like a photo of a printed page. Same carousel-fence set as the sharper kept lollipop shot 585186545377000158.png, so it adds little.",
+      "replacement": "kiss-n-tell/group/pinterest/366339750965798502.jpg"
+    },
+    {
+      "file": "kiss-n-tell/giselle/pinterest/835347430929988208.jpg",
+      "slot": "keep.group",
+      "problem": "low-quality",
+      "evidence": "1080x718 with a thin black line along the bottom edge (screenshot remnant). It is the same salon counter photo as the jacket hero without the lettering, so on the page it reads as a repeat of the hero at lower resolution.",
+      "replacement": "kiss-n-tell/group/pinterest/366339750965798502.jpg"
+    },
+    {
+      "file": "kiss-n-tell/winter/pinterest/670684569557283376.jpg",
+      "slot": "keep.winter",
+      "problem": "dupe",
+      "evidence": "Four of Winter's seven keeps are the same salon look (blue wig, pink striped blouse, pearls): 484629609926889492, 365002744825484063, 12877548933542472 and this one, a tight face crop at 1011x1357. No giant-CD photo of Winter is kept although the other three members have one.",
+      "replacement": "kiss-n-tell/winter/pinterest/1123648175808224845.jpg"
+    },
+    {
+      "file": "kiss-n-tell/group/pinterest/449445237838072817.jpg",
+      "slot": "keep.karina",
+      "problem": "dupe",
+      "evidence": "Same moment as 125045327152323128: same red chair, same steel hood dryer with the purple LED panel, same striped 'Divinely Protected' tank. This one is the smaller and softer of the two (960x1280). Three of Karina's eight keeps are this salon look.",
+      "replacement": null
+    },
+    {
+      "file": "kiss-n-tell/group/pinterest/1048142513302074072.jpg",
+      "slot": "reject",
+      "problem": "wrong-member",
+      "evidence": "Not a kept file; a problem with the reject list. About 25 era-correct solo photos sitting in the group folder are listed as reject 'wrong-member' with the note 'solo photo filed under group; era-correct'. If the site blocks every file in reject, good official photos (this 1534x2046 Winter fireworks close-up, and others such as 125045327152323123, 602849100170150505, 827536500333362005) are barred from the member galleries for being in the wrong folder, not for being bad. They should be re-assigned or left unlisted, not blocked.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "kiss-n-tell/group/pinterest/366339750965798502.jpg",
+      "slot": "keep.group",
+      "why": "Clean official salon group photo, all four members plus mannequin head, no lettering, 1280x853, a different frame from the jacket (Karina in front of the counter). Neither kept nor rejected by the auditor. Better than both the 1080x718 repeat of the jacket frame and the soft 1057x1061 carousel scan, and it is the best text-free hero in the pool."
+    },
+    {
+      "file": "kiss-n-tell/winter/pinterest/1123648175808224845.jpg",
+      "slot": "keep.winter",
+      "why": "Winter on the starry giant-CD set (black hair, pink satin corset, white gloves, black patent shorts), titled 'kiss n tell concept photo — winter', 1224x1632. Gives Winter the one look her keep list lacks. It has a one or two pixel dark line on the left and bottom edges that wants a small crop. The white-CD full-body 1123648175808224824 is the alternative, but the figure is small in frame."
+    }
+  ],
+  "confirmed": [
+    "kiss-n-tell/group/pinterest/253186810296692043.jpg",
+    "kiss-n-tell/giselle/pinterest/343258802875550248.jpg",
+    "kiss-n-tell/group/pinterest/535013630809015641.jpg",
+    "kiss-n-tell/group/pinterest/224898575138453461.jpg",
+    "kiss-n-tell/group/pinterest/240168592623600318.jpg",
+    "kiss-n-tell/group/pinterest/125045327152323128.jpg",
+    "kiss-n-tell/karina/pinterest/595952963234273644.jpg",
+    "kiss-n-tell/karina/pinterest/758434393543585104.jpg",
+    "kiss-n-tell/karina/pinterest/621778292357479401.jpg",
+    "kiss-n-tell/karina/pinterest/559431584987425460.jpg",
+    "kiss-n-tell/karina/pinterest/423056958768794280.jpg",
+    "kiss-n-tell/giselle/pinterest/371476669290300599.jpg",
+    "kiss-n-tell/giselle/pinterest/700661654577953643.jpg",
+    "kiss-n-tell/group/pinterest/680043612529850673.jpg",
+    "kiss-n-tell/giselle/pinterest/862439397439123538.jpg",
+    "kiss-n-tell/giselle/pinterest/968625832389019765.jpg",
+    "kiss-n-tell/giselle/pinterest/1114570607816510438.jpg",
+    "kiss-n-tell/giselle/pinterest/85357355435333485.jpg",
+    "kiss-n-tell/group/pinterest/484629609926889492.jpg",
+    "kiss-n-tell/winter/pinterest/1059260774915187500.jpg",
+    "kiss-n-tell/group/pinterest/365002744825484063.jpg",
+    "kiss-n-tell/winter/pinterest/12877548933542472.jpg",
+    "kiss-n-tell/winter/pinterest/51439620740689360.jpg",
+    "kiss-n-tell/ningning/pinterest/367395282123964726.jpg",
+    "kiss-n-tell/ningning/pinterest/476889048068448882.jpg",
+    "kiss-n-tell/ningning/pinterest/1037798307904653949.jpg",
+    "kiss-n-tell/ningning/pinterest/722053752811179787.jpg",
+    "kiss-n-tell/ningning/pinterest/510525307782711893.jpg",
+    "kiss-n-tell/group/pinterest/1121396376000795277.jpg",
+    "kiss-n-tell/group/pinterest/585186545377000158.png",
+    "kiss-n-tell/group/pinterest/1030620696037256963.jpg"
+  ],
+  "confidence": "high for era, real-photo status and the featured set: every featured and kept file was opened at full size, all 23 contact sheets were read, and each kept image shows one of the four looks with no fan art, collage or stage photo among them. Medium on member identity for the untitled files, which I matched by outfit to titled files, not by face. The release is after my training data, so the era look comes from press text plus the pool's own titled teaser pins; I could not view the official posts directly."
+}

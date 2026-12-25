@@ -1,117 +1,177 @@
 {
  "armageddon": {
-  "giselle": "armageddon/giselle/pinterest/1829656095767209.jpg",
-  "group": "armageddon/group/pinterest/440930619791428655.jpg",
-  "karina": "armageddon/karina/pinterest/281543725155134.jpg",
-  "ningning": "armageddon/ningning/pinterest/769552655107498484.jpg",
-  "winter": "armageddon/winter/pinterest/1266706140018842.jpg"
+  "karina": "armageddon/karina/press/Armageddon_MY_Power_-_Karina_2.jpg",
+  "giselle": "armageddon/giselle/pinterest/242912973647555199.jpg",
+  "winter": "armageddon/winter/pinterest/142215300729136823.jpg",
+  "ningning": "armageddon/group/pinterest/593208582206008600.jpg",
+  "group": "armageddon/group/press/Armageddon_MY_Power_-_Group_3.jpg",
+  "matched": true,
+  "focus": {
+   "karina": "100% 22%"
+  }
  },
  "attitude": {
-  "giselle": "attitude/giselle/pinterest/812196114081704592.jpg",
-  "group": "attitude/group/pinterest/1088815647440114556.jpg",
-  "karina": "attitude/karina/pinterest/647814727664429326.jpg",
-  "ningning": "attitude/ningning/pinterest/408279522498269093.jpg",
-  "winter": "attitude/winter/pinterest/743586588521017583.jpg"
+  "group": "attitude/group/press/photo-bdc407b9.jpg",
+  "matched": false
  },
  "better-things": {
-  "giselle": "better-things/giselle/pinterest/633318766384599729.jpg",
-  "group": "better-things/group/pinterest/12736811441209621.png",
-  "karina": "better-things/karina/pinterest/918030705308617746.jpg",
-  "ningning": "better-things/ningning/pinterest/616289530286734040.jpg",
-  "winter": "better-things/winter/pinterest/616289530286733880.jpg"
+  "karina": "better-things/group/pinterest/614178467956916664.jpg",
+  "giselle": "better-things/giselle/pinterest/408279522494622756.jpg",
+  "winter": "better-things/winter/pinterest/505880970663831167.jpg",
+  "ningning": "better-things/ningning/pinterest/707698529006149164.jpg",
+  "group": "better-things/group/pinterest/224124518952756530.jpg",
+  "matched": true
  },
  "black-mamba": {
+  "karina": "black-mamba/karina/press/Karina_Reveal_Photo__3_.jpg",
   "giselle": "black-mamba/giselle/pinterest/373517362867421635.jpg",
-  "group": "black-mamba/group/pinterest/25755029108828318.jpg",
-  "karina": "black-mamba/karina/pinterest/655484920765714126.jpg",
-  "ningning": "black-mamba/ningning/pinterest/594193744582103387.jpg",
-  "winter": "black-mamba/winter/pinterest/103371753945929121.jpg"
+  "winter": "black-mamba/winter/press/Winter_Reveal_Photo__1_.jpg",
+  "ningning": "black-mamba/ningning/press/Ningning_Reveal_Photo__2_.jpg",
+  "group": "black-mamba/group/pinterest/930767447981348517.png",
+  "matched": true,
+  "focus": {
+   "karina": "50% 40%",
+   "giselle": "50% 0%",
+   "ningning": "50% 100%"
+  }
  },
  "dirty-work": {
-  "giselle": "dirty-work/giselle/pinterest/896146025895518197.jpg",
-  "group": "dirty-work/group/pinterest/59954238840530989.jpg",
-  "karina": "dirty-work/karina/pinterest/728879520985363591.jpg",
-  "ningning": "dirty-work/ningning/pinterest/639722322110554783.jpg",
-  "winter": "dirty-work/winter/pinterest/292804413295566459.jpg"
+  "karina": "dirty-work/group/pinterest/309763280641147513.jpg",
+  "giselle": "dirty-work/giselle/pinterest/870179959277241440.jpg",
+  "winter": "dirty-work/group/pinterest/306878162130303113.jpg",
+  "ningning": "dirty-work/group/pinterest/1043005594966636635.jpg",
+  "group": "dirty-work/group/pinterest/584764332931770493.jpg",
+  "matched": true
  },
  "drama": {
-  "giselle": "drama/giselle/pinterest/440930619791428100.jpg",
-  "group": "drama/group/pinterest/1128785094089037749.jpg",
-  "karina": "drama/karina/pinterest/523121312994524025.jpg",
+  "karina": "drama/karina/pinterest/663225482663478839.jpg",
+  "giselle": "drama/giselle/press/Giselle_Drama_Concept_Photo_6.jpeg",
+  "winter": "drama/group/pinterest/952441021188202956.webp",
   "ningning": "drama/ningning/pinterest/762937993150628075.jpg",
-  "winter": "drama/winter/pinterest/64598575902526794.jpg"
+  "group": "drama/group/press/Aespa_Drama_Concept_Photo_2.jpeg",
+  "matched": true,
+  "focus": {
+   "giselle": "50% 72%"
+  }
  },
  "dreams-come-true": {
-  "giselle": "dreams-come-true/giselle/pinterest/308707749475216861.jpg",
-  "group": "dreams-come-true/group/pinterest/40180621666726548.jpg",
-  "karina": "dreams-come-true/karina/pinterest/621637554850289875.jpg",
-  "ningning": "dreams-come-true/ningning/pinterest/1104718983612666427.jpg",
-  "winter": "dreams-come-true/winter/pinterest/833377106055979544.jpg"
+  "karina": "dreams-come-true/karina/press/karina.jpeg",
+  "giselle": "dreams-come-true/giselle/pinterest/408279522481332597.jpg",
+  "winter": "dreams-come-true/group/pinterest/334814553568135588.jpg",
+  "ningning": "dreams-come-true/ningning/press/ningning.jpeg",
+  "group": "dreams-come-true/group/pinterest/652670171043901289.jpg",
+  "matched": true,
+  "focus": {
+   "karina": "50% 0%",
+   "giselle": "50% 0%",
+   "winter": "50% 40%",
+   "ningning": "50% 35%"
+  }
  },
  "forever": {
-  "giselle": "forever/giselle/pinterest/373517362867421665.jpg",
-  "group": "forever/group/pinterest/678354762631820053.jpg",
-  "karina": "forever/karina/pinterest/590816044906939810.jpg",
-  "ningning": "forever/ningning/pinterest/408279522484129416.jpg",
-  "winter": "forever/winter/pinterest/720998221638815065.jpg"
+  "karina": "forever/group/pinterest/927811960734867180.jpg",
+  "giselle": "forever/giselle/pinterest/409475791127729739.jpg",
+  "winter": "forever/group/pinterest/373517362867421577.jpg",
+  "ningning": "forever/group/pinterest/160440805469519336.jpg",
+  "group": "forever/group/pinterest/594264113331889235.jpg",
+  "matched": true
  },
  "girls": {
-  "giselle": "girls/giselle/pinterest/587438345195243306.jpg",
-  "group": "girls/group/pinterest/118852877664053631.jpg",
-  "karina": "girls/karina/pinterest/865676359603259599.jpg",
-  "ningning": "girls/ningning/pinterest/399835273184163177.jpg",
-  "winter": "girls/winter/pinterest/117375134029808727.jpg"
+  "karina": "girls/karina/press/Karina-4.jpg",
+  "giselle": "girls/giselle/press/Giselle-22.jpg",
+  "winter": "girls/winter/press/Winter-31.jpg",
+  "ningning": "girls/ningning/press/Ningning-2.jpeg",
+  "group": "girls/group/pinterest/407083253839954910.jpg",
+  "matched": true,
+  "focus": {
+   "karina": "50% 0%",
+   "giselle": "50% 10%",
+   "winter": "50% 100%",
+   "ningning": "50% 50%"
+  }
  },
  "kiss-n-tell": {
-  "giselle": "kiss-n-tell/giselle/pinterest/700661654577953643.jpg",
-  "group": null,
-  "karina": "kiss-n-tell/karina/pinterest/641833384443170774.jpg",
-  "ningning": "kiss-n-tell/ningning/pinterest/261842165833211433.jpg",
-  "winter": "kiss-n-tell/winter/pinterest/757871443587522512.jpg"
+  "karina": "kiss-n-tell/karina/press/karina.webp",
+  "giselle": "kiss-n-tell/giselle/press/giselle.webp",
+  "winter": "kiss-n-tell/group/pinterest/365002744825484063.jpg",
+  "ningning": "kiss-n-tell/ningning/press/ningning.webp",
+  "group": "kiss-n-tell/group/press/02.webp",
+  "matched": true
  },
  "lemonade": {
-  "giselle": "lemonade/giselle/pinterest/600878775329868781.jpg",
-  "group": "lemonade/group/pinterest/185492078403262177.jpg",
-  "karina": "lemonade/karina/pinterest/331507222597080748.jpg",
-  "ningning": "lemonade/ningning/pinterest/650840583698287731.jpg",
-  "winter": "lemonade/winter/pinterest/597501075610486138.jpg"
+  "karina": "attitude/group/pinterest/289004501113409953.jpg",
+  "giselle": "lemonade/giselle/pinterest/85357355435431566.jpg",
+  "winter": "lemonade/winter/pinterest/561542647313919541.jpg",
+  "ningning": "lemonade/group/pinterest/272890058673360198.jpg",
+  "group": "lemonade/group/press/aespa-1.jpg",
+  "matched": true,
+  "focus": {
+   "winter": "50% 0%"
+  }
  },
  "my-world": {
-  "giselle": "my-world/giselle/pinterest/555420566563632679.jpg",
-  "group": "my-world/group/pinterest/313703930309078190.jpg",
-  "karina": "my-world/karina/pinterest/547468898467556130.jpg",
-  "ningning": "my-world/ningning/pinterest/693976623881570493.jpg",
-  "winter": "my-world/winter/pinterest/127086020728968746.jpg"
+  "karina": "my-world/karina/press/Karina-1-2.jpeg",
+  "giselle": "my-world/giselle/press/Giselle-1-2.jpeg",
+  "winter": "my-world/winter/press/Winter-1-2.jpeg",
+  "ningning": "my-world/ningning/press/Ningning-2-4.jpeg",
+  "group": "my-world/group/pinterest/41376890330265396.jpg",
+  "matched": true,
+  "focus": {
+   "karina": "50% 100%",
+   "giselle": "45% 22%",
+   "winter": "50% 0%"
+  }
  },
  "next-level": {
-  "giselle": "next-level/giselle/pinterest/511862313920280153.jpg",
-  "group": "next-level/group/pinterest/408772103694624811.jpg",
-  "karina": "next-level/karina/pinterest/737042295293236259.jpg",
-  "ningning": "next-level/ningning/pinterest/957437202001145143.jpg",
-  "winter": "next-level/winter/pinterest/1122874119623756848.jpg"
+  "karina": "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
+  "giselle": "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
+  "winter": "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
+  "ningning": "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg",
+  "group": "next-level/group/pinterest/1097893215408901918.jpg",
+  "matched": true,
+  "focus": {
+   "karina": "50% 55%",
+   "winter": "50% 0%"
+  }
  },
  "rich-man": {
-  "giselle": "rich-man/giselle/pinterest/559431584985002307.jpg",
-  "group": "rich-man/group/commons/180506682.jpg",
-  "karina": "rich-man/karina/pinterest/445786063140601495.jpg",
-  "ningning": "rich-man/ningning/pinterest/8444318047413914.jpg",
-  "winter": "rich-man/winter/pinterest/212584044906152688.jpg"
+  "karina": "rich-man/karina/press/karina-13.jpeg",
+  "giselle": "rich-man/giselle/press/Giselle-5.jpeg",
+  "winter": "rich-man/winter/press/Winter-4.jpeg",
+  "ningning": "rich-man/ningning/press/ningning-15.jpeg",
+  "group": "rich-man/group/press/aespa-4.jpeg",
+  "matched": true,
+  "focus": {
+   "karina": "50% 0%",
+   "giselle": "50% 0%",
+   "winter": "50% 0%",
+   "ningning": "50% 0%"
+  }
  },
  "savage": {
-  "giselle": "savage/giselle/pinterest/744993963390242116.jpg",
-  "group": "savage/group/pinterest/422282902584759279.jpg",
-  "karina": "savage/karina/pinterest/15058979994878161.jpg",
-  "ningning": "savage/ningning/pinterest/972214638299321087.jpg",
-  "winter": "savage/winter/pinterest/440930619791427351.jpg"
+  "karina": "savage/karina/press/aespa_savage_teaser_synk_dive_karina.jpg",
+  "giselle": "savage/giselle/press/aespa_savage_teaser_synk_dive_giselle.jpg",
+  "winter": "savage/winter/press/aespa_savage_teaser_synk_dive_winter.jpg",
+  "ningning": "savage/ningning/press/aespa_savage_teaser_synk_dive_ningning.jpg",
+  "group": "savage/group/press/aespa_savage_teaser_SYNK_DIVE_all_group_1.jpg",
+  "matched": true,
+  "focus": {
+   "karina": "50% 60%",
+   "giselle": "50% 15%",
+   "winter": "50% 0%",
+   "ningning": "50% 45%"
+  }
  },
  "whiplash": {
-  "giselle": "whiplash/giselle/pinterest/314407617758181040.jpg",
-  "group": "whiplash/group/pinterest/211174978597605.jpg",
-  "karina": "whiplash/karina/pinterest/403353710396846911.jpg",
-  "ningning": "whiplash/ningning/pinterest/440930619791428862.jpg",
-  "winter": "whiplash/winter/pinterest/624170829644461332.jpg"
+  "karina": "whiplash/karina/pinterest/372602569190211023.jpg",
+  "giselle": "whiplash/giselle/pinterest/426364289746363019.jpg",
+  "winter": "whiplash/winter/pinterest/440930619791428798.jpg",
+  "ningning": "whiplash/ningning/press/Aespa_Ningning_Whiplash_concept_photo_7.png",
+  "group": "whiplash/group/press/Aespa_Whiplash_Concept_Photo_4.jpg",
+  "matched": true
  },
  "winter-solo": {
-  "winter": "winter-solo/winter/pinterest/318559373660485522.jpg"
+  "winter": "winter-solo/winter/pinterest/392165080075058018.jpg",
+  "matched": false
  }
 }

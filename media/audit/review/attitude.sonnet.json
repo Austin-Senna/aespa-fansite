@@ -1,0 +1,62 @@
+{
+  "slug": "attitude",
+  "reviewer": "sonnet",
+  "eraLook": "ATTITUDE (6 March 2026) has one official group artist photo (violet backdrop; Karina brown with short choppy bangs and black leather, Winter black/blonde streaks with Hysteric Glamour tank and pink coat, Ningning cap and burgundy velvet blazer with pins, Giselle braids and spotted fur) and a type-only jacket. That wardrobe is the Rich Man (Aug-Sep 2025) teaser wardrobe, reused. Its own stage look, first performed at the April 2026 Kyocera Dome, is black studded leather against a red screen with a finger-gun move.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": true,
+    "note": "The auditor is right that the attitude pool cannot fill four matched slots, but wrong that no matched set exists. The rich-man folder has solid-backdrop solo teasers in exactly the four outfits of the official ATTITUDE artist photo (Karina on blue, Giselle on red, Winter on green, Ningning on yellow), all portrait, 3/4 framing, one batch. Caveat for the owner: these were released as Rich Man teasers, not for ATTITUDE, and may repeat images on the Rich Man page. If that is unacceptable under the strict era rule, keep the three nulls and drop the four-portrait row for this page rather than showing one stage photo alone.",
+    "proposed": {
+      "karina": "rich-man/karina/pinterest/685743480800704671.jpg",
+      "giselle": "rich-man/giselle/pinterest/791648440790823817.jpg",
+      "winter": "rich-man/winter/pinterest/159314905563425669.jpg",
+      "ningning": "rich-man/ningning/pinterest/685743480800704548.jpg",
+      "group": "attitude/group/pinterest/4606478842519750272.jpg"
+    }
+  },
+  "issues": [
+    {
+      "file": "attitude/winter/pinterest/1097471002985380382.png",
+      "slot": "featured.winter",
+      "problem": "not-matched",
+      "evidence": "Correct as ATTITUDE (studded cropped zip jacket, leather mini with ring buckle, studded fingerless glove match the Barks dome performance photo), and it is Winter with orange hair. But it is a stage shot, slightly upscaled and smoothed, and the only filled portrait, so it cannot form a set. Good as keep.winter.",
+      "replacement": "rich-man/winter/pinterest/159314905563425669.jpg"
+    },
+    {
+      "file": "attitude/winter/pinterest/579697783325400978.jpg",
+      "slot": "reject.winter",
+      "problem": "wrong-era",
+      "evidence": "Wrongly rejected, or at least rejected inconsistently with the hero: Hysteric Glamour strap, streaked hair and pendant are identical to Winter in the official ATTITUDE artist photo. The hero is from the same Rich Man era shoot, so dating this to 2025 does not separate them.",
+      "replacement": null
+    },
+    {
+      "file": "attitude/ningning/pinterest/950189221392855895.jpg",
+      "slot": "reject.ningning",
+      "problem": "wrong-era",
+      "evidence": "Wrongly rejected on the same ground: burgundy velvet blazer with the pin cluster is Ningning's outfit in the official ATTITUDE artist photo.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "attitude/winter/pinterest/579697783325400978.jpg",
+      "slot": "keep.winter",
+      "why": "Clean official portrait in the exact ATTITUDE artist-photo styling, 1212px square, no overlay. Add only if the shared Rich Man shoot is accepted."
+    },
+    {
+      "file": "attitude/ningning/pinterest/950189221392855895.jpg",
+      "slot": "keep.ningning",
+      "why": "Clean official full portrait (882x1349) in the ATTITUDE artist-photo blazer; ningning keep is otherwise empty. Same condition."
+    }
+  ],
+  "confirmed": [
+    "attitude/group/pinterest/4606478842519750272.jpg",
+    "attitude/group/pinterest/837036280787179232.webp",
+    "attitude/winter/pinterest/1097471002985380382.png",
+    "rich-man/winter/pinterest/159314905563425669.jpg",
+    "rich-man/ningning/pinterest/685743480800704548.jpg",
+    "rich-man/giselle/pinterest/791648440790823817.jpg",
+    "rich-man/karina/pinterest/685743480800704671.jpg"
+  ],
+  "confidence": "High that the group photo is the official ATTITUDE artist photo (same styling on Barks and Dengeki March 2026 articles) and that the wardrobe is the Rich Man shoot (the rich-man folder has Rich Man lettered posters and solo teasers in the same outfits; the Barks file's EXIF date is 2025-08-01). High on the winter stage keep. Medium that no other ATTITUDE stage photo sits in the pool: judged from contact sheets."
+}

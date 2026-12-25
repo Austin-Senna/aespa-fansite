@@ -1,0 +1,1666 @@
+{
+ "slug": "drama",
+ "audited": true,
+ "videos": [
+  {
+   "id": "D8VEhcPeSlc",
+   "state": "keep",
+   "order": 0
+  },
+  {
+   "id": "3CvJKTChsl4",
+   "state": "keep",
+   "order": 1
+  },
+  {
+   "id": "PI-bhsvHdxM",
+   "state": "keep",
+   "order": 2
+  },
+  {
+   "id": "63AddcwtjN0",
+   "state": "keep",
+   "order": 3
+  },
+  {
+   "id": "1c_3pK15yWg",
+   "state": "keep",
+   "order": 4
+  },
+  {
+   "id": "tbg3QAu-GnI",
+   "state": "keep",
+   "order": 5
+  },
+  {
+   "id": "tXywe4zsYog",
+   "state": "keep",
+   "order": 6
+  },
+  {
+   "id": "Dvt7ZPL15xU",
+   "state": "keep",
+   "order": 7
+  },
+  {
+   "id": "bLdSABhgaHE",
+   "state": "keep",
+   "order": 8
+  },
+  {
+   "id": "4G2M8Nuxh2Q",
+   "state": "keep",
+   "order": 9
+  },
+  {
+   "id": "W7Ro6NEuPvo",
+   "state": "keep",
+   "order": 10
+  },
+  {
+   "id": "OYplQ8uebUo",
+   "state": "reject",
+   "reason": "re-upload"
+  }
+ ],
+ "images": [
+  {
+   "file": "drama/karina/pinterest/663225482663478839.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "karina"
+  },
+  {
+   "file": "drama/group/pinterest/435652963977798565.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "karina"
+  },
+  {
+   "file": "drama/group/pinterest/641833384422766421.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "karina"
+  },
+  {
+   "file": "drama/group/pinterest/440930619791428141.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "karina"
+  },
+  {
+   "file": "drama/karina/pinterest/90283167527463882.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "karina"
+  },
+  {
+   "file": "drama/karina/pinterest/122371314867898615.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "karina"
+  },
+  {
+   "file": "drama/group/pinterest/398568635791187229.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "karina"
+  },
+  {
+   "file": "drama/giselle/press/Giselle_Drama_Concept_Photo_6.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "giselle"
+  },
+  {
+   "file": "drama/giselle/pinterest/345299496455411859.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "giselle"
+  },
+  {
+   "file": "drama/giselle/press/Giselle_Drama_Concept_Photo_15.jpeg",
+   "state": "keep",
+   "order": 2,
+   "member": "giselle"
+  },
+  {
+   "file": "drama/giselle/press/Giselle_Drama_Concept_Photo_19.jpeg",
+   "state": "keep",
+   "order": 3,
+   "member": "giselle"
+  },
+  {
+   "file": "drama/giselle/pinterest/457889487133532352.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "giselle"
+  },
+  {
+   "file": "drama/giselle/pinterest/578290408429351185.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "giselle"
+  },
+  {
+   "file": "drama/group/pinterest/952441021188202956.webp",
+   "state": "keep",
+   "order": 0,
+   "member": "winter"
+  },
+  {
+   "file": "drama/group/pinterest/380624606034269133.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "winter"
+  },
+  {
+   "file": "drama/winter/press/Winter_Drama_Concept_Photo_8.jpeg",
+   "state": "keep",
+   "order": 2,
+   "member": "winter"
+  },
+  {
+   "file": "drama/winter/pinterest/440086194857845201.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "winter"
+  },
+  {
+   "file": "drama/winter/press/Winter_Drama_Concept_Photo_12.jpeg",
+   "state": "keep",
+   "order": 4,
+   "member": "winter"
+  },
+  {
+   "file": "drama/winter/pinterest/452752568810508073.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "winter"
+  },
+  {
+   "file": "drama/winter/pinterest/64598575902526794.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "winter"
+  },
+  {
+   "file": "girls/winter/pinterest/37365871902402974.jpg",
+   "state": "keep",
+   "order": 7,
+   "member": "winter",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/9e/bc/8a/9ebc8adfed1279b2d211c31091c4148a.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/37365871902402974/",
+   "credit": "pinterest:marendonovan54",
+   "width": 1168,
+   "height": 1752
+  },
+  {
+   "file": "drama/ningning/pinterest/762937993150628075.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "ningning"
+  },
+  {
+   "file": "drama/ningning/press/Ningning_Drama_Concept_Photo_13.jpeg",
+   "state": "keep",
+   "order": 1,
+   "member": "ningning"
+  },
+  {
+   "file": "drama/ningning/pinterest/74168725107922657.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "ningning"
+  },
+  {
+   "file": "drama/group/pinterest/379498706120089386.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "ningning"
+  },
+  {
+   "file": "drama/ningning/pinterest/20477373298950813.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "ningning"
+  },
+  {
+   "file": "drama/ningning/pinterest/484699978668250790.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "ningning"
+  },
+  {
+   "file": "drama/group/press/Aespa_Drama_Concept_Photo_2.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "group"
+  },
+  {
+   "file": "drama/group/pinterest/121456521193397694.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "group"
+  },
+  {
+   "file": "drama/group/pinterest/173247916913860046.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "group"
+  },
+  {
+   "file": "drama/group/pinterest/515099276158428324.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "group"
+  },
+  {
+   "file": "drama/group/pinterest/90635011246311350.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "group"
+  },
+  {
+   "file": "drama/karina/commons/164863074.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/commons/164863072.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/commons/164863073.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/commons/164863075.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/commons/164863076.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/commons/185665073.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/60517188738248045.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/414683078212636911.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/140033869661189015.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/578923727144358372.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/17170042325206382.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/88805423898726590.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/431360470578978725.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/602708362678350555.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/298926494041259589.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/984036587352523436.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/10133167906522036.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/1097822846694580535.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/985725437213445921.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/620863498663689900.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/59743132552735599.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/pinterest/76631631178865191.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/karina/commons/153723215.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/153723072.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/153723200.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/153723201.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/153723207.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/153723208.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/153992241.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/153723202.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/153723206.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/163894136.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/182716759.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/155949051.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/155949052.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/155949053.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/155949058.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/155949059.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/155949060.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/155949062.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/155949063.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/pinterest/70016969203340116.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/141563889.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/152993333.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/commons/141563885.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/karina/pinterest/302444931249478639.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/150659550029726819.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/97671885663463613.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/1028509633672397930.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/58054282691200597.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/6051780745859923.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/743094007312223701.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/10696117860241600.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/173247916913861823.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/karina/pinterest/590112357452397286.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/karina/pinterest/75927943713428187.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/karina/pinterest/8725793025683314.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/karina/pinterest/59743132552762471.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/karina/pinterest/681873199871129381.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/karina/pinterest/677580706481725792.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/karina/pinterest/250935010481517293.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/karina/pinterest/662944007678814044.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/commons/164862750.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/commons/164862751.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/commons/164862752.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/commons/164862753.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/8444318047437084.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/248612841926908577.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/207587864070605263.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/59743132553833928.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/452752568813807100.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/1829656095767210.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/8444318047875415.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/115264071709439417.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/8444318048159160.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/282812051596583225.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/675610381652510631.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/476889048067124448.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/597219600629328434.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/648588783883166374.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/648588783883171160.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/918171442805169979.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/600949144074562178.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/918171442792479900.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/97320041942809603.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/pinterest/255790453831649763.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/giselle/commons/147237404.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/giselle/pinterest/29977153763381595.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/giselle/pinterest/587649451427475422.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/giselle/pinterest/50806302041545397.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/giselle/pinterest/592856738484681071.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/giselle/pinterest/335658978504241926.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/giselle/pinterest/2392606046922698.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/giselle/pinterest/735775657896715127.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/giselle/pinterest/966796245022375112.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/giselle/pinterest/567242515583452491.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/giselle/pinterest/421438477647560982.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/1008384172812772719.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/23995810509334027.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/830562356320616421.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/788974428516621170.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/581668108171005639.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/583779170491026657.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/322148179616858119.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/1137862662090294283.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/695595104975285049.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/giselle/pinterest/799951952606733016.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/giselle/pinterest/579345939593823632.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/winter/commons/164862923.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/commons/164862937.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/commons/164862925.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/commons/164862930.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/commons/164862931.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/commons/164862924.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/commons/164862932.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/952863233687525191.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/708754060184122128.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/163748136446233038.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/576742296056062569.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/860680178832696607.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/1095430309356829149.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/597923288072843330.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/344455071524600648.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/395050198605183094.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/578220039704432590.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/960674164278389427.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/661395895318713504.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/45669383716326924.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/314829830220490888.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/597923288067384845.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/502995852152521365.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/875950196287497841.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/529454499968156182.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/315814992643098983.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/winter/pinterest/344455071524593846.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/winter/pinterest/135530270031100480.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/winter/pinterest/1116118720191785098.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/winter/pinterest/21110691999425943.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/winter/pinterest/5136987069235221.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/winter/pinterest/6262886977619635.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/winter/pinterest/3518505954740578.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/winter/pinterest/355995545563992992.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/winter/pinterest/699254279672708137.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/winter/pinterest/61361613669432886.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/winter/pinterest/272678952436900575.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/winter/pinterest/64598575902470019.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/winter/pinterest/1005850898034304267.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/winter/pinterest/323977766964674988.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/winter/pinterest/90142430034792066.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/winter/pinterest/142426406960838091.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/winter/pinterest/343892121568317683.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/winter/pinterest/392165080073783819.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/winter/pinterest/1135751599764694771.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/winter/pinterest/2392606046305391.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/winter/pinterest/1266706140148292.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/ningning/commons/153722888.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/615445105371085488.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/744993963405871372.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/37576978136888618.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/473089135882502502.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/476889048068227697.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/1131951687624745499.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/299419075251896389.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/85216617946287763.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/810648001716233208.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/73465037666829520.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/1027242996247598400.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/248894316902430125.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/450360031508014818.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/901775525387060959.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/1050957263054970191.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/597923288062413203.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/597923288062413212.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/597923288075633447.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/597923288076002223.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/1060034831067209831.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/1060034831058065548.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/pinterest/1060034831053796753.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/ningning/commons/182717251.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/ningning/pinterest/624170829635619486.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/ningning/pinterest/56435801575300863.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/824792119282868931.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/887209195383876848.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/580682945733262394.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/263319909456907155.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/1100426490207765071.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/613756255510942486.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/125608277103943460.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/918030705278483023.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/ningning/pinterest/432416001740583353.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/ningning/pinterest/17240411070238832.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/301389400087978391.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/218495019418420920.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/24277285507279185.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/578853358386511721.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/883831495645465368.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/94434923432006922.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/248894316900529957.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/639792690848982670.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/804525920969206499.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/612982199328618706.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/753790056434468734.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/7388786883761659.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/ningning/pinterest/286471226294121771.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/ningning/pinterest/1046946244618349894.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/ningning/pinterest/1047368457080212592.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/ningning/pinterest/1123577807019796799.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/group/commons/185664893.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/group/commons/144705928.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/group/commons/185664628.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/group/commons/151389179.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/151389182.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/151389180.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/151389183.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/151389184.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141520963.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141528843.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141563894.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141563892.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141563896.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141563890.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141612954.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141563888.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141667063.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/141667159.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/pinterest/212724782408418646.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/142076690.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/142076689.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/142076691.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "drama/group/commons/142074241.png",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "drama/group/commons/142074240.png",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "drama/group/pinterest/848576754834781153.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/group/pinterest/237142736625881540.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/group/pinterest/1146377280180867031.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/group/pinterest/1133851643717152021.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "drama/group/pinterest/41376890330265446.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/1125125919705312333.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/666251338668290309.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/307370743342291128.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/173247916913877833.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/619667230017861198.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/1129207306688862174.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/1132092425108273932.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/122934264824984977.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/592293788541869442.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/1096556209268183621.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/294774738129358605.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/690035974185419363.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/200058408445647657.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/81627811990656706.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/82050024456255272.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/1121677850973224238.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/703756187615140.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/82050024456255295.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/1128785094089037749.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "drama/group/pinterest/995436323872720514.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "drama/group/pinterest/10977592837442701.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "drama/group/pinterest/15199717487778899.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/13229392651656957.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/16325617394692795.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/218987600628225382.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/group/pinterest/1098104321626838812.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/group/pinterest/37506609392124355.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/406168460166926838.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/830562356320616416.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/406168460166858013.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/830562356320616374.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/105482816270814262.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/37506609392124412.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/748512400623334910.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/649855421278743629.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/23995810511108731.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/476889048068283789.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/23995810511112464.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "drama/group/pinterest/1062919949539264641.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/group/pinterest/611997036901429892.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "drama/giselle/pinterest/578994095872889342.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/winter/pinterest/509540145363464005.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "drama/ningning/pinterest/160229699236525945.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "drama/group/pinterest/324470348175192247.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  }
+ ]
+}

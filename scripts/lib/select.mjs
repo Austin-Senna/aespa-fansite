@@ -1,10 +1,13 @@
 // Pure selection logic: raw manifest entries + curator decisions -> what an era page shows.
+import { capFor } from '../../src/lib/gallery.ts';
 export const MEMBERS = ['karina', 'giselle', 'winter', 'ningning', 'group'];
 const EXCLUDE = new Set(['small', 'dupe', 'blurry', 'member-mismatch', 'era-mismatch']);
+export const LOCAL_SOURCES = new Set(['official', 'press', 'commons']);
 const SOURCE_RANK = { official: 0, commons: 1, pinterest: 2, other: 3 };
 
 function shape(i, extra = {}) {
-  const local = i.source === 'official' || i.source === 'commons' || !!extra.src;
+  // Served from the site's own copy: official and press hosts refuse or throttle links from other sites, and a cropped file differs from its source URL.
+  const local = LOCAL_SOURCES.has(i.source) || i.cropped === true || !!extra.src;
   return {
     file: i.file, member: extra.member || i.member || 'group',
     kind: local ? 'local' : 'remote',
@@ -19,13 +22,14 @@ function fromDecision(d) {
   return { file: d.file, source: d.source, sourceUrl: d.sourceUrl, pageUrl: d.pageUrl, credit: d.credit, width: d.width, height: d.height, member: d.member };
 }
 
-export function selectImages(manifestImages, curation, { member, limit = 24 }) {
+export function selectImages(manifestImages, curation, { member, limit = capFor(member) }) {
   const byFile = new Map(manifestImages.map(i => [i.file, i]));
   const decisions = curation?.images ?? [];
   const kept = decisions
     .filter(d => d.state === 'keep' && (d.member || byFile.get(d.file)?.member || 'group') === member)
     .sort((a, b) => (a.order ?? 1e9) - (b.order ?? 1e9));
-  if (kept.length) return kept.map(d => shape(byFile.get(d.file) ?? fromDecision(d), d));
+  // An audited era shows exactly what was kept, even when that is nothing: the unchecked pool never fills the gap.
+  if (kept.length || curation?.audited) return kept.map(d => shape(byFile.get(d.file) ?? fromDecision(d), d));
   const rejected = new Set(decisions.filter(d => d.state === 'reject').map(d => d.file));
   return manifestImages
     .filter(i => i.file && (i.member || 'group') === member && !rejected.has(i.file) && !(i.qc?.flags ?? []).some(f => EXCLUDE.has(f)))

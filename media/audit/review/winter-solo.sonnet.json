@@ -1,0 +1,36 @@
+{
+  "slug": "winter-solo",
+  "reviewer": "sonnet",
+  "eraLook": "Several looks, not one shoot. Spark (2024 tour) is platinum or blonde hair with a braid or waves, a pale pink tulle halter with a white lace hem and pale trousers; BLUE (2025) is long black hair, a dark oversized blazer and striped shirt at a mic stand; Speed of Summer (Aug 2026) is pale blonde hair, a red convertible and gold jewellery over tan lace (checked against the Dingo teaser thumbnail); Saddle Up (2026) is very long blonde hair with a black cowboy hat, studded black fringe over a white shirt, or a black-and-white studio set.",
+  "featured": {
+    "verdict": "agree",
+    "matched": false,
+    "note": "Winter-only page, so there is no set of four and featuredMatched=false is honest. 392165080075058018 is a real Saddle Up stage photo (studded fringe bib, white shirt, black lace-up boots, same costume as 757449231124257448), portrait 2:3, clear face, no watermark. It is slightly soft and 1081px wide but good enough. No group image is correct."
+  },
+  "issues": [
+    {
+      "file": "winter-solo/winter/pinterest/840132505531343394.jpg",
+      "slot": "reject.winter",
+      "problem": "wrong-reject",
+      "evidence": "Rejected for a 'signature scrawled over the sleeve and mic stand'. At 3x crop the black scrawl is a physical coiled mic cable wound around the stand: it passes both in front of and behind the pole and is lit and blurred like the rest of the scene. There is no watermark there. Long black hair, dark blazer over a striped shirt, pin title '250829 BLUE (Winter fancam)'. It is the only BLUE photo in the pool, so rejecting it leaves BLUE (named in the page kicker) with no picture and would block it from coming back.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "winter-solo/winter/pinterest/840132505531343394.jpg",
+      "slot": "keep.winter",
+      "why": "Only BLUE image; keep has 3 Spark and 4 Saddle Up and nothing from BLUE. Remove it from reject. Makes 8 keeps. Modest resolution (781x1083), fine for a gallery tile, not for a hero."
+    }
+  ],
+  "confirmed": [
+    "winter-solo/winter/pinterest/392165080075058018.jpg",
+    "winter-solo/winter/pinterest/45880489948811603.jpg",
+    "winter-solo/winter/pinterest/33706697208142076.jpg",
+    "winter-solo/winter/pinterest/318559373660485522.jpg",
+    "winter-solo/winter/pinterest/757449231124257448.jpg",
+    "winter-solo/winter/pinterest/564990715772016539.jpg",
+    "winter-solo/winter/pinterest/392165080075119056.jpg"
+  ],
+  "confidence": "High for the seven keeps: all opened at full size, costumes consistent with Spark or Saddle Up, no fan art, merch or duplicate. The studio shot 33706697208142076 is very likely official Saddle Up material (its hat matches the stage hat in 97038566967971302) but no official source was found. No Speed of Summer photo was found in the sheets."
+}

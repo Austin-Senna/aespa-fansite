@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ERAS, nextEra, MAIN_ERAS } from '../src/data/eras.ts';
+import fs from 'node:fs';
+import { ERAS, nextEra, prevEra, SHOWN_ERAS } from '../src/data/eras.ts';
+import { COPY } from '../src/data/copy.ts';
 import { MEMBERS } from '../src/data/members.ts';
 
 const SLUGS = ['black-mamba','forever','next-level','savage','dreams-come-true','girls','my-world','better-things','drama','armageddon','whiplash','dirty-work','rich-man','attitude','lemonade','kiss-n-tell','winter-solo'];
@@ -23,14 +25,18 @@ test('every era has complete theme, spotify, story', () => {
     assert.ok(!/—/.test(e.kicker + e.story.text.join('')), `${e.slug} em dash`);
   }
 });
-test('nextEra follows the main era chain and wraps', () => {
+test('nextEra follows the shown eras and wraps', () => {
+  assert.deepEqual(SHOWN_ERAS.map(e => nextEra(e.slug).slug), [...SHOWN_ERAS.slice(1), SHOWN_ERAS[0]].map(e => e.slug));
   assert.equal(nextEra('black-mamba').slug, 'next-level');
   assert.equal(nextEra('forever').slug, 'next-level');
   assert.equal(nextEra('kiss-n-tell').slug, 'black-mamba');
   assert.equal(nextEra('winter-solo').slug, 'black-mamba');
 });
-test('main eras are the mini albums, albums and full promotion singles', () => {
-  assert.deepEqual(MAIN_ERAS().map(e => e.slug), ['black-mamba','next-level','savage','girls','my-world','drama','armageddon','whiplash','dirty-work','rich-man','lemonade','kiss-n-tell']);
+test('prevEra is the way back along the same chain', () => {
+  for (const e of SHOWN_ERAS) { assert.equal(prevEra(nextEra(e.slug).slug).slug, e.slug); assert.equal(nextEra(prevEra(e.slug).slug).slug, e.slug); }
+});
+test('the site shows the twelve main eras in release order', () => {
+  assert.deepEqual(SHOWN_ERAS.map(e => e.slug), ['black-mamba','next-level','savage','girls','my-world','drama','armageddon','whiplash','dirty-work','rich-man','lemonade','kiss-n-tell']);
   for (const e of ERAS) assert.ok(['era','release'].includes(e.tier), e.slug);
 });
 test('members are the four with lore roles and sources', () => {
@@ -43,4 +49,12 @@ test('every member has a complete page theme', () => {
     assert.ok([0,1,2,3].includes(m.theme.mode), m.slug);
   }
   assert.notEqual(MEMBERS[0].theme.a, MEMBERS[3].theme.a, 'members do not share a palette');
+});
+test('copy.ts and docs/copy/site-copy.json hold the same text', () => {
+  assert.deepEqual(COPY, JSON.parse(fs.readFileSync(new URL('../docs/copy/site-copy.json', import.meta.url), 'utf8')));
+});
+test('LEMONADE is the third chapter of the worldview, not Season 2', () => assert.equal(SHOWN_ERAS.find(e => e.slug === 'lemonade').story.loreStatus, 'chapter-3'));
+test('dates in the copy that shows are written out, and there are no long dashes', () => {
+  const shown = [...SHOWN_ERAS.flatMap(e => [e.kicker, ...e.story.text]), ...MEMBERS.flatMap(m => [m.intro, m.loreNote, ...m.moments, ...m.solo.map(s => s.note)]), ...Object.values(COPY.about)];
+  for (const s of shown) assert.ok(!/\d{4}[-.]\d\d[-.]\d\d|[\u2013\u2014]/.test(s), s);
 });

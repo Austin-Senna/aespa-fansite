@@ -1,0 +1,841 @@
+{
+ "slug": "dreams-come-true",
+ "audited": true,
+ "images": [
+  {
+   "file": "dreams-come-true/karina/press/karina.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "karina"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/355573333092026700.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "karina"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/730709108321332606.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "karina"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/876020564989600473.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "karina"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/579205202097404649.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "karina"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/730709108321355189.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "karina"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/408279522481332597.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "giselle"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/854839573053663151.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "giselle"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/93942342227061963.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "giselle"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/464785624060604160.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "giselle"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/730709108321355118.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "giselle"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/334814553568135588.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "winter"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/610026712064822188.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "winter"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/952441021188261695.webp",
+   "state": "keep",
+   "order": 2,
+   "member": "winter"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/730709108321355076.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "winter"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/36239971991316972.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "winter"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/768989705132250621.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "winter"
+  },
+  {
+   "file": "dreams-come-true/ningning/press/ningning.jpeg",
+   "state": "keep",
+   "order": 0,
+   "member": "ningning"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/982769949959482288.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "ningning"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/730709108321348957.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "ningning"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/600315825377167781.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "ningning"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/875176140078319102.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "ningning"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/97038566962984777.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "ningning"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/444589794475179742.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "ningning"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/652670171043901289.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "group"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/40180621666726548.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "group"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/393220611231803165.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "group"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/682506518540337373.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "group"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/4433299627464325.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "group"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/579627414570314039.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "group"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/1058627456161357848.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/511862313920293328.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/1014576622276460824.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/657877458080024428.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/582301426830339631.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/594193744611055158.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/1025554146370099053.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/488429522097141053.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/651333164891468380.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/409335053651008126.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/691865561546154359.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/582301426830339596.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/1140044093212025030.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/590534569936260036.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/621637554850289875.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/425168021087896596.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/642677809321217848.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/294774738120620803.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/1138495980782017544.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/777011742012833495.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/592856738466514277.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/446278644349044504.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/679058450102313758.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/257268197453500598.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/857795060293624773.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/74379831362877047.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/23995810508358302.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/578642252140271131.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/694398836299754471.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/11610911541009244.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/210613720071489062.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/158048268167638096.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/886153664220420322.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/163748136448210014.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/214202526023195672.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/744993963394112040.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/355854808087195933.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/648588783883195050.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/23995810511754706.png",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/683843524716298165.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/748160556855418892.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/225109681369658522.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/762234305719703009.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/591871576057070368.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/42291683994882203.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/594545588314297030.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/960463058002046170.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/578642252133034807.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/759982505904526190.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/293015519518086133.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/62065301107987210.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/605241637461913252.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/735775657884748878.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/642396334393623955.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/579134833361565098.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/117726977749351229.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/598556606747723817.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/651333164891468094.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/16325617393532633.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/637681628528865720.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/586312445279579580.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/728457308497220630.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/578923727117995267.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/676314069060958075.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/844495367637026386.png",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/844495367640138932.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/744993963394411950.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/651685008617856089.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/308707749475216861.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/455145106112608200.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/68747831212.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/661888476518972394.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/334814553568135583.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/408279522494622687.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/408279522494622674.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/918030705308587309.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/210332245089627231.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/642748178098685285.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/511862313920292119.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/64246732177841882.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/688347124304467366.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/688347124304485450.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/372672937924278200.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/646266615288768264.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/688347124304467339.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/108508672264831894.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/1052012794178484634.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/20477373296880436.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/715016878358469547.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/23995810508112217.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/581457001911133551.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/23995810508112213.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/332984966218014283.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/599049187968908780.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/1072701204972212628.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/373517362867421853.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/776589529508346658.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/997265911207415892.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/568790627958462817.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/854769204285267007.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/1044764813529904022.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/karina/pinterest/349169777375159603.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/674836325423173599.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/42080577761229292.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/1031113277207520891.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/454089574942691880.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/758997343467362964.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/968625832390260059.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/93942342227061925.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/308707749475080460.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/641692646947545409.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/833377106055979544.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/1114148395327414726.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/326229566771612592.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/876864989921739883.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/466263367682586676.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/3025924742206284.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/303570831143339782.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/156711262025643083.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/661466264069335042.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/1123648175805899308.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/1026187465071639959.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/ningning/pinterest/597571444318510174.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/3377768466697960.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/610026712064822157.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/93942342227061891.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "dreams-come-true/group/pinterest/255086766387070171.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/giselle/pinterest/97320041939660128.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/511862313920280416.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/588212401347485388.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "dreams-come-true/winter/pinterest/577516352237026697.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  }
+ ]
+}

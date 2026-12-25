@@ -1,0 +1,90 @@
+{
+  "slug": "dirty-work",
+  "reviewer": "fable",
+  "eraLook": "Single released 2025-06-27. The main 'Dirty Worker' teaser batch is a warm studio shoot on red-orange, yellow-orange and tan/cream gradient backdrops: Karina with a short black bob, cream feather jacket and grey/black logo tube top; Giselle with long orange hair, black halter mini dress, shearling trapper hat and tinted aviator goggles; Winter with dark tight curls, cropped black leather jacket over a cobalt bra top and eyelet trousers; Ningning with long black hair, sleeveless red knit turtleneck and shredded cream trousers. Second batch 'Dirty Code' is flash-lit in a derelict ornate mansion (Karina platinum bob and black fur, Giselle scarlet hair and leopard top, Winter red-brown updo and leopard coat, Ningning brown hair, cap, leopard bra); plus 'Do Dirty Work' candid snapshots and MV imagery (steel mill, mud, white utility outfits). This agrees with the auditor's signatures.",
+  "featured": {
+    "verdict": "agree",
+    "matched": true,
+    "note": "All four are the official per-member 'Dirty Worker' teaser portraits, 2731x4096, same shoot, same outfits as the group sofa image; featuredMatched=true is honest. Giselle is the loosest (yellow-orange rather than red-orange backdrop, thigh-up, eyes behind goggles under the hat) but it is her frame from the same batch and the only Giselle portrait in the pool on a saturated orange backdrop. I checked the alternatives at full size: giselle/pinterest/490259109455699543.jpg (2731x4096, bust, eyes visible, no hat) has a dark-brown-to-cream backdrop, so it would fix framing and face but break the orange backdrop that makes the row read as a set; 218917231886276183.jpg is a full-body floor crouch; 870179959277241440.jpg is only a 1866x1866 square crop of the current frame. No other batch does better: the name-board mugshot set has no solo Winter in the pool, the tan-backdrop full-body set has only watermarked Giselle frames, and Dirty Code frames vary too much in framing. Recommendation instead of a swap: when rendering, crop the Giselle file to its top ~55% (hat to hip; about 2731x2250 remains) or use object-position: top, which brings her to the same half-body framing as the other three. If the owner prefers a visible face over backdrop match, 490259109455699543.jpg is the fallback.",
+    "proposed": {
+      "karina": "dirty-work/group/pinterest/309763280641147513.jpg",
+      "giselle": "dirty-work/giselle/pinterest/597923288070451584.jpg",
+      "winter": "dirty-work/group/pinterest/306878162130303113.jpg",
+      "ningning": "dirty-work/group/pinterest/1043005594966636635.jpg",
+      "group": "dirty-work/group/pinterest/584764332931770493.jpg"
+    }
+  },
+  "issues": [
+    {
+      "file": "dirty-work/ningning/pinterest/893542382330444514.jpg",
+      "slot": "keep.ningning",
+      "problem": "edit",
+      "evidence": "Ningning lying on the Young Chang piano (Dirty Code set) but the file is 1200x2133, exactly 9:16, with skin and hair smoothed; the manifest description says 'Ningning aespa \"dirty work\" wallpaper'. It is a phone-wallpaper recrop, the same category the auditor rejected elsewhere.",
+      "replacement": "dirty-work/ningning/pinterest/30680841209246998.jpg"
+    },
+    {
+      "file": "dirty-work/karina/pinterest/524739794104569862.jpg",
+      "slot": "keep.karina",
+      "problem": "low-quality",
+      "evidence": "Only 735x1103 and visibly smoothed/upscaled; Karina with wavy brown bob, black ribbed tank, mesh glove and arm band in a dark warehouse. Outfit matches the performance-video look seen elsewhere in the pool, so era is plausible, but the batch is unconfirmed (auditor says so too) and it is the weakest file in a list that already has 7 strong ones. Drop rather than replace.",
+      "replacement": null
+    },
+    {
+      "file": "dirty-work/ningning/pinterest/41376890330269567.png",
+      "slot": "keep.ningning",
+      "problem": "low-quality",
+      "evidence": "MV screen grab, 1200x1500: Ningning on the ATV in the mud yard is a small figure, face roughly 40px wide, soft video compression. Era-correct, but weak as a member portrait. Minor; drop if the list needs trimming.",
+      "replacement": null
+    }
+  ],
+  "additions": [
+    {
+      "file": "dirty-work/giselle/pinterest/490259109455699543.jpg",
+      "slot": "keep.giselle",
+      "why": "Official 'Dirty Worker' Giselle portrait, 2731x4096, clean, eyes visible with no hat or goggles (orange hair, red mesh halter, chain and whistle necklaces). Every Dirty Worker frame now kept for Giselle hides or turns away her face except the floor crouch. Not rejected by the auditor, just unused; 831758624971464033.jpg is a 3:4 crop of the same frame, so take only this one."
+    },
+    {
+      "file": "dirty-work/ningning/pinterest/30680841209246998.jpg",
+      "slot": "keep.ningning",
+      "why": "Official Dirty Code frame, 2926x4096: Ningning in black cap and black layers seated on a river-stone wall in front of the arched-window building. Replaces the piano wallpaper recrop with a full-resolution original from the same batch."
+    }
+  ],
+  "confirmed": [
+    "dirty-work/group/pinterest/309763280641147513.jpg",
+    "dirty-work/giselle/pinterest/597923288070451584.jpg",
+    "dirty-work/group/pinterest/306878162130303113.jpg",
+    "dirty-work/group/pinterest/1043005594966636635.jpg",
+    "dirty-work/group/pinterest/584764332931770493.jpg",
+    "dirty-work/karina/pinterest/385198574399904625.jpg",
+    "dirty-work/karina/pinterest/147633694031735026.jpg",
+    "dirty-work/karina/pinterest/641833384435595815.jpg",
+    "dirty-work/karina/pinterest/33706697207990044.jpg",
+    "dirty-work/karina/pinterest/410531322305349320.jpg",
+    "dirty-work/karina/pinterest/1067493917934123475.jpg",
+    "dirty-work/giselle/pinterest/218917231886276183.jpg",
+    "dirty-work/giselle/pinterest/451837775140575696.jpg",
+    "dirty-work/giselle/pinterest/556405728984363413.jpg",
+    "dirty-work/giselle/pinterest/17521886048449556.jpg",
+    "dirty-work/giselle/pinterest/703054191882854833.jpg",
+    "dirty-work/giselle/pinterest/576601558579970171.jpg",
+    "dirty-work/giselle/pinterest/894105332284205960.jpg",
+    "dirty-work/winter/pinterest/593490057183143032.jpg",
+    "dirty-work/winter/pinterest/373517362866552772.jpg",
+    "dirty-work/group/pinterest/738027457723054318.jpg",
+    "dirty-work/winter/pinterest/167688786128298458.jpg",
+    "dirty-work/winter/pinterest/280982464249140366.jpg",
+    "dirty-work/winter/pinterest/333055334963616995.jpg",
+    "dirty-work/ningning/pinterest/836684437062666369.jpg",
+    "dirty-work/group/pinterest/18225573489113410.jpg",
+    "dirty-work/ningning/pinterest/286471226294198833.png",
+    "dirty-work/ningning/pinterest/805581452132472776.jpg",
+    "dirty-work/group/pinterest/408279522494696664.jpg",
+    "dirty-work/ningning/pinterest/639792690851821776.jpg",
+    "dirty-work/group/pinterest/18225573489113407.jpg",
+    "dirty-work/group/pinterest/59954238840530989.jpg",
+    "dirty-work/group/pinterest/41376890330275815.jpg",
+    "dirty-work/group/pinterest/613404411788603168.jpg",
+    "dirty-work/group/pinterest/41376890330269547.jpg"
+  ],
+  "confidence": "high for the featured four, the group hero and the Dirty Worker / Dirty Code keeps: all 28 contact sheets read, every featured and keep file opened (featured five at full size, the rest downscaled to 900px long edge, enough to see watermarks, overlays and smoothing), outfits and sets cross-checked against the group images. Medium on the three dark or candid frames whose official batch I could not tie to a source (Karina mud hands 33706697207990044.jpg, Winter steel-yard close-up 167688786128298458.jpg, Ningning white-top 408279522494696664.jpg): styling and pin text say Dirty Work and nothing contradicts it. Web search only confirmed batch names and dates, not individual frames. No dupes found inside any keep list; the two stage shots with small SBS corner logos (Winter 836684437062666369.jpg, Ningning 639792690851821776.jpg) are acceptable broadcaster press photos, and I agree the first is Winter."
+}

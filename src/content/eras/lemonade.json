@@ -1,0 +1,1328 @@
+{
+ "slug": "lemonade",
+ "audited": true,
+ "images": [
+  {
+   "file": "attitude/group/pinterest/289004501113409953.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "karina",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/6c/60/51/6c6051f776248c2d16df0ea5bf3c2413.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/289004501113409953/",
+   "credit": "pinterest:celiaperpoil",
+   "width": 2043,
+   "height": 2724
+  },
+  {
+   "file": "black-mamba/group/pinterest/905434700102722733.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "karina",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/61/1e/8a/611e8a065064544abc82b9e47e78e027.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/905434700102722733/",
+   "credit": "pinterest:1xx_DN_xx0",
+   "width": 1414,
+   "height": 2121
+  },
+  {
+   "file": "attitude/group/pinterest/228205906115273001.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "karina",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/9c/37/b6/9c37b63d7a0ffa9e1c2a196284da303c.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/228205906115273001/",
+   "credit": "pinterest:jjangyas",
+   "width": 1117,
+   "height": 1035
+  },
+  {
+   "file": "black-mamba/karina/pinterest/273171533645595390.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "karina",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/01/cc/94/01cc94cc144e60a9124b28d1549deb35.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/273171533645595390/",
+   "credit": "pinterest:fherestufanz",
+   "width": 2730,
+   "height": 4096
+  },
+  {
+   "file": "lemonade/karina/pinterest/729653577172613318.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "karina"
+  },
+  {
+   "file": "lemonade/karina/pinterest/548524429637000625.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "karina"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/85357355435431566.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "giselle"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/847661961161575493.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "giselle"
+  },
+  {
+   "file": "armageddon/giselle/pinterest/33706697208142011.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "giselle",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/37/7a/a9/377aa9c90d6d089743841f4d0eb97729.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/33706697208142011/",
+   "credit": "pinterest:rip2yu",
+   "width": 1170,
+   "height": 1560
+  },
+  {
+   "file": "girls/giselle/pinterest/955255771128555747.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "giselle",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/02/2c/52/022c5212527c94cb93e9ed12f7120aa6.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/955255771128555747/",
+   "credit": "pinterest:sudaratpthr",
+   "width": 1630,
+   "height": 2037
+  },
+  {
+   "file": "attitude/group/pinterest/579627414587978822.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "giselle",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/07/3b/3a/073b3ae54dd32cee6753c6ca9adf9963.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/579627414587978822/",
+   "credit": "pinterest:ffffatalistttt",
+   "width": 6077,
+   "height": 4051
+  },
+  {
+   "file": "lemonade/giselle/pinterest/602637993939128970.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "giselle"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/649785052532820675.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "giselle"
+  },
+  {
+   "file": "lemonade/winter/pinterest/561542647313919541.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "winter"
+  },
+  {
+   "file": "lemonade/group/pinterest/478718635416875758.jpg",
+   "state": "keep",
+   "order": 1,
+   "member": "winter"
+  },
+  {
+   "file": "lemonade/winter/pinterest/665125438765772839.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "winter"
+  },
+  {
+   "file": "lemonade/winter/pinterest/310818811808199982.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "winter"
+  },
+  {
+   "file": "girls/winter/pinterest/797840890281608238.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "winter",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/4c/3f/38/4c3f3808d361ee45e0265ea50764bd24.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/797840890281608238/",
+   "credit": "pinterest:idesani_",
+   "width": 1298,
+   "height": 1114
+  },
+  {
+   "file": "girls/winter/pinterest/605593481190061940.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "winter",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/53/b9/4e/53b94ef3465494213818d993e979aacb.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/605593481190061940/",
+   "credit": "pinterest:myfavshowsrcool",
+   "width": 2043,
+   "height": 2724
+  },
+  {
+   "file": "lemonade/winter/pinterest/1019995015646321092.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "winter"
+  },
+  {
+   "file": "lemonade/group/pinterest/272890058673360198.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "ningning"
+  },
+  {
+   "file": "next-level/ningning/pinterest/930767448264267978.webp",
+   "state": "keep",
+   "order": 1,
+   "member": "ningning",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/60/96/5b/60965be2f930c66c6187f5cc1f9b49f2.webp",
+   "pageUrl": "https://www.pinterest.com/pin/930767448264267978/",
+   "credit": "pinterest:yanlovan",
+   "width": 3415,
+   "height": 5122
+  },
+  {
+   "file": "lemonade/group/pinterest/405183297749129065.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "ningning"
+  },
+  {
+   "file": "savage/ningning/pinterest/245798092159669881.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "ningning",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/ad/fb/00/adfb0015fac447bcff7fa3a200e700fd.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/245798092159669881/",
+   "credit": "pinterest:mirikallen",
+   "width": 1615,
+   "height": 2048
+  },
+  {
+   "file": "lemonade/ningning/pinterest/90635011247413007.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "ningning"
+  },
+  {
+   "file": "girls/ningning/pinterest/548735535870448464.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "ningning",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/4a/c6/6b/4ac66b5cc2324bcc255c07e343818568.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/548735535870448464/",
+   "credit": "pinterest:LeixiaRei",
+   "width": 3010,
+   "height": 4096
+  },
+  {
+   "file": "lemonade/ningning/pinterest/107101297385342248.jpg",
+   "state": "keep",
+   "order": 6,
+   "member": "ningning"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/624100460906873743.jpg",
+   "state": "keep",
+   "order": 7,
+   "member": "ningning"
+  },
+  {
+   "file": "lemonade/group/press/aespa-1.jpg",
+   "state": "keep",
+   "order": 0,
+   "member": "group"
+  },
+  {
+   "file": "lemonade/group/press/aespa-3-1.jpeg",
+   "state": "keep",
+   "order": 1,
+   "member": "group"
+  },
+  {
+   "file": "lemonade/group/pinterest/12314598978780972.jpg",
+   "state": "keep",
+   "order": 2,
+   "member": "group"
+  },
+  {
+   "file": "lemonade/group/pinterest/185492078403262177.jpg",
+   "state": "keep",
+   "order": 3,
+   "member": "group"
+  },
+  {
+   "file": "attitude/group/pinterest/76561262411924363.jpg",
+   "state": "keep",
+   "order": 4,
+   "member": "group",
+   "source": "pinterest",
+   "sourceUrl": "https://i.pinimg.com/originals/27/b0/70/27b070b50ee5c8e609050b2b3e3e95e9.jpg",
+   "pageUrl": "https://www.pinterest.com/pin/76561262411924363/",
+   "credit": "pinterest:whatevermali",
+   "width": 1421,
+   "height": 1421
+  },
+  {
+   "file": "lemonade/group/press/aespa_d45c7d.jpg",
+   "state": "keep",
+   "order": 5,
+   "member": "group"
+  },
+  {
+   "file": "lemonade/karina/commons/200729929.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "lemonade/winter/commons/195535207.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "lemonade/winter/commons/195535238.png",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "lemonade/karina/pinterest/210613720071558595.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1046312925948192484.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "lemonade/karina/pinterest/163748136448690674.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/180777372539485891.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/karina/pinterest/339740365651422470.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/476889048065484270.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1107181889663065361.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/winter/pinterest/597923288059745018.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1000995454669908228.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/winter/pinterest/111253053293684336.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/winter/pinterest/417990409178540658.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/52917364367534358.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/709035535120104278.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/313422455341057279.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/994240055240352118.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/karina/pinterest/515451119874970255.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/875316877597270224.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1111404014323080263.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/winter/pinterest/69524387998289439.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/winter/pinterest/790452172145564095.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/286471226294089497.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/621919029836444456.jpg",
+   "state": "reject",
+   "reason": "wrong-era"
+  },
+  {
+   "file": "lemonade/karina/pinterest/445786063140601226.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/karina/pinterest/783767141448795423.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1095641415628015506.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/karina/pinterest/578571883433505896.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/karina/pinterest/143693044357990149.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/karina/pinterest/918030705325140339.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/karina/pinterest/918030705325140354.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/karina/pinterest/639440847140633450.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/22095854417222986.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/98657048085352085.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/1017039528369876848.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/294563631905918765.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/1017039528369876620.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/183873597282692601.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/145874475427420740.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/408279522497942663.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/918030705324409748.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/299419075251883771.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/918030705325140383.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/408279522497942788.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/476889048068442346.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/408279522497942686.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/189362359327544786.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/918030705325140425.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/918030705325176207.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/918030705325140421.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/548735535871122021.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/189362359327544727.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/408279522497942677.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/918030705325176700.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/272890058673360197.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/408279522497942656.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/918030705325193617.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/918030705325140489.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/group/pinterest/929993391884210534.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/group/pinterest/918030705325140478.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/97038566967721496.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1134133118699759491.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/winter/pinterest/996914067535640226.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/408279522497541889.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/408279522497568603.jpg",
+   "state": "reject",
+   "reason": "watermark"
+  },
+  {
+   "file": "lemonade/karina/pinterest/825777281731990798.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/602637993939128939.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/825777281731990775.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/310185493112129162.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/361836151334939623.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/1104437508654520492.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/40884309114912297.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/76631631199041072.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/825777281731332196.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/958774208189983010.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/534802524526012996.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/winter/pinterest/865113409690227880.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1044483338601546760.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/450430400255683422.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/310185493112129156.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/63613413482115425.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/726275877462150378.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/434667801561655672.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/865113409690227887.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/604537950028009131.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/818177457359798024.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/917608492854964933.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/314407617759505340.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/33214116019097121.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/245516617182371391.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/311733605483540518.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/345229127709836935.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/20547742048403919.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/277112183317380106.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/888405464019566338.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/874261346442423425.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/winter/pinterest/780319072989994479.png",
+   "state": "reject",
+   "reason": "fanart"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1121677850975061094.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/975381231871120429.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1148629079995041550.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/karina/pinterest/3025924747248133.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/507147608062297990.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/3025924747228541.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/8444318048159178.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/317151998788986102.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/winter/pinterest/883831495647294827.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/winter/pinterest/477170523043188920.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/82050024458425412.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/3025924747248139.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/66991113213035383.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/927671223265996486.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/93942342227154398.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/3025924747228529.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/3025924747239980.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1061442205946743076.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/372884044188512955.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/karina/pinterest/579627414588189501.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/1045257394790157948.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/15833036185458747.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/13510867628860865.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/59039445112172833.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/4596345724234423680.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/610378555812977264.png",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/295548794325533553.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/62698619808767882.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/584342120444164653.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/583145851799464205.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/1047931407066106283.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/914230793141106341.jpg",
+   "state": "reject",
+   "reason": "merch"
+  },
+  {
+   "file": "lemonade/group/pinterest/299841287713705542.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "lemonade/group/pinterest/1030972539718843855.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "lemonade/group/pinterest/490048003228571835.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "lemonade/group/pinterest/1107111520931786966.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "lemonade/group/pinterest/393150242493242019.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "lemonade/group/pinterest/758504762287052209.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "lemonade/group/pinterest/1087056428838928196.jpg",
+   "state": "reject",
+   "reason": "weak-group"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/161848180356858308.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/648588783883435908.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/744993963403929847.jpg",
+   "state": "reject",
+   "reason": "off-era-shoot"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1094304409480256301.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/karina/pinterest/387731849199554832.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1140536674424246451.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/karina/pinterest/578712620917784483.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/karina/pinterest/155092780916420014.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/410531322308402558.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1130473943994436300.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/410531322308402560.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/410531322308520606.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1132936850038869943.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/karina/pinterest/331507222597080748.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/karina/pinterest/39828777964184742.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/karina/pinterest/687361961931680314.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/karina/pinterest/340866265571616707.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/476889048068328567.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/469359592441017757.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/317151998788482332.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/774478467214999446.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/610378555811396830.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/581879214401215949.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/904379168940203844.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/821625525814210642.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/127297126964920639.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/272890058673360203.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/603271312647987262.png",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/giselle/pinterest/665758757463315491.png",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/578220039704006491.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/935622891354787992.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/677721443976415312.png",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/72761350251524808.png",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/636766834859877452.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/312507661668055351.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/237142736625773531.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/581879214401216290.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/41376890330380467.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/902760687835266078.png",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/259871840994631602.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/402298179245839360.png",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/winter/pinterest/366339750965967196.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/180777372539485947.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/612841461840849981.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/627196685650029910.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/314407617759498636.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/340866265571711089.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1092967403342091399.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/349943833570891746.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/599963981654848300.webp",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/765682374195427545.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/585679126603164454.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/582160689390339589.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/636766834859878245.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/695876579970196874.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/18225573489113402.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/289004501113409955.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/441915782209717393.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/456200637281460907.jpg",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/650840583698287696.png",
+   "state": "reject",
+   "reason": "dupe"
+  },
+  {
+   "file": "lemonade/group/pinterest/189362359327544745.jpg",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/739786676335519666.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1095641415625075313.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1095641415625072304.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/group/pinterest/1095641415625075363.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1095641415625072298.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/1095641415625072278.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/130182245479265383.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/karina/pinterest/1095641415625075295.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/winter/pinterest/1095641415624998480.png",
+   "state": "reject",
+   "reason": "edit"
+  },
+  {
+   "file": "lemonade/ningning/pinterest/126874914497954967.jpg",
+   "state": "reject",
+   "reason": "low-quality"
+  }
+ ]
+}

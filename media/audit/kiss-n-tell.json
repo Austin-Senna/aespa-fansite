@@ -1,0 +1,1493 @@
+{
+ "slug": "kiss-n-tell",
+ "signatures": "Four looks. (1) Salon concept photos and jacket, soft-focus pastel: Karina black hair with clip, striped 'Divinely Protected' tank and blue tulle; Winter blue wig, pink striped blouse and pearls; Giselle brown hair, white slip, fur and pink tights or pink beanie; Ningning pink hair, purple one-shoulder top. (2) White or galaxy giant-CD set in pink satin and metallics, all with black hair. (3) MV teaser 1: flash photos on a red fireworks wall, Karina blue tee, Winter curly blonde with yellow tank, Giselle pink sequin halter, Ningning white 'KNT' tank. (4) MV teaser 2: night carousel, white tanks, sequin minis and tinsel hair.",
+ "featured": {
+  "karina": "kiss-n-tell/karina/press/karina.webp",
+  "giselle": "kiss-n-tell/giselle/press/giselle.webp",
+  "winter": "kiss-n-tell/group/pinterest/365002744825484063.jpg",
+  "ningning": "kiss-n-tell/ningning/press/ningning.webp",
+  "group": "kiss-n-tell/group/press/02.webp"
+ },
+ "featuredMatched": true,
+ "featuredNote": "The four portraits are the official salon set: same red chair, same \"Shhh\" hair dryer, same wall, light and 3:4 crop. Karina, Giselle and Ningning are the official Japan site files at 1500x2000; Winter is the same official frame from the pool at 3069x4091, with matching colour. The hero is the official 4500x3000 finger-to-lips group photo from the same salon shoot, with no lettering.",
+ "keep": {
+  "karina": [
+   "kiss-n-tell/karina/press/karina.webp",
+   "kiss-n-tell/group/pinterest/253186810296692043.jpg",
+   "kiss-n-tell/karina/pinterest/595952963234273644.jpg",
+   "kiss-n-tell/karina/pinterest/758434393543585104.jpg",
+   "forever/karina/pinterest/580260733293296888.jpg",
+   "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
+   "kiss-n-tell/karina/pinterest/559431584987425460.jpg"
+  ],
+  "giselle": [
+   "kiss-n-tell/giselle/press/giselle.webp",
+   "kiss-n-tell/giselle/pinterest/343258802875550248.jpg",
+   "kiss-n-tell/giselle/pinterest/700661654577953643.jpg",
+   "forever/giselle/pinterest/1145673592734264049.jpg",
+   "kiss-n-tell/group/pinterest/680043612529850673.jpg",
+   "kiss-n-tell/giselle/pinterest/371476669290300599.jpg"
+  ],
+  "winter": [
+   "kiss-n-tell/group/pinterest/365002744825484063.jpg",
+   "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
+   "kiss-n-tell/group/pinterest/484629609926889492.jpg",
+   "kiss-n-tell/winter/pinterest/1123648175808224845.jpg",
+   "kiss-n-tell/winter/pinterest/1059260774915187500.jpg"
+  ],
+  "ningning": [
+   "kiss-n-tell/ningning/press/ningning.webp",
+   "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg",
+   "kiss-n-tell/ningning/pinterest/476889048068448882.jpg",
+   "kiss-n-tell/giselle/pinterest/368098969567167064.jpg",
+   "kiss-n-tell/ningning/pinterest/722053752811179787.jpg",
+   "kiss-n-tell/ningning/pinterest/510525307782711893.jpg",
+   "kiss-n-tell/ningning/pinterest/367395282123964726.jpg"
+  ],
+  "group": [
+   "kiss-n-tell/group/press/02.webp",
+   "kiss-n-tell/group/press/5dd0b6f013d283b6bd35f3e9f0da3f9f.jpg",
+   "attitude/group/pinterest/240168592623627658.jpg",
+   "armageddon/group/pinterest/1109081845767455896.jpg",
+   "kiss-n-tell/group/pinterest/1030620696037256963.jpg",
+   "kiss-n-tell/group/pinterest/615867317840085267.jpg"
+  ]
+ },
+ "reject": [
+  {
+   "file": "kiss-n-tell/karina/commons/198280334.jpg",
+   "reason": "off-era-shoot",
+   "note": "Prada store event, Singapore, Aug 2026"
+  },
+  {
+   "file": "kiss-n-tell/karina/commons/198280111.jpg",
+   "reason": "off-era-shoot",
+   "note": "Prada store event, Singapore, Aug 2026"
+  },
+  {
+   "file": "kiss-n-tell/karina/commons/198280108.jpg",
+   "reason": "off-era-shoot",
+   "note": "Prada store event, Singapore, Aug 2026"
+  },
+  {
+   "file": "kiss-n-tell/karina/commons/198280109.jpg",
+   "reason": "off-era-shoot",
+   "note": "Prada store event, Singapore, Aug 2026"
+  },
+  {
+   "file": "kiss-n-tell/karina/commons/200729928.jpg",
+   "reason": "off-era-shoot",
+   "note": "Incheon airport departure, Aug 2026"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/848787861066552170.png",
+   "reason": "edit",
+   "note": "fan-made poster or collage"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/902338475408443241.png",
+   "reason": "edit",
+   "note": "fan-made poster or collage"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/612982199330141984.png",
+   "reason": "edit",
+   "note": "fan-made poster or collage"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/712905816061404280.jpg",
+   "reason": "edit",
+   "note": "fan-made poster or collage"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/621989398563895464.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo; pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/382806037106709980.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo; pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/644014815501743869.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo; pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/244883298483309865.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo; pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/590956782398892639.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/649081365092154099.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/180003317661843069.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/353251164547366410.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/180003317661843108.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/60235713762413617.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/672514156903260439.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/88805423898814188.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/585045807888999467.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/725783296251684014.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/594615957098435656.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or other concert stage; styling does not match this release"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/248894316902388116.jpg",
+   "reason": "off-era-shoot",
+   "note": "TMElive appearance, 22 Aug 2026"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/639792690859494003.jpg",
+   "reason": "off-era-shoot",
+   "note": "TMElive appearance, 22 Aug 2026"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/794533559308225599.jpg",
+   "reason": "off-era-shoot",
+   "note": "Waterbom festival, 25 Jul 2026"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/353180795803275246.jpg",
+   "reason": "off-era-shoot",
+   "note": "Music Core special MC, 7 Jun 2026, before the teasers"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/392165080075189662.jpg",
+   "reason": "off-era-shoot",
+   "note": "stage or event photo in gingham top; not a release image"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/143693044357990157.jpg",
+   "reason": "off-era-shoot",
+   "note": "stage or event photo in gingham top; not a release image"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/180003317661872130.jpg",
+   "reason": "off-era-shoot",
+   "note": "stage or event photo in gingham top; not a release image"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/589549407519814923.jpg",
+   "reason": "dupe",
+   "note": "crop of the same lollipop photo as 180777372539485956"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/375980268916386044.jpg",
+   "reason": "dupe",
+   "note": "same shot as 127930445663646124"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/272890058673360192.jpg",
+   "reason": "dupe",
+   "note": "same shot as 127930445663646124"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/847802698651784742.jpg",
+   "reason": "dupe",
+   "note": "crop of 621778292357479401"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/445786063140601236.jpg",
+   "reason": "dupe",
+   "note": "crop of 641833384443170774"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/127930445663646121.jpg",
+   "reason": "dupe",
+   "note": "crop of 125045327152323128"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/294563631906075275.jpg",
+   "reason": "dupe",
+   "note": "crops of 602849100170150505"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/639792690859219871.jpg",
+   "reason": "dupe",
+   "note": "crops of 602849100170150505"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/559431584987394553.png",
+   "reason": "dupe",
+   "note": "crop of 758434393543585104"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/748793875590711255.jpg",
+   "reason": "dupe",
+   "note": "same whisper close-up as 912401205781651034"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/127930445663646127.jpg",
+   "reason": "dupe",
+   "note": "same whisper close-up as 912401205781651034"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/272890058673360191.jpg",
+   "reason": "low-quality",
+   "note": "cut out of a group photo, other members sliced at the edge"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/127930445663646122.jpg",
+   "reason": "low-quality",
+   "note": "cut out of a group photo, other members sliced at the edge"
+  },
+  {
+   "file": "kiss-n-tell/karina/pinterest/127930445663646126.jpg",
+   "reason": "low-quality",
+   "note": "cut out of a group photo, other members sliced at the edge"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/582864376820506721.jpg",
+   "reason": "low-quality",
+   "note": "nail close-up, no face"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/5559199538659132.jpg",
+   "reason": "low-quality",
+   "note": "nail close-up, no face"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/660410732904435753.jpg",
+   "reason": "low-quality",
+   "note": "nail close-up, no face"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/555772410289481363.jpg",
+   "reason": "low-quality",
+   "note": "nail close-up, no face"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/186688347051835982.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/161637074237009657.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/593208582212752379.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/59954238841678450.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/708965166387975836.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/867294840768596162.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/32228953579366878.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/32228953579227978.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/122863896089952595.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/370632244358497266.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/483011128809019812.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/1069745717775827462.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or sticker edit"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/934989572661785290.jpg",
+   "reason": "watermark",
+   "note": "trading card scan with fan account handle burned in"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/883831495648514607.jpg",
+   "reason": "watermark",
+   "note": "trading card scan with fan account handle burned in"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/883831495648514631.jpg",
+   "reason": "watermark",
+   "note": "trading card scan with fan account handle burned in"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/883831495648514538.jpg",
+   "reason": "watermark",
+   "note": "trading card scan with fan account handle burned in"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/85357355435333479.jpg",
+   "reason": "dupe",
+   "note": "same shot as 371476669290300599"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/627548529373281917.jpg",
+   "reason": "dupe",
+   "note": "same shot as 371476669290300599"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/597923288079038789.jpg",
+   "reason": "dupe",
+   "note": "same shot as 371476669290300599"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/180777372539414937.png",
+   "reason": "dupe",
+   "note": "heavily retouched version of 680043612529850673"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/171840542029276775.jpg",
+   "reason": "dupe",
+   "note": "near-identical frame to 747667975686476746"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/325596248086882884.jpg",
+   "reason": "dupe",
+   "note": "crop of 613685886771029365"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/671458625741407824.jpg",
+   "reason": "dupe",
+   "note": "same shot as 1123648175808215094"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/85357355435333486.jpg",
+   "reason": "dupe",
+   "note": "same shot as 1123648175808215094"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/489766528250447793.jpg",
+   "reason": "dupe",
+   "note": "crop of 534521049548818337"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/408279522498099280.png",
+   "reason": "dupe",
+   "note": "same photocard as 819795938466960166"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/920915823806600179.png",
+   "reason": "wrong-era",
+   "note": "pinned Jun 2024; pink denim shoot from an earlier release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/691584086571223395.jpg",
+   "reason": "wrong-era",
+   "note": "2026 Season Greetings, says so in the title"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/171629435796440743.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/1087619378792795379.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/290482244739053639.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/597219600631171263.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/594334482120610822.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/597923288072647326.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/345299496447291097.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/930767448264750872.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/1144618061567793224.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/604749056251296335.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/1150529036086438058.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/476889048068801903.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/219339444348538876.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/827677237815681776.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/918171442804086816.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/595530750774229336.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/682365781089563131.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/5418462047928870.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/744993963405859787.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/1144618061591855188.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage, not this release"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/180003317661880217.jpg",
+   "reason": "off-era-shoot",
+   "note": "Japan fanmeeting, 19-20 Jul 2026"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/1093108140835475914.jpg",
+   "reason": "low-quality",
+   "note": "cut out of a group photo, other members sliced at the edge"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/52072939437855551.jpg",
+   "reason": "low-quality",
+   "note": "cut out of a group photo, other members sliced at the edge"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/294563631905994308.jpg",
+   "reason": "low-quality",
+   "note": "cut out of the album cover, lettering or artwork across the subject"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/32228953579227172.jpg",
+   "reason": "low-quality",
+   "note": "cut out of the album cover, lettering or artwork across the subject"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/59743132554890169.jpg",
+   "reason": "dupe",
+   "note": "Winter, not Giselle; smaller, orange-tinted scan of the same photocard as 249949848065028251"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/491455378110889186.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/194077065189304896.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/125045327152323132.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/910993830896304521.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/620089442492875605.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/977844137866435137.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/895512707182248471.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1148699448737127470.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/12877548933542470.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1117314988835027148.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/879679739737692144.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/472455817182109121.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/425168021097582280.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/180777372539414600.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1040190845223596208.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage, recolour or illustration-style edit"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1083749098181305745.jpg",
+   "reason": "edit",
+   "note": "text overlay across the shirt"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/880453795924270397.jpg",
+   "reason": "watermark",
+   "note": "4K-POP upscale watermark; same shot as 1059260774915187500"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/249949848065071402.jpg",
+   "reason": "watermark",
+   "note": "CHERISH fan account watermark"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/392024342579021540.jpg",
+   "reason": "wrong-era",
+   "note": "older or other-release stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/180003317660468847.jpg",
+   "reason": "wrong-era",
+   "note": "older or other-release stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/143974519332705547.jpg",
+   "reason": "wrong-era",
+   "note": "older or other-release stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/434667801561363501.jpg",
+   "reason": "wrong-era",
+   "note": "older or other-release stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1065453224406648886.jpg",
+   "reason": "wrong-era",
+   "note": "older or other-release stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/893612751126967855.jpg",
+   "reason": "wrong-era",
+   "note": "older or other-release stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/639792690850601611.jpg",
+   "reason": "wrong-era",
+   "note": "older or other-release stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/920915823807290163.png",
+   "reason": "wrong-era",
+   "note": "pinned Jul 2024; pink phone shoot from an earlier Japanese release"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/860820916321679130.jpg",
+   "reason": "wrong-era",
+   "note": "yellow fur music-show stage; styling matches nothing in this release"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/396809417192754758.jpg",
+   "reason": "wrong-era",
+   "note": "yellow fur music-show stage; styling matches nothing in this release"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/651614639881618667.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/675751119135587202.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1150529036085638651.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/790874384612084742.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/877990889876859871.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/799600108893156936.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/590956782398105261.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/649081365092205685.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/639792690859493932.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/639792690859493918.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour, TMElive or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/49469295905479032.jpg",
+   "reason": "off-era-shoot",
+   "note": "fanmeeting or concert stage with fansite watermark"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/392024342587905803.jpg",
+   "reason": "off-era-shoot",
+   "note": "fanmeeting or concert stage with fansite watermark"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/604537950028713507.jpg",
+   "reason": "off-era-shoot",
+   "note": "fanmeeting or concert stage with fansite watermark"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/488007309644599525.jpg",
+   "reason": "dupe",
+   "note": "crop of 1048142513302074072"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/180777372539485451.jpg",
+   "reason": "dupe",
+   "note": "crop of 535013630809015641"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1094304409483676352.jpg",
+   "reason": "dupe",
+   "note": "crop of 535013630809015641"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/338192253293338438.jpg",
+   "reason": "dupe",
+   "note": "crop of 365002744825484063"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/362891682498776146.jpg",
+   "reason": "dupe",
+   "note": "crop of 365002744825484063"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/664914332534317283.jpg",
+   "reason": "dupe",
+   "note": "crop of 670684569557283376"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/113434484359308663.jpg",
+   "reason": "dupe",
+   "note": "crop of 12877548933542472"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/664914332534317302.jpg",
+   "reason": "dupe",
+   "note": "crop of 110901209571427896"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/129971139242504500.jpg",
+   "reason": "dupe",
+   "note": "crop of 110901209571427896"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/594615957098003702.jpg",
+   "reason": "dupe",
+   "note": "same shoot moment as 1123648175808224845"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/466615211414680187.jpg",
+   "reason": "dupe",
+   "note": "crop of 125045327152323123"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/422282902584859598.jpg",
+   "reason": "dupe",
+   "note": "same dango shot as 827536500333362005"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/287667494945269547.jpg",
+   "reason": "dupe",
+   "note": "same dango shot as 827536500333362005"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1134133118701070585.jpg",
+   "reason": "dupe",
+   "note": "same dango shot as 827536500333362005"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1134133118700688577.jpg",
+   "reason": "dupe",
+   "note": "same shot as 332703491248577406"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/272890058673360165.jpg",
+   "reason": "dupe",
+   "note": "crop of 299419075251891291"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/180003317661778211.jpg",
+   "reason": "dupe",
+   "note": "crop of 34269647163465712"
+  },
+  {
+   "file": "kiss-n-tell/winter/pinterest/1109081845765240210.jpg",
+   "reason": "low-quality",
+   "note": "soft, badly framed behind-the-scenes frame"
+  },
+  {
+   "file": "kiss-n-tell/ningning/commons/198409989.jpg",
+   "reason": "off-era-shoot",
+   "note": "Gucci photocall, 29 Jul 2026"
+  },
+  {
+   "file": "kiss-n-tell/ningning/commons/198409990.png",
+   "reason": "off-era-shoot",
+   "note": "Gucci photocall, 29 Jul 2026"
+  },
+  {
+   "file": "kiss-n-tell/ningning/commons/198409988.jpg",
+   "reason": "off-era-shoot",
+   "note": "Gucci photocall, 29 Jul 2026"
+  },
+  {
+   "file": "kiss-n-tell/ningning/commons/198409994.png",
+   "reason": "off-era-shoot",
+   "note": "Gucci photocall, 29 Jul 2026"
+  },
+  {
+   "file": "kiss-n-tell/ningning/commons/198409995.jpg",
+   "reason": "off-era-shoot",
+   "note": "Gucci photocall, 29 Jul 2026"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/630152172907280090.jpg",
+   "reason": "low-quality",
+   "note": "nail close-up, no face"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/1018587640745756854.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/939070959833760013.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/501869952249206791.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/989947561894428102.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/1027383733774660153.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/594264113376098812.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/926826798341494174.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/358036239153475253.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/1086071266415432944.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/853432198189458342.png",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/224898575138453433.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/573012752610692652.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, collage or edit"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/605241637469664888.jpg",
+   "reason": "merch",
+   "note": "photo of a printed poster"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/982840318715486716.jpg",
+   "reason": "edit",
+   "note": "video screenshot with subtitle"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/333547916174512815.jpg",
+   "reason": "wrong-era",
+   "note": "lime hair in a hazard-sign set; not any look from this release"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/592364157282624547.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/597923288065232261.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/649925790003639987.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/118078821476240277.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/461548661826926634.jpg",
+   "reason": "wrong-era",
+   "note": "older stage photo pinned before this release was teased"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/799600108893386614.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/392024342587900252.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/180003317661794351.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/248894316902339518.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/392165080075042425.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/180003317661843021.jpg",
+   "reason": "off-era-shoot",
+   "note": "tour or concert stage"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/294563631905988153.jpg",
+   "reason": "dupe",
+   "note": "crop of 367395282123964726"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/775533998380153995.jpg",
+   "reason": "dupe",
+   "note": "crop of 367395282123964726"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/513340057556008268.jpg",
+   "reason": "dupe",
+   "note": "same close-up as 808255464421153267"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/420242209003493148.jpg",
+   "reason": "dupe",
+   "note": "same close-up as 808255464421153267"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/1091208184872677049.jpg",
+   "reason": "dupe",
+   "note": "same close-up as 808255464421153267"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/261842165833211433.jpg",
+   "reason": "dupe",
+   "note": "same shot as 476889048068448882, lower resolution"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/913034524510769746.jpg",
+   "reason": "dupe",
+   "note": "same shot as 722053752811179787"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/849139704789703489.jpg",
+   "reason": "dupe",
+   "note": "same shot as 722053752811179787"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/755267800057758771.jpg",
+   "reason": "dupe",
+   "note": "same shot as 597219600632321853"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/588775351331738096.jpg",
+   "reason": "dupe",
+   "note": "crop of 1020628334321468922"
+  },
+  {
+   "file": "kiss-n-tell/ningning/pinterest/559431584987431865.jpg",
+   "reason": "dupe",
+   "note": "crop of 559431584987425440"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/178032991517636583.jpg",
+   "reason": "edit",
+   "note": "two teaser photos stacked into one image"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/441282463513903333.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/21110692000934197.png",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/95068242131327266.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/904871750161509865.png",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/748371663124557742.png",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/1139481143250790080.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/5559199538659137.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/923941679834788213.png",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/1149966086141012552.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/592716001006185769.png",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/653936808441569358.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/214484000999836981.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/895301600944263451.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/1026117096416208961.png",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/585116176633594889.jpg",
+   "reason": "edit",
+   "note": "fan-made poster, wallpaper or collage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/619245017572631326.png",
+   "reason": "edit",
+   "note": "white padding above and below the photo"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/967992513681736293.jpg",
+   "reason": "edit",
+   "note": "second photo inset in the corner"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/4602186341502993280.png",
+   "reason": "edit",
+   "note": "logo graphic, no members"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/1091208184872675274.png",
+   "reason": "edit",
+   "note": "logo graphic, no members"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/578290408449531121.jpg",
+   "reason": "edit",
+   "note": "logo graphic, no members"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/513058582571269472.jpg",
+   "reason": "merch",
+   "note": "back cover or poster art with tracklist, members tiny at the top"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/579838520827654884.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/41165784091403980.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/5559199538659127.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/2111131073977001.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/497718196353083416.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/127930445663719496.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/792000284517365118.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/260645897182154037.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/992621574143400655.jpg",
+   "reason": "weak-group",
+   "note": "lip and nail close-ups, no faces"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/2111131073977003.jpg",
+   "reason": "dupe",
+   "note": "darker recoloured copy of the jacket 240168592623600318"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/32228953579230621.jpg",
+   "reason": "dupe",
+   "note": "tall wallpaper crop of the cover 240168592623600319"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/967570301218252213.jpg",
+   "reason": "dupe",
+   "note": "tighter smoothed crop of 1111615120557124870"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/580331102029911064.jpg",
+   "reason": "weak-group",
+   "note": "only two members"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/597430706863720008.jpg",
+   "reason": "weak-group",
+   "note": "only two members"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/1019783909396631029.jpg",
+   "reason": "weak-group",
+   "note": "music video frame with members cut off"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/915919642990068652.jpg",
+   "reason": "weak-group",
+   "note": "music video frame with members cut off"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/146930006589420607.jpg",
+   "reason": "weak-group",
+   "note": "dark music video frame, faces tiny"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/1019783909396631545.jpg",
+   "reason": "weak-group",
+   "note": "dark music video frame, faces tiny"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/1019783909396631551.jpg",
+   "reason": "weak-group",
+   "note": "dark music video frame, faces tiny"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/795729827957555155.jpg",
+   "reason": "watermark",
+   "note": "rednote ID watermark"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/20125529581724513.jpg",
+   "reason": "low-quality",
+   "note": "photocard scan sharpened until the faces look artificial"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/819795938466960198.jpg",
+   "reason": "low-quality",
+   "note": "photocard scan turned on its side"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/298715387808283377.jpg",
+   "reason": "low-quality",
+   "note": "photocard scan turned on its side"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/8444318048159303.jpg",
+   "reason": "off-era-shoot",
+   "note": "two members on tour stage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/587790188913289993.jpg",
+   "reason": "off-era-shoot",
+   "note": "two members on tour stage"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/639792690859072053.jpg",
+   "reason": "off-era-shoot",
+   "note": "Karina at the Japan fanmeeting, 18 Jul 2026"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/597923288072647174.jpg",
+   "reason": "wrong-era",
+   "note": "stage photo from another release"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/999376973627048039.jpg",
+   "reason": "wrong-era",
+   "note": "stage photo from another release"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/796011302933979642.jpg",
+   "reason": "wrong-era",
+   "note": "stage photo from another release"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/1066579124275388112.png",
+   "reason": "fanart",
+   "note": "not aespa; looks like an AI-generated stage image, no member or release named"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/901916262896040226.png",
+   "reason": "fanart",
+   "note": "not aespa; titled AKI, looks like an AI-generated stage image"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/443393525850657060.jpg",
+   "reason": "edit",
+   "note": "fan wallpaper crop of Winter's starry CD photo, '@aespawallpapers' mark near the bottom"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/559431584987425440.jpg",
+   "reason": "edit",
+   "note": "560x1200 fan wallpaper crop of Ningning with the 'aespawallpapers' mark by the shoes"
+  },
+  {
+   "file": "kiss-n-tell/group/pinterest/585186545377000158.png",
+   "reason": "edit",
+   "note": "re-rendered copy of the lollipop teaser: added hairs, sharpened lashes, moved freckles and stray hairs compared with the official frame"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/835347430929988208.jpg",
+   "reason": "low-quality",
+   "note": "1080x718 screenshot with a black line on the bottom edge; the clean 4500x3000 official file is in wanted"
+  },
+  {
+   "file": "kiss-n-tell/giselle/pinterest/819795938466960166.jpg",
+   "reason": "edit",
+   "note": "file metadata declares a composite made with generative AI; car selfie, not a release image"
+  }
+ ],
+ "currentSiteProblems": [
+  "Members row is mismatched: Karina is a tight fireworks close-up, Giselle and Ningning are carousel photos, Winter is a salon photo hugging a mannequin head.",
+  "Hero is two teaser photos stacked into one image (178032991517636583).",
+  "Karina's gallery opens with four Prada store photos and an airport photo; Ningning's opens with five Gucci photocall photos.",
+  "Fan-made posters and collages are live for every member (e.g. karina 848787861066552170, giselle 161637074237009657, winter 910993830896304521, ningning 1018587640745756854, group 1139481143250790080).",
+  "Tour stage photos are mixed in for all four, and an older stage photo of Winter (143974519332705547).",
+  "Ningning with lime hair (333547916174512815) is from a different shoot.",
+  "Group gallery contains nail close-ups and many solo photos, and few real group pictures."
+ ],
+ "confidence": "high for era, the featured set, the hero and the wanted files, all opened at full size; high that the salon looks are official, since the official Japan site carries them; medium that 585186545377000158 is a re-render, which rests on visual comparison; medium that the daytime park photo of Ningning is an official release image rather than a behind-the-scenes post",
+ "wanted": [],
+ "resolution": [
+  {
+   "point": "Featured four: is the fireworks set the best matched set?",
+   "raisedBy": "both",
+   "decision": "Kept it as the pool choice; listed a better official set in wanted.",
+   "why": "Side by side the four read as one shoot. The official Japan site has a per-member set with identical chair, dryer and crop; only Karina and Winter of that set are in the manifest."
+  },
+  {
+   "point": "Group hero is the lettered jacket",
+   "raisedBy": "both",
+   "decision": "Hero is now 366339750965798502; jacket kept last in keep.group.",
+   "why": "The jacket has the title across its lower third. 366339750965798502 has four readable faces and no lettering."
+  },
+  {
+   "point": "Which text-free salon photo: 366339750965798502 (fable) or 615867317840085267 (sonnet)",
+   "raisedBy": "both",
+   "decision": "366339750965798502 as hero, 615867317840085267 second in keep.group.",
+   "why": "615867317840085267 is larger (2048x1366) and official, but the faces are only about 5% of the width and it carries star stickers. The other has much larger faces, though lower resolution."
+  },
+  {
+   "point": "585186545377000158.png is a re-render",
+   "raisedBy": "sonnet",
+   "decision": "Rejected as edit.",
+   "why": "Compared at the same scale with the official frame (top half of 398498267051092053): extra stray hairs, sharper lashes and different freckles. The size, 1536x1024, is a common image-generator output. No metadata proves it."
+  },
+  {
+   "point": "1111615120557124870 is soft and should go",
+   "raisedBy": "fable",
+   "decision": "Kept, fifth.",
+   "why": "It is soft, but faces are clear at full size, and with the lollipop image rejected it is the only night-carousel group photo in the manifest."
+  },
+  {
+   "point": "835347430929988208 has a black line and repeats the jacket frame",
+   "raisedBy": "fable",
+   "decision": "Removed and rejected as low-quality.",
+   "why": "The line is there and the file is 1080x718. The clean official original is in wanted."
+  },
+  {
+   "point": "Winter: four salon photos, no giant-CD photo",
+   "raisedBy": "fable",
+   "decision": "Dropped 670684569557283376 (left unlisted), added 1123648175808224845.",
+   "why": "The other three members each have a CD photo. The added file has a thin dark line on the top and right edges, hardly visible against the dark set."
+  },
+  {
+   "point": "Karina: 449445237838072817 duplicates 125045327152323128",
+   "raisedBy": "fable",
+   "decision": "Kept both.",
+   "why": "Same chair and dryer but a different pose and crop: hands on the dryer against holding a dessert. The first belongs to the official portrait set."
+  },
+  {
+   "point": "Ningning: 287667494945209521 is a square fan crop",
+   "raisedBy": "fable",
+   "decision": "Dropped, left unlisted; added group/569283209172260062.",
+   "why": "The comb and a hand are cut at the edge. The replacement is a full 2427x3181 frame, titled Ningning, in a daytime park setting the gallery lacked."
+  },
+  {
+   "point": "Era-correct solo photos rejected as wrong-member",
+   "raisedBy": "fable",
+   "decision": "Removed 22 from reject; one is now in keep.ningning, the rest are unlisted.",
+   "why": "They are misfiled, not wrong. Two others stay rejected with a new reason because they carry a fan wallpaper account mark. The Winter photocard in the Giselle folder stays rejected as a duplicate, and the two non-aespa images as fan art."
+  }
+ ],
+ "resolved": true,
+ "crossEra": [
+  "forever/karina/pinterest/580260733293296888.jpg",
+  "forever/giselle/pinterest/1145673592734264049.jpg",
+  "attitude/group/pinterest/240168592623627658.jpg",
+  "armageddon/group/pinterest/1109081845767455896.jpg"
+ ],
+ "standee": {
+  "karina": "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
+  "giselle": "kiss-n-tell/giselle/press/kiss-n-tell-mv-teaser-image-1-giselle-fireworks-full.jpg",
+  "winter": "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
+  "ningning": "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg"
+ },
+ "standeeNote": "All four are the full-length photos from the official 'KISS N TELL' MV Teaser Image 1 set (22 July 2026), standing on the fireworks wall, each the 2736x3648 file with feet and head whole and nothing clipped. Karina: same photo as before, now the larger-quality original; hand on her hip, eyes on the lens. Giselle: same photo as before, now the full uncropped original; hands on her waist, eyes slightly to one side. Winter: the missing match, replacing the white giant-CD photo; blonde curls, yellow tank and red heels, both arms raised with hands and elbows inside the frame. Ningning: same photo as before, now the full-size original instead of the 1536x2048 pin filed under forever; body at an angle, eyes on the lens.",
+ "folded": true,
+ "similarityChecked": true,
+ "similarityNote": "One photo left the Karina list, two left the Giselle list, two left the Winter list and one left the Ningning list (repeat frames of the same outfit at a similar distance); none left the group list. The Karina and Winter lists were reordered so the same outfit or backdrop does not sit side by side.",
+ "wantedStandee": [
+  {
+   "member": "karina",
+   "file": "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
+   "url": "https://i.redd.it/1imhzemcnleh1.jpg",
+   "page": "https://www.aespaclub.com/41358/",
+   "what": "Official MV Teaser Image 1, full-length on the fireworks wall: blue off-shoulder top and white shorts, hand on hip. 2736x3648."
+  },
+  {
+   "member": "giselle",
+   "file": "kiss-n-tell/giselle/press/kiss-n-tell-mv-teaser-image-1-giselle-fireworks-full.jpg",
+   "url": "https://i.redd.it/k7v8w9tqnleh1.jpg",
+   "page": "https://www.aespaclub.com/41364/",
+   "what": "Official MV Teaser Image 1, full-length on the fireworks wall: pink sequin halter and denim shorts, hands on waist. 2736x3648."
+  },
+  {
+   "member": "winter",
+   "file": "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
+   "url": "https://i.redd.it/julzarb8mleh1.jpg",
+   "page": "https://www.aespaclub.com/41356/",
+   "what": "Official MV Teaser Image 1, full-length on the fireworks wall: blonde curls, yellow tank, black denim shorts and red heels, arms raised. 2736x3648."
+  },
+  {
+   "member": "ningning",
+   "file": "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg",
+   "url": "https://i.redd.it/ogppp4jxmleh1.jpg",
+   "page": "https://www.aespaclub.com/41362/",
+   "what": "Official MV Teaser Image 1, full-length on the fireworks wall: white camisole and denim shorts, body at an angle. 2736x3648."
+  }
+ ]
+}

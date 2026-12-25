@@ -1,0 +1,2162 @@
+{
+  "slug": "my-world",
+  "signatures": "Official looks, dated from Soompi's teaser log. Intro (19-20 Apr 2023): white dresses on a sunny Sydney coast. A Strange Phenomenon (25-27 Apr): Sydney streets, car park and a flash-lit kitchen; silver Balenciaga x Adidas top on Karina, camo on Winter, football shirt on Giselle, brown one-shoulder top on Ningning. 2 May: quiet daylight house and garden set. Track teasers (3-5 May): I'm Unhappy (Karina in a cream puff-sleeve dress in a dim hallway, Ningning in a green cheer outfit), Salty & Sweet (dark stage, Giselle with blue streaks), Thirsty (90s bedroom and lockers). Spicy (6 and 8 May): sunlit Californian campus with white navy-striped track jackets, then a mansion set. For Spicy: Karina long blonde (pink headband on campus), Winter short black bob, Giselle long black with pink and lilac strands, Ningning black updo or pigtails.",
+  "featured": {
+    "karina": "my-world/karina/press/Karina-1-2.jpeg",
+    "giselle": "my-world/giselle/press/Giselle-1-2.jpeg",
+    "winter": "my-world/winter/press/Winter-1-2.jpeg",
+    "ningning": "my-world/ningning/press/Ningning-2-4.jpeg",
+    "group": "my-world/group/pinterest/41376890330265396.jpg"
+  },
+  "featuredMatched": true,
+  "featuredNote": "All four portraits are official 'Spicy' campus teasers from 6 May 2023 at full resolution: sunlit, outdoors, framed to the waist or hip, with the same white navy-striped track jacket (Giselle wears hers half on, over a dark football shirt). The focus values bring the faces to a similar height; Winter's sits slightly higher because her photo has little space above her head. The group hero is the staircase photo in the same outfits, the clean version of the SPICY issue 1 cover.",
+  "keep": {
+    "karina": [
+      "my-world/karina/press/Karina-1-2.jpeg",
+      "my-world/karina/press/Karina-1.jpeg",
+      "my-world/karina/pinterest/599682506676647004.jpg",
+      "my-world/karina/pinterest/594193744611503332.jpg",
+      "my-world/karina/press/Karina-7.jpeg",
+      "my-world/karina/pinterest/715931672049583280.jpg",
+      "my-world/karina/pinterest/440930619791427663.jpg",
+      "girls/group/pinterest/396739048444939402.jpg"
+    ],
+    "giselle": [
+      "my-world/giselle/press/Giselle-1-2.jpeg",
+      "my-world/giselle/pinterest/555420566563632679.jpg",
+      "my-world/giselle/press/Giselle-5.jpeg",
+      "my-world/giselle/press/Giselle-2-4.jpeg",
+      "my-world/giselle/pinterest/661888476514277055.jpg",
+      "my-world/giselle/pinterest/918171442798047563.jpg",
+      "my-world/giselle/pinterest/842595411575832567.jpg"
+    ],
+    "winter": [
+      "my-world/winter/press/Winter-1-2.jpeg",
+      "my-world/winter/pinterest/608197124722538865.jpg",
+      "my-world/winter/press/Winter-3-2.jpeg",
+      "my-world/winter/pinterest/855824735461380585.jpg",
+      "my-world/group/pinterest/592153051027797199.jpg",
+      "my-world/winter/press/Winter-2-5.jpeg",
+      "my-world/winter/pinterest/72690981478958154.jpg"
+    ],
+    "ningning": [
+      "my-world/ningning/press/Ningning-2-4.jpeg",
+      "my-world/ningning/press/Ningning-11.jpeg",
+      "my-world/ningning/pinterest/693976623881570493.jpg",
+      "my-world/group/pinterest/457889487137963160.jpg",
+      "my-world/group/pinterest/636977941069059865.jpg",
+      "my-world/ningning/pinterest/769552655103888086.jpg",
+      "my-world/ningning/pinterest/302656037471440152.jpg"
+    ],
+    "group": [
+      "my-world/group/pinterest/41376890330265396.jpg",
+      "my-world/group/press/aespa-3-1.jpeg",
+      "my-world/group/pinterest/703124560611395964.jpg",
+      "my-world/group/pinterest/382806037097954795.png",
+      "my-world/group/pinterest/421227371411161417.jpg"
+    ]
+  },
+  "reject": [
+    {
+      "file": "my-world/karina/pinterest/353180795802751181.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/105482816270815916.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/34410384649611241.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/458382068344176792.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/98657048085467101.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/189925309280523477.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/1044694444827197270.png",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/1149614242387618483.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/644507396720045390.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/889109151458404088.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/369365606971113942.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/344806915243005520.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/293085888283407427.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/1089589703631773822.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/5770305767921633.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/666955026101358699.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/60235713762329624.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/744993963399192783.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/711005859971556784.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/340162578127048645.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/702280135669380077.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/296674694227012421.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/918171442804117790.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/415738609374427388.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/635711303694725903.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/33495590974636340.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/414683078212600214.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/597923288055834051.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/450922981464373881.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/748793875591027168.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/1094163672036740188.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/985725437213455586.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/322711129574714895.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/12666442697636297.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/1101341283908428091.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/352406739611077857.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/140033869661139159.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/383580093287566510.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/977562662884883132.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/3870349673694658.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/17170042324896820.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/53409945577505272.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/122441683614095055.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/143693044357990154.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/81205599522772686.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/208080445279193717.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/666462444880226462.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/431360470576177635.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/105905028733824117.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/140526450877033823.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/99853316733153212.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/708894797620748085.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/238831586485685021.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/577657089751601144.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/1056586762598468362.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/962363014123776035.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/355854808090533304.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/248894316902459686.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/496592296437983695.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/143693044357967673.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/764486105521282501.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/1022035709222233659.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/580964420724157553.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/625015254577223087.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/918171442803996815.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/183381016069455567.jpg",
+      "reason": "wrong-era",
+      "note": "Long black hair and camo co-ord on a music-show stage; Karina was blonde for Spicy promotions"
+    },
+    {
+      "file": "my-world/karina/pinterest/348888302404341177.jpg",
+      "reason": "wrong-era",
+      "note": "Live My Life shoot (striped knit, green field)"
+    },
+    {
+      "file": "my-world/karina/pinterest/453245150017426556.jpg",
+      "reason": "wrong-era",
+      "note": "Live My Life shoot (striped knit, green field)"
+    },
+    {
+      "file": "my-world/karina/pinterest/708894797627551189.jpg",
+      "reason": "wrong-era",
+      "note": "Live My Life shoot (striped knit, green field)"
+    },
+    {
+      "file": "my-world/karina/pinterest/455004368623076439.jpg",
+      "reason": "wrong-era",
+      "note": "Girls (2022) concept photo"
+    },
+    {
+      "file": "my-world/karina/pinterest/799600108858276854.jpg",
+      "reason": "wrong-era",
+      "note": "Girls (2022) concept photo"
+    },
+    {
+      "file": "my-world/karina/pinterest/8444318043817886.jpg",
+      "reason": "wrong-era",
+      "note": "Dated 230119, before the teasers"
+    },
+    {
+      "file": "my-world/karina/pinterest/90494273756096135.jpg",
+      "reason": "off-era-shoot",
+      "note": "University festival stage, dark hair, not Spicy promotions"
+    },
+    {
+      "file": "my-world/karina/pinterest/202239839512901047.jpg",
+      "reason": "wrong-era",
+      "note": "Cannot be matched to any My World shoot or stage"
+    },
+    {
+      "file": "my-world/karina/pinterest/15551561209751768.jpg",
+      "reason": "wrong-era",
+      "note": "Cannot be matched to any My World shoot or stage"
+    },
+    {
+      "file": "my-world/karina/pinterest/53198839341417479.png",
+      "reason": "wrong-era",
+      "note": "Cannot be matched to any My World shoot or stage"
+    },
+    {
+      "file": "my-world/karina/commons/132555806.jpg",
+      "reason": "off-era-shoot",
+      "note": "Knowing Bros commute, school uniform, 1 June 2023"
+    },
+    {
+      "file": "my-world/karina/pinterest/159596380537240335.jpg",
+      "reason": "off-era-shoot",
+      "note": "Candid in glasses, not release material"
+    },
+    {
+      "file": "my-world/karina/pinterest/994099317729787041.jpg",
+      "reason": "off-era-shoot",
+      "note": "Black gown, jewellery event"
+    },
+    {
+      "file": "my-world/karina/pinterest/547468898467556130.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark printed on the photo"
+    },
+    {
+      "file": "my-world/karina/pinterest/465489311510611901.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark printed on the photo"
+    },
+    {
+      "file": "my-world/karina/pinterest/5981412000058035.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark printed on the photo"
+    },
+    {
+      "file": "my-world/karina/pinterest/674203006740786970.jpg",
+      "reason": "edit",
+      "note": "Collage of several teaser images"
+    },
+    {
+      "file": "my-world/karina/pinterest/391883605091769926.jpg",
+      "reason": "edit",
+      "note": "Collage of several teaser images"
+    },
+    {
+      "file": "my-world/karina/pinterest/414683078203533782.jpg",
+      "reason": "edit",
+      "note": "Collage of several teaser images"
+    },
+    {
+      "file": "my-world/karina/pinterest/896427500815717288.jpg",
+      "reason": "edit",
+      "note": "Collage of several teaser images"
+    },
+    {
+      "file": "my-world/karina/pinterest/1130896156425790497.jpg",
+      "reason": "edit",
+      "note": "Black and white edit of an official Intro photo"
+    },
+    {
+      "file": "my-world/karina/pinterest/142356038218875497.jpg",
+      "reason": "low-quality",
+      "note": "Photographed two-page album spread"
+    },
+    {
+      "file": "my-world/karina/pinterest/663436588903260582.jpg",
+      "reason": "low-quality",
+      "note": "Harsh crop of the sunglasses teaser, eyes cut off"
+    },
+    {
+      "file": "my-world/karina/pinterest/257690409921737573.jpg",
+      "reason": "dupe",
+      "note": "Teaser rotated sideways"
+    },
+    {
+      "file": "my-world/karina/pinterest/671528994457457967.jpg",
+      "reason": "dupe",
+      "note": "Teaser rotated sideways"
+    },
+    {
+      "file": "my-world/karina/pinterest/582864376795520600.jpg",
+      "reason": "dupe",
+      "note": "Narrow crop of the four-member campus photo"
+    },
+    {
+      "file": "my-world/karina/pinterest/455004368623096612.jpg",
+      "reason": "dupe",
+      "note": "Recoloured crop of the road-sign teaser; the uncropped official file is kept"
+    },
+    {
+      "file": "my-world/karina/pinterest/859554278912905006.jpg",
+      "reason": "merch",
+      "note": "Polaroid card scan with white border"
+    },
+    {
+      "file": "my-world/giselle/pinterest/577375614769960237.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/221661612904914969.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/259801472272362923.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/978266350321957676.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/40954677856132500.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/648588783883171084.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/577938564723457836.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/889109151458186264.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/747667975686593110.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/529806343691722512.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/54606214230399130.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/8444318046374247.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/364299057382938992.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/738871882661176616.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/106538347431680713.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/72690981482425693.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/864057878582296417.png",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/335025659806436161.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/1093108140834328471.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/897553400754983824.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/620019073750256125.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/387731849198359360.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/104919866316082448.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/219339444348538867.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/312296555437235940.png",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/609463762098555600.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/15903404931095957.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/334955291058073404.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/698832067226215588.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/985584699716326749.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/814377545155877520.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/11188699071937888.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/79727855903155441.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/184718022209538114.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/866942997022685485.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/586805026486897141.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/317644579994925220.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/996491855072199630.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/237564949089847354.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/219339444348538877.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/97038566967865149.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/41658365299791983.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/760967668372671952.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/487866572165669205.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/163959242680649368.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/72690981482711620.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/617626536448001495.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/79727855905775676.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/77757531064304456.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/476889048067412022.jpg",
+      "reason": "wrong-era",
+      "note": "Stairwell with film camera, cannot be matched to any My World shoot"
+    },
+    {
+      "file": "my-world/giselle/pinterest/243405554856253794.png",
+      "reason": "wrong-era",
+      "note": "Orange hair studio shoot, not a My World look"
+    },
+    {
+      "file": "my-world/giselle/pinterest/786441153705688382.jpg",
+      "reason": "wrong-era",
+      "note": "Girls (2022) shoot or stage"
+    },
+    {
+      "file": "my-world/giselle/pinterest/37506609388416036.jpg",
+      "reason": "wrong-era",
+      "note": "Girls (2022) shoot or stage"
+    },
+    {
+      "file": "my-world/giselle/pinterest/581879214370782032.jpg",
+      "reason": "wrong-era",
+      "note": "Girls (2022) shoot or stage"
+    },
+    {
+      "file": "my-world/giselle/pinterest/744993963388780393.jpg",
+      "reason": "wrong-era",
+      "note": "Girls (2022) shoot or stage"
+    },
+    {
+      "file": "my-world/giselle/pinterest/532550724705396932.jpg",
+      "reason": "wrong-era",
+      "note": "Live My Life shoot, green field"
+    },
+    {
+      "file": "my-world/giselle/pinterest/584693964159322695.jpg",
+      "reason": "wrong-era",
+      "note": "Live My Life shoot, green field"
+    },
+    {
+      "file": "my-world/giselle/pinterest/387520742958419841.jpg",
+      "reason": "wrong-era",
+      "note": "Live My Life shoot, green field"
+    },
+    {
+      "file": "my-world/giselle/pinterest/648588783882750147.jpg",
+      "reason": "wrong-era",
+      "note": "The Fact Music Awards, October 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/8444318045162019.jpg",
+      "reason": "wrong-era",
+      "note": "The Fact Music Awards, October 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/42925002693368951.jpg",
+      "reason": "wrong-era",
+      "note": "Drama at Show Champion, November 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/581316264442699532.jpg",
+      "reason": "wrong-era",
+      "note": "Drama at Show Champion, November 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/353743745751627814.jpg",
+      "reason": "wrong-era",
+      "note": "Better Things period, August 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/361906520068864167.jpg",
+      "reason": "wrong-era",
+      "note": "Better Things period, August 2023"
+    },
+    {
+      "file": "my-world/giselle/pinterest/103160647706892479.jpg",
+      "reason": "off-era-shoot",
+      "note": "Cannes red carpet"
+    },
+    {
+      "file": "my-world/giselle/pinterest/23081016833715919.jpg",
+      "reason": "off-era-shoot",
+      "note": "Cannes red carpet"
+    },
+    {
+      "file": "my-world/giselle/pinterest/868491109415956228.jpg",
+      "reason": "off-era-shoot",
+      "note": "Handbag brand shoot"
+    },
+    {
+      "file": "my-world/giselle/pinterest/792774340687891567.jpg",
+      "reason": "watermark",
+      "note": "JELLYSELLE watermark, photocard scan"
+    },
+    {
+      "file": "my-world/giselle/pinterest/1068267974140493492.png",
+      "reason": "edit",
+      "note": "Fan edit poster with WELCOME TO MY WORLD lettering"
+    },
+    {
+      "file": "my-world/giselle/pinterest/153403931058497419.jpg",
+      "reason": "edit",
+      "note": "Meme or collage with added text or hearts"
+    },
+    {
+      "file": "my-world/giselle/pinterest/51298883252835649.jpg",
+      "reason": "edit",
+      "note": "Meme or collage with added text or hearts"
+    },
+    {
+      "file": "my-world/giselle/pinterest/223631937743308761.jpg",
+      "reason": "edit",
+      "note": "Meme or collage with added text or hearts"
+    },
+    {
+      "file": "my-world/giselle/pinterest/248894316901077680.jpg",
+      "reason": "edit",
+      "note": "Same frame as the white-dress Intro scan with a pink cardigan edited in"
+    },
+    {
+      "file": "my-world/giselle/pinterest/13370130137198085.jpg",
+      "reason": "dupe",
+      "note": "Other crops of the steps-and-glasses photo that is featured"
+    },
+    {
+      "file": "my-world/giselle/pinterest/441071357274804890.jpg",
+      "reason": "dupe",
+      "note": "Other crops of the steps-and-glasses photo that is featured"
+    },
+    {
+      "file": "my-world/giselle/pinterest/79727855904080138.jpg",
+      "reason": "dupe",
+      "note": "Harsh crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/giselle/pinterest/54324739250756040.jpg",
+      "reason": "dupe",
+      "note": "Harsh crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/giselle/pinterest/296745062962102180.jpg",
+      "reason": "dupe",
+      "note": "Harsh crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/giselle/pinterest/41376890330265418.jpg",
+      "reason": "dupe",
+      "note": "Same dune photo as the wider scan"
+    },
+    {
+      "file": "my-world/giselle/pinterest/241153755042330674.jpg",
+      "reason": "dupe",
+      "note": "Tighter crop of the same Intro scan"
+    },
+    {
+      "file": "my-world/winter/pinterest/1036179826777449402.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/57420963995407685.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/502995852152328588.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/343892121566924662.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/892979432400549110.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/1088604541228558081.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/163748136448706769.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/577938564725699864.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/744993963393430665.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/135530270031415108.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/343892121569195779.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/290482244732142830.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/263671753181386662.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/628744798019734708.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/310185493111993233.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/1089730441268716850.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/1123577807044648166.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/314829830220387547.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/392165080074988169.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/392165080075108932.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/383580093284731280.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/624100460902137298.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/317644579994490462.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/102245854036361010.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/183381016070341027.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/32228953579130219.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/918171442805277869.png",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/310818811807205559.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/1049620256899623836.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/70437490088757.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/840132505513992462.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/308778118223219602.png",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/337770040831377805.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/918171442804445678.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/28288303906074831.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/163748136448881596.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/102034747805761483.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/595741857007418581.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/103019910222275628.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/305963368453867382.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/659073726743159300.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/825355069235499558.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/161848180356643454.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/3518505955867861.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/649503577552139346.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/855824735458111911.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/385198574397234092.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/658088564333709130.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/295337688079696444.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/163748136446999824.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/387520742957301766.jpg",
+      "reason": "wrong-era",
+      "note": "Armageddon concept photo or blonde styling from that period"
+    },
+    {
+      "file": "my-world/winter/pinterest/260575528434871142.jpg",
+      "reason": "wrong-era",
+      "note": "Armageddon concept photo or blonde styling from that period"
+    },
+    {
+      "file": "my-world/winter/pinterest/918382549002378369.jpg",
+      "reason": "wrong-era",
+      "note": "Armageddon concept photo or blonde styling from that period"
+    },
+    {
+      "file": "my-world/winter/pinterest/897834875709457336.jpg",
+      "reason": "wrong-era",
+      "note": "SYNK: Hyper Line tour, summer 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/473722454582823378.jpg",
+      "reason": "wrong-era",
+      "note": "SYNK: Hyper Line tour, summer 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/712413234826162730.jpg",
+      "reason": "wrong-era",
+      "note": "Dated 230218, before the teasers"
+    },
+    {
+      "file": "my-world/winter/commons/132555807.jpg",
+      "reason": "off-era-shoot",
+      "note": "Knowing Bros commute, school uniform, 1 June 2023"
+    },
+    {
+      "file": "my-world/winter/pinterest/272256739969460121.jpg",
+      "reason": "off-era-shoot",
+      "note": "Bubble selfie, not release material"
+    },
+    {
+      "file": "my-world/winter/pinterest/25825397859747194.png",
+      "reason": "off-era-shoot",
+      "note": "Casual, airport or brand photo, not from this release"
+    },
+    {
+      "file": "my-world/winter/pinterest/842313936600038587.jpg",
+      "reason": "off-era-shoot",
+      "note": "Casual, airport or brand photo, not from this release"
+    },
+    {
+      "file": "my-world/winter/pinterest/517562182203549767.jpg",
+      "reason": "off-era-shoot",
+      "note": "Casual, airport or brand photo, not from this release"
+    },
+    {
+      "file": "my-world/winter/pinterest/106538347428344963.jpg",
+      "reason": "watermark",
+      "note": "Getty watermark; Chopard event, also not this release"
+    },
+    {
+      "file": "my-world/winter/pinterest/647392515220568287.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark"
+    },
+    {
+      "file": "my-world/winter/pinterest/586101339044768831.jpg",
+      "reason": "edit",
+      "note": "Hair and outfit recoloured bright green"
+    },
+    {
+      "file": "my-world/winter/pinterest/649996158742265706.jpg",
+      "reason": "edit",
+      "note": "Fan-made poster with large lettering"
+    },
+    {
+      "file": "my-world/winter/pinterest/618541330102730081.jpg",
+      "reason": "edit",
+      "note": "Added date stamp"
+    },
+    {
+      "file": "my-world/winter/pinterest/477874210478134036.jpg",
+      "reason": "merch",
+      "note": "Photo of the album, disc and photocard"
+    },
+    {
+      "file": "my-world/winter/pinterest/577445983516334122.jpg",
+      "reason": "low-quality",
+      "note": "Harsh crop, face cut off"
+    },
+    {
+      "file": "my-world/winter/pinterest/679339925086081199.jpg",
+      "reason": "low-quality",
+      "note": "Harsh crop, face cut off"
+    },
+    {
+      "file": "my-world/winter/pinterest/163748136448441534.jpg",
+      "reason": "low-quality",
+      "note": "Dance video frame with the head cut off"
+    },
+    {
+      "file": "my-world/winter/pinterest/39899146694211768.jpg",
+      "reason": "low-quality",
+      "note": "Dance video frame with the head cut off"
+    },
+    {
+      "file": "my-world/winter/pinterest/435441857735328279.jpg",
+      "reason": "low-quality",
+      "note": "Fancam frame, other members overlapping"
+    },
+    {
+      "file": "my-world/winter/pinterest/734438651757865755.jpg",
+      "reason": "dupe",
+      "note": "Crop of the street-corner campus teaser"
+    },
+    {
+      "file": "my-world/winter/pinterest/16888567448366552.jpg",
+      "reason": "dupe",
+      "note": "Crop of the street-corner campus teaser"
+    },
+    {
+      "file": "my-world/winter/pinterest/203365739422552378.jpg",
+      "reason": "dupe",
+      "note": "Recoloured crop of the locker teaser that is featured"
+    },
+    {
+      "file": "my-world/winter/pinterest/370772981842205466.jpg",
+      "reason": "dupe",
+      "note": "Recoloured crop of the locker teaser that is featured"
+    },
+    {
+      "file": "my-world/winter/pinterest/685743480797973169.jpg",
+      "reason": "dupe",
+      "note": "Crop of the lying-on-sandstone teaser"
+    },
+    {
+      "file": "my-world/ningning/pinterest/295408056838825828.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/20336635813874840.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/812055376592799067.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/132715520263710392.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1060034831064078836.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/100838479151537297.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/288793394878990444.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/310326230590195603.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/597149231887463727.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/742460688612946071.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/293648838227280131.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/892979432399622256.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1148980923715321722.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/392024342586345235.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1067775392928204924.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/447263806772199564.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/15692298698601852.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/6896205674148539.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/937945059915296845.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/541135711495600846.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/924856473496395214.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/365565694775494816.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/9922061675259561.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1093600722022130976.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1126462925547081430.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/266979084158050028.png",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/132715520263715767.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/597923288075633350.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/14636767535863333.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1112107701756404081.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/70437490849688.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/330240585198673837.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/623044929751213114.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/70437491674721.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/2111131070762253.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/84442561758951046.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/31032684929403869.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/387520742957301767.jpg",
+      "reason": "wrong-era",
+      "note": "Live My Life shoot, orange knit"
+    },
+    {
+      "file": "my-world/ningning/pinterest/630855860335058176.jpg",
+      "reason": "wrong-era",
+      "note": "Live My Life shoot, orange knit"
+    },
+    {
+      "file": "my-world/ningning/pinterest/661466264054192588.jpg",
+      "reason": "wrong-era",
+      "note": "Better Things jungle set, August 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/20477373299077205.jpg",
+      "reason": "wrong-era",
+      "note": "Better Things jungle set, August 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/599119556704994619.jpg",
+      "reason": "wrong-era",
+      "note": "Blonde hair, not My World"
+    },
+    {
+      "file": "my-world/ningning/pinterest/392024342575014220.jpg",
+      "reason": "wrong-era",
+      "note": "Blonde hair, not My World"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1002754673267703397.jpg",
+      "reason": "wrong-era",
+      "note": "Girls (2022) concept photo"
+    },
+    {
+      "file": "my-world/ningning/pinterest/630292910393741389.jpg",
+      "reason": "wrong-era",
+      "note": "SYNK: Hyper Line tour, August 2023"
+    },
+    {
+      "file": "my-world/ningning/commons/141535511.png",
+      "reason": "off-era-shoot",
+      "note": "Versace La Vacanza event, July 2023"
+    },
+    {
+      "file": "my-world/ningning/commons/141535510.png",
+      "reason": "off-era-shoot",
+      "note": "Versace La Vacanza event, July 2023"
+    },
+    {
+      "file": "my-world/ningning/commons/148059938.png",
+      "reason": "off-era-shoot",
+      "note": "Versace La Vacanza event, July 2023"
+    },
+    {
+      "file": "my-world/ningning/pinterest/215539532170603972.jpg",
+      "reason": "off-era-shoot",
+      "note": "Selfie, Instagram post or event candid, not release material"
+    },
+    {
+      "file": "my-world/ningning/pinterest/672091944414995855.jpg",
+      "reason": "off-era-shoot",
+      "note": "Selfie, Instagram post or event candid, not release material"
+    },
+    {
+      "file": "my-world/ningning/pinterest/625296729535733721.jpg",
+      "reason": "off-era-shoot",
+      "note": "Selfie, Instagram post or event candid, not release material"
+    },
+    {
+      "file": "my-world/ningning/pinterest/642396334393178066.jpg",
+      "reason": "fanart",
+      "note": "AI image; the pin title says \"Ningning AI by Me\""
+    },
+    {
+      "file": "my-world/ningning/pinterest/918030705273193218.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark"
+    },
+    {
+      "file": "my-world/ningning/pinterest/5418462044612252.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark"
+    },
+    {
+      "file": "my-world/ningning/pinterest/918030705273193577.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark"
+    },
+    {
+      "file": "my-world/ningning/pinterest/934637728902036468.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1088463803721901523.jpg",
+      "reason": "watermark",
+      "note": "Photocard scan with fansite mark and rounded corners"
+    },
+    {
+      "file": "my-world/ningning/pinterest/165296248818824147.jpg",
+      "reason": "watermark",
+      "note": "Photocard scan with fansite mark and rounded corners"
+    },
+    {
+      "file": "my-world/ningning/pinterest/710935491224327160.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "my-world/ningning/pinterest/674203006740786997.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "my-world/ningning/pinterest/609745237081554613.jpg",
+      "reason": "edit",
+      "note": "Album cover lettering across the subject"
+    },
+    {
+      "file": "my-world/ningning/pinterest/186547609560623381.jpg",
+      "reason": "edit",
+      "note": "Yellow name lettering on the photo"
+    },
+    {
+      "file": "my-world/ningning/pinterest/183381016069409883.jpg",
+      "reason": "edit",
+      "note": "Emoji stickers on a candid"
+    },
+    {
+      "file": "my-world/ningning/pinterest/859554278912905368.jpg",
+      "reason": "merch",
+      "note": "Card scan with printed border"
+    },
+    {
+      "file": "my-world/ningning/pinterest/378232068720143995.jpg",
+      "reason": "merch",
+      "note": "Card scan with printed border"
+    },
+    {
+      "file": "my-world/ningning/pinterest/313070611617952425.jpg",
+      "reason": "dupe",
+      "note": "Crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/ningning/pinterest/733172014358596789.jpg",
+      "reason": "dupe",
+      "note": "Crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/ningning/pinterest/215609900906144427.jpg",
+      "reason": "dupe",
+      "note": "Crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1148277236248239659.jpg",
+      "reason": "dupe",
+      "note": "Crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/ningning/pinterest/228698487324396041.jpg",
+      "reason": "dupe",
+      "note": "Crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/ningning/pinterest/215539532163023867.jpg",
+      "reason": "dupe",
+      "note": "Crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/ningning/pinterest/428686458300615444.jpg",
+      "reason": "dupe",
+      "note": "Crop of an official photo already in the pool"
+    },
+    {
+      "file": "my-world/ningning/pinterest/1081004716788078566.jpg",
+      "reason": "dupe",
+      "note": "Narrow crop of the hand-on-forehead campus teaser"
+    },
+    {
+      "file": "my-world/group/pinterest/186969822023821666.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/318348267432363259.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/592856738485078767.webp",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/635148353745158186.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/467107792631313857.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/488148047245832592.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/987484655794320534.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/861172760049125756.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/176907091609614320.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/392024342580353678.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/150518812540683219.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/974607175637323544.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/880031583442236117.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/1133781274958993810.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/699887598387941638.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/685743480790569372.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/685743480790569443.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/687432330667874058.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/1075304848548835462.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/2111131069747731.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/410460953602896288.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/22095854417086559.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/41658365297946345.jpg",
+      "reason": "wrong-era",
+      "note": "Another release, tour, festival or later selfie; hair and styling do not match April-June 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/183381016069277998.jpg",
+      "reason": "wrong-era",
+      "note": "Pinned March 2023, before the teasers; festival backstage"
+    },
+    {
+      "file": "my-world/group/pinterest/1829656094689686.jpg",
+      "reason": "wrong-era",
+      "note": "Better Things set, August 2023"
+    },
+    {
+      "file": "my-world/group/pinterest/156007574588029437.png",
+      "reason": "wrong-era",
+      "note": "Blue and pink hair party scene, not My World"
+    },
+    {
+      "file": "my-world/group/pinterest/840132505512289814.jpg",
+      "reason": "wrong-era",
+      "note": "Winter fancam dated 231010"
+    },
+    {
+      "file": "my-world/group/pinterest/840132505512289377.jpg",
+      "reason": "wrong-era",
+      "note": "Winter fancam dated 231010"
+    },
+    {
+      "file": "my-world/group/pinterest/1145532855456722798.png",
+      "reason": "fanart",
+      "note": "Generator sparkle mark in the corner; looks AI-made"
+    },
+    {
+      "file": "my-world/group/pinterest/901916262896040065.png",
+      "reason": "fanart",
+      "note": "Not aespa; caption names an unrelated act, looks AI-made"
+    },
+    {
+      "file": "my-world/group/pinterest/194569646398964493.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "my-world/group/pinterest/9288742978121015.png",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "my-world/group/pinterest/303148618690226800.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "my-world/group/pinterest/577727458480472250.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "my-world/group/pinterest/559150110002408985.jpg",
+      "reason": "edit",
+      "note": "Collage"
+    },
+    {
+      "file": "my-world/group/pinterest/982769949960300261.png",
+      "reason": "edit",
+      "note": "Fan-made cover"
+    },
+    {
+      "file": "my-world/group/pinterest/648588783865425819.jpg",
+      "reason": "edit",
+      "note": "Fan-made cover"
+    },
+    {
+      "file": "my-world/group/pinterest/31314159902584531.jpg",
+      "reason": "merch",
+      "note": "Fan-made poster or vinyl mockup"
+    },
+    {
+      "file": "my-world/group/pinterest/1115485401488655471.jpg",
+      "reason": "merch",
+      "note": "Fan-made poster or vinyl mockup"
+    },
+    {
+      "file": "my-world/group/pinterest/475340935687905013.jpg",
+      "reason": "merch",
+      "note": "Album packaging art, not a photo of the group"
+    },
+    {
+      "file": "my-world/group/pinterest/603482418851628230.jpg",
+      "reason": "merch",
+      "note": "Album packaging art, not a photo of the group"
+    },
+    {
+      "file": "my-world/group/pinterest/1005006473102355758.jpg",
+      "reason": "edit",
+      "note": "Lettering over members seen from behind"
+    },
+    {
+      "file": "my-world/group/pinterest/546554104798559972.jpg",
+      "reason": "edit",
+      "note": "Lettering over members seen from behind"
+    },
+    {
+      "file": "my-world/group/pinterest/108649409754712110.jpg",
+      "reason": "edit",
+      "note": "Lettering over members seen from behind"
+    },
+    {
+      "file": "my-world/group/pinterest/641833384418763282.jpg",
+      "reason": "dupe",
+      "note": "SPICY magazine cover with heavy lettering; the clean version is kept"
+    },
+    {
+      "file": "my-world/group/pinterest/7459155627927856.jpg",
+      "reason": "edit",
+      "note": "Scribbled lettering across the image"
+    },
+    {
+      "file": "my-world/group/pinterest/433260426676920067.jpg",
+      "reason": "edit",
+      "note": "Name lettering on the photo; Karina alone"
+    },
+    {
+      "file": "my-world/group/pinterest/918030705273193573.jpg",
+      "reason": "watermark",
+      "note": "CHERISH scanner watermark"
+    },
+    {
+      "file": "my-world/group/pinterest/1098456165389055046.jpg",
+      "reason": "weak-group",
+      "note": "Logo or scenery, nobody in it"
+    },
+    {
+      "file": "my-world/group/pinterest/290552613481451720.jpg",
+      "reason": "weak-group",
+      "note": "Logo or scenery, nobody in it"
+    },
+    {
+      "file": "my-world/group/pinterest/641833384418708523.jpg",
+      "reason": "weak-group",
+      "note": "Logo or scenery, nobody in it"
+    },
+    {
+      "file": "my-world/group/pinterest/145874475425618253.jpg",
+      "reason": "weak-group",
+      "note": "Logo or scenery, nobody in it"
+    },
+    {
+      "file": "my-world/group/pinterest/1101904233809938116.jpg",
+      "reason": "weak-group",
+      "note": "Logo or scenery, nobody in it"
+    },
+    {
+      "file": "my-world/group/pinterest/116601077849202316.jpg",
+      "reason": "weak-group",
+      "note": "Logo or scenery, nobody in it"
+    },
+    {
+      "file": "my-world/group/pinterest/12807180187700724.jpg",
+      "reason": "weak-group",
+      "note": "Logo or scenery, nobody in it"
+    },
+    {
+      "file": "my-world/group/pinterest/8162843069702456.jpg",
+      "reason": "weak-group",
+      "note": "Logo or scenery, nobody in it"
+    },
+    {
+      "file": "my-world/group/pinterest/238057530296124797.jpg",
+      "reason": "weak-group",
+      "note": "Only three members"
+    },
+    {
+      "file": "my-world/group/pinterest/41376890330265397.jpg",
+      "reason": "weak-group",
+      "note": "Backs, silhouettes or tiny figures"
+    },
+    {
+      "file": "my-world/group/pinterest/596867756905447580.jpg",
+      "reason": "weak-group",
+      "note": "Backs, silhouettes or tiny figures"
+    },
+    {
+      "file": "my-world/group/pinterest/734438651753472048.jpg",
+      "reason": "weak-group",
+      "note": "Backs, silhouettes or tiny figures"
+    },
+    {
+      "file": "my-world/group/pinterest/734438651753498798.jpg",
+      "reason": "weak-group",
+      "note": "Backs, silhouettes or tiny figures"
+    },
+    {
+      "file": "my-world/group/pinterest/629729960417691032.jpg",
+      "reason": "weak-group",
+      "note": "Backs, silhouettes or tiny figures"
+    },
+    {
+      "file": "my-world/group/pinterest/734438651753514707.jpg",
+      "reason": "weak-group",
+      "note": "Backs, silhouettes or tiny figures"
+    },
+    {
+      "file": "my-world/group/pinterest/1072349361291573066.jpg",
+      "reason": "weak-group",
+      "note": "Members tiny in the frame"
+    },
+    {
+      "file": "my-world/group/pinterest/374432156540039071.jpg",
+      "reason": "weak-group",
+      "note": "Members tiny in the frame"
+    },
+    {
+      "file": "my-world/group/pinterest/702069029431828838.jpg",
+      "reason": "low-quality",
+      "note": "Letterboxed video still"
+    },
+    {
+      "file": "my-world/group/pinterest/41376890330265395.jpg",
+      "reason": "dupe",
+      "note": "Crop of the official car-park photo"
+    },
+    {
+      "file": "my-world/group/pinterest/391109548912047489.jpg",
+      "reason": "dupe",
+      "note": "Crop of the staircase photo that is featured"
+    },
+    {
+      "file": "my-world/group/pinterest/289919294781303025.jpg",
+      "reason": "dupe",
+      "note": "Solo photo in the group folder, crop of an official teaser already in the pool"
+    },
+    {
+      "file": "my-world/group/pinterest/664984701254799110.jpg",
+      "reason": "dupe",
+      "note": "Solo photo in the group folder, crop of an official teaser already in the pool"
+    },
+    {
+      "file": "my-world/group/pinterest/616289530278378730.jpg",
+      "reason": "dupe",
+      "note": "Solo photo in the group folder, crop of an official teaser already in the pool"
+    },
+    {
+      "file": "my-world/group/pinterest/658370039298586892.jpg",
+      "reason": "dupe",
+      "note": "Solo photo in the group folder, crop of an official teaser already in the pool"
+    },
+    {
+      "file": "my-world/group/pinterest/779333910543876699.jpg",
+      "reason": "dupe",
+      "note": "Solo photo in the group folder, crop of an official teaser already in the pool"
+    },
+    {
+      "file": "my-world/group/pinterest/215539532163023896.jpg",
+      "reason": "dupe",
+      "note": "Solo photo in the group folder, crop of an official teaser already in the pool"
+    },
+    {
+      "file": "my-world/group/pinterest/681380618642813251.jpg",
+      "reason": "dupe",
+      "note": "Solo photo in the group folder, crop of an official teaser already in the pool"
+    },
+    {
+      "file": "my-world/group/pinterest/706431891577795579.jpg",
+      "reason": "weak-group",
+      "note": "Soft, compressed 929x1280 file; all four in profile, small, in a frame that is mostly sky"
+    }
+  ],
+  "currentSiteProblems": [
+    "84 of the 120 images in the generated gallery are rejected here.",
+    "Featured Karina is an album scan with a CHERISH watermark (my-world/karina/pinterest/547468898467556130.jpg). The current four come from four different shoots: Intro scan, Salty & Sweet teaser, Spicy campus, Strange Phenomenon.",
+    "Live My Life photos in the gallery: my-world/karina/pinterest/348888302404341177.jpg, my-world/karina/pinterest/708894797627551189.jpg, my-world/giselle/pinterest/532550724705396932.jpg, my-world/giselle/pinterest/584693964159322695.jpg, my-world/giselle/pinterest/387520742958419841.jpg.",
+    "Versace event photos of Ningning from July 2023: my-world/ningning/commons/141535511.png, my-world/ningning/commons/141535510.png, my-world/ningning/commons/148059938.png.",
+    "Knowing Bros commute photos (school uniform): my-world/karina/commons/132555806.jpg, my-world/winter/commons/132555807.jpg.",
+    "Winter recoloured bright green: my-world/winter/pinterest/586101339044768831.jpg. Giselle with a cardigan edited in is in the pool: my-world/giselle/pinterest/248894316901077680.jpg.",
+    "Group gallery includes logos, scenery and packaging (my-world/group/pinterest/290552613481451720.jpg, my-world/group/pinterest/641833384418708523.jpg, my-world/group/pinterest/1098456165389055046.jpg, my-world/group/pinterest/603482418851628230.jpg), a doodle collage (my-world/group/pinterest/9288742978121015.png) and solo photos filed as group."
+  ],
+  "confidence": "high. The featured four, the hero's outfits and the concept photos in keep were compared with the official teasers in Soompi's dated log. Medium for some of the original rejects: later stages and selfies were judged from contact sheets, pin text and hair, not each traced to its event.",
+  "focus": {
+    "karina": "50% 100%",
+    "giselle": "45% 22%",
+    "winter": "50% 0%"
+  },
+  "wanted": [],
+  "resolution": [
+    {
+      "point": "Winter is an indoor, knee-length locker shot beside three sunlit outdoor waist-up portraits",
+      "raisedBy": "both",
+      "decision": "Kept the locker photo as the best in the pool, set focus for Winter (50% 0%) and Karina (50% 100%), and listed an outdoor Winter under wanted",
+      "why": "At 3:4 the default crop puts Karina lower than the rest and Winter slightly high; the new values bring the eyes to a similar line. The outdoor Winter files in the pool are square close-ups whose faces fill the card. Soompi has the uncropped official frame at 2000x3000."
+    },
+    {
+      "point": "Karina and Giselle featured files are small",
+      "raisedBy": "fable",
+      "decision": "Listed the full-resolution originals under wanted, and Ningning too",
+      "why": "Same frames at 2000x3000 and 3000x2000, no watermark."
+    },
+    {
+      "point": "Melon staircase photo 706431891577795579 is weak",
+      "raisedBy": "fable",
+      "decision": "Moved to reject",
+      "why": "Soft 929x1280 file, all four small and in profile."
+    },
+    {
+      "point": "Add the car-park photo 703124560611395964",
+      "raisedBy": "fable",
+      "decision": "Added",
+      "why": "Official 27 Apr teaser, 3000x2000, four large faces to camera."
+    },
+    {
+      "point": "Add the kitchen photo 382806037097954795",
+      "raisedBy": "fable",
+      "decision": "Added in place of the other car-park photo 313703930309078190",
+      "why": "Official 27 Apr teaser, 2000x3000, and the only different set within this shoot. 313703930309078190 is a good photo and was left out only to stay within six and avoid three shots in the same place and outfits."
+    },
+    {
+      "point": "Swap the booklet scan 595460382019655499 for the courtyard teaser 16395986137733073",
+      "raisedBy": "sonnet",
+      "decision": "Courtyard not added; scan kept in last place, with a cleaner group photo under wanted to replace it",
+      "why": "The courtyard file is clean and official, but the members are small in the lower half, two of them tiny, and the hero already shows the same outfits larger. The scan is veiled as described, but it is the only presentable photo of all four in the Intro look; the other coast group photo is a blurred picture of a page."
+    },
+    {
+      "point": "Add the Ningning pool teaser 41728734041773561",
+      "raisedBy": "sonnet",
+      "decision": "Added; the shopping-cart photo 673780794286948048 came out to stay at eight",
+      "why": "Sharp crop of the official 6 May pool teaser. The cart photo repeats the outfit and sunglasses of 636977941069059865, and boots fill its foreground."
+    },
+    {
+      "point": "Karina hallway photo 594193744611503332: era unconfirmed, alt text mentions Armageddon",
+      "raisedBy": "sonnet",
+      "decision": "Kept",
+      "why": "Confirmed as MY WORLD. The same frame is in Soompi's teaser log under 3 May 2023 as a teaser for the B-side \"I'm Unhappy\". The Armageddon text is one of Pinterest's automatic tags."
+    },
+    {
+      "point": "Ningning cheer outfit and Giselle blue streaks rest on pin text only",
+      "raisedBy": "sonnet",
+      "decision": "Kept both",
+      "why": "Both match official teasers: I'm Unhappy (3 May 2023) and Salty & Sweet (4 May 2023)."
+    },
+    {
+      "point": "Winter mansion photo 743586588519710843 is a phone-wallpaper crop",
+      "raisedBy": "fable",
+      "decision": "Kept, uncropped official frame listed under wanted",
+      "why": "Usable as it is; the original shows the full figure."
+    }
+  ],
+  "resolved": true,
+  "crossEra": [
+    "girls/group/pinterest/396739048444939402.jpg"
+  ],
+  "standee": {
+    "karina": "my-world/karina/press/Karina-1-2.jpeg",
+    "giselle": "my-world/giselle/press/Giselle-1-2.jpeg",
+    "winter": "my-world/winter/standee/Winter-3-2-hip.jpg",
+    "ningning": "my-world/ningning/press/Ningning-2-4.jpeg"
+  },
+  "standeeNote": "All four are from the official Spicy campus teaser batch, in white track jackets, hip-up. Karina: palm trees, hands on hips; kept, one of the two references. Giselle: leaning forward in front of a pink car and a columned building, glasses on, one hand at her face, whole figure inside the side edges; changed to replace the distant coast teaser from another shoot. Winter: standing square on against blue lockers with a key ring in one hand, cropped at the skirt from Winter-3-2.jpeg to match the hip-up framing; changed to replace the distant street teaser. It is indoors: the batch's only close sunlit Winter photo (press/Winter-1-2.jpeg) is seated on a kerb with her legs cut by the left edge. Ningning: garden, hands in pockets; kept, the other reference.",
+  "wantedStandee": [
+    {
+      "member": "winter",
+      "file": "my-world/winter/press/Winter-3-2.jpeg",
+      "url": "https://0.soompi.io/wp-content/uploads/2023/04/05081430/Winter-3-2.jpeg",
+      "page": "https://www.soompi.com/article/1580477wpp/watch-aespa-drops-exciting-1st-comeback-teasers-for-my-world",
+      "what": "Official Spicy campus teaser of Winter, 6 May 2023 (KST), 2000x3000: standing against blue lockers in the white track jacket"
+    }
+  ],
+  "folded": true,
+  "similarityChecked": true,
+  "similarityNote": "One photo left each of the Winter, Ningning and group lists (8 to 7, 8 to 7, 6 to 5) because it repeated another photo's outfit and setting; Karina (8) and Giselle (7) lost none. All five lists were reordered so neighbours differ."
+}

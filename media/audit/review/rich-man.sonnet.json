@@ -1,0 +1,60 @@
+{
+  "slug": "rich-man",
+  "reviewer": "sonnet",
+  "eraLook": "Released 2025-09-05. Two teaser worlds: ENERGY (flash-lit rock band, one flat colour per member plus a speaker-wall and drum set; Karina with micro-bangs, black leather and lace, Giselle in a dalmatian fur coat, Winter with black-and-blonde hair and a pink gloss coat, Ningning in a burgundy blazer with pins and a beret) and BURST (sun-baked street with motorcycles, braids and waves, fur and denim, Winter in red fur). The MV and stages add a garage, hay farm and racing or checkered-flag styling.",
+  "featured": {
+    "verdict": "disagree",
+    "matched": true,
+    "note": "The auditor's close-ups are genuine, correct and matched (same ENERGY batch, flat colours, head-and-shoulders, all 2731x4096 except Karina at 1366x2048), so featuredMatched is honest. This is a preference call, not an error. For four cards in a row I pick the half-body set: (1) every face reads: the close-ups put two tongues out, a scrunched bared-teeth face and a hand and beret over half of Ningning's face side by side, so the row reads as a gag sequence and the members are harder to recognise; (2) the costumes and Winter's guitar are visible, which is what tells a visitor this is Rich Man (pink coat, dalmatian coat, leather and lace, burgundy blazer), while the close-ups are mostly face and colour; (3) framing is consistent (all cut around hip or thigh, same flash, one flat colour each, portrait). Costs: lower resolution (Giselle 853x1280, fine for cards, soft as a large view), Winter's is 3:4 where the others are 2:3, and Winter grins with a guitar, the least calm of the four. If the cards render very small, the close-ups have more punch.",
+    "proposed": {
+      "karina": "rich-man/karina/pinterest/685743480800704671.jpg",
+      "giselle": "rich-man/giselle/pinterest/791648440790823817.jpg",
+      "winter": "rich-man/winter/pinterest/592223419796289548.jpg",
+      "ningning": "rich-man/ningning/pinterest/685743480800704548.jpg",
+      "group": "rich-man/group/official/richman.webp"
+    }
+  },
+  "issues": [
+    {
+      "file": "rich-man/group/official/richman.webp",
+      "slot": "featured.group",
+      "problem": "weak-group",
+      "evidence": "Blue guitar pick with yellow aespa and RICH MAN lettering on black; no members. None of the 58 group files or the member contact sheets holds an official four-member teaser. The other group files are Amazon Music Live (2025-11-13; brown leather and fur outfits that are not Rich Man teaser styling, prompter in 180430881 reads M2. Armageddon), Mise-en-scene brand event (2026-02-19) and W magazine event (2025-10-15). An official group teaser does exist: Soompi's teaser article dates group images to 2025-08-28 and I viewed them. Best is https://0.soompi.io/wp-content/uploads/2025/08/27080548/aespa-4.jpeg (4096x2731, all four, purple backdrop, ENERGY styling, matches the featured four, no lettering). Full-length alternative with instruments: .../27080519/aespa-2.jpeg. BURST motorcycle group: .../2025/08/31084046/aespa-2-1.jpeg. These are not in the pool and need to be fetched. Until then the artwork is the best honest fallback: official, from this release, and it does not pretend to be a photo of the group. If the hero must show people, rich-man/group/commons/180430881.jpg (clean full-length line-up, CC BY 4.0, Justin Higuchi) is the next choice, but it is a later show and should be captioned as Amazon Music Live, not presented as a Rich Man teaser.",
+      "replacement": null
+    }
+  ],
+  "additions": [],
+  "confirmed": [
+    "rich-man/karina/pinterest/414260865746485070.jpg",
+    "rich-man/giselle/pinterest/559431584985002307.jpg",
+    "rich-man/winter/pinterest/159314905563099366.jpg",
+    "rich-man/ningning/pinterest/102738435244520125.jpg",
+    "rich-man/group/official/richman.webp",
+    "rich-man/karina/pinterest/685743480800704671.jpg",
+    "rich-man/karina/pinterest/651614639874493903.jpg",
+    "rich-man/karina/pinterest/610378555812977464.jpg",
+    "rich-man/karina/pinterest/41376890330269510.jpg",
+    "rich-man/karina/pinterest/149463281379055997.jpg",
+    "rich-man/karina/pinterest/584623595418209447.jpg",
+    "rich-man/giselle/pinterest/791648440790823817.jpg",
+    "rich-man/giselle/pinterest/791648440790823902.jpg",
+    "rich-man/giselle/pinterest/171629435796769029.jpg",
+    "rich-man/giselle/pinterest/786441153727897322.jpg",
+    "rich-man/giselle/pinterest/927249010802250962.jpg",
+    "rich-man/giselle/pinterest/626281891972927447.jpg",
+    "rich-man/winter/pinterest/592223419796289548.jpg",
+    "rich-man/winter/pinterest/212584044906152696.jpg",
+    "rich-man/winter/pinterest/576531189841349810.jpg",
+    "rich-man/winter/pinterest/636837203636855856.jpg",
+    "rich-man/winter/pinterest/150307706315877414.jpg",
+    "rich-man/winter/pinterest/776026579583670370.jpg",
+    "rich-man/ningning/pinterest/685743480800704548.jpg",
+    "rich-man/ningning/pinterest/8444318047413914.jpg",
+    "rich-man/ningning/pinterest/650840583698287578.png",
+    "rich-man/ningning/pinterest/590112357471908811.jpg",
+    "rich-man/ningning/pinterest/604186106308819487.jpg",
+    "rich-man/ningning/pinterest/411797959700743512.jpg",
+    "rich-man/ningning/pinterest/626492998205146846.jpg"
+  ],
+  "confidence": "High for the featured and keep files (all opened at full size; era, member and real-photo status hold) and for the missing group teaser. Medium on the close-up versus half-body choice, which is taste. I read all contact sheets but did not re-check the auditor's reject list file by file."
+}
