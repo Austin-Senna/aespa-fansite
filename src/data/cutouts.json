@@ -1,15 +1,129 @@
 {
  "cutouts": {
   "black-mamba": {
+   "karina": {
+    "src": "cutouts/black-mamba/karina.webp",
+    "face": "cutouts/black-mamba/karina-face.webp",
+    "width": 645,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "black-mamba/karina/standee/reveal-full-length-thigh-hires.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "giselle": {
+    "src": "cutouts/black-mamba/giselle.webp",
+    "face": "cutouts/black-mamba/giselle-face.webp",
+    "width": 579,
+    "height": 1201,
+    "cutBottom": true,
+    "from": "black-mamba/giselle/standee/reveal-standing-thigh.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
    "winter": {
     "src": "cutouts/black-mamba/winter.webp",
     "face": "cutouts/black-mamba/winter-face.webp",
-    "width": 634,
-    "height": 1596,
+    "width": 447,
+    "height": 799,
     "cutBottom": true,
-    "from": "black-mamba/group/pinterest/345229127700274841.jpg",
-    "credit": "pinterest:ra1nb0w_d4sh666",
-    "pageUrl": "https://www.pinterest.com/pin/345229127700274841/"
+    "from": "black-mamba/winter/standee/reveal-group-solo-hip.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "ningning": {
+    "src": "cutouts/black-mamba/ningning.webp",
+    "face": "cutouts/black-mamba/ningning-face.webp",
+    "width": 859,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "black-mamba/ningning/standee/reveal-1-thigh-native.jpg",
+    "credit": null,
+    "pageUrl": null
+   }
+  },
+  "next-level": {
+   "karina": {
+    "src": "cutouts/next-level/karina.webp",
+    "face": "cutouts/next-level/karina-face.webp",
+    "width": 1165,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "next-level/karina/press/aespa_next_level_teaser_2_karina_original.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "giselle": {
+    "src": "cutouts/next-level/giselle.webp",
+    "face": "cutouts/next-level/giselle-face.webp",
+    "width": 974,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "next-level/giselle/press/aespa_next_level_teaser_2_giselle_original.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "winter": {
+    "src": "cutouts/next-level/winter.webp",
+    "face": "cutouts/next-level/winter-face.webp",
+    "width": 787,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "next-level/winter/press/aespa_next_level_teaser_2_winter_original.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "ningning": {
+    "src": "cutouts/next-level/ningning.webp",
+    "face": "cutouts/next-level/ningning-face.webp",
+    "width": 1131,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "next-level/ningning/press/aespa_next_level_teaser_2_ningning_original.jpg",
+    "credit": null,
+    "pageUrl": null
+   }
+  },
+  "savage": {
+   "karina": {
+    "src": "cutouts/savage/karina.webp",
+    "face": "cutouts/savage/karina-face.webp",
+    "width": 811,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "savage/karina/press/aespa_savage_teaser_sky_set_karina.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "giselle": {
+    "src": "cutouts/savage/giselle.webp",
+    "face": "cutouts/savage/giselle-face.webp",
+    "width": 1030,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "savage/giselle/press/aespa_savage_teaser_sky_set_giselle.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "winter": {
+    "src": "cutouts/savage/winter.webp",
+    "face": "cutouts/savage/winter-face.webp",
+    "width": 851,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "savage/winter/press/aespa_savage_teaser_sky_set_winter.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "ningning": {
+    "src": "cutouts/savage/ningning.webp",
+    "face": "cutouts/savage/ningning-face.webp",
+    "width": 885,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "savage/ningning/press/aespa_savage_teaser_sky_set_ningning.jpg",
+    "credit": null,
+    "pageUrl": null
    }
   },
   "dreams-come-true": {
@@ -84,6 +198,48 @@
     "from": "girls/ningning/pinterest/673780794286946390.jpg",
     "credit": "Pinterest",
     "pageUrl": "https://www.pinterest.com/pin/673780794286946390/"
+   }
+  },
+  "my-world": {
+   "karina": {
+    "src": "cutouts/my-world/karina.webp",
+    "face": "cutouts/my-world/karina-face.webp",
+    "width": 1350,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "my-world/karina/press/Karina-1-2.jpeg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "giselle": {
+    "src": "cutouts/my-world/giselle.webp",
+    "face": "cutouts/my-world/giselle-face.webp",
+    "width": 1338,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "my-world/giselle/press/Giselle-1-2.jpeg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "winter": {
+    "src": "cutouts/my-world/winter.webp",
+    "face": "cutouts/my-world/winter-face.webp",
+    "width": 1095,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "my-world/winter/standee/Winter-3-2-hip.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "ningning": {
+    "src": "cutouts/my-world/ningning.webp",
+    "face": "cutouts/my-world/ningning-face.webp",
+    "width": 946,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "my-world/ningning/press/Ningning-2-4.jpeg",
+    "credit": null,
+    "pageUrl": null
    }
   },
   "better-things": {
@@ -174,42 +330,84 @@
    "karina": {
     "src": "cutouts/armageddon/karina.webp",
     "face": "cutouts/armageddon/karina-face.webp",
-    "width": 459,
-    "height": 1262,
-    "cutBottom": false,
-    "from": "armageddon/karina/pinterest/310818811807205625.jpg",
-    "credit": "pinterest:gemmaarmstrong8",
-    "pageUrl": "https://www.pinterest.com/pin/310818811807205625/"
+    "width": 643,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "armageddon/karina/press/Armageddon_MY_Power_-_Karina_5.jpg",
+    "credit": null,
+    "pageUrl": null
    },
    "giselle": {
     "src": "cutouts/armageddon/giselle.webp",
     "face": "cutouts/armageddon/giselle-face.webp",
-    "width": 456,
-    "height": 1113,
-    "cutBottom": false,
-    "from": "armageddon/giselle/pinterest/578642252155956912.jpg",
-    "credit": "pinterest:lukmanhakim_mlh",
-    "pageUrl": "https://www.pinterest.com/pin/578642252155956912/"
+    "width": 802,
+    "height": 1212,
+    "cutBottom": true,
+    "from": "armageddon/giselle/standee/Armageddon_MY_Power_-_Giselle_7_thigh-up.jpg",
+    "credit": null,
+    "pageUrl": null
    },
    "winter": {
     "src": "cutouts/armageddon/winter.webp",
     "face": "cutouts/armageddon/winter-face.webp",
-    "width": 1017,
-    "height": 1600,
+    "width": 802,
+    "height": 1220,
     "cutBottom": true,
-    "from": "armageddon/winter/pinterest/851180398352780580.jpg",
-    "credit": "pinterest:ruoowan",
-    "pageUrl": "https://www.pinterest.com/pin/851180398352780580/"
+    "from": "armageddon/winter/standee/Armageddon_MY_Power_-_Winter_7_thigh-up.jpg",
+    "credit": null,
+    "pageUrl": null
    },
    "ningning": {
     "src": "cutouts/armageddon/ningning.webp",
     "face": "cutouts/armageddon/ningning-face.webp",
-    "width": 556,
+    "width": 522,
     "height": 1600,
     "cutBottom": false,
-    "from": "armageddon/ningning/pinterest/23995810509390993.jpg",
-    "credit": "pinterest:daniaverylav",
-    "pageUrl": "https://www.pinterest.com/pin/23995810509390993/"
+    "from": "armageddon/ningning/standee/Armageddon_MY_Power_-_Group_3_ningning.jpg",
+    "credit": null,
+    "pageUrl": null
+   }
+  },
+  "whiplash": {
+   "karina": {
+    "src": "cutouts/whiplash/karina.webp",
+    "face": "cutouts/whiplash/karina-face.webp",
+    "width": 1065,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "whiplash/karina/standee/concept-photo-6-crop.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "giselle": {
+    "src": "cutouts/whiplash/giselle.webp",
+    "face": "cutouts/whiplash/giselle-face.webp",
+    "width": 557,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "whiplash/giselle/press/Aespa_Giselle_Whiplash_concept_photo_7.png",
+    "credit": null,
+    "pageUrl": null
+   },
+   "winter": {
+    "src": "cutouts/whiplash/winter.webp",
+    "face": "cutouts/whiplash/winter-face.webp",
+    "width": 772,
+    "height": 1117,
+    "cutBottom": true,
+    "from": "whiplash/winter/standee/concept-photo-15-hip.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "ningning": {
+    "src": "cutouts/whiplash/ningning.webp",
+    "face": "cutouts/whiplash/ningning-face.webp",
+    "width": 1256,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "whiplash/ningning/standee/concept-photo-7-hip.jpg",
+    "credit": null,
+    "pageUrl": null
    }
   },
   "dirty-work": {
@@ -254,6 +452,90 @@
     "pageUrl": "https://www.pinterest.com/pin/217298750766221928/"
    }
   },
+  "rich-man": {
+   "karina": {
+    "src": "cutouts/rich-man/karina.webp",
+    "face": "cutouts/rich-man/karina-face.webp",
+    "width": 935,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "rich-man/karina/press/karina-13.jpeg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "giselle": {
+    "src": "cutouts/rich-man/giselle.webp",
+    "face": "cutouts/rich-man/giselle-face.webp",
+    "width": 955,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "rich-man/giselle/press/Giselle-5.jpeg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "winter": {
+    "src": "cutouts/rich-man/winter.webp",
+    "face": "cutouts/rich-man/winter-face.webp",
+    "width": 1077,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "rich-man/winter/press/Winter-4.jpeg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "ningning": {
+    "src": "cutouts/rich-man/ningning.webp",
+    "face": "cutouts/rich-man/ningning-face.webp",
+    "width": 1029,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "rich-man/ningning/press/ningning-15.jpeg",
+    "credit": null,
+    "pageUrl": null
+   }
+  },
+  "lemonade": {
+   "karina": {
+    "src": "cutouts/lemonade/karina.webp",
+    "face": "cutouts/lemonade/karina-face.webp",
+    "width": 874,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "lemonade/karina/pinterest/664351382574069276.jpg",
+    "credit": "Pinterest",
+    "pageUrl": "https://www.pinterest.com/pin/664351382574069276/"
+   },
+   "giselle": {
+    "src": "cutouts/lemonade/giselle.webp",
+    "face": "cutouts/lemonade/giselle-face.webp",
+    "width": 404,
+    "height": 1367,
+    "cutBottom": false,
+    "from": "lemonade/giselle/pinterest/597501075611029690.jpg",
+    "credit": "Pinterest",
+    "pageUrl": "https://www.pinterest.com/pin/597501075611029690/"
+   },
+   "winter": {
+    "src": "cutouts/lemonade/winter.webp",
+    "face": "cutouts/lemonade/winter-face.webp",
+    "width": 681,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "lemonade/winter/pinterest/237142736625773531.jpg",
+    "credit": "Pinterest",
+    "pageUrl": "https://www.pinterest.com/pin/237142736625773531/"
+   },
+   "ningning": {
+    "src": "cutouts/lemonade/ningning.webp",
+    "face": "cutouts/lemonade/ningning-face.webp",
+    "width": 1131,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "lemonade/ningning/pinterest/180777372539485947.jpg",
+    "credit": "Pinterest",
+    "pageUrl": "https://www.pinterest.com/pin/180777372539485947/"
+   }
+  },
   "kiss-n-tell": {
    "karina": {
     "src": "cutouts/kiss-n-tell/karina.webp",
@@ -261,19 +543,39 @@
     "width": 595,
     "height": 1600,
     "cutBottom": false,
-    "from": "kiss-n-tell/karina/pinterest/621778292357479401.jpg",
-    "credit": "pinterest:duluvr",
-    "pageUrl": "https://www.pinterest.com/pin/621778292357479401/"
+    "from": "kiss-n-tell/karina/press/kiss-n-tell-mv-teaser-image-1-karina-fireworks-full.jpg",
+    "credit": null,
+    "pageUrl": null
    },
    "giselle": {
     "src": "cutouts/kiss-n-tell/giselle.webp",
     "face": "cutouts/kiss-n-tell/giselle-face.webp",
-    "width": 644,
+    "width": 627,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "kiss-n-tell/giselle/press/kiss-n-tell-mv-teaser-image-1-giselle-fireworks-full.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "winter": {
+    "src": "cutouts/kiss-n-tell/winter.webp",
+    "face": "cutouts/kiss-n-tell/winter-face.webp",
+    "width": 783,
     "height": 1600,
     "cutBottom": false,
-    "from": "kiss-n-tell/giselle/pinterest/455074737371493388.jpg",
-    "credit": "pinterest:luvlilue",
-    "pageUrl": "https://www.pinterest.com/pin/455074737371493388/"
+    "from": "kiss-n-tell/winter/press/kiss-n-tell-mv-teaser-image-1-winter-fireworks-full.jpg",
+    "credit": null,
+    "pageUrl": null
+   },
+   "ningning": {
+    "src": "cutouts/kiss-n-tell/ningning.webp",
+    "face": "cutouts/kiss-n-tell/ningning-face.webp",
+    "width": 476,
+    "height": 1600,
+    "cutBottom": true,
+    "from": "kiss-n-tell/ningning/press/kiss-n-tell-mv-teaser-image-1-ningning-fireworks-full.jpg",
+    "credit": null,
+    "pageUrl": null
    }
   }
  },
