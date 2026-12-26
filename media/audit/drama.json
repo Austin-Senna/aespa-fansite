@@ -1532,9 +1532,18 @@
     "karina": "drama/karina/pinterest/649644315025357562.jpg",
     "giselle": "drama/giselle/press/Giselle_Drama_Concept_Photo_6.jpeg",
     "winter": "drama/group/pinterest/952441021188202956.webp",
-    "ningning": "drama/ningning/pinterest/605874956162437441.jpg"
+    "ningning": "drama/ningning/standee/Ningning_Drama_Concept_Photo_5_thigh-up.jpg"
   },
-  "standeeNote": "Karina: official The Giant studio photo, thigh-up, facing the lens with one hand on her hip; replaces a side-on pose. Giselle: official The Giant concept photo 6, hip-up, facing the lens; replaces a side-on photo. Winter: kept, the official The Giant photo, thigh-up and facing the lens. Ningning: official The Giant photo, full-length with feet, walking straight at the lens; replaces a bent, turned pose with hair across her face.",
+  "standeeNote": "Karina: official The Giant studio photo, thigh-up, facing the lens with one hand on her hip; replaces a side-on pose. Giselle: official The Giant concept photo 6, hip-up, facing the lens; replaces a side-on photo. Winter: kept, the official The Giant photo, thigh-up and facing the lens. Ningning: official The Giant photo, full-length with feet, walking straight at the lens; replaces a bent, turned pose with hair across her face. December 2026: Ningning is the same photo from the official 2000x3000 original (Drama concept photo 5) instead of the 1168x1752 pin, which the owner found low in quality. It is cropped at the thigh (top 53% of the frame) so the figure keeps the original's own pixels instead of being scaled down to fit full-length, and so she matches the other three.",
+  "wantedStandee": [
+    {
+      "member": "ningning",
+      "file": "drama/ningning/press/Ningning_Drama_Concept_Photo_5.jpeg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/5/5e/Ningning_Drama_Concept_Photo_5.jpeg/revision/latest?cb=20231022154438&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Ningning_Drama_Concept_Photo_5.jpeg",
+      "what": "Picked. Official The Giant concept photo 5, full-length with feet, walking at the lens. 2000x3000."
+    }
+  ],
   "folded": true,
   "similarityChecked": true,
   "similarityNote": "One near-duplicate left each of Karina (8 to 7), Ningning (7 to 6) and the group list (6 to 5), and two left Giselle (8 to 6); Winter keeps all 8. Every list was reordered so the same outfit or backdrop is not side by side."

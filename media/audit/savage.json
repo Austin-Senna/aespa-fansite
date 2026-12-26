@@ -1035,12 +1035,19 @@
   "crossEra": [],
   "standee": {
     "karina": "savage/karina/press/aespa_savage_teaser_sky_set_karina.jpg",
-    "giselle": "savage/giselle/press/aespa_savage_teaser_sky_set_giselle.jpg",
+    "giselle": "savage/giselle/press/Savage_Teaser_Giselle_12.jpg",
     "winter": "savage/winter/press/aespa_savage_teaser_sky_set_winter.jpg",
     "ningning": "savage/ningning/press/aespa_savage_teaser_sky_set_ningning.jpg"
   },
-  "standeeNote": "Ningning: the full-size original of the photo the owner liked, the official Hallucination Quest 2 CG-world teaser, full-length and standing. Giselle: her teaser from the same series, full-length and standing under a ring of crystal spikes; her toes sit in shallow water. Winter: her teaser from the same series, whole figure and face to the camera, but seated on the ground because the series has no standing photo of her. Karina: not from the same series, because her teaser there shows her hanging upside down with a metal husk across her body; this is the official violet-sky CG landscape teaser from the same album, standing, cut by the frame around the knee, sharp and clear of props.",
+  "standeeNote": "Ningning: the full-size original of the photo the owner liked, the official Hallucination Quest 2 CG-world teaser, full-length and standing. Giselle: her teaser from the same series, full-length and standing under a ring of crystal spikes; her toes sit in shallow water. Winter: her teaser from the same series, whole figure and face to the camera, but seated on the ground because the series has no standing photo of her. Karina: not from the same series, because her teaser there shows her hanging upside down with a metal husk across her body; this is the official violet-sky CG landscape teaser from the same album, standing, cut by the frame around the knee, sharp and clear of props. December 2026: the owner pointed out that Giselle's hair was cut: the violet-sky photo itself is clipped by the frame at the top of her head and at her arm. She is now the official cyan-backdrop teaser (Savage Teaser Giselle 12 on the fandom wiki, 2333x3500): standing, cut below the hip, body turned away with her face over her shoulder to the lens, head whole.",
   "wantedStandee": [
+    {
+      "member": "giselle",
+      "file": "savage/giselle/press/Savage_Teaser_Giselle_12.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/8/8e/Savage_Teaser_Giselle_%2812%29.jpg/revision/latest?cb=20211001150446&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Savage_Teaser_Giselle_(12).jpg",
+      "what": "Picked. Official teaser on the cyan backdrop, standing, turned with her face over her shoulder. 2333x3500."
+    },
     {
       "member": "karina",
       "file": "savage/karina/press/aespa_savage_teaser_sky_set_karina.jpg",

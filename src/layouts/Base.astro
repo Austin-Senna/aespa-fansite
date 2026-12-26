@@ -4,7 +4,6 @@ import { ClientRouter } from 'astro:transitions';
 import ShaderCanvas from '@/components/ShaderCanvas.astro';
 import Hud from '@/components/Hud.astro';
 import type { EraLook, EraTheme } from '@/data/types';
-import { MEMBERS } from '@/data/members';
 import { face, houseLook, patternIndex, skin } from '@/data/looks';
 interface Props { title: string; description: string; theme?: EraTheme; look?: EraLook; current?: string; member?: string }
 const { title, description, theme, look, current, member } = Astro.props;
@@ -32,14 +31,5 @@ const fonts = `https://fonts.googleapis.com/css2?${families.map(x => `family=${x
   <ShaderCanvas />
   <Hud current={current} member={member} />
   <main id="top"><slot /></main>
-  <footer class="sitenav" aria-label="Site">
-    <a href={base}>Eras</a>
-    {MEMBERS.map(m => <a href={`${base}member/${m.slug}/`}>{m.name}</a>)}
-    <a href={`${base}about/`}>About</a>
-  </footer>
-  <style>
-    .sitenav{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px 20px;padding:20px var(--gutter);background:var(--paper);font-size:14px;color:var(--ink-dim)}
-    .sitenav a{color:inherit;text-decoration:none} .sitenav a:hover{color:var(--ink)}
-  </style>
 </body>
 </html>

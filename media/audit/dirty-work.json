@@ -1465,9 +1465,18 @@
     "karina": "dirty-work/karina/pinterest/385198574399904625.jpg",
     "giselle": "dirty-work/giselle/pinterest/869757746828481821.jpg",
     "winter": "dirty-work/group/pinterest/306878162130303113.jpg",
-    "ningning": "dirty-work/giselle/pinterest/217298750766221928.jpg"
+    "ningning": "dirty-work/ningning/press/Dirty_Work_Teaser_2_Ningning_3.jpg"
   },
-  "standeeNote": "Karina: official Dirty Worker photo, thigh-up, facing the lens with both arms down. Giselle: official Dirty Worker photo by the wire fence, cut below the knee, body turned slightly with her whole face visible and both arms down; replaces the Dirty Code photo so she matches the other three, now that a slight turn is allowed. Winter: the official Dirty Worker photo the owner likes, thigh-up and facing the lens. Ningning: official Dirty Worker photo on orange, full-length with feet, hands on top of her head and face to the camera (filed under Giselle's folder by mistake, 753x1142); fills an empty slot, because the other forward-facing frame cuts off the top of her head.",
+  "standeeNote": "Karina: official Dirty Worker photo, thigh-up, facing the lens with both arms down. Giselle: official Dirty Worker photo by the wire fence, cut below the knee, body turned slightly with her whole face visible and both arms down; replaces the Dirty Code photo so she matches the other three, now that a slight turn is allowed. Winter: the official Dirty Worker photo the owner likes, thigh-up and facing the lens. Ningning: official Dirty Worker photo on orange, full-length with feet, hands on top of her head and face to the camera (filed under Giselle's folder by mistake, 753x1142); fills an empty slot, because the other forward-facing frame cuts off the top of her head. December 2026: the owner found Ningning's 753x1142 photo low in quality and no larger genuine copy of it was found (the 1896x4096 pin is an AI upscale). She is now the official Dirty Worker teaser 2 photo no. 3 from the 2731x4096 original: hip-up, facing the lens, arms down; the frame trims a sliver off the crown of her hair.",
+  "wantedStandee": [
+    {
+      "member": "ningning",
+      "file": "dirty-work/ningning/press/Dirty_Work_Teaser_2_Ningning_3.jpg",
+      "url": "https://static.wikia.nocookie.net/aespa/images/5/52/Dirty_Work_Teaser_2_Ningning_%283%29.jpg/revision/latest?cb=20250626172732&format=original",
+      "page": "https://aespa.fandom.com/wiki/File:Dirty_Work_Teaser_2_Ningning_(3).jpg",
+      "what": "Picked. Official Dirty Worker teaser 2, hip-up on orange, facing the lens. 2731x4096."
+    }
+  ],
   "folded": true,
   "similarityChecked": true,
   "similarityNote": "Removed photos that repeated an outfit and set already shown: 2 from Karina, 2 from Giselle, 1 from Winter, 2 from Ningning, 0 from the group list. The remaining photos were reordered so neighbours differ."
